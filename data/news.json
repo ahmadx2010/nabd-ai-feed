@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T16:02:41Z",
+ "updated": "2026-11-28T16:20:53Z",
  "categories": [
   {
    "key": "big",
@@ -13082,60 +13082,6 @@
    "ar_summary": "بحث من Apple يقارن بين استرجاع الأدوات ثم التخطيط والتخطيط ثم الاسترجاع. يتفوق الأول في الاستعلامات البسيطة والثاني في الاستعلامات متعددة الأدوات.",
    "ai": true,
    "img_tried": true
-  },
-  {
-   "id": "93dc9e9d57ba",
-   "company": "google",
-   "kind": "blog",
-   "title": "Putting Earth AI to work: Geospatial agents for our planet's biggest challenges",
-   "summary": "Earth AI",
-   "url": "https://research.google/blog/putting-earth-ai-to-work-geospatial-agents-for-our-planets-biggest-challenges/",
-   "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/EarthAITechReport1_Overview.gif",
-   "published": "2026-10-14T16:14:00Z",
-   "found": "2026-11-03T18:30:31Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "ar_detail": true,
-   "ar_title": "Google Earth AI: وكلاء جغرافيون لمواجهة تحديات الكوكب",
-   "ar_summary": "نشرت Google تقريراً تقنياً عن وكيل التفكير الجغرافي المكاني، ووسّعت الوصول التجريبي عبر Ask Google Earth وخدمة A2A للمطورين.",
-   "ai": true
-  },
-  {
-   "id": "e5f78e0104d8",
-   "company": "google",
-   "kind": "blog",
-   "title": "Analyzing technical documents with Deep Review",
-   "summary": "General Science",
-   "url": "https://research.google/blog/analyzing-technical-documents-with-deep-review/",
-   "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/DeepReview2.jpg",
-   "published": "2026-10-14T16:14:00Z",
-   "found": "2026-11-03T18:30:31Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "ar_detail": true,
-   "ar_title": "Google تطلق Deep Review لمراجعة المستندات التقنية",
-   "ar_summary": "أطلقت Google أداة Deep Review الوكيلية للعموم لتدقيق الأوراق العلمية والمستندات، بعد استخدامها في أكثر من 16 ألف بحث في مؤتمرات كبرى.",
-   "ai": true
-  },
-  {
-   "id": "19f3965005eb",
-   "company": "google",
-   "kind": "blog",
-   "title": "Research@ 2026: 10 ways we're amplifying human ingenuity",
-   "summary": "General Science",
-   "url": "https://research.google/blog/research-2026-10-ways-were-amplifying-human-ingenuity/",
-   "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/USS0291-Google_Research_Anthem_Film_Thumbnail4_1.jpg",
-   "published": "2026-10-14T16:14:00Z",
-   "found": "2026-11-03T18:30:31Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "ar_detail": true,
-   "ar_title": "Research@ 2026: عشر طرق يعزز بها Google الإبداع البشري",
-   "ar_summary": "استعرضت Google في فعالية Research@ عشرة إنجازات بحثية، من Earth AI للذكاء الكوكبي إلى سير العمل الطبي.",
-   "ai": true
   }
  ]
 }
