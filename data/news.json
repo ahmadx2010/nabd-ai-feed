@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T15:02:07Z",
+ "updated": "2026-11-29T16:15:17Z",
  "categories": [
   {
    "key": "big",
@@ -12952,24 +12952,6 @@
    "ar_summary": "أصبح بإمكان وكلاء Cursor السحابيين بناء لوحات (Canvases) تفاعلية ومشاركتها، كما أُتيحت واجهة Environments API بنسخة تجريبية. تدعم البيئات الآن حتى 300 مستودع وتُحمَّل البيئات الكبيرة أسرع بخمس مرات.",
    "ai": true,
    "img_tried": true
-  },
-  {
-   "id": "996b33c09ad5",
-   "company": "deepmind",
-   "kind": "blog",
-   "title": "Accelerating the search for antimicrobial peptides with Google Antigravity",
-   "summary": "Accelerating the search for novel antimicrobial peptides using Google Antigravity for Science.",
-   "url": "https://deepmind.google/blog/accelerating-antimicrobial-discovery/",
-   "image": "https://lh3.googleusercontent.com/Xgnc_DxAUS2Fs9H2rokxsYwPnnM_KOkPyPtKm7V2C_sjZ7YS4N1-D6lD8wjYIRQoKaiSwHUXB7qmw77m6FCfHLZenWdNymO7B_JLChlB6ied6emR=w528-h297-n-nu-rw-lo",
-   "published": "2026-10-15T16:08:03Z",
-   "found": "2026-11-03T18:30:31Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "ar_detail": true,
-   "ar_title": "Google Antigravity يسرّع البحث عن ببتيدات مضادة للميكروبات",
-   "ar_summary": "استخدم باحثون منصة Google Antigravity لاكتشاف مرشح ببتيد جديد مضاد للميكروبات يُتوقع أن يعمل ضد مسببات عدوى الجهاز التنفسي. المرشح يخضع الآن للتحقق المخبري.",
-   "ai": true
   }
  ]
 }
