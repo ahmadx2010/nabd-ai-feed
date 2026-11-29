@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T13:03:19Z",
+ "updated": "2026-11-29T15:02:07Z",
  "categories": [
   {
    "key": "big",
@@ -12970,25 +12970,6 @@
    "ar_title": "Google Antigravity يسرّع البحث عن ببتيدات مضادة للميكروبات",
    "ar_summary": "استخدم باحثون منصة Google Antigravity لاكتشاف مرشح ببتيد جديد مضاد للميكروبات يُتوقع أن يعمل ضد مسببات عدوى الجهاز التنفسي. المرشح يخضع الآن للتحقق المخبري.",
    "ai": true
-  },
-  {
-   "id": "7c11c79ec35f",
-   "company": "suno",
-   "kind": "blog",
-   "title": "Sidechaining Makes Your Music Pump",
-   "summary": "One of the oldest tricks in pro audio can bring your mix to life",
-   "url": "https://suno.com/blog/about-sidechaining",
-   "image": "https://cdn.sanity.io/images/cl7b1q1i/production/5152a1b2be75701b57c6328ff10986c61d3573db-1920x1080.jpg?rect=0,36,1920,1008&w=1200&h=630&fit=crop&auto=format",
-   "published": "2026-10-15T15:00:00Z",
-   "found": "2026-11-03T19:05:44Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "ar_detail": true,
-   "ar_title": "السايدتشين: خدعة صوتية قديمة تمنح موسيقاك نبضاً",
-   "ar_summary": "مقال تعليمي من Suno يشرح تقنية الضغط الجانبي (sidechain) وتاريخها واستخدامها في الموسيقى الإلكترونية، ويربطها بأداة الضاغط في Suno Studio.",
-   "ai": true,
-   "img_tried": true
   }
  ]
 }
