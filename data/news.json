@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T16:20:53Z",
+ "updated": "2026-11-29T00:06:53Z",
  "categories": [
   {
    "key": "big",
@@ -13025,63 +13025,6 @@
    "ar_title": "دراسة Meta: أكثر من ثلاثة أرباع أصحاب الأعمال الصغيرة يرون أن الذكاء الاصطناعي يزيد إنتاجيتهم",
    "ar_summary": "كشفت دراسة YouGov بتكليف من Meta شملت نحو 4000 صاحب عمل صغير في تسعة أسواق آسيوية أن 84% يستخدمون الذكاء الاصطناعي، لكن 86% يحتاجون إرشاداً أكثر.",
    "ai": true
-  },
-  {
-   "id": "98e6a11f87f3",
-   "company": "apple",
-   "kind": "blog",
-   "title": "Local and Distributed Large LLM Inference with MLX and RDMA on Mac Studio",
-   "summary": "",
-   "url": "https://machinelearning.apple.com/research/mlx-distributed-inference",
-   "image": "https://mlr.cdn-apple.com/media/MLX_icon_F001_TC_2048_2600_6439f2ba0f.png",
-   "published": "2026-10-15T00:00:00Z",
-   "found": "2026-11-03T18:30:31Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "ar_detail": true,
-   "ar_title": "Apple: تشغيل نماذج ضخمة محلياً وموزعاً على Mac Studio عبر MLX وRDMA",
-   "ar_summary": "تشرح Apple كيف يمكن تشغيل نموذج Muse Spark Open بنحو تريليون معامل على أربعة أجهزة Mac Studio بسرعة تتجاوز 36 رمزاً في الثانية، باستخدام أحدث إصدار من MLX.",
-   "ai": true,
-   "img_tried": true
-  },
-  {
-   "id": "1aaf9ecdd8b2",
-   "company": "apple",
-   "kind": "blog",
-   "title": "Selection-Based Structured Reasoning: Toward Efficient Multimodal Search Agents",
-   "summary": "Multimodal agents commonly generate freeform reasoning before each action. For small models, limited model capacity can result in lengthy reasoning that provides little useful guidance for action generation while incurring substantial inference cost. To address this challenge, we introduce Selection-based Structured Reasoning (SSR), a framework that reformulates reasoning as selection instead of…",
-   "url": "https://machinelearning.apple.com/research/selection-structured-reasoning",
-   "image": "https://mlr.cdn-apple.com/media/Home_1200x630_48225d82e9.png",
-   "published": "2026-10-15T00:00:00Z",
-   "found": "2026-11-03T18:30:31Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "ar_detail": true,
-   "ar_title": "الاستدلال المنظم القائم على الاختيار: نحو وكلاء بحث متعددي الوسائط أكثر كفاءة",
-   "ar_summary": "تقدم أبحاث Apple إطار SSR الذي يحوّل الاستدلال إلى اختيار من خيارات جاهزة، فيقلل زمن الاستدلال لكل خطوة أكثر من 90%.",
-   "ai": true,
-   "img_tried": true
-  },
-  {
-   "id": "7f2975ae8e0c",
-   "company": "apple",
-   "kind": "blog",
-   "title": "Plan or Retrieve First? A Scale Study of Tool Discovery Architectures",
-   "summary": "Tool-augmented LLM agents discover relevant APIs from large registries before planning execution, yet finite context windows prohibit injecting all tool definitions into a single prompt. The dominant approach, which we term Retrieve-then-Plan (RtP), embeds the user query and retrieves similar tools via approximate nearest-neighbor search. We study an alternative Plan-then-Retrieve (PtR) paradigm…",
-   "url": "https://machinelearning.apple.com/research/plan-retrieve-tool-discovery",
-   "image": "https://mlr.cdn-apple.com/media/Home_1200x630_48225d82e9.png",
-   "published": "2026-10-15T00:00:00Z",
-   "found": "2026-11-03T18:30:31Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "ar_detail": true,
-   "ar_title": "هل نخطط أولاً أم نسترجع أولاً؟ دراسة لبنى اكتشاف الأدوات لدى الوكلاء",
-   "ar_summary": "بحث من Apple يقارن بين استرجاع الأدوات ثم التخطيط والتخطيط ثم الاسترجاع. يتفوق الأول في الاستعلامات البسيطة والثاني في الاستعلامات متعددة الأدوات.",
-   "ai": true,
-   "img_tried": true
   }
  ]
 }
