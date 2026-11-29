@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T00:52:32Z",
+ "updated": "2026-11-29T13:03:19Z",
  "categories": [
   {
    "key": "big",
@@ -12989,24 +12989,6 @@
    "ar_summary": "مقال تعليمي من Suno يشرح تقنية الضغط الجانبي (sidechain) وتاريخها واستخدامها في الموسيقى الإلكترونية، ويربطها بأداة الضاغط في Suno Studio.",
    "ai": true,
    "img_tried": true
-  },
-  {
-   "id": "18caff74c7f5",
-   "company": "google",
-   "kind": "blog",
-   "title": "An intelligent new shopping cart",
-   "summary": "Images of the global cart UI, over a collage of products",
-   "url": "https://blog.google/products-and-platforms/products/shopping/universal-cart-launch/",
-   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/GlobalCart_Hero.max-600x600.format-webp.webp",
-   "published": "2026-10-15T13:00:00Z",
-   "found": "2026-11-03T18:30:31Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "ar_detail": true,
-   "ar_title": "Google تطلق «السلة الشاملة» Universal Cart في الولايات المتحدة",
-   "ar_summary": "أطلقت Google سلة التسوق الذكية Universal Cart في أمريكا عبر البحث وتطبيق Gemini، لتجمع منتجات متاجر متعددة وتتتبع انخفاض الأسعار وتقترح أكواد الخصم وطرق الدفع.",
-   "ai": true
   }
  ]
 }
