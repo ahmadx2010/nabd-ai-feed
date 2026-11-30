@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T18:01:57Z",
+ "updated": "2026-11-30T18:19:32Z",
  "categories": [
   {
    "key": "big",
@@ -13163,24 +13163,6 @@
    "ar_detail": true,
    "ar_title": "Amazon تفتح رقائق Trainium لكل مطوري PyTorch دون إعادة كتابة الشيفرة",
    "ar_summary": "يتيح TorchNeuron تشغيل شيفرة PyTorch الحالية على رقائق AWS Trainium بلا تغييرات تذكر.",
-   "ai": true
-  },
-  {
-   "id": "83945f3b589d",
-   "company": "google",
-   "kind": "blog",
-   "title": "Grounding AI agents in biological reality: Building blocks for autonomous wet labs",
-   "summary": "General Science",
-   "url": "https://research.google/blog/grounding-ai-agents-in-biological-reality-building-blocks-for-autonomous-wet-labs/",
-   "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/AutonomousWetLabs_Cover.gif",
-   "published": "2026-10-16T18:11:34Z",
-   "found": "2026-11-03T18:30:31Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "ar_detail": true,
-   "ar_title": "ربط وكلاء الذكاء الاصطناعي بالواقع البيولوجي: لبنات المختبرات الذاتية",
-   "ar_summary": "تعرض Google Research مشاريع تدمج وكلاء الذكاء الاصطناعي مع روبوتات المختبر في دورات تصميم جزيئي مغلقة.",
    "ai": true
   }
  ]
