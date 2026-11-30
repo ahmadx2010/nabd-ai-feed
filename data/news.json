@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T19:32:42Z",
+ "updated": "2026-11-30T19:33:50Z",
  "categories": [
   {
    "key": "big",
@@ -395,10 +395,14 @@
    "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/GenFocal0-Hero_cropped.jpg",
    "published": "2026-11-30T19:25:53Z",
    "found": "2026-11-30T19:32:42Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "غوغل تطلق GenFocal لتحويل نماذج المناخ الخشنة إلى تنبؤات طقس محلية دقيقة",
+   "ar_summary": "قدّم باحثو Google Research إطار GenFocal القائم على التعلّم الآلي الاحتمالي، الذي يحوّل محاكاة المناخ العالمية منخفضة الدقة إلى بيانات طقس إقليمية عالية الدقة لتقييم المخاطر المناخية. نُشر البحث في Nature Machine Intelligence وأصبحت الشيفرة مفتوحة المصدر على GitHub.",
+   "ai": true
   },
   {
    "id": "915d40f382e9",
@@ -413,7 +417,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "غوغل: كيف استخدم المتسوقون الذكاء الاصطناعي في الجمعة البيضاء 2026",
+   "ar_summary": "شاركت غوغل رؤى من بحث Google وتطبيق Gemini تُظهر أن المتسوقين اعتمدوا على الذكاء الاصطناعي للبحث والمقارنة والتحقق من العروض بدل الشراء الاندفاعي في الجمعة البيضاء.",
+   "ai": true
   },
   {
    "id": "b85428b4fff7",
@@ -427,7 +435,11 @@
    "found": "2026-11-30T19:14:30Z",
    "importance": 0,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "4 سنوات على ChatGPT",
+   "ar_summary": "فيديو من OpenAI يحتفي بمرور أربع سنوات على إطلاق ChatGPT.",
+   "ai": true
   },
   {
    "id": "5f74c1f54a3f",
