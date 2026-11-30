@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T17:33:45Z",
+ "updated": "2026-11-30T18:01:57Z",
  "categories": [
   {
    "key": "big",
@@ -414,10 +414,14 @@
    "image": "https://github.blog/wp-content/uploads/2026/11/85f849f54f3addc4e52244098b988f47a71aa707256a113882161675f9f1f1fe-1920x1080-1.png?fit=1920%2C1080",
    "published": "2026-11-30T17:30:00Z",
    "found": "2026-11-30T17:33:45Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "وكلاء أكثر وثغرات أقل: داخل مراجعة الكود في GitHub Copilot",
+   "ar_summary": "تشرح GitHub كيف تجمع مراجعة الكود في Copilot بين عدة مراجعين مستقلين بالذكاء الاصطناعي لاكتشاف أخطاء أكثر مع ضجيج أقل. وتطلق مستوى جديداً باسم Max لطلبات الدمج الأكثر حساسية.",
+   "ai": true
   },
   {
    "id": "39a86e72edfc",
