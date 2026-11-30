@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T19:05:21Z",
+ "updated": "2026-11-30T19:14:30Z",
  "categories": [
   {
    "key": "big",
@@ -397,6 +397,20 @@
    "found": "2026-11-30T19:05:21Z",
    "importance": 0,
    "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
+   "id": "b85428b4fff7",
+   "company": "openai",
+   "kind": "video",
+   "title": "4 years of ChatGPT",
+   "summary": "",
+   "url": "https://www.youtube.com/watch?v=S01Brt-Svdw",
+   "image": "https://i4.ytimg.com/vi/S01Brt-Svdw/hqdefault.jpg",
+   "published": "2026-11-30T18:46:13Z",
+   "found": "2026-11-30T19:14:30Z",
+   "importance": 0,
    "fetched": true,
    "img_tried": true
   },
