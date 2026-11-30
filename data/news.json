@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T19:33:50Z",
+ "updated": "2026-11-30T19:42:21Z",
  "categories": [
   {
    "key": "big",
@@ -726,6 +726,21 @@
    "ar_title": "Smart Biz iT تبني مدرباً للأمن السيبراني للشركات الصغيرة باستخدام «dots»",
    "ar_summary": "يستخدم مؤسس Smart Biz iT مساعده «dot» لتنسيق المهام والمتابعات وكشف المشكلات أثناء تطوير منتج SecuriNav.",
    "ai": true
+  },
+  {
+   "id": "42e75c4eeacc",
+   "company": "openai",
+   "kind": "blog",
+   "title": "People must remain in control of the future",
+   "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+   "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/5n2KVQ4CyOWOTzT21PYhHW/dc7a8045acfed908f9ba8079288a3494/people-must-remain-in-control-of-the-future-seo.png?w=1600&h=900&fit=fill",
+   "published": "2026-11-30T00:00:00Z",
+   "found": "2026-11-30T19:42:21Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "e60e9d4684f8",
