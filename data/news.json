@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T16:19:54Z",
+ "updated": "2026-11-30T16:29:02Z",
  "categories": [
   {
    "key": "big",
@@ -1345,6 +1345,21 @@
    "ar_title": "تعرّف على وضع الصوت الجديد كليًا في ChatGPT",
    "ar_summary": "فيديو من OpenAI يقدّم وضع الصوت الجديد في ChatGPT، حيث يمكنك التحدث إليه ليستمع إليك وينجز المهام معك، من سؤال بسيط حتى حل المهمة.",
    "ai": true
+  },
+  {
+   "id": "3792fba8efe0",
+   "company": "suno",
+   "kind": "blog",
+   "title": "How to find and use the TikTok music library",
+   "summary": "Explore the TikTok music library: its Commercial Music Library (CML) and general collection.",
+   "url": "https://suno.com/blog/tiktok-music-library",
+   "image": "https://cdn.sanity.io/images/cl7b1q1i/production/3edd1aa21a903c05ee88ec4769cf43b82e6011ed-6720x4480.jpg?rect=0,476,6720,3528&w=1200&h=630&fit=crop&auto=format",
+   "published": "2026-11-24T13:13:00Z",
+   "found": "2026-11-30T16:29:02Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "dd94f7af62fb",
