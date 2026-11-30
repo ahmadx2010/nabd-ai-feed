@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T00:01:05Z",
+ "updated": "2026-11-30T09:36:58Z",
  "categories": [
   {
    "key": "big",
@@ -12914,24 +12914,6 @@
    "ar_detail": true,
    "ar_title": "ربط وكلاء الذكاء الاصطناعي بالواقع البيولوجي: لبنات المختبرات الذاتية",
    "ar_summary": "تعرض Google Research مشاريع تدمج وكلاء الذكاء الاصطناعي مع روبوتات المختبر في دورات تصميم جزيئي مغلقة.",
-   "ai": true
-  },
-  {
-   "id": "94224a1993d6",
-   "company": "replit",
-   "kind": "blog",
-   "title": "Bring Your Own Cloud to Replit",
-   "summary": "Enterprise teams want to build apps connected to their company’s systems and data. But strict security requirements often mean development and production must stay within the isolation and control of their own cloud. Replit has steadily expanded its governance and isolation posture with many governance tools, separate development and production databases and a single-tenant Replit offering for…",
-   "url": "https://replit.com/blog/bring-your-own-cloud",
-   "image": "https://cdn.sanity.io/images/bj34pdbp/migration/3e54b7ac2f7528322ea28d1938bfe24e0086ecca-1920x1004.png",
-   "published": "2026-10-16T09:30:00Z",
-   "found": "2026-11-03T19:05:44Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "ar_detail": true,
-   "ar_title": "Replit تتيح «أحضر سحابتك الخاصة» للمؤسسات",
-   "ar_summary": "تقدم Replit خيارات لتشغيل التطوير والإنتاج داخل سحابة العميل على Azure أو Google Cloud أو AWS.",
    "ai": true
   }
  ]
