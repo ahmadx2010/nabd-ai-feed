@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T14:11:06Z",
+ "updated": "2026-11-30T14:12:20Z",
  "categories": [
   {
    "key": "big",
@@ -395,10 +395,14 @@
    "image": null,
    "published": "2026-11-30T14:00:00Z",
    "found": "2026-11-30T14:11:06Z",
-   "importance": 2,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "NVIDIA توسّع برامج الأمن القومي والامتثال لضوابط التصدير",
+   "ar_summary": "أعلنت NVIDIA توسيع برامجها للأمن القومي والامتثال لضوابط التصدير لتعزيز الرقابة على كيفية بيع تقنياتها ونشرها والوصول إليها حول العالم.",
+   "ai": true
   },
   {
    "id": "f138497e31a4",
@@ -410,10 +414,14 @@
    "image": null,
    "published": "2026-11-30T13:59:02Z",
    "found": "2026-11-30T14:01:57Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "Apple تبرم شراكات مع ناشري الأخبار لإثراء إجابات Siri AI",
+   "ar_summary": "أعلنت Apple شراكات تجارية مع عدد كبير من ناشري الأخبار لتقديم محتوى إخباري حديث وموثوق ضمن إجابات Siri AI.",
+   "ai": true
   },
   {
    "id": "39c5aa0c0843",
@@ -428,7 +436,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "AutoFA: نحو تحسين مستهدف للذكاء الاصطناعي عبر تحليل الإخفاقات",
+   "ar_summary": "تقدم NVIDIA أداة مفتوحة المصدر باسم AutoFA لتحليل أسباب إخفاق النماذج بدلاً من الاكتفاء بالدرجات الإجمالية.",
+   "ai": true
   },
   {
    "id": "fa12e3aed886",
@@ -440,10 +452,14 @@
    "image": "https://mistral.ai/cms-media/api/media/file/Social%20-%20Clipstral.png",
    "published": "2026-11-30T12:00:18Z",
    "found": "2026-11-30T14:01:57Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "Mistral تطلق Multimodal Embed المعروف بـ Clipstral للتضمين متعدد الوسائط",
+   "ar_summary": "أطلقت Mistral نموذج Clipstral مفتوح الأوزان بحجم 1.2 مليار معامل يوحّد الصور والفيديو والنص متعدد اللغات في فضاء تضمين واحد.",
+   "ai": true
   },
   {
    "id": "3032eb2f1af8",
