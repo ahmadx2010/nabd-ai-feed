@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T18:37:41Z",
+ "updated": "2026-11-30T18:47:35Z",
  "categories": [
   {
    "key": "big",
@@ -643,10 +643,14 @@
    "image": "https://images.ctfassets.net/kftzwdyauwt9/1cciROJdXYO19P5WOvGQYF/4eec6a1c63d6a8dd0b38b93ab7a583c7/netomi-texture-b-seo.png?w=1600&h=900&fit=fill",
    "published": "2026-11-30T08:00:00Z",
    "found": "2026-11-30T18:37:41Z",
-   "importance": 1,
+   "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "Netomi تطلق الويب الوكيلي للمؤسسات بالاعتماد على نماذج OpenAI",
+   "ar_summary": "تستخدم Netomi ذكاء OpenAI المتقدم في استوديو «ADX» لتشكيل العالم الرقمي للعلامة التجارية لحظياً مع تصفح كل عميل.",
+   "ai": true
   },
   {
    "id": "e1c113cf7eac",
@@ -661,7 +665,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "Smart Biz iT تبني مدرباً للأمن السيبراني للشركات الصغيرة باستخدام «dots»",
+   "ar_summary": "يستخدم مؤسس Smart Biz iT مساعده «dot» لتنسيق المهام والمتابعات وكشف المشكلات أثناء تطوير منتج SecuriNav.",
+   "ai": true
   },
   {
    "id": "e60e9d4684f8",
