@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T16:30:03Z",
+ "updated": "2026-11-30T17:05:46Z",
  "categories": [
   {
    "key": "big",
@@ -385,6 +385,36 @@
   }
  },
  "items": [
+  {
+   "id": "5f74c1f54a3f",
+   "company": "cohere",
+   "kind": "blog",
+   "title": "Agent Harness | Cohere",
+   "summary": "Learn how agent harnesses coordinate tools, manage task state, and support reliable AI agents.",
+   "url": "https://cohere.com/blog/what-is-an-agent-harness",
+   "image": "https://cdn.sanity.io/images/rjtqmwfu/web3-prod/07a4be4ca9d9992abfcd7c9d3e56abf395c789c9-3840x2160.png?rect=0,72,3840,2016&w=1200&h=630&q=80&fit=crop&auto=format",
+   "published": "2026-11-30T18:00:00Z",
+   "found": "2026-11-30T17:05:46Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
+   "id": "39a86e72edfc",
+   "company": "nvidia",
+   "kind": "blog",
+   "title": "NVIDIA and Partners Power Israel’s AI Infrastructure Buildout",
+   "summary": "NVIDIA AI Ecosystem Reception -- NVIDIA today announced a massive AI infrastructure buildout in Israel, working with local and global partners Crusoe, Highrise AI, Nebius and SDS AI.",
+   "url": "https://nvidianews.nvidia.com/news/nvidia-and-partners-power-israels-ai-infrastructure-buildout",
+   "image": "https://iprsoftwaremedia.com/219/files/202611/e8eeb14546dd8960d36b4fd87e0da377/6b0c99873d63324991f94608_israel-ai-infrastructure-buildout/israel-ai-infrastructure-buildout_thmb.jpg?v=e0c3e0ee-417a-4296-b174-4ea7cadedecd",
+   "published": "2026-11-30T17:00:00Z",
+   "found": "2026-11-30T17:05:46Z",
+   "importance": 1,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
   {
    "id": "4dbb5820bd85",
    "company": "huggingface",
