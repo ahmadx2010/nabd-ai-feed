@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T20:46:21Z",
+ "updated": "2026-11-30T21:05:33Z",
  "categories": [
   {
    "key": "big",
@@ -395,10 +395,14 @@
    "image": "https://cdn.amazon.science/dims4/default/e7bc0da/2147483647/strip/true/crop/1238x650+341+0/resize/1200x630!/quality/90/?url=https%3A%2F%2Famzn-science-production-science.s3.us-east-1.amazonaws.com%2Fscience%2Fea%2F0d%2Fe4e2126c4429892bd380c6aca1a1%2F01-hero-credit.gif",
    "published": "2026-11-30T20:27:35Z",
    "found": "2026-11-30T20:46:21Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "أمازون تقدم سبع طرق جديدة لتدريب الوكلاء الأذكياء بكفاءة أعلى",
+   "ar_summary": "يعرض علماء أمازون خمسة دروس لمساعدة الوكلاء الأذكياء على التعلم أكثر من كل جولة تدريب، عبر سبع طرق جديدة تستخلص إشارات تعلم أكثر من المحاولات الموجودة بدل توليد محاولات جديدة مكلفة.",
+   "ai": true
   },
   {
    "id": "fc752a80e725",
