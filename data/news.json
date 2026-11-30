@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T14:12:20Z",
+ "updated": "2026-11-30T15:06:41Z",
  "categories": [
   {
    "key": "big",
@@ -385,6 +385,36 @@
   }
  },
  "items": [
+  {
+   "id": "125a5230214b",
+   "company": "huggingface",
+   "kind": "blog",
+   "title": "Granite Embedding Vision R2: Fast, Flexible Visual Document Search",
+   "summary": "",
+   "url": "https://huggingface.co/blog/ibm-granite/granite-embedding-748m-vision-r2",
+   "image": "https://cdn-uploads.huggingface.co/production/uploads/642ae74b25442667e9bd72ed/GjU0U5mcRNgaghCau9npb.png",
+   "published": "2026-11-30T15:00:45Z",
+   "found": "2026-11-30T15:06:41Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
+   "id": "35b69391322d",
+   "company": "google",
+   "kind": "blog",
+   "title": "We're rolling out a new model training control for Search Services History.",
+   "summary": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
+   "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Search_Control_social.max-600x600.format-webp.webp",
+   "published": "2026-11-30T15:00:00Z",
+   "found": "2026-11-30T15:06:41Z",
+   "importance": 2,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
   {
    "id": "5f048030b85f",
    "company": "nvidia",
