@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T22:36:59Z",
+ "updated": "2026-11-30T23:49:34Z",
  "categories": [
   {
    "key": "big",
@@ -762,6 +762,21 @@
    "ar_title": "بيربلكسيتي: الفرق بين MCP والمهارات (Skills) ومتى تستخدم كلاً منهما",
    "ar_summary": "تشرح بيربلكسيتي أن MCP يوحّد الاتصال بالأنظمة الخارجية بينما توفّر المهارات تعليمات قابلة لإعادة الاستخدام لتنفيذ المهام، وأن الجمع بينهما غالباً هو الأفضل.",
    "ai": true,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
+   "id": "3916ce0df5da",
+   "company": "elevenlabs",
+   "kind": "blog",
+   "title": "How to connect an AI phone agent to a phone number: Twilio, SIP trunk, or register call",
+   "summary": "Connect an AI phone agent to a phone number with Twilio import, a register call endpoint, or SIP trunking. Compare options, transfers, and testing.",
+   "url": "https://elevenlabs.io/blog/connect-an-ai-phone-agent",
+   "image": null,
+   "published": "2026-11-30T12:00:00Z",
+   "found": "2026-11-30T23:49:34Z",
+   "importance": 0,
+   "detail": true,
    "fetched": true,
    "img_tried": true
   },
@@ -8026,6 +8041,21 @@
    "ar_title": "Gemini 4 Hydrogen متاح الآن في Devin بتكلفة أقل بنحو 40% من Gemini 4 Carbon",
    "ar_summary": "أصبح Gemini 4 Hydrogen متاحاً في Devin Desktop وDevin CLI. حقق 38.2% في اختبار FrontierCode 2.0، أي على بعد نقطة واحدة من GPT-6.1 Sol، وبتكلفة أقل بنحو 40% للمهمة مقارنة بـ Gemini 4 Carbon.",
    "ai": true
+  },
+  {
+   "id": "e1fcf0119cd4",
+   "company": "apple",
+   "kind": "blog",
+   "title": "Do Multimodal Models Imagine Electric Sheep?",
+   "summary": "Yes. We find that large multimodal models develop mental imagery when solving spatial puzzles, and they do imagine sheep when solving sheep puzzles. We fine-tune a Qwen3.5 VLM to solve twelve diverse visual reasoning tasks – including tangram, jigsaw, sokoban, 3D mental rotation, and rush hour – that require understanding geometry, spatial relationships, and the consequences of actions. By…",
+   "url": "https://machinelearning.apple.com/research/multimodal-models-imagine-sheep",
+   "image": "https://mlr.cdn-apple.com/media/Home_1200x630_48225d82e9.png",
+   "published": "2026-11-11T00:00:00Z",
+   "found": "2026-11-30T23:49:34Z",
+   "importance": 1,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "d4308adb53b1",
