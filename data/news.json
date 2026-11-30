@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T17:05:46Z",
+ "updated": "2026-11-30T17:16:09Z",
  "categories": [
   {
    "key": "big",
@@ -398,7 +398,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "ما هو «حزام الوكيل» (Agent Harness) ولماذا يهم المؤسسات؟",
+   "ar_summary": "تشرح Cohere أن Agent Harness هو البرمجيات المحيطة بالنموذج التي تنسّق استدعاء الأدوات وتدير السياق وحالة المهمة، وتطبّق قواعد الصلاحيات والمراقبة ليعمل وكيل الذكاء الاصطناعي بموثوقية.",
+   "ai": true
   },
   {
    "id": "39a86e72edfc",
@@ -413,7 +417,11 @@
    "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "NVIDIA وشركاؤها يبنون بنية تحتية ضخمة للذكاء الاصطناعي في إسرائيل",
+   "ar_summary": "أعلنت NVIDIA مع شركاء مثل Crusoe وHighrise AI وNebius وSDS AI نشر أكثر من 200 ألف معالج رسومي في «مصانع ذكاء اصطناعي» داخل إسرائيل على مراحل حتى عام 2030، لتوسيع القدرة الحاسوبية المحلية.",
+   "ai": true
   },
   {
    "id": "4dbb5820bd85",
@@ -565,6 +573,24 @@
    "ar_detail": true,
    "ar_title": "Mistral تطلق Multimodal Embed المعروف بـ Clipstral للتضمين متعدد الوسائط",
    "ar_summary": "أطلقت Mistral نموذج Clipstral مفتوح الأوزان بحجم 1.2 مليار معامل يوحّد الصور والفيديو والنص متعدد اللغات في فضاء تضمين واحد.",
+   "ai": true
+  },
+  {
+   "id": "ba8c99360d95",
+   "company": "perplexity",
+   "kind": "blog",
+   "title": "MCP vs. Skills: Key Differences, How to Pick the Right One, and When to Use Both",
+   "summary": "Perplexity explains that MCP standardizes connections to external systems while skills provide reusable instructions for tasks, and that they are often best used together.",
+   "url": "https://www.perplexity.ai/hub/blog/mcp-vs-skills",
+   "image": null,
+   "published": "2026-11-30T12:00:00Z",
+   "found": "2026-11-30T17:16:09Z",
+   "importance": 0,
+   "via": "claude",
+   "detail": true,
+   "ar_detail": true,
+   "ar_title": "بيربلكسيتي: الفرق بين MCP والمهارات (Skills) ومتى تستخدم كلاً منهما",
+   "ar_summary": "تشرح بيربلكسيتي أن MCP يوحّد الاتصال بالأنظمة الخارجية بينما توفّر المهارات تعليمات قابلة لإعادة الاستخدام لتنفيذ المهام، وأن الجمع بينهما غالباً هو الأفضل.",
    "ai": true
   },
   {
