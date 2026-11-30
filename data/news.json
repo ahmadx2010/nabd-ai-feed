@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T20:18:43Z",
+ "updated": "2026-11-30T20:19:44Z",
  "categories": [
   {
    "key": "big",
@@ -395,10 +395,14 @@
    "image": "https://github.blog/wp-content/themes/github-2021-child/dist/img/social-v3-new-releases.jpg",
    "published": "2026-11-30T19:59:59Z",
    "found": "2026-11-30T20:09:34Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "أتمتة المهام وخيارات نماذج أكثر في GitHub Copilot لبيئات JetBrains",
+   "ar_summary": "حدّث GitHub إضافة Copilot لبيئات JetBrains بميزة المهام المؤتمتة المجدولة (معاينة) وخيارات نماذج إضافية ومراجعة أوسع للتغييرات، مع تحسين الإعدادات وموثوقية المحادثات.",
+   "ai": true
   },
   {
    "id": "ea67f2ffed49",
@@ -523,10 +527,14 @@
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Varun_Antigravity_Hero_2784x156.max-600x600.format-webp.webp",
    "published": "2026-11-30T17:00:00Z",
    "found": "2026-11-30T20:18:43Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "كيف تعيد الوكلاء الأذكياء تشكيل هندسة البرمجيات: حوار مع قائد Google Antigravity",
+   "ar_summary": "يتحدث فارون موهان، قائد Google Antigravity، عن استخدامه للمنصة وتنسيق نماذج Gemini 4 في مهمة واحدة، وعن الميزات الجديدة Orchestrator و/swarm والوكلاء البعيدين.",
+   "ai": true
   },
   {
    "id": "4dbb5820bd85",
@@ -767,10 +775,14 @@
    "image": "https://images.ctfassets.net/kftzwdyauwt9/5n2KVQ4CyOWOTzT21PYhHW/dc7a8045acfed908f9ba8079288a3494/people-must-remain-in-control-of-the-future-seo.png?w=1600&h=900&fit=fill",
    "published": "2026-11-30T00:00:00Z",
    "found": "2026-11-30T19:42:21Z",
-   "importance": 0,
+   "importance": 2,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "OpenAI: يجب أن يبقى البشر ممسكين بزمام المستقبل",
+   "ar_summary": "تقترح OpenAI نقطة انطلاق لمعايير سلامة مشتركة للذكاء الفائق، تقوم على حدود متطورة لقدراته وإثبات وجود ضمانات كافية قبل تجاوز كل عتبة قدرات.",
+   "ai": true
   },
   {
    "id": "e60e9d4684f8",
