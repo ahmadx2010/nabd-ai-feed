@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T14:01:57Z",
+ "updated": "2026-11-30T14:11:06Z",
  "categories": [
   {
    "key": "big",
@@ -385,6 +385,21 @@
   }
  },
  "items": [
+  {
+   "id": "5f048030b85f",
+   "company": "nvidia",
+   "kind": "blog",
+   "title": "NVIDIA Announces Expanded National Security and Export Controls Compliance Programs",
+   "summary": "NVIDIA (NASDAQ: NVDA) today announced an expansion of its national security and export control compliance programs to strengthen oversight of how its technology is sold, deployed and accessed worldwide.",
+   "url": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs",
+   "image": null,
+   "published": "2026-11-30T14:00:00Z",
+   "found": "2026-11-30T14:11:06Z",
+   "importance": 2,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
   {
    "id": "f138497e31a4",
    "company": "apple",
