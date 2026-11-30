@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T17:24:33Z",
+ "updated": "2026-11-30T17:33:45Z",
  "categories": [
   {
    "key": "big",
@@ -403,6 +403,21 @@
    "ar_title": "ما هو «حزام الوكيل» (Agent Harness) ولماذا يهم المؤسسات؟",
    "ar_summary": "تشرح Cohere أن Agent Harness هو البرمجيات المحيطة بالنموذج التي تنسّق استدعاء الأدوات وتدير السياق وحالة المهمة، وتطبّق قواعد الصلاحيات والمراقبة ليعمل وكيل الذكاء الاصطناعي بموثوقية.",
    "ai": true
+  },
+  {
+   "id": "83b28f1b45d4",
+   "company": "copilot",
+   "kind": "blog",
+   "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+   "summary": "How Copilot code review combines independent AI reviewers to find more bugs with less noise. The post More agents, fewer blind spots: Inside GitHub Copilot code review appeared first on The GitHub Blog .",
+   "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+   "image": "https://github.blog/wp-content/uploads/2026/11/85f849f54f3addc4e52244098b988f47a71aa707256a113882161675f9f1f1fe-1920x1080-1.png?fit=1920%2C1080",
+   "published": "2026-11-30T17:30:00Z",
+   "found": "2026-11-30T17:33:45Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "39a86e72edfc",
