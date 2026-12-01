@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T17:31:26Z",
+ "updated": "2026-12-01T17:40:35Z",
  "categories": [
   {
    "key": "big",
@@ -826,6 +826,21 @@
    "ai": true
   },
   {
+   "id": "f7e506ad63a4",
+   "company": "copilot",
+   "kind": "blog",
+   "title": "Deprecating redirect URI fragments for OAuth and GitHub Apps",
+   "summary": "Starting February 1, 2027, GitHub will reject OAuth authorization requests that use a redirect URI containing a URL fragment. If your app’s callback URL includes a fragment, remove it now to avoid di… The post Deprecating redirect URI fragments for OAuth and GitHub Apps appeared first on The GitHub Blog .",
+   "url": "https://blog.github.com/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps/",
+   "image": "https://blog.github.com/changelog-social/deprecations.jpg",
+   "published": "2026-11-30T23:04:03Z",
+   "found": "2026-12-01T17:40:35Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
    "id": "e093bb0035b6",
    "company": "huggingface",
    "kind": "blog",
@@ -900,6 +915,21 @@
    "ar_title": "أتمتة المهام وخيارات نماذج أكثر في GitHub Copilot لبيئات JetBrains",
    "ar_summary": "حدّث GitHub إضافة Copilot لبيئات JetBrains بميزة المهام المؤتمتة المجدولة (معاينة) وخيارات نماذج إضافية ومراجعة أوسع للتغييرات، مع تحسين الإعدادات وموثوقية المحادثات.",
    "ai": true
+  },
+  {
+   "id": "5186480ef8c5",
+   "company": "copilot",
+   "kind": "blog",
+   "title": "GitHub Code Quality enablement and disablement fixes",
+   "summary": "We’ve fixed bugs that prevented your organization-level GitHub Code Quality settings from consistently taking effect across repositories. These bugs could leave Code Quality running and incurring cha… The post GitHub Code Quality enablement and disablement fixes appeared first on The GitHub Blog .",
+   "url": "https://blog.github.com/changelog/2026-11-30-github-code-quality-enablement-and-disablement-fixes/",
+   "image": "https://blog.github.com/changelog-social/improvements.jpg",
+   "published": "2026-11-30T19:41:45Z",
+   "found": "2026-12-01T17:40:35Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "ea67f2ffed49",
@@ -977,6 +1007,21 @@
    "ai": true
   },
   {
+   "id": "bd6e0c1c0d58",
+   "company": "copilot",
+   "kind": "blog",
+   "title": "npm batch approval releases for staged packages",
+   "summary": "npm’s Staged Publishing Plans let package maintainers bundle multiple staged versions—up to one version per package—into a single grouped batch and release them together under one two-factor authenti… The post npm batch approval releases for staged packages appeared first on The GitHub Blog .",
+   "url": "https://blog.github.com/changelog/2026-11-30-npm-batch-approval-releases-for-staged-packages/",
+   "image": "https://blog.github.com/changelog-social/new-releases.jpg",
+   "published": "2026-11-30T17:36:51Z",
+   "found": "2026-12-01T17:40:35Z",
+   "importance": 2,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
    "id": "83b28f1b45d4",
    "company": "copilot",
    "kind": "blog",
@@ -1051,6 +1096,21 @@
    "ar_title": "Allen AI تطلق Olmicro: نماذج هجينة صغيرة وفعّالة مفتوحة بالكامل",
    "ar_summary": "أطلق معهد Allen AI مجموعة Olmicro من خمسة نماذج لغوية أساسية مفتوحة بالكامل، تتراوح بين 275 مليون و2.7 مليار معامل. صُممت للبحث والتجريب بموارد حوسبة متواضعة.",
    "ai": true
+  },
+  {
+   "id": "93cf93685318",
+   "company": "copilot",
+   "kind": "blog",
+   "title": "Private vulnerability reporting is reshaping open source security on GitHub",
+   "summary": "More repositories are opening a private channel for vulnerability reports—and researchers are using it at record scale. Here’s what the data tells us about adoption, response times, advisory metadata, and the work ahead. The post Private vulnerability reporting is reshaping open source security on GitHub appeared first on The GitHub Blog .",
+   "url": "https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
+   "image": "https://blog.github.com/wp-content/uploads/2026/11/ae7abe8a6102c05f108374036512e81500ce8b4ec9c3817b27ff7252e38287aa-1920x1080-1.png",
+   "published": "2026-11-30T16:00:00Z",
+   "found": "2026-12-01T17:40:35Z",
+   "importance": 2,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "7d9b2122caf5",
@@ -1604,6 +1664,21 @@
    "ai": true
   },
   {
+   "id": "aebda1f4858d",
+   "company": "copilot",
+   "kind": "blog",
+   "title": "Art of play in the age of AI",
+   "summary": "Now that code ships faster than ever, you have more time to spend on projects just for the fun of it. Here’s what we can learn through that process as developers. The post Art of play in the age of AI appeared first on The GitHub Blog .",
+   "url": "https://blog.github.com/news-insights/company-news/art-of-play-in-the-age-of-ai/",
+   "image": "https://blog.github.com/wp-content/uploads/2026/11/V2A4703-e1795546935752.jpg",
+   "published": "2026-11-25T16:00:00Z",
+   "found": "2026-12-01T17:40:35Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
    "id": "01f58d7014fd",
    "company": "openai",
    "kind": "video",
@@ -2001,6 +2076,21 @@
    "ai": true
   },
   {
+   "id": "ada8c19388d1",
+   "company": "copilot",
+   "kind": "blog",
+   "title": "More predictable notifications on GitHub.com",
+   "summary": "Starting December 1, 2026, we’re migrating notifications on GitHub.com over the course of a week to make subscriptions more predictable, correct unexpected behavior, and support the growing scale of… The post More predictable notifications on GitHub.com appeared first on The GitHub Blog .",
+   "url": "https://blog.github.com/changelog/2026-11-24-more-predictable-notifications-on-github-com/",
+   "image": "https://blog.github.com/changelog-social/improvements.jpg",
+   "published": "2026-11-24T16:40:59Z",
+   "found": "2026-12-01T17:40:35Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
    "id": "16565a3f5dc0",
    "company": "huggingface",
    "kind": "blog",
@@ -2056,6 +2146,21 @@
    "ar_title": "ماذا صنع 5 مطورين باستخدام Gemini 4 Neon؟",
    "ar_summary": "تستعرض غوغل خمسة مشاريع أنشأها مطورون بنموذج Gemini 4 Neon، منها كرة أرضية ثلاثية الأبعاد متوهجة ومحاكاة لثقب أسود تفاعلي.",
    "ai": true
+  },
+  {
+   "id": "e0139e1f7423",
+   "company": "copilot",
+   "kind": "blog",
+   "title": "These are the gifts developers will actually want",
+   "summary": "The developer you’re shopping for hasn’t shared their holiday wish list with you yet? Check out these gifts, plus our Black Friday discount all week long. The post These are the gifts developers will actually want appeared first on The GitHub Blog .",
+   "url": "https://blog.github.com/news-insights/company-news/these-are-the-gifts-developers-will-actually-want/",
+   "image": "https://blog.github.com/wp-content/uploads/2026/11/Universe-22.jpg",
+   "published": "2026-11-24T16:00:00Z",
+   "found": "2026-12-01T17:40:35Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "79306799dcbe",
@@ -2397,6 +2502,21 @@
    "ai": true
   },
   {
+   "id": "6e4f4d62e145",
+   "company": "copilot",
+   "kind": "blog",
+   "title": "Issue statuses and repository boards are in public preview",
+   "summary": "Open or closed doesn’t always tell you where an issue stands. You can now use more specific statuses to give your team and agents shared context about what’s in flight and what to work on next, then… The post Issue statuses and repository boards are in public preview appeared first on The GitHub Blog .",
+   "url": "https://blog.github.com/changelog/2026-11-23-issue-statuses-and-repository-boards-are-in-public-preview/",
+   "image": "https://blog.github.com/wp-content/uploads/2026/11/Changelog_Header_NewRelease_IssueStatusesRepositoryBoards.png",
+   "published": "2026-11-23T20:37:11Z",
+   "found": "2026-12-01T17:40:35Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
    "id": "f5eb9edc6995",
    "company": "openai",
    "kind": "video",
@@ -2451,6 +2571,21 @@
    "ar_title": "3 أسئلة تساعد الجامعات على تحويل تجارب الذكاء الاصطناعي إلى نتائج",
    "ar_summary": "مقال من مايكروسوفت يطرح ثلاثة أسئلة لقادة التعليم العالي لمساعدتهم على تحويل تجارب الذكاء الاصطناعي إلى أثر فعلي.",
    "ai": true
+  },
+  {
+   "id": "fbc4d8d08518",
+   "company": "copilot",
+   "kind": "blog",
+   "title": "Secret scanning reduces false positives for Slack",
+   "summary": "Secret scanning now reduces false-positive detections for Slack secrets. The post Secret scanning reduces false positives for Slack appeared first on The GitHub Blog .",
+   "url": "https://blog.github.com/changelog/2026-11-23-secret-scanning-reduces-false-positives-for-slack/",
+   "image": "https://blog.github.com/changelog-social/improvements.jpg",
+   "published": "2026-11-23T18:32:59Z",
+   "found": "2026-12-01T17:40:35Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "ef22b0993eaa",
@@ -2602,6 +2737,21 @@
    "ar_title": "إيجاد خوارزميات كمّية أسرع بالوكلاء والتحقق الصوري",
    "ar_summary": "تستخدم Google DeepMind فرق وكلاء ذكاء اصطناعي مع التحقق الصوري لتحسين الخوارزميات الكمّية المستخدمة في مجالي الاندماج النووي والكيمياء.",
    "ai": true
+  },
+  {
+   "id": "a942b83dd1d9",
+   "company": "copilot",
+   "kind": "blog",
+   "title": "Code coverage uploads now flag invalid report formats",
+   "summary": "The GitHub Code Quality upload-code-coverage action now checks that your coverage report is in Cobertura XML format. If it isn’t in a supported format, the upload step fails and the Actions log shows… The post Code coverage uploads now flag invalid report formats appeared first on The GitHub Blog .",
+   "url": "https://blog.github.com/changelog/2026-11-23-code-coverage-uploads-now-flag-invalid-report-formats/",
+   "image": "https://blog.github.com/changelog-social/improvements.jpg",
+   "published": "2026-11-23T15:28:36Z",
+   "found": "2026-12-01T17:40:35Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "e248af5e777a",
@@ -3681,6 +3831,21 @@
    "ar_title": "أعمال فنانين من جلسات Google Flow وFlow Music",
    "ar_summary": "استعرضت جوجل مشاريع بصرية وأدوات صوتية أنشأها فنانون وموسيقيون خلال جلسات Google Flow الأخيرة، من أفلام رسوم متحركة قصيرة إلى إضافات موسيقية مخصصة.",
    "ai": true
+  },
+  {
+   "id": "c7dfc2eda088",
+   "company": "copilot",
+   "kind": "blog",
+   "title": "The best things in open source are built together",
+   "summary": "Introducing Replica and the Open Source Accessibility Framework, new open source projects for collaboration and inclusion. The post The best things in open source are built together appeared first on The GitHub Blog .",
+   "url": "https://blog.github.com/open-source/maintainers/the-best-things-in-open-source-are-built-together/",
+   "image": "https://blog.github.com/wp-content/uploads/2026/11/67977d9dac0cf6bc4f8b12cd3a64c4867b87c2f1a9fffa39fc77255b7c0247c3-1920x1080-1.png",
+   "published": "2026-11-19T16:00:00Z",
+   "found": "2026-12-01T17:40:35Z",
+   "importance": 2,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "4a1d3fe3c3dd",
@@ -4810,6 +4975,36 @@
    "ar_title": "بناء مواقع تصوير ثلاثية الأبعاد باستخدام GPT-6.2 Astra",
    "ar_summary": "تعرض OpenAI في فيديو جديد كيف يعيد نموذج GPT-6.2 Astra الرائد بناء غرفة كاملة انطلاقاً من إطارين فقط من فيديو، عبر Codex وBlender. يوضح الفيديو تغيير الديكور والإضاءة وتحويل المشهد إلى مساحة تفاعلية.",
    "ai": true
+  },
+  {
+   "id": "f73f4dd962a9",
+   "company": "copilot",
+   "kind": "blog",
+   "title": "Maintainers don’t need more AI bug reports. They need fixes.",
+   "summary": "In the Codename MDASH pilot, GitHub and Microsoft turned thousands of raw AI findings into 99 checked, private reports with suggested fixes for six widely used open source projects. Maintainers have already fixed more than half. The post Maintainers don’t need more AI bug reports. They need fixes. appeared first on The GitHub Blog .",
+   "url": "https://blog.github.com/open-source/maintainers/maintainers-dont-need-more-ai-bug-reports-they-need-fixes/",
+   "image": "https://blog.github.com/wp-content/uploads/2026/11/image-17.png",
+   "published": "2026-11-17T18:29:29Z",
+   "found": "2026-12-01T17:40:35Z",
+   "importance": 1,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
+   "id": "9e8f450509eb",
+   "company": "copilot",
+   "kind": "blog",
+   "title": "Building the Agent Host Protocol for sessions that continue across devices",
+   "summary": "Discover how we built the open Agent Host Protocol to keep your agent sessions accessible across editors, apps, phones, and the cloud. The post Building the Agent Host Protocol for sessions that continue across devices appeared first on The GitHub Blog .",
+   "url": "https://blog.github.com/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-across-devices/",
+   "image": "https://blog.github.com/wp-content/uploads/2026/11/agents-everywhere.png",
+   "published": "2026-11-17T18:20:40Z",
+   "found": "2026-12-01T17:40:35Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "24090026a0c1",
@@ -7090,6 +7285,21 @@
    "ar_title": "المرحلة الأولى من التقييمات المدمجة في OpenAI",
    "ar_summary": "تبدأ OpenAI تقييمات مدمجة مع Apollo Research وMETR وTransluce وGoodfire لتقييم توافق النماذج وإجراءات الحماية وأنظمة المراقبة بشكل مستقل.",
    "ai": true
+  },
+  {
+   "id": "e96f94a7e0c8",
+   "company": "copilot",
+   "kind": "blog",
+   "title": "GitHub availability report: October 2026",
+   "summary": "In October, we experienced eight incidents that resulted in degraded performance across GitHub services. The post GitHub availability report: October 2026 appeared first on The GitHub Blog .",
+   "url": "https://blog.github.com/news-insights/company-news/github-availability-report-october-2026/",
+   "image": "https://blog.github.com/wp-content/uploads/2025/08/wallpaper-generic-.png",
+   "published": "2026-11-13T00:20:16Z",
+   "found": "2026-12-01T17:40:35Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "119795759f81",
