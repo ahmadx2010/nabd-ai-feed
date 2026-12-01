@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T20:26:22Z",
+ "updated": "2026-12-01T20:35:31Z",
  "categories": [
   {
    "key": "big",
@@ -660,6 +660,21 @@
    "ar_title": "كيف صنع فريق CyberAgent Legit موسيقى عروضه الراقصة باستخدام ElevenMusic",
    "ar_summary": "استخدم فريق الرقص الياباني CyberAgent Legit أداة ElevenMusic لإنتاج ثلاث مقطوعات أصلية لعرضه المنفرد في Toyosu PIT بطوكيو.",
    "ai": true
+  },
+  {
+   "id": "9bf896316457",
+   "company": "elevenlabs",
+   "kind": "blog",
+   "title": "Nothing’s new Ear (note) uses ElevenLabs Scribe v3 to transcribe recordings",
+   "summary": "Nothing's first AI hardware product, Ear (note), records conversations and uses ElevenLabs Scribe v3 to turn them into accurate transcripts.",
+   "url": "https://elevenlabs.io/blog/nothing-ear-note",
+   "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/sdxupxjjxa-nothing_ear_note_square.webp",
+   "published": "2026-12-01T12:00:00Z",
+   "found": "2026-12-01T20:35:31Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "0c87a819f543",
