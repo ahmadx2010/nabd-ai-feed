@@ -1,0 +1,3 @@
+{
+ "body": "Codex can now use a browser and desktop in Codex Cloud to build and test features or reproduce bugs. Try the app yourself via a private preview link or connect over SSH. Start in the Default environment without a repo, or create an environment with a GitHub or GitLab repo."
+}

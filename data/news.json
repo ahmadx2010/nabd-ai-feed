@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T21:31:38Z",
+ "updated": "2026-12-01T21:49:13Z",
  "categories": [
   {
    "key": "big",
@@ -386,6 +386,21 @@
  },
  "items": [
   {
+   "id": "62774f1ff29f",
+   "company": "openai",
+   "kind": "video",
+   "title": "Codex Cloud Updates",
+   "summary": "Codex can now use a browser and desktop in Codex Cloud to build and test features or reproduce bugs. Try the app yourself via a private preview link or connect over SSH. Start in the Default environment without a repo, or create an environment with a GitHub or GitLab repo.",
+   "url": "https://www.youtube.com/watch?v=LmvFi7__9fc",
+   "image": "https://i1.ytimg.com/vi/LmvFi7__9fc/hqdefault.jpg",
+   "published": "2026-12-01T21:29:07Z",
+   "found": "2026-12-01T21:49:13Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
    "id": "a334cc14721f",
    "company": "copilot",
    "kind": "blog",
@@ -742,6 +757,21 @@
    "ar_title": "بيربلكسيتي تقارن متصفح Comet بمتصفح Chrome",
    "ar_summary": "تنشر بيربلكسيتي مقارنة بين متصفحها Comet وكروم، وكلاهما مبني على Chromium ويضم مساعدًا ذكيًا، لكن Comet يقدم إجابات موثّقة بالمصادر من شريط العنوان.",
    "ai": true,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
+   "id": "6bc0878f705e",
+   "company": "elevenlabs",
+   "kind": "blog",
+   "title": "What is a knowledge base?",
+   "summary": "Learn what is a knowledge base, the types (internal, external, AI-powered), examples, and how ElevenAgents uses knowledge bases with RAG to provide context",
+   "url": "https://elevenlabs.io/blog/what-is-a-knowledge-base",
+   "image": null,
+   "published": "2026-12-01T12:00:00Z",
+   "found": "2026-12-01T21:49:13Z",
+   "importance": 0,
+   "detail": true,
    "fetched": true,
    "img_tried": true
   },
