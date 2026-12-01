@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T18:08:29Z",
+ "updated": "2026-12-01T18:17:38Z",
  "categories": [
   {
    "key": "big",
@@ -385,6 +385,21 @@
   }
  },
  "items": [
+  {
+   "id": "a31927cada76",
+   "company": "notion",
+   "kind": "blog",
+   "title": "December 1, 2026 – Introducing: Notion Notetaker",
+   "summary": "Now everyone on your team has their own notetaker built right into Notion. The more you use it, the better “long-term memory” you’ll have for yourself, your teammates, and all your agents, too.",
+   "url": "https://www.notion.com/releases/2026-12-01",
+   "image": "https://images.ctfassets.net/spoqsaf9291f/3wNRUmGRh9xD3HObxhdzm8/46d008bcda23e063a2ec90560c1064b5/Releases_Page_Cover_Notetaker.png",
+   "published": "2026-12-01T18:17:38Z",
+   "found": "2026-12-01T18:17:38Z",
+   "importance": 2,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
   {
    "id": "2e82fccf90ea",
    "company": "nvidia",
