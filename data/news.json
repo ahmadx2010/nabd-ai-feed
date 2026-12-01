@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T14:36:25Z",
+ "updated": "2026-12-01T14:37:18Z",
  "categories": [
   {
    "key": "big",
@@ -398,7 +398,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "Mistral تكشف التفاصيل التقنية لنموذج Voxtral Transcribe 3 لتفريغ الكلام",
+   "ar_summary": "نشرت Mistral شرحًا تقنيًا لنموذجي Voxtral Transcribe 3 وVoxtral Transcribe Realtime 3 اللذين يحققان نتائج متقدمة في تفريغ الصوت وتمييز المتحدثين بأكثر من 50 لغة. تهدف النماذج إلى تفريغ سريع ودقيق وفوري لجمهور عالمي.",
+   "ai": true
   },
   {
    "id": "9085d1bb1363",
