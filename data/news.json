@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T22:17:37Z",
+ "updated": "2026-12-01T22:26:06Z",
  "categories": [
   {
    "key": "big",
@@ -386,6 +386,21 @@
  },
  "items": [
   {
+   "id": "a61e7c3cf3ea",
+   "company": "nvidia",
+   "kind": "blog",
+   "title": "NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
+   "summary": "Putting agents to work requires secure, trusted infrastructure — and NVIDIA and its partners are collaborating to build these systems for every industry, shared Justin Boitano, the company’s vice president of enterprise, Tuesday at NVIDIA GTC Washington, D.C. “Agents are the new applications putting tokens to work. Trust requires infrastructure controls built specifically for agents,” […]",
+   "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/",
+   "image": "https://blogs.nvidia.com/wp-content/uploads/2026/12/26gtc-dc-dc61123-rrb-Building-Trust-in-the-Age-of-Agents-DEB36404-scaled.jpg",
+   "published": "2026-12-01T22:23:50Z",
+   "found": "2026-12-01T22:26:06Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
    "id": "911b0a352e69",
    "company": "nvidia",
    "kind": "blog",
@@ -403,6 +418,21 @@
    "ar_title": "إيان باك من NVIDIA: مصانع الذكاء الفائق تُبنى في أمريكا وحاسوب Vera Rubin في طريقه إلى المدار",
    "ar_summary": "كشف إيان باك في GTC واشنطن عن NVIDIA Kyber Galaxy، وهو نظام Vera Rubin NVL72 أُعيد تصميمه مع SpaceX للحوسبة المدارية ويُطلق في 2027، إلى جانب سلسلة إعلانات للبنية التحتية للوكلاء الذكيين.",
    "ai": true
+  },
+  {
+   "id": "d66773e3a9ec",
+   "company": "copilot",
+   "kind": "blog",
+   "title": "Targeted organization model rules are closing down",
+   "summary": "We are closing down the preview of targeted organization model rules for Copilot Business and Copilot Enterprise on github.com and GHE.com. Support for Copilot targeted model rules ends on January 12… The post Targeted organization model rules are closing down appeared first on The GitHub Blog .",
+   "url": "https://blog.github.com/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview/",
+   "image": "https://blog.github.com/changelog-social/deprecations.jpg",
+   "published": "2026-12-01T22:10:45Z",
+   "found": "2026-12-01T22:26:06Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "62774f1ff29f",
