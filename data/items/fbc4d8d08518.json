@@ -1,3 +1,4 @@
 {
- "body": "Secret scanning now reduces false-positive detections for Slack secrets.\n\n## False positives reduced\n\nThe following detector improvements reduce false-positive matches for supported secrets.\n\n## Learn more\n\nLearn more about secret scanning and see the full list of supported secrets in our documentation. Let us know what you think in the community discussion .\n\nThe post Secret scanning reduces false positives for Slack appeared first on The GitHub Blog ."
+ "body": "Secret scanning now reduces false-positive detections for Slack secrets.\n\n## False positives reduced\n\nThe following detector improvements reduce false-positive matches for supported secrets.\n\n## Learn more\n\nLearn more about secret scanning and see the full list of supported secrets in our documentation. Let us know what you think in the community discussion .\n\nThe post Secret scanning reduces false positives for Slack appeared first on The GitHub Blog .",
+ "ar_body": "حسّنت GitHub كواشف فحص الأسرار (Secret scanning) الخاصة بـSlack لتقليل الإيجابيات الكاذبة.\n\nأهمية الخبر: تنبيهات أقل إزعاجًا للمطورين."
 }
