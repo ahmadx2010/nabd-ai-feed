@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T10:11:03Z",
+ "updated": "2026-12-01T10:49:22Z",
  "categories": [
   {
    "key": "big",
@@ -417,7 +417,11 @@
    "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "NVIDIA تحول الشبكات اللاسلكية إلى منصات للذكاء الاصطناعي المادي عبر Aerial Sense",
+   "ar_summary": "كشفت NVIDIA عن Aerial Sense، حزمة مفتوحة المصدر تستخرج من إشارات 5G وقريباً 6G معلومات لرصد الأجسام وتتبعها دون رادار مخصص.",
+   "ai": true
   },
   {
    "id": "b2d05ee9dd69",
@@ -429,10 +433,14 @@
    "image": "https://blogs.nvidia.com/wp-content/uploads/2026/11/gtc-dc-geonemo.jpeg",
    "published": "2026-12-01T10:00:47Z",
    "found": "2026-12-01T10:11:03Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "NVIDIA GeoNeMo: أدوات مفتوحة لبناء وكلاء الذكاء الجغرافي المكاني",
+   "ar_summary": "أطلقت NVIDIA حزمة GeoNeMo المفتوحة لبناء نماذج ووكلاء جغرافية مكانية تسرّع تحليل بيانات الأقمار الصناعية من الأرض إلى المدار.",
+   "ai": true
   },
   {
    "id": "16dab2deb50e",
@@ -447,7 +455,11 @@
    "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "NVIDIA تقدم cuPlasma لتسريع أبحاث الاندماج النووي ضمن مهمة Genesis",
+   "ar_summary": "أعلنت NVIDIA مكتبة cuPlasma الجديدة لمحاكاة سلوك البلازما، تطورها مع مختبرات وطنية أمريكية وشركات اندماج ضمن مهمة Genesis لوزارة الطاقة.",
+   "ai": true
   },
   {
    "id": "ff35a7aa8d8a",
@@ -459,10 +471,14 @@
    "image": "https://blogs.nvidia.com/wp-content/uploads/2026/11/jarmoluk-laboratory-2815641-1.jpg",
    "published": "2026-12-01T10:00:26Z",
    "found": "2026-12-01T10:11:03Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "NVIDIA وقادة الرعاية الصحية يسرّعون الأبحاث الطبية ويقربون العلاج من المرضى",
+   "ar_summary": "استعرضت NVIDIA في GTC واشنطن مشاريع طبية تشمل تعاوناً مع ARPA-H للروبوتات الطبية الذاتية ونموذج CodonFM لتصميم الأدوية.",
+   "ai": true
   },
   {
    "id": "1dbc30a1f356",
@@ -474,10 +490,14 @@
    "image": "https://blogs.nvidia.com/wp-content/uploads/2026/12/26gtcdc-robotics-corp-blog-1920x1080-1.jpg",
    "published": "2026-12-01T10:00:08Z",
    "found": "2026-12-01T10:11:03Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "روبوتات أكثر أماناً من المصانع إلى المزارع بتقنيات NVIDIA",
+   "ar_summary": "أعلنت NVIDIA أن شريحة IGX Thor حصلت على شهادة IEC 61508، وأن شركات روبوتات تعتمد منصة Halos للسلامة ومنصتها المفتوحة للروبوتات.",
+   "ai": true
   },
   {
    "id": "21d0a515c8da",
@@ -492,7 +512,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "توسع صناعي أمريكي مع NVIDIA وشركائها: إنتاج الرقائق والوظائف والموردون المحليون",
+   "ar_summary": "تعمل NVIDIA وشركاؤها على توسيع الطاقة التصنيعية ودمج الوكلاء والمحاكاة والحوسبة المسرّعة في هندسة المنتجات وتشغيل المصانع.",
+   "ai": true
   },
   {
    "id": "5bb4e6ec6303",
@@ -504,10 +528,14 @@
    "image": "https://blogs.nvidia.com/wp-content/uploads/2026/11/agentic-ai-visual-model-safety-pr-dc2026-5984655-v4.png",
    "published": "2026-12-01T10:00:04Z",
    "found": "2026-12-01T10:11:03Z",
-   "importance": 2,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "NVIDIA تعلن Model Risk Bench لتحديد مخاطر النماذج وتقليلها",
+   "ar_summary": "أعلنت NVIDIA عن Model Risk Bench، مجموعة أدوات تبني على عمل مشترك مع Microsoft لتقييم مخاطر النماذج ومعالجتها. تساعد المطورين والشركات على قياس المخاطر واختبار إجراءات التخفيف.",
+   "ai": true
   },
   {
    "id": "8a04cca33c23",
@@ -519,10 +547,14 @@
    "image": "https://blogs.nvidia.com/wp-content/uploads/2026/11/quantum-computing-groq-3-lpx.jpg",
    "published": "2026-12-01T10:00:02Z",
    "found": "2026-12-01T10:11:03Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "اختراق في تصحيح أخطاء الكم باستخدام أنظمة Groq 3 LPX من NVIDIA",
+   "ar_summary": "أظهرت أبحاث NVIDIA أن أنظمة Groq 3 LPX ترفع دقة فك ترميز تصحيح أخطاء الكم حتى 5 أضعاف وتسرّعه نحو 14 ضعفاً.",
+   "ai": true
   },
   {
    "id": "65ca7885f629",
@@ -534,10 +566,14 @@
    "image": "https://blogs.nvidia.com/wp-content/uploads/2026/12/nvidia-dgx-spark-station-nv-blog-1280x680-1.jpg",
    "published": "2026-12-01T10:00:02Z",
    "found": "2026-12-01T10:11:03Z",
-   "importance": 2,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "NVIDIA تعزز الذكاء الاصطناعي المحلي: OpenShell وتجمعات DGX Spark ونماذج مفتوحة جديدة",
+   "ar_summary": "كشفت NVIDIA في GTC واشنطن عن تحديثات لتشغيل النماذج والوكلاء محلياً، منها بيئة OpenShell الآمنة وتوسيع DGX Spark إلى ثمانية أجهزة ونماذج مفتوحة جديدة.",
+   "ai": true
   },
   {
    "id": "9cefd5adce93",
@@ -552,7 +588,11 @@
    "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "Cerebras وNVIDIA تتعاونان لتسريع استدلال الوكلاء الأذكياء",
+   "ar_summary": "أعلنت Cerebras وNVIDIA تعاوناً استراتيجياً متعدد السنوات يجمع حوسبة NVIDIA وبرنامج Dynamo مع معالج Cerebras لتسريع الوكلاء عبر استدلال مفكك.",
+   "ai": true
   },
   {
    "id": "ad238333505b",
@@ -564,10 +604,14 @@
    "image": "https://iprsoftwaremedia.com/219/files/202612/262fd466b8485e1baa8eeeba2a42a8ff/6b0e5f743d6332d4ffd60cd8_nvidia-infra-across-industries/nvidia-infra-across-industries_thmb.jpg?v=ad979ad6-2f5d-42c7-8069-42a7a0628261",
    "published": "2026-12-01T10:00:00Z",
    "found": "2026-12-01T10:11:03Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "NVIDIA تعزز الريادة الأمريكية في الطاقة والروبوتات والرعاية الصحية والأبحاث الكمية",
+   "ar_summary": "أعلنت NVIDIA عن منصاتها وبرمجياتها لدعم الإنتاجية والبحث في الطاقة والاستشعار اللاسلكي والروبوتات والرعاية الصحية والحوسبة الكمية.",
+   "ai": true
   },
   {
    "id": "ce6342e30610",
@@ -582,7 +626,11 @@
    "importance": 2,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "NVIDIA تكشف عن Nemotron 4 Super ونماذج مفتوحة جديدة للمؤسسات والصناعات",
+   "ar_summary": "أعلنت NVIDIA عن عائلة Nemotron 4 المفتوحة، وأول نماذجها Nemotron 4 Super يتوقع في أوائل 2027، إضافة إلى نماذج للقرار والروبوتات والقيادة الذاتية والرعاية الصحية.",
+   "ai": true
   },
   {
    "id": "f0ae51f431b7",
@@ -597,7 +645,11 @@
    "importance": 2,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "NVIDIA تطلق منصة Space Computing بالشراكة مع SpaceX لمراكز بيانات مدارية",
+   "ar_summary": "أعلنت NVIDIA عن منصة Space Computing وبنية Kyber Galaxy التي تنقل حوسبة Vera Rubin NVL72 إلى المدار بالتعاون مع SpaceX.",
+   "ai": true
   },
   {
    "id": "ae13d18283f0",
@@ -612,7 +664,11 @@
    "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "NVIDIA وشركاؤها يوسعون التصنيع الأمريكي ويخلقون وظائف ويدربون العمال",
+   "ar_summary": "أعلنت NVIDIA عن العمل مع شركاء سلسلة التوريد لتوسيع إنتاج أنظمة الحوسبة ومكوناتها في أمريكا، مع برامج تدريب جديدة.",
+   "ai": true
   },
   {
    "id": "fed0290858eb",
@@ -624,10 +680,14 @@
    "image": "https://iprsoftwaremedia.com/219/files/202612/5c7fd728bf95ef9b3169443b5ea340e9/6b0e576a3d6332d0ccd60bb1_NVIDIA%20and%20US%20Technology%20Leaders%20Make%20Agents%20Faster%20and%20Safer/NVIDIA%20and%20US%20Technology%20Leaders%20Make%20Agents%20Faster%20and%20Safer_thmb.png?v=95997ad4-31fe-4aab-aa2b-6b006c046e4d",
    "published": "2026-12-01T10:00:00Z",
    "found": "2026-12-01T10:11:03Z",
-   "importance": 0,
+   "importance": 2,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "NVIDIA وقادة التقنية الأمريكيون يجعلون الوكلاء أسرع وأكثر أماناً",
+   "ar_summary": "كشفت NVIDIA عن مهارات وكلاء موثقة وخادم Vera RTX PRO وتوسيع OpenShell، مع تسريع نماذج أمن الوكلاء حتى 20 ضعفاً على Groq 3 LPX.",
+   "ai": true
   },
   {
    "id": "e093bb0035b6",
