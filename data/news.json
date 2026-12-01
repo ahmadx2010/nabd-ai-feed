@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T14:37:18Z",
+ "updated": "2026-12-01T15:59:12Z",
  "categories": [
   {
    "key": "big",
@@ -385,6 +385,36 @@
   }
  },
  "items": [
+  {
+   "id": "8ce253a3f85c",
+   "company": "huggingface",
+   "kind": "blog",
+   "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+   "summary": "",
+   "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+   "image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/QQq0wmkssD9S-AMbK1H9Q.png",
+   "published": "2026-12-01T15:56:55Z",
+   "found": "2026-12-01T15:59:12Z",
+   "importance": 2,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
+   "id": "9481c9bad7bc",
+   "company": "huggingface",
+   "kind": "blog",
+   "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+   "summary": "",
+   "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+   "image": "https://cdn-uploads.huggingface.co/production/uploads/648aad9d4b0743d63f8b4c7f/OFJ9xeeZWJLjyj_G7Gh2e.png",
+   "published": "2026-12-01T15:50:26Z",
+   "found": "2026-12-01T15:59:12Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
   {
    "id": "eafeadbeb060",
    "company": "mistral",
