@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T22:26:06Z",
+ "updated": "2026-12-01T23:03:32Z",
  "categories": [
   {
    "key": "big",
@@ -395,10 +395,14 @@
    "image": "https://blogs.nvidia.com/wp-content/uploads/2026/12/26gtc-dc-dc61123-rrb-Building-Trust-in-the-Age-of-Agents-DEB36404-scaled.jpg",
    "published": "2026-12-01T22:23:50Z",
    "found": "2026-12-01T22:26:06Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "جاستن بويتانو من NVIDIA: بناء الأساس التقني لوكلاء ذكاء اصطناعي آمنين وموثوقين",
+   "ar_summary": "قال جاستن بويتانو، نائب رئيس NVIDIA للمؤسسات، في GTC واشنطن إن تشغيل الوكلاء يتطلب بنية تحتية آمنة وموثوقة، وإن NVIDIA وشركاءها يعملون على بنائها لكل القطاعات. وتشمل الجهود برنامج OpenShell المفتوح وتعاونًا مع Anthropic.",
+   "ai": true
   },
   {
    "id": "911b0a352e69",
@@ -432,7 +436,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "GitHub توقف معاينة قواعد استهداف النماذج على مستوى المؤسسة في Copilot",
+   "ar_summary": "أعلنت GitHub إنهاء معاينة قواعد استهداف النماذج للمؤسسات في Copilot Business وEnterprise، على أن ينتهي الدعم في 12 يناير 2027 مع ترحيل القواعد المتبقية تلقائيًا.",
+   "ai": true
   },
   {
    "id": "62774f1ff29f",
