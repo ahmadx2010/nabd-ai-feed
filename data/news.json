@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T23:49:34Z",
+ "updated": "2026-12-01T00:08:47Z",
  "categories": [
   {
    "key": "big",
@@ -778,7 +778,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "ElevenLabs: كيف تربط وكيل هاتف ذكي برقم هاتف عبر Twilio أو SIP أو register call",
+   "ar_summary": "يشرح ElevenLabs ثلاث طرق لربط وكيل ذكاء اصطناعي صوتي برقم هاتف: استيراد Twilio، أو نقطة register call، أو SIP trunking، مع مقارنة الخيارات وتحويل المكالمات والاختبار.",
+   "ai": true
   },
   {
    "id": "3032eb2f1af8",
@@ -8055,7 +8059,11 @@
    "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "هل تتخيل النماذج متعددة الوسائط خرافًا كهربائية؟ بحث من Apple عن الصور الذهنية",
+   "ar_summary": "يبيّن بحث من Apple أن النماذج متعددة الوسائط الكبيرة تكوّن صورًا ذهنية عند حل الألغاز المكانية، وأن إدراج رموز بصرية في سلسلة التفكير يرفع نسبة الحل من 83% إلى 89%.",
+   "ai": true
   },
   {
    "id": "d4308adb53b1",
