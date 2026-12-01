@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T15:59:12Z",
+ "updated": "2026-12-01T16:09:41Z",
  "categories": [
   {
    "key": "big",
@@ -395,10 +395,14 @@
    "image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/QQq0wmkssD9S-AMbK1H9Q.png",
    "published": "2026-12-01T15:56:55Z",
    "found": "2026-12-01T15:59:12Z",
-   "importance": 2,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "معهد Allen للذكاء الاصطناعي يطلق DR Tulu 2: وكيل بحث معمّق مفتوح بالكامل",
+   "ar_summary": "أطلق Ai2 نموذج DR Tulu 2 وهو وكيل بحث معمّق مفتوح بحجم 4 مليارات معامل، مع إطار DR-Anything لبناء بيئات تدريب بحثية محاكاة تلقائيًا. يتفوق النموذج على الوكلاء المفتوحين في 9 من 10 اختبارات.",
+   "ai": true
   },
   {
    "id": "9481c9bad7bc",
@@ -410,10 +414,14 @@
    "image": "https://cdn-uploads.huggingface.co/production/uploads/648aad9d4b0743d63f8b4c7f/OFJ9xeeZWJLjyj_G7Gh2e.png",
    "published": "2026-12-01T15:50:26Z",
    "found": "2026-12-01T15:59:12Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "IBM تحسّن وكيل CUGA عبر هندسة الإطار المحيط بالنموذج بدل تغيير النموذج",
+   "ar_summary": "اختبرت IBM وكيلها المفتوح CUGA على معيار VAKRA مع نموذج GPT-OSS-120B، وحسّنت طريقة اختيار الأدوات وتنفيذ المهام فارتفع نجاحه في المهام متعددة الخطوات من 19% إلى 52.8%.",
+   "ai": true
   },
   {
    "id": "eafeadbeb060",
