@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T18:17:38Z",
+ "updated": "2026-12-01T18:27:59Z",
  "categories": [
   {
    "key": "big",
@@ -395,10 +395,14 @@
    "image": "https://images.ctfassets.net/spoqsaf9291f/3wNRUmGRh9xD3HObxhdzm8/46d008bcda23e063a2ec90560c1064b5/Releases_Page_Cover_Notetaker.png",
    "published": "2026-12-01T18:17:38Z",
    "found": "2026-12-01T18:17:38Z",
-   "importance": 2,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "Notion تطلق Notion Notetaker: مدوّن ملاحظات مدمج لكل فريق",
+   "ar_summary": "أعلنت Notion عن Notion Notetaker، أداة تدوين ملاحظات مدمجة تفرّغ الاجتماعات وتلخصها وتستخرج المهام. تتحول الملاحظات إلى ذاكرة طويلة الأمد للفريق ووكلاء الذكاء الاصطناعي.",
+   "ai": true
   },
   {
    "id": "2e82fccf90ea",
@@ -410,10 +414,14 @@
    "image": "https://blogs.nvidia.com/wp-content/uploads/2026/11/logo-lockup-press-aws-1920x1080-1.jpg",
    "published": "2026-12-01T18:00:22Z",
    "found": "2026-12-01T18:08:29Z",
-   "importance": 0,
+   "importance": 2,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "NVIDIA وAWS تطلقان Vera Rubin للتوفر العام على Amazon EC2",
+   "ar_summary": "أصبحت خوادم Amazon EC2 P7 UltraServers المبنية على منصة NVIDIA Vera Rubin متاحة عموماً لتدريب النماذج والاستدلال والذكاء الاصطناعي الوكيلي. تأتي الخطوة ضمن إعلانات AWS re:Invent.",
+   "ai": true
   },
   {
    "id": "39bd7f2571bd",
