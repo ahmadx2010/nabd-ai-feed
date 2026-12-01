@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T19:59:46Z",
+ "updated": "2026-12-01T20:26:22Z",
  "categories": [
   {
    "key": "big",
@@ -385,6 +385,36 @@
   }
  },
  "items": [
+  {
+   "id": "9177a2b44ef2",
+   "company": "openai",
+   "kind": "video",
+   "title": "Inside Quadrillion’s “research lab in a box”",
+   "summary": "Quadrillion’s research agents have run experiments for over a month and found new insights right up to the last day. CEO E Chi shows how Qualia uses OpenAI models to suggest experiments and how its agents share what they learn to decide what to try next.",
+   "url": "https://www.youtube.com/watch?v=rpBDJkxxut8",
+   "image": "https://i3.ytimg.com/vi/rpBDJkxxut8/hqdefault.jpg",
+   "published": "2026-12-01T20:14:44Z",
+   "found": "2026-12-01T20:26:22Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
+   "id": "f240d680b707",
+   "company": "copilot",
+   "kind": "blog",
+   "title": "The GitHub command palette, rebuilt",
+   "summary": "GitHub's command palette has been rebuilt from the ground up, and it's now generally available. After five years in feature preview, the rebuilt palette brings keyboard-first navigation and search to… The post The GitHub command palette, rebuilt appeared first on The GitHub Blog .",
+   "url": "https://blog.github.com/changelog/2026-12-01-a-rebuilt-command-palette-is-now-generally-available/",
+   "image": "https://blog.github.com/media/changelog/a-rebuilt-command-palette-is-now-generally-available/header.png",
+   "published": "2026-12-01T20:08:10Z",
+   "found": "2026-12-01T20:26:22Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
   {
    "id": "8de9de06e642",
    "company": "openai",
