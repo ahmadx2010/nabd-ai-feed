@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T20:46:06Z",
+ "updated": "2026-12-01T20:54:05Z",
  "categories": [
   {
    "key": "big",
@@ -386,6 +386,20 @@
  },
  "items": [
   {
+   "id": "d923d25a300f",
+   "company": "microsoft",
+   "kind": "blog",
+   "title": "Designing tomorrow’s airport journeys with the help of Microsoft Copilot",
+   "summary": "The post Designing tomorrow’s airport journeys with the help of Microsoft Copilot appeared first on Source .",
+   "url": "https://news.microsoft.com/source/emea/features/designing-tomorrows-airport-journeys-with-the-help-of-microsoft-copilot/",
+   "image": "https://news.microsoft.com/source/emea/wp-content/uploads/2026/12/DSCF9843-1.jpg",
+   "published": "2026-12-01T20:48:14Z",
+   "found": "2026-12-01T20:54:05Z",
+   "importance": 0,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
    "id": "9177a2b44ef2",
    "company": "openai",
    "kind": "video",
@@ -704,7 +718,9 @@
    "ar_detail": true,
    "ar_title": "بيربلكسيتي تقارن متصفح Comet بمتصفح Chrome",
    "ar_summary": "تنشر بيربلكسيتي مقارنة بين متصفحها Comet وكروم، وكلاهما مبني على Chromium ويضم مساعدًا ذكيًا، لكن Comet يقدم إجابات موثّقة بالمصادر من شريط العنوان.",
-   "ai": true
+   "ai": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "0c87a819f543",
