@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T21:30:24Z",
+ "updated": "2026-12-01T21:31:38Z",
  "categories": [
   {
    "key": "big",
@@ -398,7 +398,11 @@
    "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "GitHub تعلن حدودًا جديدة على المنصة اعتبارًا من 5 يناير 2027",
+   "ar_summary": "ستطبق GitHub اعتبارًا من 5 يناير 2027 حدودًا على قدرات رئيسية للمؤسسات والشركات للحفاظ على استقرار المنصة وتوافرها وأدائها. لن تُحذف أي موارد قائمة عند بلوغ الحدود.",
+   "ai": true
   },
   {
    "id": "d923d25a300f",
@@ -412,7 +416,11 @@
    "found": "2026-12-01T20:54:05Z",
    "importance": 0,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "تصميم رحلات المطارات المستقبلية بمساعدة Microsoft Copilot",
+   "ar_summary": "تقرير من مايكروسوفت يعرض كيف يُستخدم Copilot في تصميم تجارب السفر في المطارات مستقبلًا.",
+   "ai": true
   },
   {
    "id": "9177a2b44ef2",
