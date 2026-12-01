@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T18:27:59Z",
+ "updated": "2026-12-01T19:31:07Z",
  "categories": [
   {
    "key": "big",
@@ -385,6 +385,21 @@
   }
  },
  "items": [
+  {
+   "id": "00adc0241511",
+   "company": "openai",
+   "kind": "video",
+   "title": "Cooking with Codex: Ep. 2",
+   "summary": "In this episode of Cooking with Codex, Astra helps build a grilled cheese simulator that lets you stretch the melted cheese, while the real sandwich cooks on the stove. Also covered: creating GIFs with ChatGPT Images 2.6, classifying text and images with the Decisions API, and what’s new in GPT-6.2 Astra and Sol. Thijs Simonian joins to show how he uses Astra and a few cameras to guide a robot…",
+   "url": "https://www.youtube.com/watch?v=JlOGuapN_5k",
+   "image": "https://i3.ytimg.com/vi/JlOGuapN_5k/hqdefault.jpg",
+   "published": "2026-12-01T19:24:18Z",
+   "found": "2026-12-01T19:31:07Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
   {
    "id": "a31927cada76",
    "company": "notion",
