@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T22:16:35Z",
+ "updated": "2026-12-01T22:17:37Z",
  "categories": [
   {
    "key": "big",
@@ -395,10 +395,14 @@
    "image": "https://iprsoftwaremedia.com/219/files/202612/155059a8f057ef27a199f3fe0029307b/6b0f469c3d6332d67f779953_26gtc-dc-dc61119-rrb-NVIDIAs-Full-Stack-Platform-Accelerating-U.S.-Innovation-Industry-and-Economic-Growth-DEB36301-842x450/26gtc-dc-dc61119-rrb-NVIDIAs-Full-Stack-Platform-Accelerating-U.S.-Innovation-Industry-and-Economic-Growth-DEB36301-842x450_thmb.jpg?v=cdd5f3b8-09f5-4805-b4e5-09ada3a489ad",
    "published": "2026-12-01T22:12:59Z",
    "found": "2026-12-01T22:16:35Z",
-   "importance": 1,
+   "importance": 2,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "إيان باك من NVIDIA: مصانع الذكاء الفائق تُبنى في أمريكا وحاسوب Vera Rubin في طريقه إلى المدار",
+   "ar_summary": "كشف إيان باك في GTC واشنطن عن NVIDIA Kyber Galaxy، وهو نظام Vera Rubin NVL72 أُعيد تصميمه مع SpaceX للحوسبة المدارية ويُطلق في 2027، إلى جانب سلسلة إعلانات للبنية التحتية للوكلاء الذكيين.",
+   "ai": true
   },
   {
    "id": "62774f1ff29f",
@@ -410,10 +414,14 @@
    "image": "https://i1.ytimg.com/vi/LmvFi7__9fc/hqdefault.jpg",
    "published": "2026-12-01T21:29:07Z",
    "found": "2026-12-01T21:49:13Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "تحديثات Codex Cloud: استخدام المتصفح وسطح المكتب",
+   "ar_summary": "أصبح بإمكان Codex في السحابة استخدام متصفح وسطح مكتب لبناء الميزات واختبارها أو إعادة إنتاج الأخطاء، مع إمكانية تجربة التطبيق عبر رابط معاينة خاص أو SSH.",
+   "ai": true
   },
   {
    "id": "a334cc14721f",
@@ -788,7 +796,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "ما هي قاعدة المعرفة؟",
+   "ar_summary": "مقال تعريفي من ElevenLabs يشرح أنواع قواعد المعرفة وأمثلتها وكيف تستخدمها ElevenAgents مع تقنية RAG لتزويد الوكلاء بالسياق.",
+   "ai": true
   },
   {
    "id": "0c87a819f543",

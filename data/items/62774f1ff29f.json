@@ -1,3 +1,4 @@
 {
- "body": "Codex can now use a browser and desktop in Codex Cloud to build and test features or reproduce bugs. Try the app yourself via a private preview link or connect over SSH. Start in the Default environment without a repo, or create an environment with a GitHub or GitLab repo."
+ "body": "Codex can now use a browser and desktop in Codex Cloud to build and test features or reproduce bugs. Try the app yourself via a private preview link or connect over SSH. Start in the Default environment without a repo, or create an environment with a GitHub or GitLab repo.",
+ "ar_body": "أعلنت OpenAI تحديثات جديدة لـ Codex Cloud تتيح له استخدام متصفح وسطح مكتب لبناء الميزات واختبارها أو إعادة إنتاج الأخطاء.\n\n• يمكنك تجربة التطبيق بنفسك عبر رابط معاينة خاص أو الاتصال عبر SSH.\n• يمكن البدء في البيئة الافتراضية Default دون مستودع.\n• أو إنشاء بيئة مرتبطة بمستودع على GitHub أو GitLab.\n\nتجعل هذه الإمكانيات Codex أقدر على التحقق من عمله فعليًا بدل الاكتفاء بكتابة الشيفرة."
 }
