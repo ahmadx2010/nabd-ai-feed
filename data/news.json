@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T19:40:15Z",
+ "updated": "2026-12-01T19:59:46Z",
  "categories": [
   {
    "key": "big",
@@ -397,7 +397,11 @@
    "found": "2026-12-01T19:40:15Z",
    "importance": 0,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "OpenAI تحيّي زوار AWS re:Invent",
+   "ar_summary": "نشرت OpenAI مقطعًا قصيرًا من مشاركتها في مؤتمر AWS re:Invent، ودعت الزوار إلى زيارة جناحها رقم 1012.",
+   "ai": true
   },
   {
    "id": "00adc0241511",
@@ -412,7 +416,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "الطبخ مع Codex: الحلقة الثانية",
+   "ar_summary": "حلقة جديدة من سلسلة Cooking with Codex تعرض بناء محاكي لشطيرة الجبن المشوية باستخدام Astra، مع استعراض مستجدات GPT-6.2 Astra وSol وChatGPT Images 2.6 وواجهة Decisions API.",
+   "ai": true
   },
   {
    "id": "a31927cada76",
