@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T21:49:13Z",
+ "updated": "2026-12-01T22:16:35Z",
  "categories": [
   {
    "key": "big",
@@ -385,6 +385,21 @@
   }
  },
  "items": [
+  {
+   "id": "911b0a352e69",
+   "company": "nvidia",
+   "kind": "blog",
+   "title": "NVIDIA’s Ian Buck: America’s SI Factories Are Being Built at Home, and Headed to Orbit",
+   "summary": "NVIDIA will send its Vera Rubin supercomputer into orbit next year, NVIDIA’s Ian Buck said Tuesday at GTC Washington, D.C. Buck unveiled NVIDIA Kyber Galaxy, a full Vera Rubin NVL72 system redesigned with SpaceX for orbital computing, launching in 2027. Buck, vice president of hyperscale and high-performance computing, spoke at a livestreamed spotlight session in […]",
+   "url": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/",
+   "image": "https://iprsoftwaremedia.com/219/files/202612/155059a8f057ef27a199f3fe0029307b/6b0f469c3d6332d67f779953_26gtc-dc-dc61119-rrb-NVIDIAs-Full-Stack-Platform-Accelerating-U.S.-Innovation-Industry-and-Economic-Growth-DEB36301-842x450/26gtc-dc-dc61119-rrb-NVIDIAs-Full-Stack-Platform-Accelerating-U.S.-Innovation-Industry-and-Economic-Growth-DEB36301-842x450_thmb.jpg?v=cdd5f3b8-09f5-4805-b4e5-09ada3a489ad",
+   "published": "2026-12-01T22:12:59Z",
+   "found": "2026-12-01T22:16:35Z",
+   "importance": 1,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
   {
    "id": "62774f1ff29f",
    "company": "openai",
