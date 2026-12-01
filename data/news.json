@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T04:23:40Z",
+ "updated": "2026-12-01T04:42:51Z",
  "categories": [
   {
    "key": "big",
@@ -398,7 +398,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "كيف صنع فريق CyberAgent Legit موسيقى عروضه الراقصة باستخدام ElevenMusic",
+   "ar_summary": "استخدم فريق الرقص الياباني CyberAgent Legit أداة ElevenMusic لإنتاج ثلاث مقطوعات أصلية لعرضه المنفرد في Toyosu PIT بطوكيو.",
+   "ai": true
   },
   {
    "id": "e093bb0035b6",
