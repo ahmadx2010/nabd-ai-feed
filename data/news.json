@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T16:54:20Z",
+ "updated": "2026-12-01T16:55:20Z",
  "categories": [
   {
    "key": "big",
@@ -395,10 +395,14 @@
    "image": "https://images.ctfassets.net/kftzwdyauwt9/3LqS85T7rW62goNRkfPevN/f46756085ee4c5f743e775af131f55de/openai-and-aws-expand-partnership-at-re-invent-social.png?w=1600&h=900&fit=fill",
    "published": "2026-12-01T16:30:00Z",
    "found": "2026-12-01T16:54:20Z",
-   "importance": 2,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "OpenAI وAWS توسّعان شراكتهما في re:Invent لتعزيز الدفاع السيبراني",
+   "ar_summary": "أعلنت OpenAI وAWS توسيع شراكتهما لمساعدة المؤسسات على تقوية دفاعاتها السيبرانية ونقل الذكاء الاصطناعي إلى الإنتاج، عبر نماذج Cyber على Amazon Bedrock واعتمادات مالية للعملاء المؤهلين.",
+   "ai": true
   },
   {
    "id": "8ce253a3f85c",
