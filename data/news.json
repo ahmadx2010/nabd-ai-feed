@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T00:08:47Z",
+ "updated": "2026-12-01T04:23:40Z",
  "categories": [
   {
    "key": "big",
@@ -385,6 +385,21 @@
   }
  },
  "items": [
+  {
+   "id": "9085d1bb1363",
+   "company": "elevenlabs",
+   "kind": "blog",
+   "title": "How CyberAgent Legit made music for the dance floor with ElevenMusic",
+   "summary": "Japanese dance team CyberAgent Legit used ElevenMusic to create three original tracks for its solo show at Toyosu PIT in Tokyo.",
+   "url": "https://elevenlabs.io/blog/cyberagent-legit-elevenmusic",
+   "image": null,
+   "published": "2026-12-01T12:00:00Z",
+   "found": "2026-12-01T04:23:40Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
   {
    "id": "e093bb0035b6",
    "company": "huggingface",
