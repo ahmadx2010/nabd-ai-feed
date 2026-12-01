@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T20:35:31Z",
+ "updated": "2026-12-01T20:46:06Z",
  "categories": [
   {
    "key": "big",
@@ -398,7 +398,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "داخل «مختبر الأبحاث في صندوق» من Quadrillion",
+   "ar_summary": "وكلاء الأبحاث في Quadrillion يجرون تجارب منذ أكثر من شهر ويتوصلون إلى رؤى جديدة حتى اليوم الأخير. يشرح الرئيس التنفيذي كيف تستخدم منصة Qualia نماذج OpenAI لاقتراح التجارب.",
+   "ai": true
   },
   {
    "id": "f240d680b707",
@@ -410,10 +414,14 @@
    "image": "https://blog.github.com/media/changelog/a-rebuilt-command-palette-is-now-generally-available/header.png",
    "published": "2026-12-01T20:08:10Z",
    "found": "2026-12-01T20:26:22Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "GitHub تعيد بناء لوحة الأوامر وتتيحها للجميع",
+   "ar_summary": "أصبحت لوحة الأوامر في GitHub المعاد بناؤها متاحة عمومًا بعد خمس سنوات في المعاينة، مع تنقل وبحث بلوحة المفاتيح وإصلاحات لمشكلات إمكانية الوصول.",
+   "ai": true
   },
   {
    "id": "8de9de06e642",
@@ -671,10 +679,32 @@
    "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/sdxupxjjxa-nothing_ear_note_square.webp",
    "published": "2026-12-01T12:00:00Z",
    "found": "2026-12-01T20:35:31Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "سماعة Nothing Ear (note) تستخدم Scribe v3 من ElevenLabs لتفريغ التسجيلات",
+   "ar_summary": "أول منتج عتادي بالذكاء الاصطناعي من Nothing هو Ear (note)، يسجّل المحادثات ويحوّلها إلى نصوص دقيقة عبر نموذج ElevenLabs Scribe v3.",
+   "ai": true
+  },
+  {
+   "id": "57ec816ae1fc",
+   "company": "perplexity",
+   "kind": "blog",
+   "title": "Comet Browser vs. Google Chrome: How they compare, who each is best for, and why you might switch",
+   "summary": "Perplexity compares its Comet browser with Chrome: both are Chromium-based with AI sidebars and agents, but Comet answers from the address bar with cited Perplexity results.",
+   "url": "https://www.perplexity.ai/hub/blog/comet-browser-vs-chrome",
+   "image": null,
+   "published": "2026-12-01T12:00:00Z",
+   "found": "2026-12-01T20:46:06Z",
+   "importance": 0,
+   "via": "claude",
+   "detail": true,
+   "ar_detail": true,
+   "ar_title": "بيربلكسيتي تقارن متصفح Comet بمتصفح Chrome",
+   "ar_summary": "تنشر بيربلكسيتي مقارنة بين متصفحها Comet وكروم، وكلاهما مبني على Chromium ويضم مساعدًا ذكيًا، لكن Comet يقدم إجابات موثّقة بالمصادر من شريط العنوان.",
+   "ai": true
   },
   {
    "id": "0c87a819f543",
