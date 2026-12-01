@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T20:54:05Z",
+ "updated": "2026-12-01T21:30:24Z",
  "categories": [
   {
    "key": "big",
@@ -385,6 +385,21 @@
   }
  },
  "items": [
+  {
+   "id": "a334cc14721f",
+   "company": "copilot",
+   "kind": "blog",
+   "title": "Upcoming GitHub platform limits protect the customer experience",
+   "summary": "Starting January 5, 2027, GitHub will introduce platform limits for key enterprise and organization capabilities. These limits are intended to help maintain platform stability, availability, and perf… The post Upcoming GitHub platform limits protect the customer experience appeared first on The GitHub Blog .",
+   "url": "https://blog.github.com/changelog/2026-12-01-upcoming-github-platform-updates-to-protect-the-customer-experience/",
+   "image": "https://blog.github.com/changelog-social/new-releases.jpg",
+   "published": "2026-12-01T21:10:28Z",
+   "found": "2026-12-01T21:30:24Z",
+   "importance": 1,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
   {
    "id": "d923d25a300f",
    "company": "microsoft",
