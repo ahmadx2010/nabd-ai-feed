@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T23:20:55Z",
+ "updated": "2026-12-01T23:49:08Z",
  "categories": [
   {
    "key": "big",
@@ -395,10 +395,14 @@
    "image": "https://iprsoftwaremedia.com/219/files/202612/accc0f4c9fca7870ca37e8f4dab4b97e/6b0f54e43d63321b41b08339_kari-briski-spotlight-1920x1080-1-842x450/kari-briski-spotlight-1920x1080-1-842x450_thmb.jpg?v=fe5bd567-80bd-444a-9e40-99bdfde367d9",
    "published": "2026-12-01T23:13:57Z",
    "found": "2026-12-01T23:20:55Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "كاري بريسكي من NVIDIA: النماذج المفتوحة تقود «تحولاً جذرياً في تطوير البرمجيات»",
+   "ar_summary": "قالت كاري بريسكي، نائبة رئيس النماذج المفتوحة والبرمجيات في NVIDIA، خلال مؤتمر GTC واشنطن إن العالم يمر بتحول جذري في بناء البرمجيات. وأعلنت عن Nemotron 4 للوكلاء البرمجيين والمؤسسيين، تبدأ بنسخة Super في أوائل 2027.",
+   "ai": true
   },
   {
    "id": "a61e7c3cf3ea",
