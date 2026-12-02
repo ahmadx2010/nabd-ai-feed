@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T18:08:36Z",
+ "updated": "2026-12-02T18:17:15Z",
  "categories": [
   {
    "key": "big",
@@ -385,6 +385,21 @@
   }
  },
  "items": [
+  {
+   "id": "cc6a29f19e1e",
+   "company": "openai",
+   "kind": "video",
+   "title": "How Clay helps sales teams win with Codex and ChatGPT",
+   "summary": "Jeff Barg, Head of AI at Clay, explains how Clay builds agents that research accounts and qualify leads. Through the Responses API, Clay uses GPT-6 Sol as its primary model for multistep go-to-market workflows, GPT-6 Astra for harder tasks, and GPT-6 Luna for cost-sensitive work. In this Behind the Build interview from OpenAI DevDay, Jeff also shares how sales teams build and run workflows in…",
+   "url": "https://www.youtube.com/watch?v=gNIYsfPpNNA",
+   "image": "https://i4.ytimg.com/vi/gNIYsfPpNNA/hqdefault.jpg",
+   "published": "2026-12-02T18:10:30Z",
+   "found": "2026-12-02T18:17:15Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
   {
    "id": "029f98db52ae",
    "company": "meta",
