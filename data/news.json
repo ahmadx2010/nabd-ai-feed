@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T22:07:23Z",
+ "updated": "2026-12-02T22:44:46Z",
  "categories": [
   {
    "key": "big",
@@ -395,10 +395,14 @@
    "image": "https://blogs.nvidia.com/wp-content/uploads/2026/12/GilBuck_featured_16x9_wide.jpg-scaled.jpeg",
    "published": "2026-12-02T21:58:18Z",
    "found": "2026-12-02T22:07:23Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "دارِيو جيل وإيان باك يستعرضان السنة الأولى من «مهمة جينيسيس» الأمريكية للعلوم",
+   "ar_summary": "في سنة واحدة تحولت «مهمة جينيسيس» التابعة لوزارة الطاقة الأمريكية من أمر تنفيذي إلى مئات المشاريع في مجالات من الطاقة النووية الاندماجية إلى المعادن الحيوية. وناقش المسؤولان من الوزارة وNVIDIA حصيلة العام الأول في مؤتمر GTC واشنطن.",
+   "ai": true
   },
   {
    "id": "72506ed463ab",
