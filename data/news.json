@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T16:35:32Z",
+ "updated": "2026-12-02T16:36:34Z",
  "categories": [
   {
    "key": "big",
@@ -398,7 +398,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "تقارير الاستخدام في GitHub تضيف عمود معرّف المستخدم",
+   "ar_summary": "أضاف GitHub عمود user_id بجانب عمود اسم المستخدم في تقارير الاستخدام، ما يسهّل تتبع الاستخدام حتى بعد تغيير الاسم أو حذف الحساب.",
+   "ai": true
   },
   {
    "id": "622a06fa28d8",
@@ -410,10 +414,14 @@
    "image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/Tb7Gm0zs0ibw3PsL9fTyU.png",
    "published": "2026-12-02T15:59:23Z",
    "found": "2026-12-02T16:08:17Z",
-   "importance": 2,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "معهد Allen للذكاء الاصطناعي يطلق MolmoWeb 2: وكلاء ويب بصريون مفتوحون بالتعلم المعزز",
+   "ar_summary": "أعلن معهد Allen للذكاء الاصطناعي عن MolmoWeb 2، عائلة من وكلاء تصفح الويب البصريين المفتوحين بثلاثة أحجام من 4B إلى 27B. يتفوق أكبرها على وكلاء مفتوحين سابقين ويتقدم على Claude Opus 4.6 في اختبار Odysseys.",
+   "ai": true
   },
   {
    "id": "1892b127ca8e",
