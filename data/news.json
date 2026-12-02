@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T18:26:32Z",
+ "updated": "2026-12-02T18:54:50Z",
  "categories": [
   {
    "key": "big",
@@ -398,7 +398,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "كيف تساعد Clay فرق المبيعات على النجاح مع Codex وChatGPT",
+   "ar_summary": "يشرح جيف بارغ من Clay كيف تبني الشركة وكلاء يبحثون في الحسابات ويؤهّلون العملاء المحتملين عبر Responses API باستخدام نماذج GPT-6 Sol وAstra وLuna.",
+   "ai": true
   },
   {
    "id": "029f98db52ae",
@@ -448,10 +452,14 @@
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/14_builders_hero.max-600x600.format-webp.webp",
    "published": "2026-12-02T17:00:00Z",
    "found": "2026-12-02T18:26:32Z",
-   "importance": 2,
+   "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "تعرّف على ما يبنيه 14 مطوّرًا بنماذج Gemini 4",
+   "ar_summary": "تستعرض غوغل مشاريع أنشأها مطوّرون باستخدام نماذج Gemini 4 الثلاثة: Carbon وHydrogen وNeon، من محاكاة ثلاثية الأبعاد إلى ألعاب مصغّرة وأدوات بيانات تفاعلية.",
+   "ai": true
   },
   {
    "id": "10b5934d250c",
