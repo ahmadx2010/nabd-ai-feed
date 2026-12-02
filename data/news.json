@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T20:35:25Z",
+ "updated": "2026-12-02T21:02:41Z",
  "categories": [
   {
    "key": "big",
@@ -385,6 +385,21 @@
   }
  },
  "items": [
+  {
+   "id": "72506ed463ab",
+   "company": "openai",
+   "kind": "video",
+   "title": "Unleash your creativity with Codex",
+   "summary": "When Chad Nelson pitches an idea, he likes to show people a working prototype. Lately, this Creative Specialist at OpenAI has been building these prototypes with Codex. In this conversation with Romain Huet, Head of DX at OpenAI, Chad shares how he uses Codex to build engaging experiences, and how playing with it often gives him an idea he hadn’t considered.",
+   "url": "https://www.youtube.com/watch?v=NXDwvNO4_HI",
+   "image": "https://i3.ytimg.com/vi/NXDwvNO4_HI/hqdefault.jpg",
+   "published": "2026-12-02T20:42:54Z",
+   "found": "2026-12-02T21:02:41Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
   {
    "id": "36a118713e9f",
    "company": "langchain",
