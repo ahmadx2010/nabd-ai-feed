@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T19:58:27Z",
+ "updated": "2026-12-02T20:07:37Z",
  "categories": [
   {
    "key": "big",
@@ -385,6 +385,36 @@
   }
  },
  "items": [
+  {
+   "id": "eed1758176aa",
+   "company": "characterai",
+   "kind": "blog",
+   "title": "Character.ai Announces Successful Completion of Section 363 Sales Auction",
+   "summary": "Today, we’re sharing the completion of Character.ai’s Section 363 sales auction. Smirks and Pangs Acquisition LLC (“Smirks and Pangs”) has been selected as the successful bidder for the Character.ai consumer platform, including the Character.ai brand, website and mobile applications, AI models",
+   "url": "https://blog.character.ai/character-ai-announces-successful-completion-of-section-363-sales-auction/",
+   "image": "https://storage.ghost.io/c/ad/34/ad34888f-5b63-4d5f-a358-18cf16489b83/content/images/2026/12/oct-blog-header.jpg",
+   "published": "2026-12-02T20:01:00Z",
+   "found": "2026-12-02T20:07:37Z",
+   "importance": 2,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
+   "id": "f2921a416040",
+   "company": "openai",
+   "kind": "blog",
+   "title": "The demand for frontier intelligence",
+   "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+   "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+   "image": null,
+   "published": "2026-12-02T20:00:00Z",
+   "found": "2026-12-02T20:07:37Z",
+   "importance": 2,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
   {
    "id": "d65dde8071b7",
    "company": "nvidia",
