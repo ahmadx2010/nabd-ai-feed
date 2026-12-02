@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T16:08:17Z",
+ "updated": "2026-12-02T16:35:32Z",
  "categories": [
   {
    "key": "big",
@@ -385,6 +385,21 @@
   }
  },
  "items": [
+  {
+   "id": "f913460d7064",
+   "company": "copilot",
+   "kind": "blog",
+   "title": "Usage reports now include a user ID column",
+   "summary": "Usage reports that include a username column now include a user_id column next to it. The column contains the ID of the account that generated the usage, including bot accounts, and it's empty for us… The post Usage reports now include a user ID column appeared first on The GitHub Blog .",
+   "url": "https://blog.github.com/changelog/2026-12-02-usage-reports-now-include-a-user-id-column/",
+   "image": "https://blog.github.com/changelog-social/improvements.jpg",
+   "published": "2026-12-02T16:07:21Z",
+   "found": "2026-12-02T16:35:32Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
   {
    "id": "622a06fa28d8",
    "company": "huggingface",
