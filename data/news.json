@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T18:54:50Z",
+ "updated": "2026-12-02T19:21:29Z",
  "categories": [
   {
    "key": "big",
@@ -385,6 +385,20 @@
   }
  },
  "items": [
+  {
+   "id": "86d8b3951958",
+   "company": "openai",
+   "kind": "video",
+   "title": "An underrated way to use ChatGPT: From ideas to slides",
+   "summary": "Ty Cole shares how he uses ChatGPT to organize what’s in his head into clear, concise slides. Instagram: @tycoletv",
+   "url": "https://www.youtube.com/shorts/sRJADuPyIC0",
+   "image": "https://i4.ytimg.com/vi/sRJADuPyIC0/hqdefault.jpg",
+   "published": "2026-12-02T19:04:01Z",
+   "found": "2026-12-02T19:21:29Z",
+   "importance": 0,
+   "fetched": true,
+   "img_tried": true
+  },
   {
    "id": "cc6a29f19e1e",
    "company": "openai",
