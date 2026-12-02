@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T20:07:37Z",
+ "updated": "2026-12-02T20:26:15Z",
  "categories": [
   {
    "key": "big",
@@ -385,6 +385,76 @@
   }
  },
  "items": [
+  {
+   "id": "2de35af0e5cf",
+   "company": "openai",
+   "kind": "video",
+   "title": "Meet your dot in ChatGPT | Will",
+   "summary": "Will’s dot takes on software builds and code reviews, helping him bring ideas to life without spending his whole day at a screen.",
+   "url": "https://www.youtube.com/watch?v=psqFjxfPap0",
+   "image": "https://i1.ytimg.com/vi/psqFjxfPap0/hqdefault.jpg",
+   "published": "2026-12-02T20:17:07Z",
+   "found": "2026-12-02T20:26:15Z",
+   "importance": 0,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
+   "id": "041e0e3ab6f4",
+   "company": "openai",
+   "kind": "video",
+   "title": "Meet your dot in ChatGPT | James",
+   "summary": "James’ dot catches paperwork errors before they delay permits, giving him more time to win construction jobs and get home to his family.",
+   "url": "https://www.youtube.com/watch?v=qPBaUNYN1JI",
+   "image": "https://i2.ytimg.com/vi/qPBaUNYN1JI/hqdefault.jpg",
+   "published": "2026-12-02T20:17:05Z",
+   "found": "2026-12-02T20:26:15Z",
+   "importance": 0,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
+   "id": "ee0192ef7611",
+   "company": "openai",
+   "kind": "video",
+   "title": "Meet your dot in ChatGPT | Keith",
+   "summary": "Keith’s dot helps turn photos of aging servers into a cloud migration plan, freeing him to solve bigger IT problems for his clients.",
+   "url": "https://www.youtube.com/watch?v=iy0dhn8XQgA",
+   "image": "https://i2.ytimg.com/vi/iy0dhn8XQgA/hqdefault.jpg",
+   "published": "2026-12-02T20:17:03Z",
+   "found": "2026-12-02T20:26:15Z",
+   "importance": 0,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
+   "id": "8cbad1a1221b",
+   "company": "openai",
+   "kind": "video",
+   "title": "Meet your dot in ChatGPT | Michael",
+   "summary": "Michael’s dot handles licensing emails and client requests, freeing him to explore new sounds without the admin hanging over him.",
+   "url": "https://www.youtube.com/watch?v=Xt6HDJornW0",
+   "image": "https://i1.ytimg.com/vi/Xt6HDJornW0/hqdefault.jpg",
+   "published": "2026-12-02T20:17:00Z",
+   "found": "2026-12-02T20:26:15Z",
+   "importance": 0,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
+   "id": "87781b5fe19d",
+   "company": "openai",
+   "kind": "video",
+   "title": "Meet your dot in ChatGPT | Sarah",
+   "summary": "Sarah’s dot coordinates school pickups and pulls podcast numbers, giving her more headspace for her business and her kids.",
+   "url": "https://www.youtube.com/watch?v=zjEKT_R5UaU",
+   "image": "https://i3.ytimg.com/vi/zjEKT_R5UaU/hqdefault.jpg",
+   "published": "2026-12-02T20:16:57Z",
+   "found": "2026-12-02T20:26:15Z",
+   "importance": 0,
+   "fetched": true,
+   "img_tried": true
+  },
   {
    "id": "eed1758176aa",
    "company": "characterai",
