@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T20:26:15Z",
+ "updated": "2026-12-02T20:27:22Z",
  "categories": [
   {
    "key": "big",
@@ -468,7 +468,11 @@
    "importance": 2,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "Character.ai تعلن اكتمال مزاد البيع وفق المادة 363 واختيار مشترٍ لمنصتها",
+   "ar_summary": "أعلنت Character.ai اكتمال مزاد بيع أصولها، وفازت شركة Smirks and Pangs Acquisition بمنصة المستهلكين بعرض تجاوز 32 مليون دولار نقداً، بينما حصلت ديزني على ترخيص لبعض الملكية الفكرية مقابل 20 مليون دولار.",
+   "ai": true
   },
   {
    "id": "f2921a416040",
@@ -480,10 +484,14 @@
    "image": null,
    "published": "2026-12-02T20:00:00Z",
    "found": "2026-12-02T20:07:37Z",
-   "importance": 2,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "OpenAI: الطلب على الذكاء الحدودي يتضاعف لدى الشركات",
+   "ar_summary": "تقرير من فريق OpenAI للأبحاث الاقتصادية يظهر أن طلبات مستخدمي الأعمال إلى نماذج الاستدلال الكبرى زادت ثلاثة أضعاف خلال سبعة أشهر، مع تفاوت الاستخدام بين الأدوار والأقسام.",
+   "ai": true
   },
   {
    "id": "d65dde8071b7",
@@ -495,10 +503,14 @@
    "image": "https://iprsoftwaremedia.com/219/files/202612/3bbf4ab47ec749ff5a24ede22dc85c2f/6b10769a3d6332b22af64548_DAN16090-842x450/DAN16090-842x450_thmb.jpg?v=2e69fc26-b6fa-4f91-bba0-08b3b878be3a",
    "published": "2026-12-02T19:50:45Z",
    "found": "2026-12-02T19:58:27Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "جنسن هوانغ يشارك في حلقة نقاش حول أمان الوكلاء في GTC واشنطن",
+   "ar_summary": "قال الرئيس التنفيذي لـNVIDIA جنسن هوانغ في GTC واشنطن إن الأمان والقدرة لا يتعارضان، داعياً إلى اختبار الوكلاء في توائم رقمية ومؤكداً أهمية النماذج المفتوحة.",
+   "ai": true
   },
   {
    "id": "6322d1ece8a5",
@@ -512,7 +524,11 @@
    "found": "2026-12-02T19:58:27Z",
    "importance": 0,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "فريق OpenAI في مؤتمر AWS re:Invent",
+   "ar_summary": "مقطع قصير من جناح OpenAI في AWS re:Invent يدعو الزوار للقاء الفريق وتجربة العروض.",
+   "ai": true
   },
   {
    "id": "86d8b3951958",
@@ -564,7 +580,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "GitHub: تفصيل الرموز لكل نموذج في واجهة AI usage REST API",
+   "ar_summary": "أضافت GitHub إلى واجهات استخدام رصيد الذكاء الاصطناعي تفصيلاً لعدد الرموز (tokens) لكل نموذج، لتغذية لوحات المتابعة دون تنزيل تقارير.",
+   "ai": true
   },
   {
    "id": "cc6a29f19e1e",
