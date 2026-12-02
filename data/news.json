@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T20:27:22Z",
+ "updated": "2026-12-02T20:35:25Z",
  "categories": [
   {
    "key": "big",
@@ -385,6 +385,20 @@
   }
  },
  "items": [
+  {
+   "id": "36a118713e9f",
+   "company": "langchain",
+   "kind": "blog",
+   "title": "Fine Tuning An Open Model On Our Docs Agents Traces",
+   "summary": "",
+   "url": "https://blog.langchain.com/blog/fine-tuning-an-open-model-on-our-docs-agents-traces",
+   "image": null,
+   "published": "2026-12-02T20:35:25Z",
+   "found": "2026-12-02T20:35:25Z",
+   "importance": 0,
+   "fetched": true,
+   "img_tried": true
+  },
   {
    "id": "2de35af0e5cf",
    "company": "openai",
