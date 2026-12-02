@@ -1,0 +1,3 @@
+{
+ "body": "Starting January 1, 2027, the Get billing usage report REST API endpoints return only data from the past 24 months. This matches the retention of the other billing usage report endpoints, such as the AI credit and premium request usage reports.\n\nThis affects users and organizations on all plans, and enterprises on GitHub Enterprise Cloud, including those with data residency.\n\nIf you need usage data older than 24 months, export it from these endpoints before January 1, 2027.\n\nThe post Billing usage report API limited to the past 24 months appeared first on The GitHub Blog ."
+}

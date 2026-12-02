@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T16:36:34Z",
+ "updated": "2026-12-02T17:03:07Z",
  "categories": [
   {
    "key": "big",
@@ -386,6 +386,21 @@
  },
  "items": [
   {
+   "id": "10b5934d250c",
+   "company": "copilot",
+   "kind": "blog",
+   "title": "Billing usage report API limited to the past 24 months",
+   "summary": "Starting January 1, 2027, the Get billing usage report REST API endpoints return only data from the past 24 months. This matches the retention of the other billing usage report endpoints, such as the… The post Billing usage report API limited to the past 24 months appeared first on The GitHub Blog .",
+   "url": "https://blog.github.com/changelog/2026-12-02-billing-usage-report-api-limited-to-the-past-24-months/",
+   "image": null,
+   "published": "2026-12-02T16:31:54Z",
+   "found": "2026-12-02T17:03:07Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
    "id": "f913460d7064",
    "company": "copilot",
    "kind": "blog",
@@ -593,6 +608,21 @@
    "ar_title": "Mistral تطلق أدوات وسم وكشف المحتوى المولَّد بالذكاء الاصطناعي",
    "ar_summary": "أعلنت Mistral وسم مخرجات النماذج بعلامة مائية وبيانات وصفية وفق معيار C2PA، مع واجهة API وصفحة للتحقق، وهو مفعّل دائمًا في Vibe واختياري في API وStudio.",
    "ai": true
+  },
+  {
+   "id": "acaf4ff00d77",
+   "company": "mistral",
+   "kind": "blog",
+   "title": "GLM 5.4 is now available on Mistral Cloud | Mistral",
+   "summary": "Mistral Cloud now offers GLM-5.4 featuring advanced reasoning, image input support, and a 1M-token context window.",
+   "url": "https://mistral.ai/news/glm-5-4/",
+   "image": "https://mistral.ai/cms-media/api/media/file/cover-mistral-sovereign%20copie.webp",
+   "published": "2026-12-02T05:19:19Z",
+   "found": "2026-12-02T17:03:07Z",
+   "importance": 2,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "c038d037a879",
