@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T13:59:35Z",
+ "updated": "2026-12-02T14:08:44Z",
  "categories": [
   {
    "key": "big",
@@ -385,6 +385,21 @@
   }
  },
  "items": [
+  {
+   "id": "0c2c05a29e83",
+   "company": "groq",
+   "kind": "blog",
+   "title": "Letter from the CEO: Building the new Groq as the fast AI cloud",
+   "summary": "Groq is the AI cloud built for speed, security and reliability. Fast, secure and reliable inference for production AI, from the company that invented the LPU. Millions of developers run trillions of tokens on Groq every week.",
+   "url": "https://groq.com/blog/letter-from-the-ceo-building-the-new-groq-as-the-fast-ai-cloud",
+   "image": "https://cdn.sanity.io/images/chol0sk5/production/00eb3e0c8c47f0d0ab55a7209806adf35030a83a-2400x1260.png",
+   "published": "2026-12-02T14:08:44Z",
+   "found": "2026-12-02T14:08:44Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
   {
    "id": "a7bb43451186",
    "company": "copilot",
