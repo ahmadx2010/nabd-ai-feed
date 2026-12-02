@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T12:01:19Z",
+ "updated": "2026-12-02T13:13:45Z",
  "categories": [
   {
    "key": "big",
@@ -385,6 +385,21 @@
   }
  },
  "items": [
+  {
+   "id": "9ad1938fb76a",
+   "company": "elevenlabs",
+   "kind": "blog",
+   "title": "Making AI fluent in Cretan",
+   "summary": "ElevenLabs and Athena Research Center recorded 100 hours of Cretan speech so voice AI can work for the dialect as well as it does for standard Greek.",
+   "url": "https://elevenlabs.io/blog/cretan-language",
+   "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/8hs1jc4lq2l-mandolin_canyon_16x9.webp",
+   "published": "2026-12-02T12:00:00Z",
+   "found": "2026-12-02T13:13:45Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
   {
    "id": "71405e64ef6d",
    "company": "bfl",
