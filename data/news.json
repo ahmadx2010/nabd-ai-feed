@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T21:21:23Z",
+ "updated": "2026-12-02T21:30:32Z",
  "categories": [
   {
    "key": "big",
@@ -9823,6 +9823,21 @@
    "ar_title": "هل تتخيل النماذج متعددة الوسائط خرافًا كهربائية؟ بحث من Apple عن الصور الذهنية",
    "ar_summary": "يبيّن بحث من Apple أن النماذج متعددة الوسائط الكبيرة تكوّن صورًا ذهنية عند حل الألغاز المكانية، وأن إدراج رموز بصرية في سلسلة التفكير يرفع نسبة الحل من 83% إلى 89%.",
    "ai": true
+  },
+  {
+   "id": "9d092eff14d6",
+   "company": "apple",
+   "kind": "blog",
+   "title": "TIDE: Every Layer Knows the Token Beneath the Context",
+   "summary": "We revisit a universally accepted but under-examined design choice in every modern LLM: a token index is looked up once at the input embedding layer and then permanently discarded. This single-injection assumption induces two structural failures: (i) the Rare Token Problem, where a Zipf-type distribution of vocabulary causes rare-token embeddings are chronically under-trained due to receiving a…",
+   "url": "https://machinelearning.apple.com/research/tide-token-embedding",
+   "image": "https://mlr.cdn-apple.com/media/Home_1200x630_48225d82e9.png",
+   "published": "2026-11-11T00:00:00Z",
+   "found": "2026-12-02T21:30:32Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "d4308adb53b1",
