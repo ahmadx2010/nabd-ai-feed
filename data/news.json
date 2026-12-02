@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T21:30:32Z",
+ "updated": "2026-12-02T21:39:43Z",
  "categories": [
   {
    "key": "big",
@@ -927,6 +927,21 @@
    "ar_title": "Perplexity تطلق «Code Mode» في واجهة Agent API لتقليل التكلفة وتسريع البحث",
    "ar_summary": "أعلنت Perplexity عن وضع Code Mode في واجهة Agent API، حيث يكتب النموذج سكربتًا واحدًا يستدعي الأدوات بالتوازي بدل الذهاب والإياب بعد كل استدعاء. وتقول الشركة إنه خفّض التكلفة بنسبة تصل إلى 53% مع رفع الدقة.",
    "ai": true,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
+   "id": "b339c3f769a9",
+   "company": "elevenlabs",
+   "kind": "blog",
+   "title": "What is a grapheme? Definition, examples, and how they work",
+   "summary": "Learn what is a grapheme, with examples of digraphs and trigraphs, the grapheme vs phoneme difference, and how text to speech uses them.",
+   "url": "https://elevenlabs.io/blog/what-is-a-grapheme",
+   "image": null,
+   "published": "2026-12-02T12:00:00Z",
+   "found": "2026-12-02T21:39:43Z",
+   "importance": 0,
+   "detail": true,
    "fetched": true,
    "img_tried": true
   },
