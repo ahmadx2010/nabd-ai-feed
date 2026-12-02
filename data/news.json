@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T15:05:10Z",
+ "updated": "2026-12-02T15:13:23Z",
  "categories": [
   {
    "key": "big",
@@ -386,6 +386,21 @@
  },
  "items": [
   {
+   "id": "1892b127ca8e",
+   "company": "huggingface",
+   "kind": "blog",
+   "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+   "summary": "",
+   "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+   "image": "https://cdn-uploads.huggingface.co/production/uploads/64e7ac350c47bf287ca307ef/pcji9hpt2j-SvIv8MLOPS.png",
+   "published": "2026-12-02T15:06:47Z",
+   "found": "2026-12-02T15:13:23Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
    "id": "5fbc39438f24",
    "company": "suno",
    "kind": "blog",
@@ -403,6 +418,21 @@
    "ar_title": "Suno تضيف أكثر من 40 أغنية من أناشيد الأعياد لإعادة ميكسها",
    "ar_summary": "أضافت Suno مجموعة تضم أكثر من 40 أغنية موسمية من الملكية العامة، مثل Jingle Bells وSilent Night، ليعيد المستخدمون توزيعها وصياغتها بأساليب جديدة.",
    "ai": true
+  },
+  {
+   "id": "b18654342d60",
+   "company": "openai",
+   "kind": "video",
+   "title": "Dots are now available to Plus users worldwide.",
+   "summary": "Dots are now available to all Plus, Pro, Business, and Enterprise users worldwide. Yes, even in the EU, the UK, Iceland, Norway, Switzerland, and Liechtenstein. We’re also rolling out an update to the ChatGPT mobile app for all Plus and Pro users. It gives you faster access to your dot and the features you use most. Pin your go-to features to the tab bar or tap the new More tab to find your next…",
+   "url": "https://www.youtube.com/watch?v=p-44TsNnK6A",
+   "image": "https://i1.ytimg.com/vi/p-44TsNnK6A/hqdefault.jpg",
+   "published": "2026-12-02T14:54:43Z",
+   "found": "2026-12-02T15:13:23Z",
+   "importance": 2,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "0c2c05a29e83",
