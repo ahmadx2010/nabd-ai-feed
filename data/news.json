@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T17:21:22Z",
+ "updated": "2026-12-02T17:23:03Z",
  "categories": [
   {
    "key": "big",
@@ -398,7 +398,11 @@
    "importance": 2,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "جوجل تطلق Gemini 4 Live وGemini 4 Live Translate للصوت الفوري والترجمة المباشرة",
+   "ar_summary": "قدمت جوجل نموذجي Gemini 4 Live وGemini 4 Live Translate لتفاعل صوتي أسرع وأكثر طبيعية وترجمة فورية لأكثر من 70 لغة، مع أكثر من 2000 صوت جاهز للمطورين.",
+   "ai": true
   },
   {
    "id": "10b5934d250c",
@@ -413,7 +417,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "تقرير استخدام الفوترة في GitHub سيقتصر على آخر 24 شهرًا",
+   "ar_summary": "اعتبارًا من 1 يناير 2027 ستعيد واجهات تقرير استخدام الفوترة بيانات آخر 24 شهرًا فقط.",
+   "ai": true
   },
   {
    "id": "f913460d7064",
@@ -568,6 +576,24 @@
    "ai": true
   },
   {
+   "id": "5007d7eccabb",
+   "company": "perplexity",
+   "kind": "blog",
+   "title": "How Perplexity defended against an autonomous AI attacker",
+   "summary": "Perplexity says it detected and contained an autonomous LLM-driven agent that probed its systems in late October and early November 2026, seeking cloud credentials for frontier models via Amazon Bedrock.",
+   "url": "https://perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker",
+   "image": null,
+   "published": "2026-12-02T12:00:00Z",
+   "found": "2026-12-02T17:23:03Z",
+   "importance": 1,
+   "via": "claude",
+   "detail": true,
+   "ar_detail": true,
+   "ar_title": "كيف تصدّت Perplexity لمهاجم ذكاء اصطناعي مستقل",
+   "ar_summary": "أعلنت Perplexity أنها رصدت واحتوت وكيلًا مستقلًا يعمل بنموذج لغوي حاول اختراق أنظمتها أواخر أكتوبر وبداية نوفمبر 2026 بحثًا عن بيانات اعتماد للوصول إلى نماذج متقدمة عبر Amazon Bedrock، دون أن ينجح في الوصول إلى أي بيانات.",
+   "ai": true
+  },
+  {
    "id": "71405e64ef6d",
    "company": "bfl",
    "kind": "blog",
@@ -634,10 +660,14 @@
    "image": "https://mistral.ai/cms-media/api/media/file/cover-mistral-sovereign%20copie.webp",
    "published": "2026-12-02T05:19:19Z",
    "found": "2026-12-02T17:03:07Z",
-   "importance": 2,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "نموذج GLM-5.4 متاح الآن على Mistral Cloud منذ اليوم الأول",
+   "ar_summary": "أضافت Mistral Cloud نموذج GLM-5.4 من Z.ai المتخصص في البرمجة والوكلاء، بقدرات استدلال متقدمة ودعم الصور ونافذة سياق بحجم مليون رمز.",
+   "ai": true
   },
   {
    "id": "c038d037a879",
@@ -708,7 +738,11 @@
    "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "Devin يحصل على دعم وحدات GPU في أجهزته السحابية",
+   "ar_summary": "أطلقت الشركة دعم وحدات NVIDIA T4 في الأجهزة الافتراضية السحابية لـ Devin، لمشاريع الرسوميات والألعاب والتعلم الآلي والحوسبة العلمية.",
+   "ai": true
   },
   {
    "id": "5633b5e86b83",
@@ -4882,10 +4916,14 @@
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/A2A__S2ST_Bundle__blog_header__light__static_.width-1300.png",
    "published": "2026-11-18T21:35:43Z",
    "found": "2026-12-02T17:12:15Z",
-   "importance": 2,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "تعرّف على Gemini 4 Live وGemini 4 Live Translate",
+   "ar_summary": "نموذجان جديدان من جوجل ديب مايند للصوت الفوري والترجمة الحية بأكثر من 70 لغة وبزمن استجابة أقل بكثير.",
+   "ai": true
   },
   {
    "id": "8ed788e42054",
