@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T21:39:43Z",
+ "updated": "2026-12-02T21:48:49Z",
  "categories": [
   {
    "key": "big",
@@ -1057,6 +1057,21 @@
    "ar_title": "ريف ليباريديان من NVIDIA: عودة المصانع الأمريكية تجمع البشر والآلات",
    "ar_summary": "أعلن ريف ليباريديان، نائب رئيس محاكاة الذكاء الاصطناعي الفيزيائي في NVIDIA، خلال GTC واشنطن عن نماذج مفتوحة جديدة للروبوتات البشرية والملاحة، ورقاقة روبوت معتمدة للسلامة، وروبوت بشري بحثي بالتعاون مع Agile Robots. وأكد أن الموجة التقنية القادمة فيزيائية.",
    "ai": true
+  },
+  {
+   "id": "a7ba952ed867",
+   "company": "openai",
+   "kind": "blog",
+   "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+   "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
+   "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/17cVvR9c9ngp0cAHLQkWQW/51d77b4b54aca84dcbc0e8b4f41c111d/openai-salesforce-partnership-social.png?w=1600&h=900&fit=fill",
+   "published": "2026-12-02T01:05:00Z",
+   "found": "2026-12-02T21:48:49Z",
+   "importance": 2,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "472e764eb88a",
