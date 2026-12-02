@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T19:21:29Z",
+ "updated": "2026-12-02T19:30:37Z",
  "categories": [
   {
    "key": "big",
@@ -396,6 +396,21 @@
    "published": "2026-12-02T19:04:01Z",
    "found": "2026-12-02T19:21:29Z",
    "importance": 0,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
+   "id": "ed47d5ee052b",
+   "company": "copilot",
+   "kind": "blog",
+   "title": "How do you build securely when AI is writing more of the code?",
+   "summary": "AI writes more code, faster, but security still needs your judgment. See how GitHub combines static and AI-powered security analysis, right where you work. The post How do you build securely when AI is writing more of the code? appeared first on The GitHub Blog .",
+   "url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
+   "image": "https://blog.github.com/media/blog/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/hero.png",
+   "published": "2026-12-02T18:30:34Z",
+   "found": "2026-12-02T19:30:37Z",
+   "importance": 0,
+   "detail": true,
    "fetched": true,
    "img_tried": true
   },
