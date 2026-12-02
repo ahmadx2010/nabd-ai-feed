@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T18:07:40Z",
+ "updated": "2026-12-02T18:08:36Z",
  "categories": [
   {
    "key": "big",
@@ -395,10 +395,14 @@
    "image": "https://about.fb.com/wp-content/uploads/2026/12/Build-Your-Facebook-Dating-Profile-with-Instagram_Header.jpg?fit=1920%2C1080",
    "published": "2026-12-02T18:00:51Z",
    "found": "2026-12-02T18:07:40Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "ميتا تتيح ربط إنستغرام بملف Facebook Dating وتطوّر مساعد المواعدة بالذكاء الاصطناعي",
+   "ar_summary": "أعلنت ميتا عن تكامل أعمق بين إنستغرام وخدمة Facebook Dating، مع تحديثات لمساعد المواعدة Meta AI تشمل الاختبارات والذاكرة طويلة المدى والمحادثات الصوتية قريباً.",
+   "ai": true
   },
   {
    "id": "aaac71966cd9",
