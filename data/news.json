@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T17:03:07Z",
+ "updated": "2026-12-02T17:12:15Z",
  "categories": [
   {
    "key": "big",
@@ -385,6 +385,21 @@
   }
  },
  "items": [
+  {
+   "id": "aaac71966cd9",
+   "company": "gemini",
+   "kind": "blog",
+   "title": "Introducing Gemini 4 Live and Gemini 4 Live Translate",
+   "summary": "Text reading: Introducing Gemini 4 Live & Gemini 4 Live Translate",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/A2A__S2ST_Bundle__blog_header__.max-600x600.format-webp.webp",
+   "published": "2026-12-02T17:00:00Z",
+   "found": "2026-12-02T17:12:15Z",
+   "importance": 2,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
   {
    "id": "10b5934d250c",
    "company": "copilot",
@@ -4841,6 +4856,21 @@
    "ar_title": "إطلاق Gemini 4 Neon: ذكاء متقدم وإنجاز سريع للمهام المعقدة",
    "ar_summary": "أعلنت Google DeepMind عن نموذج Gemini 4 Neon الذي يجمع بين ذكاء متقدم وسرعة في إنجاز مهام هندسة البرمجيات وأعمال المعرفة والعلوم. يتوفر النموذج بدءًا من اليوم عبر Gemini API وتطبيق Gemini لمشتركي Pro وUltra.",
    "ai": true
+  },
+  {
+   "id": "10efd2d033fa",
+   "company": "gemini",
+   "kind": "blog",
+   "title": "Introducing Gemini 4 Live & Gemini 4 Live Translate",
+   "summary": "",
+   "url": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/A2A__S2ST_Bundle__blog_header__light__static_.width-1300.png",
+   "published": "2026-11-18T21:35:43Z",
+   "found": "2026-12-02T17:12:15Z",
+   "importance": 2,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "8ed788e42054",
