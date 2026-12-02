@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T02:06:23Z",
+ "updated": "2026-12-02T02:32:56Z",
  "categories": [
   {
    "key": "big",
@@ -385,6 +385,20 @@
   }
  },
  "items": [
+  {
+   "id": "c038d037a879",
+   "company": "openai",
+   "kind": "video",
+   "title": "Ask, learn, try it yourself | OpenAI at AWS re:Invent",
+   "summary": "Bring your questions. Get hands-on with OpenAI advisors at AWS re:Invent. https://openai.com/events/aws-reinvent/",
+   "url": "https://www.youtube.com/shorts/45YGVZc8Rp4",
+   "image": "https://i1.ytimg.com/vi/45YGVZc8Rp4/hqdefault.jpg",
+   "published": "2026-12-02T02:22:32Z",
+   "found": "2026-12-02T02:32:56Z",
+   "importance": 0,
+   "fetched": true,
+   "img_tried": true
+  },
   {
    "id": "bf6d309d265a",
    "company": "nvidia",
