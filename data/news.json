@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T21:57:57Z",
+ "updated": "2026-12-02T21:58:59Z",
  "categories": [
   {
    "key": "big",
@@ -943,7 +943,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "ما هو الغرافيم؟ التعريف والأمثلة وكيف تستخدمه تقنية تحويل النص إلى كلام",
+   "ar_summary": "مقال تعليمي من ElevenLabs يشرح مفهوم الغرافيم (أصغر وحدة في اللغة المكتوبة) وأمثلته والفرق بينه وبين الفونيم، ودوره في تحويل النص إلى كلام.",
+   "ai": true
   },
   {
    "id": "71405e64ef6d",
@@ -1071,7 +1075,11 @@
    "importance": 2,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "OpenAI وSalesforce توسّعان شراكتهما لإدخال سير عمل Salesforce إلى ChatGPT وdots",
+   "ar_summary": "وسّعت OpenAI وSalesforce شراكتهما لتقديم سير عمل المبيعات والتسويق وعمليات الإيرادات داخل ChatGPT وdots عبر إضافة Salesforce المحدّثة، مع إتاحة ChatGPT Enterprise وCodex لجميع مطوري Salesforce وموظفيها.",
+   "ai": true
   },
   {
    "id": "472e764eb88a",
@@ -1121,10 +1129,14 @@
    "image": "https://huggingface.co/blog/assets/voice-code-bench/thumbnail.png",
    "published": "2026-12-02T00:00:00Z",
    "found": "2026-12-02T21:57:57Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "اختبار Voice Code Bench ينضم إلى لوحة Open ASR Leaderboard من Hugging Face",
+   "ar_summary": "انضم اختبار Voice Code Bench إلى لوحة Open ASR Leaderboard لقياس دقة نماذج التعرف على الكلام في نقل القيم الحرجة مثل البريد الإلكتروني والأوامر والأرقام، وليس معدل الخطأ في الكلمات فقط.",
+   "ai": true
   },
   {
    "id": "5633b5e86b83",
@@ -9879,10 +9891,14 @@
    "image": "https://mlr.cdn-apple.com/media/Home_1200x630_48225d82e9.png",
    "published": "2026-11-11T00:00:00Z",
    "found": "2026-12-02T21:30:32Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "TIDE: كل طبقة تعرف الرمز الكامن تحت السياق",
+   "ar_summary": "ورقة بحثية من Apple تقترح TIDE، وهي بنية تحقن هوية الرمز (token) في كل طبقات المحوّل بدل إدخالها مرة واحدة، لمعالجة مشكلتي الرموز النادرة وانهيار السياق.",
+   "ai": true
   },
   {
    "id": "d4308adb53b1",
