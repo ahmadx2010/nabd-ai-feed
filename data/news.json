@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T15:13:23Z",
+ "updated": "2026-12-02T15:50:47Z",
  "categories": [
   {
    "key": "big",
@@ -395,10 +395,14 @@
    "image": "https://cdn-uploads.huggingface.co/production/uploads/64e7ac350c47bf287ca307ef/pcji9hpt2j-SvIv8MLOPS.png",
    "published": "2026-12-02T15:06:47Z",
    "found": "2026-12-02T15:13:23Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "EVA-Bench متعدد اللغات: ما لا تكشفه درجات الإنجليزية عن وكلاء الصوت",
+   "ar_summary": "أطلقت ServiceNow AI امتدادًا متعدد اللغات لمعيار EVA-Bench يغطي 213 سيناريو مؤسسيًا بتسع لغات لتقييم وكلاء الصوت. يكشف المعيار أخطاء خاصة بكل لغة لا تظهر في الاختبارات الإنجليزية.",
+   "ai": true
   },
   {
    "id": "5fbc39438f24",
@@ -429,10 +433,14 @@
    "image": "https://i1.ytimg.com/vi/p-44TsNnK6A/hqdefault.jpg",
    "published": "2026-12-02T14:54:43Z",
    "found": "2026-12-02T15:13:23Z",
-   "importance": 2,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "ميزة Dots متاحة الآن لمشتركي ChatGPT Plus حول العالم",
+   "ar_summary": "أعلنت OpenAI أن ميزة Dots أصبحت متاحة لمشتركي Plus وPro وBusiness وEnterprise في كل العالم، بما فيها الاتحاد الأوروبي والمملكة المتحدة. كما صدر تحديث لتطبيق ChatGPT للجوال يسهّل الوصول إلى الميزات الأكثر استخدامًا.",
+   "ai": true
   },
   {
    "id": "0c2c05a29e83",
