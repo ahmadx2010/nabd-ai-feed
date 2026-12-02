@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T14:17:53Z",
+ "updated": "2026-12-02T14:19:17Z",
  "categories": [
   {
    "key": "big",
@@ -395,10 +395,14 @@
    "image": "https://cdn.sanity.io/images/chol0sk5/production/00eb3e0c8c47f0d0ab55a7209806adf35030a83a-2400x1260.png",
    "published": "2026-12-02T14:08:44Z",
    "found": "2026-12-02T14:08:44Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "رسالة الرئيس التنفيذي: بناء Groq الجديدة كسحابة ذكاء اصطناعي سريعة",
+   "ar_summary": "يقدّم الرئيس التنفيذي الجديد لشركة Groq رؤيته للشركة كسحابة ذكاء اصطناعي سريعة وآمنة وموثوقة، مع تمويل بقيمة مليار دولار بلا ديون وخطط للتوسع بأنظمة NVIDIA في 2027.",
+   "ai": true
   },
   {
    "id": "a7bb43451186",
@@ -410,10 +414,14 @@
    "image": "https://blog.github.com/changelog-social/deprecations.jpg",
    "published": "2026-12-02T13:44:10Z",
    "found": "2026-12-02T13:59:35Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "GitHub Actions تبدأ حظر pull_request_target افتراضيًا في المستودعات العامة المتأثرة",
+   "ar_summary": "اعتبارًا من 2 ديسمبر 2026 ستحظر GitHub Actions سير عمل pull_request_target افتراضيًا في المستودعات العامة المتأثرة ما لم تسمح بها سياسة صريحة، لحماية الأسرار من الشيفرة غير الموثوقة.",
+   "ai": true
   },
   {
    "id": "9ad1938fb76a",
@@ -463,10 +471,14 @@
    "image": "https://mistral.ai/cms-media/api/media/file/cover-mistral-sovereign%20copie.webp",
    "published": "2026-12-02T10:46:44Z",
    "found": "2026-12-02T14:17:53Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "Keyrings وTextOrca: علامة مائية بلا تشويه وكاشف أقوى يعملان مع فك الترميز التخميني",
+   "ar_summary": "تقدّم Mistral طريقة Keyrings لوضع علامة مائية على نصوص النماذج دون تشويه توزيع الرموز، مع كاشف TextOrca الذي يحقق نسب كشف 91–95% عند معدل إنذار كاذب 0.1%.",
+   "ai": true
   },
   {
    "id": "a08de5c2e126",
@@ -478,10 +490,14 @@
    "image": "https://mistral.ai/cms-media/api/media/file/cover-mistral-sovereign%20copie.webp",
    "published": "2026-12-02T10:43:32Z",
    "found": "2026-12-02T14:17:53Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "Mistral تطلق أدوات وسم وكشف المحتوى المولَّد بالذكاء الاصطناعي",
+   "ar_summary": "أعلنت Mistral وسم مخرجات النماذج بعلامة مائية وبيانات وصفية وفق معيار C2PA، مع واجهة API وصفحة للتحقق، وهو مفعّل دائمًا في Vibe واختياري في API وStudio.",
+   "ai": true
   },
   {
    "id": "c038d037a879",
