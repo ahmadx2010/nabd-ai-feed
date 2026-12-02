@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T19:40:15Z",
+ "updated": "2026-12-02T19:40:51Z",
  "categories": [
   {
    "key": "big",
@@ -397,7 +397,11 @@
    "found": "2026-12-02T19:21:29Z",
    "importance": 0,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "طريقة مغفلة لاستخدام ChatGPT: من الأفكار إلى شرائح العرض",
+   "ar_summary": "يشارك Ty Cole طريقته في استخدام ChatGPT لتحويل أفكاره إلى شرائح عرض واضحة ومختصرة.",
+   "ai": true
   },
   {
    "id": "ed47d5ee052b",
@@ -409,10 +413,14 @@
    "image": "https://blog.github.com/media/blog/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/hero.png",
    "published": "2026-12-02T18:30:34Z",
    "found": "2026-12-02T19:30:37Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "كيف تبني برمجيات آمنة عندما يكتب الذكاء الاصطناعي معظم الشيفرة؟",
+   "ar_summary": "تشرح GitHub كيف تجمع بين التحليل الأمني الثابت والمدعوم بالذكاء الاصطناعي داخل بيئة العمل نفسها لتأمين الشيفرة التي تولّدها الوكلاء.",
+   "ai": true
   },
   {
    "id": "bc7498725b66",
@@ -2167,10 +2175,14 @@
    "image": "https://mlr.cdn-apple.com/media/Home_1200x630_48225d82e9.png",
    "published": "2026-11-30T00:00:00Z",
    "found": "2026-12-02T19:39:46Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "أبحاث Apple: كفاءة التقليم المنظم في التدريب المسبق للنماذج اللغوية الصغيرة",
+   "ar_summary": "يقترح باحثون طريقة IDEA Prune التي تدمج تدريب نموذج أكبر وتقليمه واستعادة أدائه في مسار واحد، وتتفوق على التدريب التقليدي للنماذج الصغيرة.",
+   "ai": true
   },
   {
    "id": "e60e9d4684f8",
