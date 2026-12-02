@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T13:32:59Z",
+ "updated": "2026-12-02T13:59:35Z",
  "categories": [
   {
    "key": "big",
@@ -385,6 +385,21 @@
   }
  },
  "items": [
+  {
+   "id": "a7bb43451186",
+   "company": "copilot",
+   "kind": "blog",
+   "title": "pull_request_target enforcement begins December 2",
+   "summary": "Starting Wednesday, December 2, 2026, GitHub Actions will block pull_request_target workflows by default in affected public repositories unless an applicable GitHub Actions event policy explicitly al… The post pull_request_target enforcement begins December 2 appeared first on The GitHub Blog .",
+   "url": "https://blog.github.com/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo/",
+   "image": "https://blog.github.com/changelog-social/deprecations.jpg",
+   "published": "2026-12-02T13:44:10Z",
+   "found": "2026-12-02T13:59:35Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
   {
    "id": "9ad1938fb76a",
    "company": "elevenlabs",
