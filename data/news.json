@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T18:17:15Z",
+ "updated": "2026-12-02T18:26:32Z",
  "categories": [
   {
    "key": "big",
@@ -437,6 +437,21 @@
    "ar_title": "جوجل تطلق Gemini 4 Live وGemini 4 Live Translate للصوت الفوري والترجمة المباشرة",
    "ar_summary": "قدمت جوجل نموذجي Gemini 4 Live وGemini 4 Live Translate لتفاعل صوتي أسرع وأكثر طبيعية وترجمة فورية لأكثر من 70 لغة، مع أكثر من 2000 صوت جاهز للمطورين.",
    "ai": true
+  },
+  {
+   "id": "e370f30b9b8b",
+   "company": "gemini",
+   "kind": "blog",
+   "title": "See what 14 builders are making with Gemini 4 models",
+   "summary": "Collage of a neon skyline, pixel-art switch, red butterfly, basketball shot chart, sailboat, and stained-glass block tower.",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-builders-projects/",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/14_builders_hero.max-600x600.format-webp.webp",
+   "published": "2026-12-02T17:00:00Z",
+   "found": "2026-12-02T18:26:32Z",
+   "importance": 2,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "10b5934d250c",
