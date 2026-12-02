@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T17:30:55Z",
+ "updated": "2026-12-02T18:07:40Z",
  "categories": [
   {
    "key": "big",
@@ -385,6 +385,21 @@
   }
  },
  "items": [
+  {
+   "id": "029f98db52ae",
+   "company": "meta",
+   "kind": "blog",
+   "title": "Build Your Facebook Dating Profile With Instagram",
+   "summary": "You can now connect Instagram to your Facebook Dating Profile and get a more personalized experience from our AI dating assistant, so you get better matches from the start. The post Build Your Facebook Dating Profile With Instagram appeared first on Meta Newsroom .",
+   "url": "https://about.fb.com/news/2026/12/build-your-facebook-dating-profile-with-instagram/",
+   "image": "https://about.fb.com/wp-content/uploads/2026/12/Build-Your-Facebook-Dating-Profile-with-Instagram_Header.jpg?fit=1920%2C1080",
+   "published": "2026-12-02T18:00:51Z",
+   "found": "2026-12-02T18:07:40Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
   {
    "id": "aaac71966cd9",
    "company": "gemini",
