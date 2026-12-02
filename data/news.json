@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T21:48:49Z",
+ "updated": "2026-12-02T21:57:57Z",
  "categories": [
   {
    "key": "big",
@@ -1110,6 +1110,21 @@
    "ar_title": "Devin يحصل على دعم وحدات GPU في أجهزته السحابية",
    "ar_summary": "أطلقت الشركة دعم وحدات NVIDIA T4 في الأجهزة الافتراضية السحابية لـ Devin، لمشاريع الرسوميات والألعاب والتعلم الآلي والحوسبة العلمية.",
    "ai": true
+  },
+  {
+   "id": "d477ee79a8a9",
+   "company": "huggingface",
+   "kind": "blog",
+   "title": "Voice Code Bench joins the Open ASR Leaderboard",
+   "summary": "",
+   "url": "https://huggingface.co/blog/voice-code-bench",
+   "image": "https://huggingface.co/blog/assets/voice-code-bench/thumbnail.png",
+   "published": "2026-12-02T00:00:00Z",
+   "found": "2026-12-02T21:57:57Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "5633b5e86b83",
