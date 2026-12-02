@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T17:12:15Z",
+ "updated": "2026-12-02T17:21:22Z",
  "categories": [
   {
    "key": "big",
@@ -694,6 +694,21 @@
    "ar_title": "OpenAI تطلق «Dots» لمشتركي ChatGPT Plus حول العالم",
    "ar_summary": "أعلنت OpenAI توفير «Dots»، المساعد الشخصي الاستباقي، لمشتركي ChatGPT Plus عالميًا، مع توسيع التوفر إلى المنطقة الاقتصادية الأوروبية وبريطانيا وسويسرا. يتولى المساعد مهام مستمرة ويعمل عبر تطبيقات المستخدم.",
    "ai": true
+  },
+  {
+   "id": "caadef86d59c",
+   "company": "windsurf",
+   "kind": "blog",
+   "title": "Devin Gets a GPU | Devin",
+   "summary": "Today, we’re launching GPU support for Devin’s Cloud VMs. Teams working on graphics, game development, machine learning, or scientific workloads can use NVIDIA T4s directly in Devin Cloud.",
+   "url": "https://windsurf.com/blog/devin-gets-a-gpu",
+   "image": "https://devin.ai/images/blog/devin-gets-a-gpu/cover.png",
+   "published": "2026-12-02T00:00:00Z",
+   "found": "2026-12-02T17:21:22Z",
+   "importance": 1,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "5633b5e86b83",
