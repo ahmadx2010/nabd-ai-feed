@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T15:03:45Z",
+ "updated": "2026-12-02T15:05:10Z",
  "categories": [
   {
    "key": "big",
@@ -395,10 +395,14 @@
    "image": "https://cdn.sanity.io/images/cl7b1q1i/production/c9768cf42acef9731234aa2622b84b9d87947e1f-1920x1080.jpg?rect=0,36,1920,1008&w=1200&h=630&fit=crop&auto=format",
    "published": "2026-12-02T15:00:00Z",
    "found": "2026-12-02T15:03:45Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "Suno تضيف أكثر من 40 أغنية من أناشيد الأعياد لإعادة ميكسها",
+   "ar_summary": "أضافت Suno مجموعة تضم أكثر من 40 أغنية موسمية من الملكية العامة، مثل Jingle Bells وSilent Night، ليعيد المستخدمون توزيعها وصياغتها بأساليب جديدة.",
+   "ai": true
   },
   {
    "id": "0c2c05a29e83",
@@ -561,10 +565,14 @@
    "image": "https://images.ctfassets.net/kftzwdyauwt9/5Nf5FAzYqmj5rzIShrUEd0/2f12133e0414e412e9894da98bc095bb/SEO_card.png?w=1600&h=900&fit=fill",
    "published": "2026-12-02T00:00:00Z",
    "found": "2026-12-02T15:03:45Z",
-   "importance": 1,
+   "importance": 2,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "OpenAI تطلق «Dots» لمشتركي ChatGPT Plus حول العالم",
+   "ar_summary": "أعلنت OpenAI توفير «Dots»، المساعد الشخصي الاستباقي، لمشتركي ChatGPT Plus عالميًا، مع توسيع التوفر إلى المنطقة الاقتصادية الأوروبية وبريطانيا وسويسرا. يتولى المساعد مهام مستمرة ويعمل عبر تطبيقات المستخدم.",
+   "ai": true
   },
   {
    "id": "5633b5e86b83",
