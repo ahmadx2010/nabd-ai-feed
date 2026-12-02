@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T21:13:15Z",
+ "updated": "2026-12-02T21:21:23Z",
  "categories": [
   {
    "key": "big",
@@ -926,7 +926,9 @@
    "ar_detail": true,
    "ar_title": "Perplexity تطلق «Code Mode» في واجهة Agent API لتقليل التكلفة وتسريع البحث",
    "ar_summary": "أعلنت Perplexity عن وضع Code Mode في واجهة Agent API، حيث يكتب النموذج سكربتًا واحدًا يستدعي الأدوات بالتوازي بدل الذهاب والإياب بعد كل استدعاء. وتقول الشركة إنه خفّض التكلفة بنسبة تصل إلى 53% مع رفع الدقة.",
-   "ai": true
+   "ai": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "71405e64ef6d",
