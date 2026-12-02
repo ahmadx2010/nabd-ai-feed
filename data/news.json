@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T14:08:44Z",
+ "updated": "2026-12-02T14:17:53Z",
  "categories": [
   {
    "key": "big",
@@ -452,6 +452,36 @@
    "ar_title": "Black Forest Labs تطلق TEXTUR 1 مع Graswald AI لصور الأزياء بدقة عالية",
    "ar_summary": "أعلنت Black Forest Labs و Graswald AI منتج TEXTUR 1 لتوليد صور الأزياء على العارضين، مبنيًا على FLUX 3 Image، مع الحفاظ على تفاصيل القماش والشعارات والرسومات كما في المنتج الأصلي.",
    "ai": true
+  },
+  {
+   "id": "4d4dd61cf45d",
+   "company": "mistral",
+   "kind": "blog",
+   "title": "Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding | Mistral",
+   "summary": "The most powerful AI platform for enterprises. Customize, fine-tune, and deploy AI assistants, autonomous agents, and multimodal AI with open models.",
+   "url": "https://mistral.ai/news/keyrings-textorca-watermark/",
+   "image": "https://mistral.ai/cms-media/api/media/file/cover-mistral-sovereign%20copie.webp",
+   "published": "2026-12-02T10:46:44Z",
+   "found": "2026-12-02T14:17:53Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
+   "id": "a08de5c2e126",
+   "company": "mistral",
+   "kind": "blog",
+   "title": "Content authenticity and detection tools for generative AI transparency | Mistral",
+   "summary": "The most powerful AI platform for enterprises. Customize, fine-tune, and deploy AI assistants, autonomous agents, and multimodal AI with open models.",
+   "url": "https://mistral.ai/news/content-authenticity/",
+   "image": "https://mistral.ai/cms-media/api/media/file/cover-mistral-sovereign%20copie.webp",
+   "published": "2026-12-02T10:43:32Z",
+   "found": "2026-12-02T14:17:53Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "c038d037a879",
