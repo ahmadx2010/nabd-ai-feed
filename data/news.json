@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T15:50:47Z",
+ "updated": "2026-12-02T16:08:17Z",
  "categories": [
   {
    "key": "big",
@@ -385,6 +385,21 @@
   }
  },
  "items": [
+  {
+   "id": "622a06fa28d8",
+   "company": "huggingface",
+   "kind": "blog",
+   "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+   "summary": "",
+   "url": "https://huggingface.co/blog/allenai/molmoweb2",
+   "image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/Tb7Gm0zs0ibw3PsL9fTyU.png",
+   "published": "2026-12-02T15:59:23Z",
+   "found": "2026-12-02T16:08:17Z",
+   "importance": 2,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
   {
    "id": "1892b127ca8e",
    "company": "huggingface",
