@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T11:42:05Z",
+ "updated": "2026-12-02T12:01:19Z",
  "categories": [
   {
    "key": "big",
@@ -395,10 +395,14 @@
    "image": "https://bfl.ai/api/og/blog/textur1-graswald",
    "published": "2026-12-02T11:00:00Z",
    "found": "2026-12-02T11:42:05Z",
-   "importance": 2,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "Black Forest Labs تطلق TEXTUR 1 مع Graswald AI لصور الأزياء بدقة عالية",
+   "ar_summary": "أعلنت Black Forest Labs و Graswald AI منتج TEXTUR 1 لتوليد صور الأزياء على العارضين، مبنيًا على FLUX 3 Image، مع الحفاظ على تفاصيل القماش والشعارات والرسومات كما في المنتج الأصلي.",
+   "ai": true
   },
   {
    "id": "c038d037a879",
