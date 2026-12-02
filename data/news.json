@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T21:02:41Z",
+ "updated": "2026-12-02T21:13:15Z",
  "categories": [
   {
    "key": "big",
@@ -398,7 +398,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "أطلق إبداعك مع Codex",
+   "ar_summary": "يتحدث تشاد نيلسون، المتخصص الإبداعي في OpenAI، مع رومان هيويه عن استخدامه Codex لبناء نماذج أولية عاملة تجذب الناس. ويقول إن التجريب مع الأداة يمنحه أفكارًا لم تخطر له.",
+   "ai": true
   },
   {
    "id": "36a118713e9f",
@@ -412,7 +416,11 @@
    "found": "2026-12-02T20:35:25Z",
    "importance": 0,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "ضبط نموذج مفتوح على آثار وكلاء التوثيق لدى LangChain",
+   "ar_summary": "مقال من مدونة LangChain حول ضبط نموذج مفتوح المصدر باستخدام آثار (traces) وكلاء التوثيق لديها.",
+   "ai": true
   },
   {
    "id": "2de35af0e5cf",
@@ -426,7 +434,11 @@
    "found": "2026-12-02T20:26:15Z",
    "importance": 0,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "تعرّف على «dot» في ChatGPT | ويل",
+   "ar_summary": "يتولى «dot» الخاص بويل بناء البرمجيات ومراجعة الشيفرة، فيساعده على تحويل أفكاره إلى واقع دون قضاء يومه كله أمام الشاشة.",
+   "ai": true
   },
   {
    "id": "041e0e3ab6f4",
@@ -440,7 +452,11 @@
    "found": "2026-12-02T20:26:15Z",
    "importance": 0,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "تعرّف على «dot» في ChatGPT | جيمس",
+   "ar_summary": "يكتشف «dot» الخاص بجيمس أخطاء الأوراق قبل أن تؤخر التراخيص، فيمنحه وقتًا أكبر لكسب مشاريع البناء والعودة إلى عائلته.",
+   "ai": true
   },
   {
    "id": "ee0192ef7611",
@@ -454,7 +470,11 @@
    "found": "2026-12-02T20:26:15Z",
    "importance": 0,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "تعرّف على «dot» في ChatGPT | كيث",
+   "ar_summary": "يحوّل «dot» الخاص بكيث صور الخوادم القديمة إلى خطة انتقال إلى السحابة، ليتفرغ لحل مشكلات تقنية أكبر لعملائه.",
+   "ai": true
   },
   {
    "id": "8cbad1a1221b",
@@ -468,7 +488,11 @@
    "found": "2026-12-02T20:26:15Z",
    "importance": 0,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "تعرّف على «dot» في ChatGPT | مايكل",
+   "ar_summary": "يتعامل «dot» الخاص بمايكل مع رسائل التراخيص وطلبات العملاء، ليتفرغ لاستكشاف أصوات جديدة بعيدًا عن الأعمال الإدارية.",
+   "ai": true
   },
   {
    "id": "87781b5fe19d",
@@ -482,7 +506,11 @@
    "found": "2026-12-02T20:26:15Z",
    "importance": 0,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "تعرّف على «dot» في ChatGPT | سارة",
+   "ar_summary": "ينسّق «dot» الخاص بسارة مواعيد استلام الأطفال من المدرسة ويستخرج أرقام البودكاست، فيمنحها مساحة ذهنية أكبر لعملها وأطفالها.",
+   "ai": true
   },
   {
    "id": "eed1758176aa",
@@ -881,6 +909,24 @@
    "ai": true,
    "fetched": true,
    "img_tried": true
+  },
+  {
+   "id": "aaeef88a55ad",
+   "company": "perplexity",
+   "kind": "blog",
+   "title": "Introducing Code Mode in the Agent API",
+   "summary": "Perplexity introduces Code Mode (programmatic_tool_calling) in its Agent API, letting the model write one script that calls tools in parallel instead of a model round-trip after every call.",
+   "url": "https://perplexity.ai/hub/blog/introducing-code-mode-in-the-agent-api",
+   "image": null,
+   "published": "2026-12-02T12:00:00Z",
+   "found": "2026-12-02T21:13:15Z",
+   "importance": 1,
+   "via": "claude",
+   "detail": true,
+   "ar_detail": true,
+   "ar_title": "Perplexity تطلق «Code Mode» في واجهة Agent API لتقليل التكلفة وتسريع البحث",
+   "ar_summary": "أعلنت Perplexity عن وضع Code Mode في واجهة Agent API، حيث يكتب النموذج سكربتًا واحدًا يستدعي الأدوات بالتوازي بدل الذهاب والإياب بعد كل استدعاء. وتقول الشركة إنه خفّض التكلفة بنسبة تصل إلى 53% مع رفع الدقة.",
+   "ai": true
   },
   {
    "id": "71405e64ef6d",
