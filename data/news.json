@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T14:08:53Z",
+ "updated": "2026-12-03T14:18:04Z",
  "categories": [
   {
    "key": "big",
@@ -397,6 +397,50 @@
    "found": "2026-12-03T14:08:53Z",
    "importance": 0,
    "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
+   "id": "b44c59a7631b",
+   "company": "openai",
+   "kind": "video",
+   "title": "Finding real vulnerabilities with NightFalcon: Intuit + OpenAI",
+   "summary": "87% of NightFalcon’s findings were confirmed vulnerabilities that Intuit fixed. Hear from Intuit’s Erick Lee about NightFalcon, an AI-powered security-review system built by Intuit and OpenAI to investigate potential vulnerabilities across complex workflows.",
+   "url": "https://www.youtube.com/shorts/QJC_-z-UkeU",
+   "image": "https://i2.ytimg.com/vi/QJC_-z-UkeU/hqdefault.jpg",
+   "published": "2026-12-03T14:03:53Z",
+   "found": "2026-12-03T14:18:04Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
+   "id": "d66763a1514d",
+   "company": "openai",
+   "kind": "video",
+   "title": "How Intuit uses OpenAI to investigate security gaps with NightFalcon",
+   "summary": "87% of NightFalcon’s findings were confirmed vulnerabilities that Intuit fixed. NightFalcon is an AI-powered security-review system built by Intuit and OpenAI. It combines Intuit’s business context with OpenAI models available through Daybreak Blue and Daybreak Red to automate investigations and guide remediation across complex workflows. Hear from Erick Lee, Vice President of Cybersecurity at…",
+   "url": "https://www.youtube.com/watch?v=hAIsY_z8Z28",
+   "image": "https://i1.ytimg.com/vi/hAIsY_z8Z28/hqdefault.jpg",
+   "published": "2026-12-03T14:01:35Z",
+   "found": "2026-12-03T14:18:04Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
+   "id": "9f73e2b18db7",
+   "company": "openai",
+   "kind": "video",
+   "title": "An underrated way to use ChatGPT: Bringing VFX ideas to life",
+   "summary": "VFX artist Zahra Hussain shares how she uses ChatGPT to help with visual effects to bring her creative ideas to life. YT: @zarooza",
+   "url": "https://www.youtube.com/shorts/UXA68zWpO3M",
+   "image": "https://i2.ytimg.com/vi/UXA68zWpO3M/hqdefault.jpg",
+   "published": "2026-12-03T14:00:06Z",
+   "found": "2026-12-03T14:18:04Z",
+   "importance": 0,
    "fetched": true,
    "img_tried": true
   },
@@ -15336,60 +15380,6 @@
    "ar_summary": "يشارك ثلاثة خبراء Java أمثلة وممارسات لاستخدام Copilot مع إبقاء المسؤولية على المطور.",
    "ai": true,
    "img_tried": true
-  },
-  {
-   "id": "cbc887d67fea",
-   "company": "gemini",
-   "kind": "blog",
-   "title": "New Gemini tools for small business owners",
-   "summary": "\"Your brand, your tools, all in one place\" banner featuring three feature highlights: \"Create image styles for your brand,\" \"Customize Gemini with apps and skills,\" and \"Create content with templates.\"",
-   "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-tools-small-business-owners/",
-   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/October_Gemini_VSB_hero.max-600x600.format-webp.webp",
-   "published": "2026-10-20T16:00:00Z",
-   "found": "2026-11-03T18:30:31Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "ar_detail": true,
-   "ar_title": "أدوات Gemini الجديدة لأصحاب الأعمال الصغيرة",
-   "ar_summary": "تطلق Gemini صفحة مركزية للأعمال الصغيرة مع ربط التطبيقات وتوليد صور متسقة مع هوية العلامة التجارية.",
-   "ai": true
-  },
-  {
-   "id": "6d5eddf85402",
-   "company": "google",
-   "kind": "blog",
-   "title": "Inside YouTube's findings on generative video and personal creativity",
-   "summary": "A new YouTube Culture & Trends report shows how creators and hobbyists use generative AI video to express personal identity and connect over shared passions.",
-   "url": "https://blog.youtube/culture-and-trends/youtube-generative-ai-video-creativity-report/",
-   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/YouTube-Mainstream-Report-Cover.max-600x600.format-webp_9n1FlTM.webp",
-   "published": "2026-10-20T11:00:00Z",
-   "found": "2026-11-03T19:05:44Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "ar_detail": true,
-   "ar_title": "نتائج YouTube حول الفيديو التوليدي والإبداع الشخصي",
-   "ar_summary": "تقرير يظهر أن 72% من الناشرين يستخدمون الذكاء الاصطناعي في الفيديو أو الصور للتعبير عن الهوية.",
-   "ai": true
-  },
-  {
-   "id": "9b2975afbab1",
-   "company": "samsung",
-   "kind": "blog",
-   "title": "Tailored for Every Home: Samsung “The Brief” Goes Global With AI-Powered Home Appliances",
-   "summary": "Samsung Electronics hosted “The Brief,” a series of home appliance tech seminars across five regions: the US, Europe, Latin America, Southwest Asia, and Southeast Asia. The event showcased AI-powered home appliance experiences reflecting each region’s living environment and consumer needs. Across the five regions, Samsung highlighted AI appliance technologies and how they are applied in […]",
-   "url": "https://news.samsung.com/global/tailored-for-every-home-samsung-the-brief-goes-global-with-ai-powered-home-appliances",
-   "image": "https://img.global.news.samsung.com/global/wp-content/uploads/2026/10/19163329/Samsung-Corporate-The-Brief-Global-with-AI-Powered-Home-Appliances_Thumb932-728x410.jpg",
-   "published": "2026-10-20T08:00:31Z",
-   "found": "2026-11-03T19:05:44Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "ar_detail": true,
-   "ar_title": "سامسونغ تعرض أجهزة منزلية بالذكاء الاصطناعي في فعاليات The Brief العالمية",
-   "ar_summary": "نظمت سامسونغ ندوات The Brief في خمس مناطق لعرض أجهزة منزلية ذكية تناسب كل بيئة.",
-   "ai": true
   }
  ]
 }
