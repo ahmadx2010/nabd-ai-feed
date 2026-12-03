@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T00:16:08Z",
+ "updated": "2026-12-03T00:24:41Z",
  "categories": [
   {
    "key": "big",
@@ -568,6 +568,21 @@
    "ar_title": "OpenAI: الطلب على الذكاء الحدودي يتضاعف لدى الشركات",
    "ar_summary": "تقرير من فريق OpenAI للأبحاث الاقتصادية يظهر أن طلبات مستخدمي الأعمال إلى نماذج الاستدلال الكبرى زادت ثلاثة أضعاف خلال سبعة أشهر، مع تفاوت الاستخدام بين الأدوار والأقسام.",
    "ai": true
+  },
+  {
+   "id": "94e1925493f4",
+   "company": "openai",
+   "kind": "blog",
+   "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+   "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
+   "url": "https://openai.com/business/customer-stories/leave-a-nest",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/CAjwnGJWxQUNX7WtcAUCF/9910cec342fd6396fd1b19cdd28371c6/leave-a-nest-knowledge-seo.png?w=1600&h=900&fit=fill",
+   "published": "2026-12-02T20:00:00Z",
+   "found": "2026-12-03T00:24:41Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "d65dde8071b7",
