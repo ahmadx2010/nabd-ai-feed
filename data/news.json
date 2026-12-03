@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T22:44:46Z",
+ "updated": "2026-12-03T00:06:03Z",
  "categories": [
   {
    "key": "big",
@@ -1156,6 +1156,21 @@
    "ar_title": "اختبار Voice Code Bench ينضم إلى لوحة Open ASR Leaderboard من Hugging Face",
    "ar_summary": "انضم اختبار Voice Code Bench إلى لوحة Open ASR Leaderboard لقياس دقة نماذج التعرف على الكلام في نقل القيم الحرجة مثل البريد الإلكتروني والأوامر والأرقام، وليس معدل الخطأ في الكلمات فقط.",
    "ai": true
+  },
+  {
+   "id": "e9f59de9f7e3",
+   "company": "windsurf",
+   "kind": "blog",
+   "title": "Introducing Devin in AWS Transform: From modernized code to production on AWS | Devin",
+   "summary": "Devin is now in AWS Transform. Start a Devin session from the job chat, and review its pull requests, test results and screenshots in the same job.",
+   "url": "https://windsurf.com/blog/devin-in-aws-transform",
+   "image": "https://devin.ai/images/blog/devin-in-aws-transform/headline.jpg",
+   "published": "2026-12-02T00:00:00Z",
+   "found": "2026-12-03T00:06:03Z",
+   "importance": 2,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "5633b5e86b83",
