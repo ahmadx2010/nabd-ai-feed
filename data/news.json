@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T19:02:37Z",
+ "updated": "2026-12-03T19:20:48Z",
  "categories": [
   {
    "key": "big",
@@ -739,6 +739,21 @@
    "ar_title": "OpenAI تشرح كيف تقيس مدى توافق النماذج مع القيم والتعليمات",
    "ar_summary": "تعرض OpenAI ثلاثة مناهج لقياس التوافق: التقييمات الثابتة، ومراقبة السلوك أثناء التدريب والنشر، والتدقيق العدائي، وتوضح حدود كل منها.",
    "ai": true
+  },
+  {
+   "id": "66a22631f353",
+   "company": "openai",
+   "kind": "blog",
+   "title": "Pillsbury is rethinking access to its collective legal knowledge",
+   "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
+   "url": "https://openai.com/business/customer-stories/pillsbury",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/4X6eOKOY9LAkPWQjZz0PaA/e24a32e0928ab017396904c0f0568c7a/og.png?w=1600&h=900&fit=fill",
+   "published": "2026-12-03T08:00:00Z",
+   "found": "2026-12-03T19:20:48Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "89c5d2b005a4",
@@ -15384,24 +15399,6 @@
    "ar_detail": true,
    "ar_title": "ثغرات أمنية عبر الإنترنت: كيف تحمي Replit أعمالك",
    "ar_summary": "أوضحت Replit إجراءاتها لمعالجة ثغرات في شهادات CA وNode.js، وما يجب على المستخدمين فعله.",
-   "ai": true
-  },
-  {
-   "id": "b21a97b1b273",
-   "company": "nvidia",
-   "kind": "blog",
-   "title": "Kazakhstan Expands Compute for Its AI Future",
-   "summary": "Kazakhstan’s AI ecosystem is moving from infrastructure plans to deployment. The shift is visible across the full AI stack — from infrastructure to models to applications. The announcements below — coinciding with a visit to Astana by NVIDIA founder and CEO Jensen Huang — point to the nation’s increasing supply of accelerated computing, along with […]",
-   "url": "https://blogs.nvidia.com/blog/kazakhstan-ai-compute-ecosystem/",
-   "image": "https://blogs.nvidia.com/wp-content/uploads/2026/10/kz-post-note-gtc-berliin-2026-1920x1080-1.jpg",
-   "published": "2026-10-23T02:00:13Z",
-   "found": "2026-11-03T18:30:31Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "ar_detail": true,
-   "ar_title": "كازاخستان توسّع قدراتها الحاسوبية لمستقبلها في الذكاء الاصطناعي",
-   "ar_summary": "تزامنًا مع زيارة Jensen Huang إلى أستانا، أعلنت NVIDIA عن انتقال منظومة الذكاء الاصطناعي في كازاخستان من الخطط إلى التنفيذ في البنية والنماذج والتطبيقات.",
    "ai": true
   }
  ]
