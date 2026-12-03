@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T04:32:03Z",
+ "updated": "2026-12-03T04:51:09Z",
  "categories": [
   {
    "key": "big",
@@ -1110,10 +1110,14 @@
    "image": "https://images.ctfassets.net/kftzwdyauwt9/4i5JSEfHzmpKdlymmK1xpy/956a70024fcb0287d1a456f6718c8625/Post-quantum-cryptography-floral-SEO.png?w=1600&h=900&fit=fill",
    "published": "2026-12-02T08:00:00Z",
    "found": "2026-12-03T04:32:03Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "بيان مشترك من كبرى شركات التقنية حول الانتقال إلى التشفير ما بعد الكمّي",
+   "ar_summary": "أيّدت Amazon وAnthropic وApple وCloudflare وGoogle وMicrosoft وOpenAI وOracle دعوة الحكومة الأمريكية إلى تسريع اعتماد معايير NIST للتشفير المقاوم للحواسيب الكمّية.",
+   "ai": true
   },
   {
    "id": "acaf4ff00d77",
