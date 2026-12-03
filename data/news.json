@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T04:05:29Z",
+ "updated": "2026-12-03T04:32:03Z",
  "categories": [
   {
    "key": "big",
@@ -1099,6 +1099,21 @@
    "ar_title": "Mistral تطلق أدوات وسم وكشف المحتوى المولَّد بالذكاء الاصطناعي",
    "ar_summary": "أعلنت Mistral وسم مخرجات النماذج بعلامة مائية وبيانات وصفية وفق معيار C2PA، مع واجهة API وصفحة للتحقق، وهو مفعّل دائمًا في Vibe واختياري في API وStudio.",
    "ai": true
+  },
+  {
+   "id": "97eeb16efc6f",
+   "company": "openai",
+   "kind": "blog",
+   "title": "Joint statement on transition to post-quantum cryptography",
+   "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+   "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/4i5JSEfHzmpKdlymmK1xpy/956a70024fcb0287d1a456f6718c8625/Post-quantum-cryptography-floral-SEO.png?w=1600&h=900&fit=fill",
+   "published": "2026-12-02T08:00:00Z",
+   "found": "2026-12-03T04:32:03Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "acaf4ff00d77",
@@ -15379,24 +15394,6 @@
    "ar_summary": "شرح لنقل جلسة وكيل من تطبيق GitHub Copilot إلى VS Code دون فقدان المحادثة أو التغييرات أو سياق العمل.",
    "ai": true,
    "img_tried": true
-  },
-  {
-   "id": "7b7535a06a66",
-   "company": "gemini",
-   "kind": "blog",
-   "title": "4 tips for styling outfits with Gemini",
-   "summary": "UI showing a user asking Gemini to put a person into various outfit items",
-   "url": "https://blog.google/products-and-platforms/products/gemini/stylist-outfit-tips-gemini/",
-   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/sydney_bodonaro_social_1.max-600x600.format-webp.webp",
-   "published": "2026-10-19T16:00:00Z",
-   "found": "2026-11-03T18:30:31Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "ar_detail": true,
-   "ar_title": "4 نصائح لتنسيق الإطلالات مع Gemini",
-   "ar_summary": "تشرح مصممة أزياء رياضيين كيف تستخدم Gemini لتجربة الملابس افتراضياً وتعديلها ومشاركتها.",
-   "ai": true
   }
  ]
 }
