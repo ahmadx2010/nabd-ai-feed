@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T22:24:30Z",
+ "updated": "2026-12-03T22:33:13Z",
  "categories": [
   {
    "key": "big",
@@ -3431,6 +3431,20 @@
    "ar_title": "OpenAI: «You had us at Deployed» شكراً لعملائنا",
    "ar_summary": "فيديو من OpenAI تشكر فيه عملاءها على الثقة وعلى ما يبنونه ويتعلمونه معاً أثناء نشر الذكاء الاصطناعي في أعمالهم.",
    "ai": true
+  },
+  {
+   "id": "e382d02a8a15",
+   "company": "microsoft",
+   "kind": "blog",
+   "title": "How AI could support radiologists without replacing their expertise",
+   "summary": "The post How AI could support radiologists without replacing their expertise appeared first on Source .",
+   "url": "https://www.microsoft.com/en-us/microsoft-cloud/blog/healthcare/2026/11/23/radiology-at-the-center-of-care-making-room-for-clinical-judgment/",
+   "image": "https://www.microsoft.com/en-us/microsoft-cloud/blog/wp-content/uploads/2026/11/Health-Radiology-Center-of-care.jpg",
+   "published": "2026-11-25T22:25:54Z",
+   "found": "2026-12-03T22:33:13Z",
+   "importance": 0,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "c0d40e212e2d",
@@ -15397,24 +15411,6 @@
    "ar_detail": true,
    "ar_title": "15 طالبًا جامعيًا يشاركون ميزات Gemini المفضلة لديهم",
    "ar_summary": "يعرض Google كيف يستخدم سفراء الطلاب Gemini في المذاكرة وتنظيم الملاحظات والبحث والتحضير للمقابلات.",
-   "ai": true
-  },
-  {
-   "id": "be77c96c39b4",
-   "company": "google",
-   "kind": "blog",
-   "title": "Our newest AI Quest: Mapping the human brain",
-   "summary": "An illustration of a planet rotating to show various cartoon figures waving. At the top is the text \"AI Quests\"",
-   "url": "https://blog.google/products-and-platforms/products/education/ai-quests-polar-peaks/",
-   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/social_sharing_updated.max-600x600.format-webp.webp",
-   "published": "2026-10-26T16:00:00Z",
-   "found": "2026-11-03T18:30:31Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "ar_detail": true,
-   "ar_title": "مهمة AI Quest الجديدة من Google: رسم خريطة الدماغ البشري",
-   "ar_summary": "أطلقت Google Research مع Stanford المهمة التعليمية «Polar Peaks» التي تعلّم طلاب 11–14 عامًا استخدام الذكاء الاصطناعي لرسم الدماغ.",
    "ai": true
   }
  ]
