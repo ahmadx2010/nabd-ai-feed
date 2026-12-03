@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T19:21:51Z",
+ "updated": "2026-12-03T20:24:58Z",
  "categories": [
   {
    "key": "big",
@@ -385,6 +385,21 @@
   }
  },
  "items": [
+  {
+   "id": "0f31db0be004",
+   "company": "copilot",
+   "kind": "blog",
+   "title": "Connect Azure DevOps, Trello, Cypress, and more to Copilot",
+   "summary": "You can now connect 17 more services to GitHub Copilot using connectors, which are GitHub-verified MCP servers. The new connectors are available in public preview and join more than 30 services you c… The post Connect Azure DevOps, Trello, Cypress, and more to Copilot appeared first on The GitHub Blog .",
+   "url": "https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot/",
+   "image": "https://blog.github.com/changelog-social/improvements.jpg",
+   "published": "2026-12-03T20:05:47Z",
+   "found": "2026-12-03T20:24:58Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
   {
    "id": "224ec509ec6d",
    "company": "langchain",
@@ -15394,24 +15409,6 @@
    "ai": true,
    "detail": true,
    "fetched": true
-  },
-  {
-   "id": "caa4b3017f0c",
-   "company": "replit",
-   "kind": "blog",
-   "title": "Security vulnerabilities across the internet: How Replit is protecting your business",
-   "summary": "The vulnerabilities disclosed this week affect software that much of the internet depends on. They create real risks for businesses and more work for the teams responsible for keeping their applications secure. As AI makes more vulnerabilities easy to find, those teams will face more pressure to respond. At Replit, the security of our customers and the software and businesses they are building is…",
-   "url": "https://replit.com/blog/security-vulnerabilities-across-the-internet",
-   "image": "https://cdn.sanity.io/images/bj34pdbp/migration/ed99c7586297ce3cf20ebd140777d03b3c19296f-1920x1080.jpg",
-   "published": "2026-10-23T03:09:09Z",
-   "found": "2026-11-03T19:05:44Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "ar_detail": true,
-   "ar_title": "ثغرات أمنية عبر الإنترنت: كيف تحمي Replit أعمالك",
-   "ar_summary": "أوضحت Replit إجراءاتها لمعالجة ثغرات في شهادات CA وNode.js، وما يجب على المستخدمين فعله.",
-   "ai": true
   }
  ]
 }
