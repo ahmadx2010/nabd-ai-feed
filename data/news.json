@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T17:21:37Z",
+ "updated": "2026-12-03T17:30:46Z",
  "categories": [
   {
    "key": "big",
@@ -396,6 +396,21 @@
    "published": "2026-12-03T17:11:45Z",
    "found": "2026-12-03T17:21:37Z",
    "importance": 2,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
+   "id": "d1f734b58091",
+   "company": "copilot",
+   "kind": "blog",
+   "title": "SHA-256 Git repositories are now in public preview",
+   "summary": "Support for Git repositories that use SHA-256 is now available in public preview on github.com and GitHub Enterprise Cloud with data residency, giving you a more secure alternative to SHA-1 for new r… The post SHA-256 Git repositories are now in public preview appeared first on The GitHub Blog .",
+   "url": "https://blog.github.com/changelog/2026-12-03-sha-256-git-repositories-are-now-in-public-preview/",
+   "image": "https://blog.github.com/media/changelog/sha-256-git-repositories-are-now-in-public-preview/image-1.png",
+   "published": "2026-12-03T17:11:20Z",
+   "found": "2026-12-03T17:30:46Z",
+   "importance": 1,
    "detail": true,
    "fetched": true,
    "img_tried": true
@@ -15379,25 +15394,6 @@
    "ar_title": "رواد في أوروبا ينشرون نماذج NVIDIA Earth-2 المفتوحة للتنبؤ بالطقس والمناخ",
    "ar_summary": "تنضم StormScope EU إلى Earth-2 للتنبؤ قصير المدى فوق أوروبا، وتستخدمها جهات مثل AXA وVaisala Xweather.",
    "ai": true
-  },
-  {
-   "id": "354f89a6c7db",
-   "company": "huggingface",
-   "kind": "blog",
-   "title": "How Specializing the Vocabulary of SLMs Can Cut Inference Cost by 77% in Real Applications",
-   "summary": "",
-   "url": "https://huggingface.co/blog/Dharma-AI/vocabx-vocabulary-specialization",
-   "image": "https://cdn-uploads.huggingface.co/production/uploads/6a725daa5ca641a21ab61956/OWGtXjnbBov-7SI_04o4z.png",
-   "published": "2026-10-21T17:35:36Z",
-   "found": "2026-11-03T18:30:31Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "ar_detail": true,
-   "ar_title": "كيف يخفض تخصيص مفردات النماذج الصغيرة تكلفة الاستدلال بنسبة 77%",
-   "ar_summary": "تعرض Dharma AI طريقة VocabX لإعادة بناء مفردات النموذج حسب تكلفة كل رمز، فخفضت تكلفة الاستدلال 77% دون تغيير النموذج الأساسي.",
-   "ai": true,
-   "img_tried": true
   }
  ]
 }
