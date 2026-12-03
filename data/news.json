@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T17:48:56Z",
+ "updated": "2026-12-03T17:50:23Z",
  "categories": [
   {
    "key": "big",
@@ -395,10 +395,14 @@
    "image": "https://iprsoftwaremedia.com/219/files/202612/cb4e829406f54ea3a66e7e736d8a2312/6b11aa6f3d633296e3b0f1e9_Stanwyck-Quantum_1920x1080-842x450/Stanwyck-Quantum_1920x1080-842x450_thmb.jpg?v=050fc54b-d0b1-4c91-b301-2bf8a96a1d6f",
    "published": "2026-12-03T17:43:50Z",
    "found": "2026-12-03T17:48:56Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "سام ستانويك من NVIDIA: الحوسبة المعجّلة تقرّب موعد الحوسبة الكمّية المفيدة",
+   "ar_summary": "في GTC واشنطن عرض سام ستانويك تقدمًا في تصحيح أخطاء الحوسبة الكمّية باستخدام أنظمة NVIDIA Groq 3 LPX، ومعايرة ذاتية من Atom Computing، وخطط Infleqtion.",
+   "ai": true
   },
   {
    "id": "eb8cf1f971d1",
@@ -413,7 +417,11 @@
    "importance": 2,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "جوجل تطلق MedGemma 2: أقوى نموذج مفتوح لمطوّري الذكاء الاصطناعي الصحي",
+   "ar_summary": "أعلنت جوجل عن الإتاحة العامة لـ MedGemma 2 المبني على Gemma 4، ويضيف استدعاء الأدوات الطبية والإسناد إلى المصادر، ويأتي بحجمين للخوادم والأجهزة الطرفية.",
+   "ai": true
   },
   {
    "id": "d1f734b58091",
@@ -428,7 +436,11 @@
    "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "مستودعات Git بخوارزمية SHA-256 متاحة بنسخة معاينة عامة على GitHub",
+   "ar_summary": "أتاح GitHub دعم مستودعات Git التي تستخدم SHA-256 كبديل أكثر أمانًا من SHA-1 للمستودعات الجديدة، بنسخة معاينة عامة.",
+   "ai": true
   },
   {
    "id": "2823d63cdd31",
@@ -560,6 +572,24 @@
    "ar_detail": true,
    "ar_title": "Intuit وOpenAI تبنيان NightFalcon لتأمين مسارات العمل المعقدة",
    "ar_summary": "يجمع NightFalcon سياق أعمال Intuit مع قدرات OpenAI السيبرانية لأتمتة التحقيقات وتوجيه المعالجة. وأفادت Intuit بأن 87% من نتائجه كانت ثغرات مؤكدة تم إصلاحها.",
+   "ai": true
+  },
+  {
+   "id": "f291d67956b8",
+   "company": "perplexity",
+   "kind": "blog",
+   "title": "Prompt bloat: causes, costs, and fixes",
+   "summary": "Perplexity explains how instructions, tool definitions and documents resent with every LLM request grow beyond what a task needs, raising cost and latency and hurting accuracy, and how to fix it.",
+   "url": "https://www.perplexity.ai/hub/blog/prompt-bloat",
+   "image": null,
+   "published": "2026-12-03T12:00:00Z",
+   "found": "2026-12-03T17:50:23Z",
+   "importance": 0,
+   "via": "claude",
+   "detail": true,
+   "ar_detail": true,
+   "ar_title": "Perplexity: ما هو «تضخم الموجّهات» وكيف نعالجه",
+   "ar_summary": "تشرح Perplexity كيف تتراكم التعليمات وتعريفات الأدوات والمستندات المرسلة مع كل طلب إلى نموذج لغوي حتى تتجاوز حاجة المهمة، ما يرفع التكلفة والزمن ويضعف الدقة، وتقدّم خطوات عملية للحل.",
    "ai": true
   },
   {
@@ -15372,24 +15402,6 @@
    "ar_detail": true,
    "ar_title": "كيف تستخدم الشركات NVIDIA DSX لكسر عنق زجاجة الطاقة",
    "ar_summary": "تعتمد شركات منصة NVIDIA DSX للمصانع الذكية لتخطيط ومحاكاة وتشغيل الشبكة الكهربائية ومصنع الذكاء الاصطناعي كنظام واحد.",
-   "ai": true
-  },
-  {
-   "id": "231615289514",
-   "company": "nvidia",
-   "kind": "blog",
-   "title": "NVIDIA Transforms European Retail, From Digital Discovery to Physical Operations",
-   "summary": "European retailers are using open models and physical intelligence across use cases — from a commerce platform cutting inference costs by 90% to to a fulfillment center where collaboration of different robotic fleets is simulated inside a digital twin. Frontier Results With Open Models Retail leaders and technology companies across Europe are using NVIDIA-accelerated open […]",
-   "url": "https://blogs.nvidia.com/blog/european-retail-open-models-robotics/",
-   "image": "https://blogs.nvidia.com/wp-content/uploads/2026/10/NVIDIA-European-Retail.jpg",
-   "published": "2026-10-22T05:00:23Z",
-   "found": "2026-11-03T18:30:31Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "ar_detail": true,
-   "ar_title": "NVIDIA تحوّل قطاع التجزئة الأوروبي من اكتشاف المنتجات إلى العمليات الفعلية",
-   "ar_summary": "تستخدم شركات تجزئة أوروبية النماذج المفتوحة والذكاء المادي، ومنها Shopify التي خفضت تكلفة التشغيل 90%.",
    "ai": true
   }
  ]
