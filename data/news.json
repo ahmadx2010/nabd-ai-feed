@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T16:18:35Z",
+ "updated": "2026-12-03T17:21:37Z",
  "categories": [
   {
    "key": "big",
@@ -385,6 +385,21 @@
   }
  },
  "items": [
+  {
+   "id": "eb8cf1f971d1",
+   "company": "google",
+   "kind": "blog",
+   "title": "Introducing MedGemma 2: Our most capable open model for health AI developers",
+   "summary": "Generative AI",
+   "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+   "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/MedGemma2Figure1-OverviewCapabilities.png",
+   "published": "2026-12-03T17:11:45Z",
+   "found": "2026-12-03T17:21:37Z",
+   "importance": 2,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
   {
    "id": "2823d63cdd31",
    "company": "nvidia",
@@ -15383,24 +15398,6 @@
    "ar_summary": "تعرض Dharma AI طريقة VocabX لإعادة بناء مفردات النموذج حسب تكلفة كل رمز، فخفضت تكلفة الاستدلال 77% دون تغيير النموذج الأساسي.",
    "ai": true,
    "img_tried": true
-  },
-  {
-   "id": "2de1f3f85cd4",
-   "company": "google",
-   "kind": "blog",
-   "title": "Empowering frontline maternal care with AI-assisted ultrasound",
-   "summary": "Health & Bioscience",
-   "url": "https://research.google/blog/empowering-frontline-maternal-care-with-ai-assisted-ultrasound/",
-   "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/FrontlineMaternalCarewithAI2_ModelOverview.png",
-   "published": "2026-10-21T16:23:53Z",
-   "found": "2026-11-03T18:30:31Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "ar_detail": true,
-   "ar_title": "دعم رعاية الأمومة الأولية بالموجات فوق الصوتية بمساعدة الذكاء الاصطناعي",
-   "ar_summary": "دراسة متعددة المراكز تُظهر أن تقييم العمر الحملي بالذكاء الاصطناعي عبر مسح «blind sweep» يمكّن غير المتخصصين من تقييمات بمستوى الخبراء.",
-   "ai": true
   }
  ]
 }
