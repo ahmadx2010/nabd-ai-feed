@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T23:19:06Z",
+ "updated": "2026-12-03T23:55:26Z",
  "categories": [
   {
    "key": "big",
@@ -385,6 +385,21 @@
   }
  },
  "items": [
+  {
+   "id": "28e8020381b2",
+   "company": "nvidia",
+   "kind": "blog",
+   "title": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
+   "summary": "The grid is built for rush hour. Traditional data centers work like a light switch, said Warren Barkley, vice president of super intelligence (SI) factories at NVIDIA: on or off. The next generation can work more like a dimmer, easing demand when the grid is under strain and increasing computing activity when more power is […]",
+   "url": "https://blogs.nvidia.com/blog/grid-data-centers/",
+   "image": "https://blogs.nvidia.com/wp-content/uploads/2026/12/26gtc-dc-dc61104-rrb-powering-ai-factories-unlocking_SSA03486-scaled.jpg",
+   "published": "2026-12-03T23:41:53Z",
+   "found": "2026-12-03T23:55:26Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
   {
    "id": "b52f5bf2831f",
    "company": "copilot",
@@ -800,6 +815,21 @@
    "ar_title": "OpenAI تشرح كيف تقيس مدى توافق النماذج مع القيم والتعليمات",
    "ar_summary": "تعرض OpenAI ثلاثة مناهج لقياس التوافق: التقييمات الثابتة، ومراقبة السلوك أثناء التدريب والنشر، والتدقيق العدائي، وتوضح حدود كل منها.",
    "ai": true
+  },
+  {
+   "id": "32e2c009af3f",
+   "company": "elevenlabs",
+   "kind": "blog",
+   "title": "What is AI sentiment analysis? How it works, types, and use cases",
+   "summary": "Learn what AI sentiment analysis is, how it works, the main types of broad sentiment analysis, and how it scores customer calls and chats, with examples.",
+   "url": "https://elevenlabs.io/blog/ai-sentiment-analysis",
+   "image": null,
+   "published": "2026-12-03T12:00:00Z",
+   "found": "2026-12-03T23:55:26Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "66a22631f353",
@@ -15376,43 +15406,6 @@
    "ai": true,
    "detail": true,
    "fetched": true
-  },
-  {
-   "id": "378820e71e6f",
-   "company": "apple",
-   "kind": "blog",
-   "title": "Apple Creator Studio adds powerful new AI features and even more creative tools",
-   "summary": "",
-   "url": "https://www.apple.com/newsroom/2026/10/apple-creator-studio-adds-powerful-new-ai-features-and-even-more-creative-tools/",
-   "image": "https://www.apple.com/newsroom/images/2026/10/apple-creator-studio-adds-powerful-new-ai-features-and-even-more-creative-tools/tile/Apple-Creator-Studio-hero-261027-lp.jpg.og.jpg?202611032321",
-   "published": "2026-10-27T12:58:45Z",
-   "found": "2026-11-03T19:05:44Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "ar_detail": true,
-   "ar_title": "Apple Creator Studio تضيف ميزات ذكاء اصطناعي وأدوات إبداعية جديدة",
-   "ar_summary": "أعلنت Apple تحديثات لـ Creator Studio تشمل MotionVFX في Final Cut Pro ومساعدًا ذكيًا في Logic Pro وميزات ذكاء جديدة في Keynote وPages وNumbers.",
-   "ai": true,
-   "img_tried": true
-  },
-  {
-   "id": "b459574059fa",
-   "company": "nvidia",
-   "kind": "blog",
-   "title": "NVIDIA and Meta to Expand Collaboration on Muse and Muse Family of Models Amid Robust Growth",
-   "summary": "NVIDIA and Meta today announced they will partner to expand their work on Muse and the Muse family of models to improve inference and training performance, reflecting popular demand for useful AI agents.",
-   "url": "https://nvidianews.nvidia.com/news/nvidia-and-meta-to-expand-collaboration-on-muse-and-muse-family-of-models-amid-robust-growth",
-   "image": "https://iprsoftwaremedia.com/219/files/202610/e94f1653d286c13260a76fb1b9084960/6ae01b2d3d6332b69004e23d_meta_and_nvidia/meta_and_nvidia_thmb.png?v=1b0c7d28-ee2e-401f-84ac-795e5ac88591",
-   "published": "2026-10-27T05:52:00Z",
-   "found": "2026-11-03T18:30:31Z",
-   "importance": 2,
-   "detail": true,
-   "fetched": true,
-   "ar_detail": true,
-   "ar_title": "NVIDIA وMeta توسعان التعاون حول نماذج Muse مع استثمار 3 مليارات دولار",
-   "ar_summary": "أعلنت NVIDIA وMeta توسيع شراكتهما لتحسين أداء الاستدلال والتدريب لعائلة نماذج Muse، وستستثمر NVIDIA 3 مليارات دولار في طرح أسهم Meta.",
-   "ai": true
   }
  ]
 }
