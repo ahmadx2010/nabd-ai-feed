@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T18:25:58Z",
+ "updated": "2026-12-03T18:36:35Z",
  "categories": [
   {
    "key": "big",
@@ -397,7 +397,11 @@
    "found": "2026-12-03T18:25:58Z",
    "importance": 0,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "LangChain: تحسين الوكلاء الموجّه بالأهداف عبر LangSmith Engine",
+   "ar_summary": "نشرت LangChain مقالة عن تحسين وكلاء الذكاء الاصطناعي بشكل موجّه بالأهداف باستخدام LangSmith Engine.",
+   "ai": true
   },
   {
    "id": "c2ec78321f24",
@@ -412,7 +416,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "بين السطور في البيانات: الذكاء الاصطناعي والنمو الاقتصادي",
+   "ar_summary": "في حلقة من بودكاست Google DeepMind، تحاور هانا فراي أليكس إيماس حول أثر الذكاء الاصطناعي في العمل والدخل والاقتصاد، وسبب بطء انتشار مكاسب الإنتاجية.",
+   "ai": true
   },
   {
    "id": "b1ee197df4b0",
@@ -426,7 +434,11 @@
    "found": "2026-12-03T18:16:48Z",
    "importance": 0,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "رأي فيلسوف في الذكاء الاصطناعي: المسؤولية يجب أن تبقى بيد البشر",
+   "ar_summary": "مقالة على موقع Microsoft Source تعرض رؤية فيلسوف يرى أن المسؤولية عن الذكاء الاصطناعي يجب أن تبقى في يد الإنسان.",
+   "ai": true
   },
   {
    "id": "bbcf717f9eec",
@@ -438,10 +450,14 @@
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_light_1a_horizon_2784x1566.max-600x600.format-webp.webp",
    "published": "2026-12-03T18:00:00Z",
    "found": "2026-12-03T18:07:39Z",
-   "importance": 2,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "Gemini API يتيح تعديل التعليمات والأدوات أثناء المحادثة",
+   "ar_summary": "أطلقت Google بنسخة تجريبية ميزة تتيح للمطورين تغيير تعليمات النظام أو الأدوات في منتصف المحادثة عبر Interactions API دون إبطال ذاكرة التخزين المؤقت للمحادثة.",
+   "ai": true
   },
   {
    "id": "f66e56cdc92a",
@@ -453,10 +469,14 @@
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/thumbnail_pillowfort_still.max-600x600.format-webp.webp",
    "published": "2026-12-03T18:00:00Z",
    "found": "2026-12-03T18:16:48Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "Google Labs تطلق Pillowfort لإنشاء الألعاب بالذكاء الاصطناعي",
+   "ar_summary": "أطلقت Google Labs أداة Pillowfort التجريبية لتصميم ألعاب ثنائية وثلاثية الأبعاد وتعديلها وتصديرها، مبنية على عائلة Gemini 4 وبالتعاون مع صنّاع الألعاب.",
+   "ai": true
   },
   {
    "id": "cc1f9018dde7",
@@ -468,10 +488,14 @@
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_light_1a_horizon_2784x1566.max-600x600.format-webp.webp",
    "published": "2026-12-03T18:00:00Z",
    "found": "2026-12-03T18:25:58Z",
-   "importance": 2,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "Gemini API يتيح تعديل التعليمات والأدوات أثناء المحادثة",
+   "ar_summary": "أطلقت Google بنسخة تجريبية ميزة تتيح للمطورين تغيير تعليمات النظام أو الأدوات في منتصف المحادثة عبر Interactions API دون إبطال ذاكرة التخزين المؤقت للمحادثة.",
+   "ai": true
   },
   {
    "id": "965a332eb5ef",
@@ -692,10 +716,14 @@
    "image": "https://images.ctfassets.net/kftzwdyauwt9/4ZS0o1ptFdm4gcLSp43XqE/adba41479316613ef5e7f5dc0c80d873/how-we-measure-alignment-social.png?w=1600&h=900&fit=fill",
    "published": "2026-12-03T12:00:00Z",
    "found": "2026-12-03T18:16:48Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "OpenAI تشرح كيف تقيس مدى توافق النماذج مع القيم والتعليمات",
+   "ar_summary": "تعرض OpenAI ثلاثة مناهج لقياس التوافق: التقييمات الثابتة، ومراقبة السلوك أثناء التدريب والنشر، والتدقيق العدائي، وتوضح حدود كل منها.",
+   "ai": true
   },
   {
    "id": "89c5d2b005a4",
@@ -785,7 +813,11 @@
    "importance": 2,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "Black Forest Labs تطلق FLUX 3.1 Image: أسرع نموذج صور متقدم",
+   "ar_summary": "قدّمت BFL نموذج FLUX 3.1 Image لتوليد الصور وتحريرها خلال 3 ثوانٍ بجودة تتفوق على Nano Banana 2.1، مع وضعين للسرعة والجودة وتسعير مخصص للأحجام الكبيرة.",
+   "ai": true
   },
   {
    "id": "4f4cd8230eaa",
