@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T14:36:17Z",
+ "updated": "2026-12-03T14:46:44Z",
  "categories": [
   {
    "key": "big",
@@ -395,10 +395,14 @@
    "image": "https://mistral.ai/cms-media/api/media/file/Thumbnail-Blog%20(1).png",
    "published": "2026-12-03T14:08:53Z",
    "found": "2026-12-03T14:08:53Z",
-   "importance": 0,
+   "importance": 2,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "Mistral تطلق Crashtral: نموذج أساسي لمحاكاة فيزياء تصادم المركبات",
+   "ar_summary": "كشفت Mistral عن Mistral Crash Dynamics المعروف باسم Crashtral، وهو نموذج أساسي للفيزياء يتنبأ بمسار تصادم المركبة الكامل في ثوانٍ وبدقة بمقياس المليمتر.",
+   "ai": true
   },
   {
    "id": "b44c59a7631b",
@@ -413,7 +417,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "اكتشاف ثغرات حقيقية مع NightFalcon: Intuit وOpenAI",
+   "ar_summary": "87% من نتائج NightFalcon كانت ثغرات مؤكدة أصلحتها Intuit. النظام لمراجعة الأمان بالذكاء الاصطناعي بُني بالتعاون بين Intuit وOpenAI.",
+   "ai": true
   },
   {
    "id": "d66763a1514d",
@@ -428,7 +436,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "كيف تستخدم Intuit نماذج OpenAI لكشف الفجوات الأمنية عبر NightFalcon",
+   "ar_summary": "NightFalcon نظام لمراجعة الأمان بالذكاء الاصطناعي من Intuit وOpenAI، ويجمع سياق أعمال Intuit مع نماذج OpenAI عبر Daybreak Blue وDaybreak Red. وكانت 87% من نتائجه ثغرات مؤكدة تم إصلاحها.",
+   "ai": true
   },
   {
    "id": "9f73e2b18db7",
@@ -442,7 +454,11 @@
    "found": "2026-12-03T14:18:04Z",
    "importance": 0,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "استخدام غير متوقع لـ ChatGPT: تحويل أفكار المؤثرات البصرية إلى واقع",
+   "ar_summary": "تشارك فنانة المؤثرات البصرية Zahra Hussain كيف تستعين بـ ChatGPT لتجسيد أفكارها الإبداعية في المؤثرات البصرية.",
+   "ai": true
   },
   {
    "id": "cf4c73d79350",
@@ -454,10 +470,14 @@
    "image": "https://images.ctfassets.net/kftzwdyauwt9/2L72uPoBSjK97itM3XrvHr/8c94fd50ce5f79ed125d5791815b46a7/Intuit-NightFalcon-SEO.png?w=1600&h=900&fit=fill",
    "published": "2026-12-03T14:00:00Z",
    "found": "2026-12-03T14:36:17Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "Intuit وOpenAI تبنيان NightFalcon لتأمين مسارات العمل المعقدة",
+   "ar_summary": "يجمع NightFalcon سياق أعمال Intuit مع قدرات OpenAI السيبرانية لأتمتة التحقيقات وتوجيه المعالجة. وأفادت Intuit بأن 87% من نتائجه كانت ثغرات مؤكدة تم إصلاحها.",
+   "ai": true
   },
   {
    "id": "89c5d2b005a4",
@@ -2759,10 +2779,14 @@
    "image": "https://huggingface.co/blog/assets/agent-evals-on-the-hub/thumbnail.png",
    "published": "2026-11-28T00:00:00Z",
    "found": "2026-12-03T14:08:53Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "تقييم الوكلاء بالكامل على Hugging Face Hub",
+   "ar_summary": "يمكن الآن تقييم الوكلاء الأذكياء على اختبارات طويلة وواقعية بالكامل على Hugging Face Hub، من العزل البرمجي إلى تتبع الجلسات. جرّب الفريق ستة نماذج مفتوحة على اختبار PLE من Google.",
+   "ai": true
   },
   {
    "id": "e60e9d4684f8",
