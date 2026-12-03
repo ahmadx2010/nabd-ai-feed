@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T04:51:09Z",
+ "updated": "2026-12-03T05:08:42Z",
  "categories": [
   {
    "key": "big",
@@ -385,6 +385,21 @@
   }
  },
  "items": [
+  {
+   "id": "89c5d2b005a4",
+   "company": "huggingface",
+   "kind": "blog",
+   "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+   "summary": "",
+   "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+   "image": "https://cdn-uploads.huggingface.co/production/uploads/651ed3351719ac0cec1e8991/SVoG1rAQtaQMihUK_P5RG.gif",
+   "published": "2026-12-03T05:01:31Z",
+   "found": "2026-12-03T05:08:42Z",
+   "importance": 2,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
   {
    "id": "7914c3fb48a4",
    "company": "openai",
@@ -15377,25 +15392,6 @@
    "ar_detail": true,
    "ar_title": "Cursor تطلق Agent SDK",
    "ar_summary": "يتيح Agent SDK تعريف الوكيل كمجلد شيفرة واختباره بالتقييمات ونشره على Cursor أو بنيتك الخاصة.",
-   "ai": true,
-   "img_tried": true
-  },
-  {
-   "id": "0f3dfef227c0",
-   "company": "copilot",
-   "kind": "blog",
-   "title": "How to continue a GitHub Copilot app session in VS Code",
-   "summary": "Learn how to move an agent session from the GitHub Copilot app into VS Code without losing the conversation, code changes, or working context. The post How to continue a GitHub Copilot app session in VS Code appeared first on The GitHub Blog .",
-   "url": "https://github.blog/ai-and-ml/github-copilot/how-to-continue-a-github-copilot-app-session-in-vs-code/",
-   "image": "https://github.blog/wp-content/uploads/2026/10/Screenshot-2026-10-15-at-3.11.02-PM.png",
-   "published": "2026-10-19T18:47:22Z",
-   "found": "2026-11-03T19:05:44Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "ar_detail": true,
-   "ar_title": "كيف تكمل جلسة تطبيق GitHub Copilot داخل VS Code",
-   "ar_summary": "شرح لنقل جلسة وكيل من تطبيق GitHub Copilot إلى VS Code دون فقدان المحادثة أو التغييرات أو سياق العمل.",
    "ai": true,
    "img_tried": true
   }
