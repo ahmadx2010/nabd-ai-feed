@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T16:08:05Z",
+ "updated": "2026-12-03T16:18:35Z",
  "categories": [
   {
    "key": "big",
@@ -395,10 +395,14 @@
    "image": "https://iprsoftwaremedia.com/219/files/202612/45114b30abf841cfe9acd7b221a90d20/6b1192793d633222cea968db_Virtual-Nursing-21-842x450/Virtual-Nursing-21-842x450_thmb.jpg?v=10a00aa0-58db-4255-ba05-b7d013417b98",
    "published": "2026-12-03T16:00:33Z",
    "found": "2026-12-03T16:08:05Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "روري كيليهر من NVIDIA: وكلاء الذكاء الاصطناعي يصلون إلى سرير المريض والمختبر",
+   "ar_summary": "قال روري كيليهر من NVIDIA في جلسة بمؤتمر GTC واشنطن إن «الوكلاء الخارقين» المتخصصين يمكنهم سد نقص متوقع بـ11 مليون عامل صحي بحلول 2030 وتسريع الاكتشافات الطبية.",
+   "ai": true
   },
   {
    "id": "c794660dc50f",
@@ -410,10 +414,14 @@
    "image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/mpLewATi6p_otMCAqA1eR.png",
    "published": "2026-12-03T15:55:32Z",
    "found": "2026-12-03T15:58:58Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "Molmo 3: فهم ثلاثي الأبعاد وتحديد المواقع في نموذج رؤية-لغة مفتوح",
+   "ar_summary": "قدّمت Ai2 نموذج Molmo 3 المفتوح الأوزان والبيانات والشيفرة، وهو يجمع بين فهم هندسة المشهد والتأريض ثلاثي الأبعاد والاستدلال المكاني. يتوفر بحجمي 4B و8B.",
+   "ai": true
   },
   {
    "id": "615528d77ad9",
@@ -578,7 +586,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "HyperTransport: تحكم سريع في نماذج توليد الصور من النصوص",
+   "ar_summary": "تقترح أبحاث Apple إطار HyperTransport، وهو شبكة فائقة تولّد معاملات التوجيه لنماذج الصور مباشرة في تمريرة واحدة، أسرع بين 3600 و7000 مرة من الضبط لكل مفهوم على حدة.",
+   "ai": true
   },
   {
    "id": "4f4cd8230eaa",
@@ -2960,7 +2972,11 @@
    "importance": 2,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "MiniMax تطلق M4: نموذج متعدد الوسائط بـ 2.74 تريليون معامل ونافذة سياق مليون توكن",
+   "ar_summary": "كشفت MiniMax عن نموذج M4، وهو أذكى نموذج دربته الشركة حتى الآن، بمعمارية متعددة الوسائط أصلياً و2.74 تريليون معامل إجمالي و66 مليار معامل نشط لكل توكن. تقول الشركة إنه في طليعة النماذج الصينية ومفتوحة المصدر في البرمجة والتمويل والتصميم واستخدام الحاسوب.",
+   "ai": true
   },
   {
    "id": "d3aa48daa62d",
