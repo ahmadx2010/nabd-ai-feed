@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T23:55:26Z",
+ "updated": "2026-12-03T23:56:35Z",
  "categories": [
   {
    "key": "big",
@@ -395,10 +395,14 @@
    "image": "https://blogs.nvidia.com/wp-content/uploads/2026/12/26gtc-dc-dc61104-rrb-powering-ai-factories-unlocking_SSA03486-scaled.jpg",
    "published": "2026-12-03T23:41:53Z",
    "found": "2026-12-03T23:55:26Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "من «المفتاح» إلى «المنظّم»: نفيديا تشرح كيف تعمل مراكز البيانات بانسجام مع شبكة الكهرباء",
+   "ar_summary": "قال مسؤولان في نفيديا خلال GTC واشنطن إن منصة NVIDIA DSX تتيح لمراكز البيانات تخفيف استهلاكها عند ضغط الشبكة وزيادته عند توفر الطاقة. ويمكن بذلك تحرير نحو 100 جيجاواط من سعة الشبكة الأمريكية.",
+   "ai": true
   },
   {
    "id": "b52f5bf2831f",
@@ -829,7 +833,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "ما هو تحليل المشاعر بالذكاء الاصطناعي؟ كيف يعمل وأنواعه واستخداماته",
+   "ar_summary": "دليل من ElevenLabs يشرح تحليل المشاعر بالذكاء الاصطناعي وأنواعه وكيف يُستخدم لتقييم مكالمات ومحادثات العملاء.",
+   "ai": true
   },
   {
    "id": "66a22631f353",
@@ -1011,10 +1019,14 @@
    "image": "https://devin.ai/images/blog/preparing-for-the-cryptographic-future/cover.png",
    "published": "2026-12-03T00:00:00Z",
    "found": "2026-12-03T23:19:06Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "كيف تستعد Cognition لمستقبل التشفير بعد تحذير وكالة الأمن القومي",
+   "ar_summary": "يكتب مسؤول الأمن في Cognition عن تحذير NSA من اكتشافات من شركات ذكاء اصطناعي رائدة تؤثر في بعض أنظمة التشفير، ويشرح خطوات الشركة للانتقال إلى التشفير ما بعد الكمّي وتوصياته.",
+   "ai": true
   },
   {
    "id": "4f4cd8230eaa",
