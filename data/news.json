@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T22:33:13Z",
+ "updated": "2026-12-03T22:42:23Z",
  "categories": [
   {
    "key": "big",
@@ -951,6 +951,21 @@
    "ar_title": "اختيار الفرضيات بشكل مثالي إحصائياً وبزمن شبه خطي",
    "ar_summary": "ورقة بحثية من أبل تقدّم خوارزمية لاختيار الفرضيات تحقق المعامل الأمثل α = 2 بعدد عينات O(log(n/δ)/ε²)، وتزيل العوامل اللوغاريتمية من نتائج سابقة.",
    "ai": true
+  },
+  {
+   "id": "37c549636774",
+   "company": "apple",
+   "kind": "blog",
+   "title": "Points That Matter: Informative Point Selection for Training-Free Referring Segmentation",
+   "summary": "A small set of point prompts can connect language-based localization to pixel-level segmentation, but its usefulness depends on which points are selected. A coarse bounding box may include distractors and background, and poorly chosen points can further misdirect the segmenter. We study how to construct informative prompts under a small point budget without task-specific training. Our method,…",
+   "url": "https://machinelearning.apple.com/research/informative-point-selection",
+   "image": "https://mlr.cdn-apple.com/media/Home_1200x630_48225d82e9.png",
+   "published": "2026-12-03T00:00:00Z",
+   "found": "2026-12-03T22:42:23Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "4f4cd8230eaa",
@@ -15394,24 +15409,6 @@
    "ar_summary": "مع تحديثات 27.2 توسعت Siri AI لتشمل الفرنسية واليابانية والكورية والبرتغالية والإسبانية، بنسخة تجريبية وغير متاحة في الاتحاد الأوروبي.",
    "ai": true,
    "img_tried": true
-  },
-  {
-   "id": "84dbedb386be",
-   "company": "gemini",
-   "kind": "blog",
-   "title": "15 college students share their favorite Gemini features",
-   "summary": "Three young adults gathered around a laptop looking at its screen",
-   "url": "https://blog.google/products-and-platforms/products/gemini/college-student-favorite-features/",
-   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/College_Fave_Gemini_Features_he.max-600x600.format-webp.webp",
-   "published": "2026-10-26T16:00:00Z",
-   "found": "2026-11-03T18:30:31Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "ar_detail": true,
-   "ar_title": "15 طالبًا جامعيًا يشاركون ميزات Gemini المفضلة لديهم",
-   "ar_summary": "يعرض Google كيف يستخدم سفراء الطلاب Gemini في المذاكرة وتنظيم الملاحظات والبحث والتحضير للمقابلات.",
-   "ai": true
   }
  ]
 }
