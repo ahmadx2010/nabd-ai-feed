@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T20:34:05Z",
+ "updated": "2026-12-03T20:43:13Z",
  "categories": [
   {
    "key": "big",
@@ -385,6 +385,21 @@
   }
  },
  "items": [
+  {
+   "id": "b52f5bf2831f",
+   "company": "copilot",
+   "kind": "blog",
+   "title": "Focused issue timeline in public preview",
+   "summary": "Catching up on an issue shouldn’t mean scrolling through events or repeatedly selecting Load more to follow the conversation. The post Focused issue timeline in public preview appeared first on The GitHub Blog .",
+   "url": "https://blog.github.com/changelog/2026-12-03-focused-issue-timeline-in-public-preview/",
+   "image": "https://blog.github.com/media/changelog/focused-issue-timeline-in-public-preview/header_image.png",
+   "published": "2026-12-03T20:26:56Z",
+   "found": "2026-12-03T20:43:13Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
   {
    "id": "0f31db0be004",
    "company": "copilot",
@@ -15388,24 +15403,6 @@
    "ar_summary": "بحث من Apple يحرّك رؤوس بشرية ثلاثية الأبعاد في الزمن الحقيقي من صور قليلة، بأداء أسرع حتى 13 ضعفًا.",
    "ai": true,
    "img_tried": true
-  },
-  {
-   "id": "3c115b0c264d",
-   "company": "google",
-   "kind": "blog",
-   "title": "Bringing foundational models to the front lines of TB screening",
-   "summary": "Generative AI",
-   "url": "https://research.google/blog/bringing-foundational-models-to-the-front-lines-of-tb-screening/",
-   "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/AIforTBScreening2_Xray.png",
-   "published": "2026-10-23T18:51:33Z",
-   "found": "2026-11-03T18:30:31Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "ar_detail": true,
-   "ar_title": "نماذج أساسية في الخطوط الأمامية لفحص السل",
-   "ar_summary": "تعرض Google كيف انتقل عملها على قراءة صور الصدر بالذكاء الاصطناعي من الأبحاث إلى نماذج مفتوحة مثل MedGemma لفحص السل.",
-   "ai": true
   }
  ]
 }
