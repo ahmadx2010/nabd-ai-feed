@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T14:46:44Z",
+ "updated": "2026-12-03T15:40:44Z",
  "categories": [
   {
    "key": "big",
@@ -534,6 +534,21 @@
    "ar_title": "بناء تطبيق Pico Cam باستخدام Codex",
    "ar_summary": "يروي المطوّر Soon Tiac Ching كيف صنع تطبيق الكاميرا Pico Cam بمساعدة Codex، بما في ذلك صوت قرص الفلتر المستخرج من تسجيل مشط.",
    "ai": true
+  },
+  {
+   "id": "3f6fc0ce8e63",
+   "company": "apple",
+   "kind": "blog",
+   "title": "HyperTransport: Amortized Conditioning of T2I Generative Models",
+   "summary": "As foundation models grow in capability, the ability to efficiently and reliably control their behavior becomes critical. Fine-tuning these models can be costly, and while prompting can be practical for controllability, it offers no continuous, interpretable control over the strength of a requested attribute. This limitation has driven interest in activation steering techniques that offer more…",
+   "url": "https://machinelearning.apple.com/research/hypertransport-amortized-conditioning",
+   "image": "https://mlr.cdn-apple.com/media/Home_1200x630_48225d82e9.png",
+   "published": "2026-12-03T00:00:00Z",
+   "found": "2026-12-03T15:40:44Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "4f4cd8230eaa",
@@ -15381,25 +15396,6 @@
    "ar_title": "من البكسلات إلى الرموز: تعلّم نشط فعّال لتجزئة الصور بميزانية وسوم منخفضة",
    "ar_summary": "بحث من Apple يقدّم إطار TEAL للتعلّم النشط على مستوى البكسل باستخدام نماذج ViT، ويحقق نتائج قوية بعدد ضئيل جدًا من البكسلات الموسومة.",
    "ai": true
-  },
-  {
-   "id": "a3ad0558b97a",
-   "company": "amazon",
-   "kind": "blog",
-   "title": "Strengthening AI safety evaluation through independent third-party review",
-   "summary": "How Amazon partnered with AVERI to independently assess — and improve — our internal safety testing of Amazon models.",
-   "url": "https://www.amazon.science/blog/strengthening-ai-safety-evaluation-through-independent-third-party-review",
-   "image": "https://cdn.amazon.science/dims4/default/3299451/2147483647/strip/true/crop/1344x706+0+31/resize/1200x630!/quality/90/?url=https%3A%2F%2Famzn-science-production-science.s3.us-east-1.amazonaws.com%2Fscience%2F75%2Fa3%2F2bf26f074b729cd42d7c68cca6d7%2Fmagnifying-glass-with-checklist.png",
-   "published": "2026-10-20T17:57:55Z",
-   "found": "2026-11-03T19:05:44Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "ar_detail": true,
-   "ar_title": "تعزيز تقييم أمان الذكاء الاصطناعي عبر مراجعة طرف ثالث مستقل",
-   "ar_summary": "شاركت Amazon منظمة AVERI لمراجعة جودة اختبارات الأمان الداخلية لنماذجها، وأجرت أربعة تغييرات استجابة لنتائجها.",
-   "ai": true,
-   "img_tried": true
   }
  ]
 }
