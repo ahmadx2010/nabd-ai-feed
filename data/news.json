@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T18:16:48Z",
+ "updated": "2026-12-03T18:25:58Z",
  "categories": [
   {
    "key": "big",
@@ -386,6 +386,35 @@
  },
  "items": [
   {
+   "id": "224ec509ec6d",
+   "company": "langchain",
+   "kind": "blog",
+   "title": "Goal Oriented Agent Improvement Langsmith Engine",
+   "summary": "",
+   "url": "https://blog.langchain.com/blog/goal-oriented-agent-improvement-langsmith-engine",
+   "image": null,
+   "published": "2026-12-03T18:25:58Z",
+   "found": "2026-12-03T18:25:58Z",
+   "importance": 0,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
+   "id": "c2ec78321f24",
+   "company": "deepmind",
+   "kind": "video",
+   "title": "Reading between the data: AI & economic growth",
+   "summary": "Will AI change the way we work, earn, and grow the economy? In this episode of Google DeepMind: The Podcast, Professor Hannah Fry talks with Alex Imas, Director of AGI Economics and contributor to the DeepMind Institute. Offering one perspective in a much wider debate among economists and researchers, Alex looks at what the evidence shows so far: why productivity gains take time to spread, what…",
+   "url": "https://www.youtube.com/watch?v=XIuZWuY_MB0",
+   "image": "https://i1.ytimg.com/vi/XIuZWuY_MB0/hqdefault.jpg",
+   "published": "2026-12-03T18:09:58Z",
+   "found": "2026-12-03T18:25:58Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
    "id": "b1ee197df4b0",
    "company": "microsoft",
    "kind": "blog",
@@ -425,6 +454,21 @@
    "published": "2026-12-03T18:00:00Z",
    "found": "2026-12-03T18:16:48Z",
    "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
+   "id": "cc1f9018dde7",
+   "company": "gemini",
+   "kind": "blog",
+   "title": "Introducing mid-conversation instructions in the Gemini API",
+   "summary": "Mid-conversation instruction and tool changes preview",
+   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_light_1a_horizon_2784x1566.max-600x600.format-webp.webp",
+   "published": "2026-12-03T18:00:00Z",
+   "found": "2026-12-03T18:25:58Z",
+   "importance": 2,
    "detail": true,
    "fetched": true,
    "img_tried": true
@@ -15335,61 +15379,6 @@
    "ar_summary": "تعرض Microsoft وHugging Face كيف يمكن استخدام فحص حالة قاعدة البيانات النهائية كمكافأة لتدريب الوكلاء، مما رفع متوسط نجاح Qwen3.8-27B من 51.70% إلى 60.78%.",
    "ai": true,
    "img_tried": true
-  },
-  {
-   "id": "ed34adaea542",
-   "company": "replit",
-   "kind": "blog",
-   "title": "Replit Monitoring Agent: Your very own software engineering team",
-   "summary": "Anyone who has published an app knows that dreaded message from a user: “Doesn’t work for me”. At a large company, an on-call engineer gets paged, investigates the problem, and works to get the app running again. For most creators and small teams, that responsibility falls to the same person building the product, supporting customers, and trying to grow the business. Today, we’re changing that.…",
-   "url": "https://replit.com/blog/replit-monitoring-agent",
-   "image": "https://cdn.sanity.io/images/bj34pdbp/migration/d5813975d778851053019144628b568b031069d1-1600x900.png",
-   "published": "2026-10-22T20:24:13Z",
-   "found": "2026-11-03T19:05:44Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "ar_detail": true,
-   "ar_title": "Replit Monitoring Agent: مهندس مناوب مستقل لتطبيقك",
-   "ar_summary": "أطلقت Replit وكيل مراقبة يحقق في أعطال التطبيقات المنشورة ويصلحها وينشر الإصلاح تلقائياً ثم يرسل تقريراً بما حدث.",
-   "ai": true
-  },
-  {
-   "id": "ece244a82d3e",
-   "company": "amazon",
-   "kind": "blog",
-   "title": "The science behind TorchNeuron, Amazon’s new PyTorch backend for AWS Trainium chips",
-   "summary": "Runtime optimizations and a thorough evaluation process driven by agentic AI help ensure that models written in PyTorch will execute efficiently and reliably on Trainium systems.",
-   "url": "https://www.amazon.science/blog/the-science-behind-torchneuron-amazons-new-pytorch-backend-for-aws-trainium-chips",
-   "image": "https://cdn.amazon.science/dims4/default/c067153/2147483647/strip/true/crop/1230x646+0+23/resize/1200x630!/quality/90/?url=https%3A%2F%2Famzn-science-production-science.s3.us-east-1.amazonaws.com%2Fscience%2Fdd%2F4b%2F17bd568747c1b38c39a3729a5194%2Fvertical-integration.png",
-   "published": "2026-10-22T19:36:42Z",
-   "found": "2026-11-03T19:05:44Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "ar_detail": true,
-   "ar_title": "علم TorchNeuron: واجهة PyTorch الجديدة من Amazon لرقائق AWS Trainium",
-   "ar_summary": "تشرح Amazon التحسينات خلف TorchNeuron وطريقة تقييمه بالوكلاء الذكية لضمان تشغيل نماذج PyTorch بكفاءة على Trainium.",
-   "ai": true,
-   "img_tried": true
-  },
-  {
-   "id": "06769efcf6f4",
-   "company": "nvidia",
-   "kind": "blog",
-   "title": "NVIDIA Unveils Minerva to Bring End-to-End Observability for AI Factories",
-   "summary": "Launched today, NVIDIA Minerva is an AIOps platform built to help teams find problems earlier and keep AI factories productive. It brings together telemetry from infrastructure and AI workloads, then applies purpose-built AI models to turn that data into timely, actionable insight. AI factories are among the most complex operations in the world, with vast […]",
-   "url": "https://blogs.nvidia.com/blog/minerva-platform-infrastructure/",
-   "image": "https://blogs.nvidia.com/wp-content/uploads/2026/10/ethernet-corp-blog-minerva-kv-1280x680-5595752.png",
-   "published": "2026-10-22T15:00:02Z",
-   "found": "2026-11-03T18:30:31Z",
-   "importance": 2,
-   "ar_detail": true,
-   "ar_title": "NVIDIA تكشف عن Minerva لمراقبة مصانع الذكاء الاصطناعي",
-   "ar_summary": "أطلقت NVIDIA منصة Minerva لعمليات الذكاء الاصطناعي (AIOps) تجمع بيانات القياس من البنية التحتية وأحمال الذكاء الاصطناعي وتحللها بنماذج مخصصة لاكتشاف المشكلات مبكرًا.",
-   "ai": true,
-   "detail": true,
-   "fetched": true
   }
  ]
 }
