@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T19:20:48Z",
+ "updated": "2026-12-03T19:21:51Z",
  "categories": [
   {
    "key": "big",
@@ -699,7 +699,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "3 اتجاهات لعطلات الأعياد في Gemini ومطالبات لتجربتها",
+   "ar_summary": "تستعرض غوغل أبرز ما يطلبه المستخدمون في الولايات المتحدة من تطبيق Gemini خلال موسم الأعياد: أفكار الهدايا، وتخطيط السفر، وبدائل المكونات في المطبخ، مع مطالبات جاهزة للتجربة.",
+   "ai": true
   },
   {
    "id": "f291d67956b8",
@@ -753,7 +757,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "Pillsbury تعيد التفكير في الوصول إلى معرفتها القانونية الجماعية",
+   "ar_summary": "يشرح مدير الذكاء الاصطناعي في شركة المحاماة Pillsbury كيف يمكن للذكاء الاصطناعي مساعدة المحامين على الاستفادة من أعمال الشركة السابقة مع بقاء الحكم القانوني بيد البشر.",
+   "ai": true
   },
   {
    "id": "89c5d2b005a4",
@@ -1483,7 +1491,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "NerdWallet تصل إلى عملاء التأمين الجدد في أقل من دقيقة عبر ElevenAgents",
+   "ar_summary": "بنت NerdWallet وكيل صوت بالذكاء الاصطناعي على منصة ElevenAgents يتصل بطالبي عروض التأمين خلال دقيقة ويحوّل العملاء المؤهلين إلى وكلاء مرخصين.",
+   "ai": true
   },
   {
    "id": "71405e64ef6d",
