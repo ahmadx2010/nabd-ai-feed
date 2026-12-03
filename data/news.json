@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T03:19:48Z",
+ "updated": "2026-12-03T03:28:15Z",
  "categories": [
   {
    "key": "big",
@@ -1288,6 +1288,21 @@
    "ar_title": "Momentic تبني اختبارات برمجية تتكيف مع تغيّر المنتجات باستخدام نماذج OpenAI",
    "ar_summary": "تعتمد Momentic على GPT-6.2 Sol وGPT-6 Luna لتشغيل وكلاء يختبرون سير العمل ويكتشفون الأخطاء ويشخّصون الإخفاقات، ما يتيح للمهندسين التركيز على البناء.",
    "ai": true
+  },
+  {
+   "id": "276e5717eafe",
+   "company": "anthropic",
+   "kind": "blog",
+   "title": "Joint statement on transition to post-quantum cryptography",
+   "summary": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
+   "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+   "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
+   "published": "2026-12-02T00:00:00Z",
+   "found": "2026-12-03T03:28:15Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "5633b5e86b83",
@@ -15377,24 +15392,6 @@
    "ar_detail": true,
    "ar_title": "4 نصائح لتنسيق الإطلالات مع Gemini",
    "ar_summary": "تشرح مصممة أزياء رياضيين كيف تستخدم Gemini لتجربة الملابس افتراضياً وتعديلها ومشاركتها.",
-   "ai": true
-  },
-  {
-   "id": "23efc0a95fbc",
-   "company": "amazon",
-   "kind": "blog",
-   "title": "Amazon opens its AWS Trainium AI chips to every PyTorch developer, no rewrite needed",
-   "summary": "TorchNeuron lets developers run their existing AI code on AWS Trainium chips with virtually no changes, reducing the friction to adopting new hardware.",
-   "url": "https://www.aboutamazon.com/news/innovation-at-amazon/torchneuron-pytorch-aws-trainium-chips-ai?utm_source=rss",
-   "image": "https://assets.aboutamazon.com/dims4/default/f66c60b/2147483647/strip/true/crop/1600x900+0+0/resize/767x431!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2F8a%2F19%2F8a5b8b1542a18aea511b89378867%2Faws-torchneuron-terminal-inline.gif",
-   "published": "2026-10-19T13:00:10Z",
-   "found": "2026-11-03T19:05:44Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "ar_detail": true,
-   "ar_title": "Amazon تفتح رقائق Trainium لكل مطوري PyTorch دون إعادة كتابة الشيفرة",
-   "ar_summary": "يتيح TorchNeuron تشغيل شيفرة PyTorch الحالية على رقائق AWS Trainium بلا تغييرات تذكر.",
    "ai": true
   }
  ]
