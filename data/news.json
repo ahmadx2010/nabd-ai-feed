@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T20:53:31Z",
+ "updated": "2026-12-03T22:05:32Z",
  "categories": [
   {
    "key": "big",
@@ -591,6 +591,21 @@
    "ar_title": "مستودعات Git بخوارزمية SHA-256 متاحة بنسخة معاينة عامة على GitHub",
    "ar_summary": "أتاح GitHub دعم مستودعات Git التي تستخدم SHA-256 كبديل أكثر أمانًا من SHA-1 للمستودعات الجديدة، بنسخة معاينة عامة.",
    "ai": true
+  },
+  {
+   "id": "37e2b0d2c2bf",
+   "company": "google",
+   "kind": "blog",
+   "title": "The latest AI news we announced in November 2026",
+   "summary": "iframe showing a hero asset moving through image cards depicting different AI news updates",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AI_Recap_November_hero.max-600x600.format-webp.webp",
+   "published": "2026-12-03T17:00:00Z",
+   "found": "2026-12-03T22:05:32Z",
+   "importance": 2,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "2823d63cdd31",
@@ -15396,24 +15411,6 @@
    "ar_detail": true,
    "ar_title": "مهمة AI Quest الجديدة من Google: رسم خريطة الدماغ البشري",
    "ar_summary": "أطلقت Google Research مع Stanford المهمة التعليمية «Polar Peaks» التي تعلّم طلاب 11–14 عامًا استخدام الذكاء الاصطناعي لرسم الدماغ.",
-   "ai": true
-  },
-  {
-   "id": "f6c7de22a7ee",
-   "company": "replit",
-   "kind": "blog",
-   "title": "The Rise of the Self-Driving Company",
-   "summary": "In 1937, British Nobel Prize-winning economist Ronald Coase asked: Why do firms exist? His answer was transaction costs. It’s often cheaper to organize economic activity inside a company than to coordinate it through markets. But companies have their own coordination costs: management, meetings, departments, reporting, and bureaucracy. For more than a century, we've accepted these costs as the…",
-   "url": "https://replit.com/blog/rise-of-self-driving-company",
-   "image": "https://cdn.sanity.io/images/bj34pdbp/migration/46e4e304d1e71a5a44df0beffe3c5e3ee9613745-2880x1506.png",
-   "published": "2026-10-26T15:50:00Z",
-   "found": "2026-11-03T19:05:44Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "ar_detail": true,
-   "ar_title": "صعود «الشركة ذاتية القيادة» كما تراه Replit",
-   "ar_summary": "تتوقع Replit أن تصبح كل شركات Fortune 500 «ذاتية القيادة» بحلول نهاية 2030، حيث تنفذ الوكلاء المهام ويحدد البشر الأهداف.",
    "ai": true
   }
  ]
