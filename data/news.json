@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T15:58:58Z",
+ "updated": "2026-12-03T16:08:05Z",
  "categories": [
   {
    "key": "big",
@@ -385,6 +385,21 @@
   }
  },
  "items": [
+  {
+   "id": "2823d63cdd31",
+   "company": "nvidia",
+   "kind": "blog",
+   "title": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
+   "summary": "At a time when the world is expected to face a shortage of 11 million healthcare workers by 2030, super intelligence can help deliver more care and more breakthroughs for every patient, NVIDIA’s Rory Kelleher said in a healthcare spotlight session Wednesday at NVIDIA GTC Washington, D.C. Kelleher, senior director and global head of business […]",
+   "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
+   "image": "https://iprsoftwaremedia.com/219/files/202612/45114b30abf841cfe9acd7b221a90d20/6b1192793d633222cea968db_Virtual-Nursing-21-842x450/Virtual-Nursing-21-842x450_thmb.jpg?v=10a00aa0-58db-4255-ba05-b7d013417b98",
+   "published": "2026-12-03T16:00:33Z",
+   "found": "2026-12-03T16:08:05Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
   {
    "id": "c794660dc50f",
    "company": "huggingface",
@@ -15370,25 +15385,6 @@
    "ar_title": "دعم رعاية الأمومة الأولية بالموجات فوق الصوتية بمساعدة الذكاء الاصطناعي",
    "ar_summary": "دراسة متعددة المراكز تُظهر أن تقييم العمر الحملي بالذكاء الاصطناعي عبر مسح «blind sweep» يمكّن غير المتخصصين من تقييمات بمستوى الخبراء.",
    "ai": true
-  },
-  {
-   "id": "f9b499debdda",
-   "company": "huggingface",
-   "kind": "blog",
-   "title": "Profiling TorchNeuron (Part 1): System-level profiling on AWS Trainium.",
-   "summary": "",
-   "url": "https://huggingface.co/blog/amazon/profiling-torchneuron-part-1",
-   "image": "https://cdn-uploads.huggingface.co/production/uploads/6ac67ea29579ea34f1f7e470/hEodPVvQZI24jETLbPooP.png",
-   "published": "2026-10-21T16:04:43Z",
-   "found": "2026-11-03T18:30:31Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "ar_detail": true,
-   "ar_title": "تحليل أداء TorchNeuron (الجزء 1): على AWS Trainium",
-   "ar_summary": "دليل عملي لتحليل أداء الاستدلال على Trainium باستخدام torch.profiler وNeuron Explorer.",
-   "ai": true,
-   "img_tried": true
   }
  ]
 }
