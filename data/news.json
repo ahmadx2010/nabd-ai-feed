@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T23:10:41Z",
+ "updated": "2026-12-03T23:19:06Z",
  "categories": [
   {
    "key": "big",
@@ -970,6 +970,21 @@
    "ar_title": "أبحاث Apple: PinPoint لاختيار نقاط أكثر إفادة في التجزئة المرجعية دون تدريب",
    "ar_summary": "تقدم Apple طريقة باسم PinPoint لاختيار عدد صغير من النقاط الإرشادية بذكاء لتوجيه نموذج SAM في تجزئة الصور حسب الوصف النصي، من دون أي تدريب خاص بالمهمة. تحسّن الطريقة دقة التجزئة بوضوح مقارنة بطرق الاختيار الأخرى.",
    "ai": true
+  },
+  {
+   "id": "0e8661f4d685",
+   "company": "windsurf",
+   "kind": "blog",
+   "title": "How Cognition is preparing for the cryptographic future | Devin",
+   "summary": "What this week's cryptography news means, what Cognition is doing to move to post-quantum cryptography, and what we recommend for enterprises and individuals.",
+   "url": "https://windsurf.com/blog/preparing-for-the-cryptographic-future",
+   "image": "https://devin.ai/images/blog/preparing-for-the-cryptographic-future/cover.png",
+   "published": "2026-12-03T00:00:00Z",
+   "found": "2026-12-03T23:19:06Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "4f4cd8230eaa",
@@ -15398,25 +15413,6 @@
    "ar_title": "NVIDIA وMeta توسعان التعاون حول نماذج Muse مع استثمار 3 مليارات دولار",
    "ar_summary": "أعلنت NVIDIA وMeta توسيع شراكتهما لتحسين أداء الاستدلال والتدريب لعائلة نماذج Muse، وستستثمر NVIDIA 3 مليارات دولار في طرح أسهم Meta.",
    "ai": true
-  },
-  {
-   "id": "42a0e145db67",
-   "company": "apple",
-   "kind": "blog",
-   "title": "Siri AI is available in more languages starting today",
-   "summary": "",
-   "url": "https://www.apple.com/newsroom/2026/10/siri-ai-is-available-in-more-languages-starting-today/",
-   "image": null,
-   "published": "2026-10-26T18:37:30Z",
-   "found": "2026-11-03T19:05:44Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "ar_detail": true,
-   "ar_title": "Siri AI تتوفر بلغات أكثر بدءًا من اليوم",
-   "ar_summary": "مع تحديثات 27.2 توسعت Siri AI لتشمل الفرنسية واليابانية والكورية والبرتغالية والإسبانية، بنسخة تجريبية وغير متاحة في الاتحاد الأوروبي.",
-   "ai": true,
-   "img_tried": true
   }
  ]
 }
