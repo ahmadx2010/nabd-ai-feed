@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T18:07:39Z",
+ "updated": "2026-12-03T18:16:48Z",
  "categories": [
   {
    "key": "big",
@@ -386,6 +386,20 @@
  },
  "items": [
   {
+   "id": "b1ee197df4b0",
+   "company": "microsoft",
+   "kind": "blog",
+   "title": "A philosopher’s take on AI: Responsibility must rest in human hands",
+   "summary": "The post A philosopher’s take on AI: Responsibility must rest in human hands appeared first on Source .",
+   "url": "https://news.microsoft.com/source/emea/features/a-philosophers-take-on-ai-responsibility-must-rest-in-human-hands/",
+   "image": "https://news.microsoft.com/source/emea/wp-content/uploads/2026/12/hero_image-1-scaled.jpg",
+   "published": "2026-12-03T18:08:41Z",
+   "found": "2026-12-03T18:16:48Z",
+   "importance": 0,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
    "id": "bbcf717f9eec",
    "company": "gemini",
    "kind": "blog",
@@ -396,6 +410,21 @@
    "published": "2026-12-03T18:00:00Z",
    "found": "2026-12-03T18:07:39Z",
    "importance": 2,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
+   "id": "f66e56cdc92a",
+   "company": "googlelabs",
+   "kind": "blog",
+   "title": "Try Pillowfort, an experimental game creation tool built with game creators",
+   "summary": "Meet Pillowfort YouTube video",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/thumbnail_pillowfort_still.max-600x600.format-webp.webp",
+   "published": "2026-12-03T18:00:00Z",
+   "found": "2026-12-03T18:16:48Z",
+   "importance": 0,
    "detail": true,
    "fetched": true,
    "img_tried": true
@@ -610,6 +639,21 @@
    "img_tried": true
   },
   {
+   "id": "ec02305e0a9f",
+   "company": "openai",
+   "kind": "blog",
+   "title": "How we measure alignment",
+   "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+   "url": "https://openai.com/index/how-we-measure-alignment",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/4ZS0o1ptFdm4gcLSp43XqE/adba41479316613ef5e7f5dc0c80d873/how-we-measure-alignment-social.png?w=1600&h=900&fit=fill",
+   "published": "2026-12-03T12:00:00Z",
+   "found": "2026-12-03T18:16:48Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
    "id": "89c5d2b005a4",
    "company": "huggingface",
    "kind": "blog",
@@ -683,6 +727,21 @@
    "ar_title": "HyperTransport: تحكم سريع في نماذج توليد الصور من النصوص",
    "ar_summary": "تقترح أبحاث Apple إطار HyperTransport، وهو شبكة فائقة تولّد معاملات التوجيه لنماذج الصور مباشرة في تمريرة واحدة، أسرع بين 3600 و7000 مرة من الضبط لكل مفهوم على حدة.",
    "ai": true
+  },
+  {
+   "id": "60c467420047",
+   "company": "bfl",
+   "kind": "blog",
+   "title": "Introducing FLUX 3.1 Image",
+   "summary": "FLUX 3.1 Image is the fastest frontier image model in the world.",
+   "url": "https://bfl.ai/blog/flux-3-1",
+   "image": "https://bfl.ai/blog/flux-3-1/hero-collage.webp",
+   "published": "2026-12-03T00:00:00Z",
+   "found": "2026-12-03T18:16:48Z",
+   "importance": 2,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "4f4cd8230eaa",
@@ -15331,77 +15390,6 @@
    "ai": true,
    "detail": true,
    "fetched": true
-  },
-  {
-   "id": "e66e9796ba6b",
-   "company": "deepmind",
-   "kind": "blog",
-   "title": "Beyond tree cover: mapping the world’s forest types",
-   "summary": "A global map categorizing every 10-meter patch of land on Earth into distinct forest types.",
-   "url": "https://deepmind.google/blog/beyond-tree-cover-mapping-the-worlds-forest-types/",
-   "image": "https://lh3.googleusercontent.com/Et3g0tNB_bC00f6cP94Y40QbqshCvf7_fg_gRVfZQoeVSc3Hn9g6jIenf1udZdACY4x-wpY_5tyy_LznFSlu0yhGCqfxKos6QFRRj4lad_hQHOBV8Q=w528-h297-n-nu-rw-lo",
-   "published": "2026-10-22T14:30:24Z",
-   "found": "2026-11-03T18:30:31Z",
-   "importance": 1,
-   "fetched": true,
-   "ar_detail": true,
-   "ar_title": "ما بعد الغطاء الشجري: خريطة لأنواع الغابات في العالم",
-   "ar_summary": "خريطة عالمية تصنف كل قطعة أرض بدقة 10 أمتار إلى أنواع مختلفة من الغابات.",
-   "ai": true
-  },
-  {
-   "id": "0d155a8c6750",
-   "company": "nvidia",
-   "kind": "blog",
-   "title": "Cloud Deployment Incoming: ‘Call of Duty: Modern Warfare 4’ Arrives on GeForce NOW",
-   "summary": "Lock in and load out this GFN Thursday. Call of Duty: Modern Warfare 4 arrives on GeForce NOW at launch, bringing a new campaign, multiplayer action and DMZ, high-stakes extraction mode to supported devices. The campaign also gets an enhanced look: GeForce RTX 5080-class performance arrives for Ultimate members, bringing support for ray-tracing features in […]",
-   "url": "https://blogs.nvidia.com/blog/geforce-now-thursday-call-of-duty-modern-warfare-4/",
-   "image": "https://blogs.nvidia.com/wp-content/uploads/2026/10/Call-Of-Duty-Modern-Warfare-4.jpg",
-   "published": "2026-10-22T13:00:20Z",
-   "found": "2026-11-03T18:30:31Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "ar_detail": true,
-   "ar_title": "Call of Duty: Modern Warfare 4 تصل إلى GeForce NOW عند الإطلاق",
-   "ar_summary": "تصل لعبة Call of Duty: Modern Warfare 4 إلى GeForce NOW مع أداء بمستوى RTX 5080 لأعضاء Ultimate، إضافة إلى ست ألعاب جديدة هذا الأسبوع.",
-   "ai": true
-  },
-  {
-   "id": "8eb5c126f8cf",
-   "company": "nvidia",
-   "kind": "blog",
-   "title": "Leading European Financial Services Organizations Embrace Open Models to Build Proprietary Intelligence",
-   "summary": "At GTC Berlin, banks, payment companies and financial data providers are showing what production-scale intelligence looks like — built on NVIDIA accelerated computing, powered by open weight models and running on their own infrastructure. Revolut is rebuilding its technology stack on a single foundation model PRAGMA, powered by NVIDIA accelerated computing. Using the NVIDIA cuDF […]",
-   "url": "https://blogs.nvidia.com/blog/european-financial-services-organizations-open-models-proprietary-intelligence/",
-   "image": "https://blogs.nvidia.com/wp-content/uploads/2026/10/Financial-Services-NVIDIA-Open-Models.jpg",
-   "published": "2026-10-22T05:00:56Z",
-   "found": "2026-11-03T18:30:31Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "ar_detail": true,
-   "ar_title": "مؤسسات مالية أوروبية تتبنى النماذج المفتوحة لبناء ذكاء خاص بها",
-   "ar_summary": "في GTC برلين، تعرض بنوك وشركات مدفوعات بناء أنظمتها على حوسبة NVIDIA ونماذج مفتوحة الأوزان تعمل على بنيتها الخاصة.",
-   "ai": true
-  },
-  {
-   "id": "381130e24d54",
-   "company": "nvidia",
-   "kind": "blog",
-   "title": "NVIDIA Cosmos Opens New Tools to Train, Evaluate and Deploy World Models",
-   "summary": "To help developers rapidly build world models, which help physical AI systems understand and simulate the real world, NVIDIA has expanded the Cosmos platform with new training tools, simulation checkpoints and Cosmos Data Factory blueprints. Ranking top five on six different open models leaderboards, the NVIDIA Cosmos platform gives world model builders the frontier open […]",
-   "url": "https://blogs.nvidia.com/blog/cosmos-open-train-evaluate-deploy-world-models/",
-   "image": "https://blogs.nvidia.com/wp-content/uploads/2026/10/NVIDIA-Cosmos-New-Tools-2026.jpg",
-   "published": "2026-10-22T05:00:27Z",
-   "found": "2026-11-03T18:30:31Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "ar_detail": true,
-   "ar_title": "NVIDIA Cosmos تفتح أدوات جديدة لتدريب وتقييم ونشر نماذج العالم",
-   "ar_summary": "وسّعت NVIDIA منصة Cosmos بأدوات تدريب ونقاط فحص للمحاكاة ومخططات Cosmos Data Factory لمساعدة المطورين على بناء نماذج العالم للذكاء الاصطناعي المادي.",
-   "ai": true
   }
  ]
 }
