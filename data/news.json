@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T01:28:50Z",
+ "updated": "2026-12-03T01:47:58Z",
  "categories": [
   {
    "key": "big",
@@ -398,7 +398,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "بناء تطبيق Pico Cam باستخدام Codex",
+   "ar_summary": "يروي المطوّر Soon Tiac Ching كيف صنع تطبيق الكاميرا Pico Cam بمساعدة Codex، بما في ذلك صوت قرص الفلتر المستخرج من تسجيل مشط.",
+   "ai": true
   },
   {
    "id": "4f4cd8230eaa",
@@ -1239,10 +1243,14 @@
    "image": "https://images.ctfassets.net/kftzwdyauwt9/49alAjopOl34PzTn0GIOM5/971425960e00216d7f99e56ed24f5c2c/GoDaddy-SEO-1920x1080.png?w=1600&h=900&fit=fill",
    "published": "2026-12-02T00:00:00Z",
    "found": "2026-12-03T01:28:50Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "كيف تدمج GoDaddy نظام OpenAI Daybreak في عملها الأمني اليومي",
+   "ar_summary": "تستخدم GoDaddy نظام OpenAI Daybreak لتسريع مراجعة الشيفرة وفرز الثغرات وتعزيز اختبار الاختراق ودمج الاختبار الأمني في تطوير المنتجات.",
+   "ai": true
   },
   {
    "id": "f9f78bf75028",
@@ -1254,10 +1262,14 @@
    "image": "https://images.ctfassets.net/kftzwdyauwt9/3ksS0jxpSfU2GlhRNkymbX/7a6b25716dd2ad69bacd76ec317856ea/momentic-quiet-repeat-seo.png?w=1600&h=900&fit=fill",
    "published": "2026-12-02T00:00:00Z",
    "found": "2026-12-03T01:28:50Z",
-   "importance": 1,
+   "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "Momentic تبني اختبارات برمجية تتكيف مع تغيّر المنتجات باستخدام نماذج OpenAI",
+   "ar_summary": "تعتمد Momentic على GPT-6.2 Sol وGPT-6 Luna لتشغيل وكلاء يختبرون سير العمل ويكتشفون الأخطاء ويشخّصون الإخفاقات، ما يتيح للمهندسين التركيز على البناء.",
+   "ai": true
   },
   {
    "id": "5633b5e86b83",
