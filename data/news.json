@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T20:43:13Z",
+ "updated": "2026-12-03T20:52:20Z",
  "categories": [
   {
    "key": "big",
@@ -898,6 +898,21 @@
    "published": "2026-12-03T00:00:00Z",
    "found": "2026-12-03T20:34:05Z",
    "importance": 1,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
+   "id": "c65f72bef17d",
+   "company": "apple",
+   "kind": "blog",
+   "title": "Statistically Optimal and Near Linear Time Hypothesis Selection",
+   "summary": "In hypothesis selection we are given n distributions q_1, …, q_n on a countable domain X and samples from an unknown distribution p. The goal is a distribution q with TV(p, q) ≤ α min_i TV(p, q_i) + ε. The factor α = 2 is optimal for algorithms using a number of samples from p that is independent of |X|, and in general only improper learners achieve it. We give a learner that achieves α = 2 with…",
+   "url": "https://machinelearning.apple.com/research/optimal-hypothesis-selection",
+   "image": "https://mlr.cdn-apple.com/media/Home_1200x630_48225d82e9.png",
+   "published": "2026-12-03T00:00:00Z",
+   "found": "2026-12-03T20:52:20Z",
+   "importance": 0,
    "detail": true,
    "fetched": true,
    "img_tried": true
@@ -15384,25 +15399,6 @@
    "ar_title": "صعود «الشركة ذاتية القيادة» كما تراه Replit",
    "ar_summary": "تتوقع Replit أن تصبح كل شركات Fortune 500 «ذاتية القيادة» بحلول نهاية 2030، حيث تنفذ الوكلاء المهام ويحدد البشر الأهداف.",
    "ai": true
-  },
-  {
-   "id": "4cd82f931931",
-   "company": "apple",
-   "kind": "blog",
-   "title": "GHARP: Real-Time Gaussian Head Animation from Large-Scale Reconstruction Prior",
-   "summary": "We present GHARP (Real-time Gaussian Head Animation from Large-scale Reconstruction Prior), a method that animates 3D human heads in real time from a few input images of a subject and a driving expression signal. We decouple the problem into an identity stage that builds a representation of the subject’s geometry and appearance offline, and an animation stage that predicts expression-dependent…",
-   "url": "https://machinelearning.apple.com/research/gharp-head-animation",
-   "image": "https://mlr.cdn-apple.com/media/Home_1200x630_48225d82e9.png",
-   "published": "2026-10-26T00:00:00Z",
-   "found": "2026-11-03T18:30:31Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "ar_detail": true,
-   "ar_title": "GHARP: تحريك رؤوس ثلاثية الأبعاد في الزمن الحقيقي",
-   "ar_summary": "بحث من Apple يحرّك رؤوس بشرية ثلاثية الأبعاد في الزمن الحقيقي من صور قليلة، بأداء أسرع حتى 13 ضعفًا.",
-   "ai": true,
-   "img_tried": true
   }
  ]
 }
