@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T00:06:03Z",
+ "updated": "2026-12-03T00:16:08Z",
  "categories": [
   {
    "key": "big",
@@ -1167,10 +1167,14 @@
    "image": "https://devin.ai/images/blog/devin-in-aws-transform/headline.jpg",
    "published": "2026-12-02T00:00:00Z",
    "found": "2026-12-03T00:06:03Z",
-   "importance": 2,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "إطلاق Devin داخل AWS Transform: من الشيفرة المحدّثة إلى الإنتاج على AWS",
+   "ar_summary": "أعلنت Windsurf إطلاق Devin داخل AWS Transform، بحيث يمكن بدء جلسة Devin من محادثة المهمة ومراجعة طلبات السحب ونتائج الاختبارات ولقطات الشاشة في المهمة نفسها.",
+   "ai": true
   },
   {
    "id": "5633b5e86b83",
