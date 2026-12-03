@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T15:40:44Z",
+ "updated": "2026-12-03T15:58:58Z",
  "categories": [
   {
    "key": "big",
@@ -385,6 +385,21 @@
   }
  },
  "items": [
+  {
+   "id": "c794660dc50f",
+   "company": "huggingface",
+   "kind": "blog",
+   "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+   "summary": "",
+   "url": "https://huggingface.co/blog/allenai/molmo3",
+   "image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/mpLewATi6p_otMCAqA1eR.png",
+   "published": "2026-12-03T15:55:32Z",
+   "found": "2026-12-03T15:58:58Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
   {
    "id": "615528d77ad9",
    "company": "mistral",
@@ -2916,6 +2931,21 @@
    "ar_title": "إطلاق لوحة قياس أداء llama.cpp لمعالجات AMD Ryzen وRadeon على Hugging Face",
    "ar_summary": "أطلقت Hugging Face لوحة بيانات عامة لتتبع أداء الاستدلال المحلي عبر llama.cpp على عتاد AMD Ryzen وRadeon. تتيح مقارنة النماذج والإصدارات وأنواع التكميم ومتابعة الأداء مع الوقت.",
    "ai": true
+  },
+  {
+   "id": "51d9ddcebf6c",
+   "company": "minimax",
+   "kind": "blog",
+   "title": "MiniMax M4: The Intelligence Frontier Under Compute Constraints - MiniMax Research",
+   "summary": "Allow us to introduce MiniMax M4. Natively multimodal with 2.74 trillion total parameters, 66 billion active parameters per token, and a 1-million-token context window, it is the most intelligent model we have ever trained.",
+   "url": "https://www.minimax.io/blog/m4",
+   "image": "https://file.cdn.minimax.io/public/m4-film-20261202-test1111/final-frame.jpg?x-oss-process=image/format,webp",
+   "published": "2026-11-26T08:00:00Z",
+   "found": "2026-12-03T15:58:58Z",
+   "importance": 2,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "d3aa48daa62d",
@@ -15359,43 +15389,6 @@
    "ar_summary": "دليل عملي لتحليل أداء الاستدلال على Trainium باستخدام torch.profiler وNeuron Explorer.",
    "ai": true,
    "img_tried": true
-  },
-  {
-   "id": "1778fb273dbb",
-   "company": "google",
-   "kind": "blog",
-   "title": "Southeast Asia’s digital economy to hit $368 billion",
-   "summary": "Cover image for the e-Conomy SEA 2026 report titled Building the intelligent economy by Google, Temasek, and Bain and Company. A 3D illustration features a glowing yellow star surrounded by miniature scenes representing digital sectors, including data cen",
-   "url": "https://blog.google/company-news/inside-google/around-the-globe/google-asia/e-conomy-sea-report-2026/",
-   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/e-Conomy_SEA_hero.max-600x600.format-webp.webp",
-   "published": "2026-10-21T04:00:00Z",
-   "found": "2026-11-03T18:30:31Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "ar_detail": true,
-   "ar_title": "اقتصاد جنوب شرق آسيا الرقمي يبلغ 368 مليار دولار",
-   "ar_summary": "يتوقع تقرير e-Conomy SEA من Google وTemasek وBain نمو الاقتصاد الرقمي 17% في 2026 مدفوعاً بالذكاء الاصطناعي التوليدي.",
-   "ai": true
-  },
-  {
-   "id": "68027f97a084",
-   "company": "apple",
-   "kind": "blog",
-   "title": "Pixels to Tokens: Token Space Efficient Active Learning for Low-Budget Semantic Segmentation",
-   "summary": "While foundation models and vision transformers (ViTs) have redefined visual representations, current active learning (AL) strategies for these backbones largely operate at the patch or region level, where annotation requirements remain high due to extensive pixel labeling. Extending ViT-based AL to the pixel-level, low-budget regime is uniquely challenging: with as little as one pixel query per…",
-   "url": "https://machinelearning.apple.com/research/pixels-tokens-active-learning",
-   "image": "https://mlr.cdn-apple.com/media/Home_1200x630_48225d82e9.png",
-   "published": "2026-10-21T00:00:00Z",
-   "found": "2026-11-10T22:46:52Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "من البكسلات إلى الرموز: تعلّم نشط فعّال لتجزئة الصور بميزانية وسوم منخفضة",
-   "ar_summary": "بحث من Apple يقدّم إطار TEAL للتعلّم النشط على مستوى البكسل باستخدام نماذج ViT، ويحقق نتائج قوية بعدد ضئيل جدًا من البكسلات الموسومة.",
-   "ai": true
   }
  ]
 }
