@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T20:52:20Z",
+ "updated": "2026-12-03T20:53:31Z",
  "categories": [
   {
    "key": "big",
@@ -398,7 +398,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "GitHub تطلق معاينة عامة للخط الزمني المركّز للمشكلات",
+   "ar_summary": "أطلقت GitHub بشكل تجريبي اختياري خطاً زمنياً مركّزاً للمشكلات (Issues) يعرض تعليقات أكثر وتحديثات رئيسية أولاً، مع إبقاء السجل الكامل في لوحة Activity.",
+   "ai": true
   },
   {
    "id": "0f31db0be004",
@@ -410,10 +414,14 @@
    "image": "https://blog.github.com/changelog-social/improvements.jpg",
    "published": "2026-12-03T20:05:47Z",
    "found": "2026-12-03T20:24:58Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "ربط Azure DevOps وTrello وCypress وخدمات أخرى بـ GitHub Copilot",
+   "ar_summary": "أضافت GitHub 17 موصلاً جديداً إلى Copilot، وهي خوادم MCP موثّقة من GitHub، بصيغة معاينة عامة، لتنضم إلى أكثر من 30 خدمة متاحة مثل Slack وFigma وSentry.",
+   "ai": true
   },
   {
    "id": "224ec509ec6d",
@@ -900,7 +908,11 @@
    "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "أبل تقدّم FastFrames: توليد فيديو بزمن استجابة تفاعلي",
+   "ar_summary": "بحث من أبل يقدّم FastFrames، عائلة نماذج انتشار فيديو ذاتية الانحدار تحقق زمن استجابة تفاعلياً دون التضحية بالجودة، عبر استبدال مكونات بطيئة مثل فك ترميز VAE وتحديث ذاكرة KV ببدائل خفيفة.",
+   "ai": true
   },
   {
    "id": "c65f72bef17d",
@@ -915,7 +927,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "اختيار الفرضيات بشكل مثالي إحصائياً وبزمن شبه خطي",
+   "ar_summary": "ورقة بحثية من أبل تقدّم خوارزمية لاختيار الفرضيات تحقق المعامل الأمثل α = 2 بعدد عينات O(log(n/δ)/ε²)، وتزيل العوامل اللوغاريتمية من نتائج سابقة.",
+   "ai": true
   },
   {
    "id": "4f4cd8230eaa",
