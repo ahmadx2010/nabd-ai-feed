@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T14:18:04Z",
+ "updated": "2026-12-03T14:36:17Z",
  "categories": [
   {
    "key": "big",
@@ -441,6 +441,21 @@
    "published": "2026-12-03T14:00:06Z",
    "found": "2026-12-03T14:18:04Z",
    "importance": 0,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
+   "id": "cf4c73d79350",
+   "company": "openai",
+   "kind": "blog",
+   "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+   "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+   "url": "https://openai.com/business/customer-stories/intuit",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/2L72uPoBSjK97itM3XrvHr/8c94fd50ce5f79ed125d5791815b46a7/Intuit-NightFalcon-SEO.png?w=1600&h=900&fit=fill",
+   "published": "2026-12-03T14:00:00Z",
+   "found": "2026-12-03T14:36:17Z",
+   "importance": 0,
+   "detail": true,
    "fetched": true,
    "img_tried": true
   },
@@ -15359,25 +15374,6 @@
    "ar_detail": true,
    "ar_title": "تعزيز تقييم أمان الذكاء الاصطناعي عبر مراجعة طرف ثالث مستقل",
    "ar_summary": "شاركت Amazon منظمة AVERI لمراجعة جودة اختبارات الأمان الداخلية لنماذجها، وأجرت أربعة تغييرات استجابة لنتائجها.",
-   "ai": true,
-   "img_tried": true
-  },
-  {
-   "id": "d3ec3a595c33",
-   "company": "copilot",
-   "kind": "blog",
-   "title": "How 3 Java Champions are using GitHub Copilot for increased productivity",
-   "summary": "Three Java Champions share how they use GitHub Copilot to solve problems, accelerate development, and keep humans responsible for the results. The post How 3 Java Champions are using GitHub Copilot for increased productivity appeared first on The GitHub Blog .",
-   "url": "https://github.blog/ai-and-ml/github-copilot/how-3-java-champions-are-using-github-copilot-for-increased-productivity/",
-   "image": null,
-   "published": "2026-10-20T16:05:03Z",
-   "found": "2026-11-03T19:05:44Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "ar_detail": true,
-   "ar_title": "كيف يستخدم ثلاثة من أبطال Java أداة GitHub Copilot لزيادة الإنتاجية",
-   "ar_summary": "يشارك ثلاثة خبراء Java أمثلة وممارسات لاستخدام Copilot مع إبقاء المسؤولية على المطور.",
    "ai": true,
    "img_tried": true
   }
