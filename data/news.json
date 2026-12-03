@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T01:02:06Z",
+ "updated": "2026-12-03T01:10:32Z",
  "categories": [
   {
    "key": "big",
@@ -1002,7 +1002,9 @@
    "ar_detail": true,
    "ar_title": "رموز الذكاء الاصطناعي (Tokens) موضحة: تكلفة كل طلب",
    "ar_summary": "مقال تعريفي من Perplexity يشرح ما هي الرموز (Tokens) في نماذج الذكاء الاصطناعي وكيف تحدد تكلفة كل طلب.",
-   "ai": true
+   "ai": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "71405e64ef6d",
