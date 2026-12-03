@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T17:58:30Z",
+ "updated": "2026-12-03T18:07:39Z",
  "categories": [
   {
    "key": "big",
@@ -385,6 +385,21 @@
   }
  },
  "items": [
+  {
+   "id": "bbcf717f9eec",
+   "company": "gemini",
+   "kind": "blog",
+   "title": "Introducing mid-conversation instructions in the Gemini API",
+   "summary": "Mid-conversation instruction and tool changes preview",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-api-mid-conversation-updates/",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_light_1a_horizon_2784x1566.max-600x600.format-webp.webp",
+   "published": "2026-12-03T18:00:00Z",
+   "found": "2026-12-03T18:07:39Z",
+   "importance": 2,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
   {
    "id": "965a332eb5ef",
    "company": "nvidia",
@@ -15386,24 +15401,6 @@
    "ar_detail": true,
    "ar_title": "NVIDIA Cosmos تفتح أدوات جديدة لتدريب وتقييم ونشر نماذج العالم",
    "ar_summary": "وسّعت NVIDIA منصة Cosmos بأدوات تدريب ونقاط فحص للمحاكاة ومخططات Cosmos Data Factory لمساعدة المطورين على بناء نماذج العالم للذكاء الاصطناعي المادي.",
-   "ai": true
-  },
-  {
-   "id": "761a1716cf64",
-   "company": "nvidia",
-   "kind": "blog",
-   "title": "How Companies Are Using NVIDIA DSX to Break the Power Bottleneck",
-   "summary": "Companies around the world are building on the NVIDIA DSX AI Factory Platform to plan, simulate and run the grid and the AI factory as one system, from the substation to the rack. Their adoption of the platform responds to an acute problem. Power is now the biggest bottleneck in infrastructure. More than $300 billion […]",
-   "url": "https://blogs.nvidia.com/blog/dsx-power/",
-   "image": "https://blogs.nvidia.com/wp-content/uploads/2026/10/dsx-ai-factory-platform.jpg",
-   "published": "2026-10-22T05:00:25Z",
-   "found": "2026-11-03T18:30:31Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "ar_detail": true,
-   "ar_title": "كيف تستخدم الشركات NVIDIA DSX لكسر عنق زجاجة الطاقة",
-   "ar_summary": "تعتمد شركات منصة NVIDIA DSX للمصانع الذكية لتخطيط ومحاكاة وتشغيل الشبكة الكهربائية ومصنع الذكاء الاصطناعي كنظام واحد.",
    "ai": true
   }
  ]
