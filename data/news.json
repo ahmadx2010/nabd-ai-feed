@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T05:08:42Z",
+ "updated": "2026-12-03T05:37:06Z",
  "categories": [
   {
    "key": "big",
@@ -395,10 +395,14 @@
    "image": "https://cdn-uploads.huggingface.co/production/uploads/651ed3351719ac0cec1e8991/SVoG1rAQtaQMihUK_P5RG.gif",
    "published": "2026-12-03T05:01:31Z",
    "found": "2026-12-03T05:08:42Z",
-   "importance": 2,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "VisionPsy2: نماذج رؤية-لغة أقل من مليار معامل للتشغيل على الأجهزة",
+   "ar_summary": "أعلن فريق Tether AI Research عن VisionPsy2، جيل جديد من نماذج الرؤية واللغة الخفيفة التي تعمل مباشرة على الهاتف، بنموذجين: VisionPsy2-850M وVisionPsy2-490M، يتفوقان على نماذج أكبر بكثير.",
+   "ai": true
   },
   {
    "id": "7914c3fb48a4",
