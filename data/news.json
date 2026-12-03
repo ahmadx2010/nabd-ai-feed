@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T22:05:32Z",
+ "updated": "2026-12-03T22:24:30Z",
  "categories": [
   {
    "key": "big",
@@ -602,10 +602,14 @@
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AI_Recap_November_hero.max-600x600.format-webp.webp",
    "published": "2026-12-03T17:00:00Z",
    "found": "2026-12-03T22:05:32Z",
-   "importance": 2,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "حصاد أخبار الذكاء الاصطناعي من غوغل في نوفمبر 2026",
+   "ar_summary": "نشرت غوغل ملخصاً لأبرز إعلانات الذكاء الاصطناعي في نوفمبر، وفي مقدمتها إطلاق Gemini 4 Neon وCarbon وHydrogen، إلى جانب Genie 4 وGemini Omni 1.2 Flash.",
+   "ai": true
   },
   {
    "id": "2823d63cdd31",
