@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T05:37:06Z",
+ "updated": "2026-12-03T14:08:53Z",
  "categories": [
   {
    "key": "big",
@@ -385,6 +385,21 @@
   }
  },
  "items": [
+  {
+   "id": "615528d77ad9",
+   "company": "mistral",
+   "kind": "blog",
+   "title": "Mistral Crash Dynamics (Crashtral): physics foundation model",
+   "summary": "Mistral Crash Dynamics, aka Crashtral, predicts full-vehicle crash trajectories in seconds with millimeter-scale accuracy.",
+   "url": "https://mistral.ai/news/mistral-crash-dynamics/",
+   "image": "https://mistral.ai/cms-media/api/media/file/Thumbnail-Blog%20(1).png",
+   "published": "2026-12-03T14:08:53Z",
+   "found": "2026-12-03T14:08:53Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
   {
    "id": "89c5d2b005a4",
    "company": "huggingface",
@@ -2674,6 +2689,21 @@
    "ar_title": "أبحاث Apple: كفاءة التقليم المنظم في التدريب المسبق للنماذج اللغوية الصغيرة",
    "ar_summary": "يقترح باحثون طريقة IDEA Prune التي تدمج تدريب نموذج أكبر وتقليمه واستعادة أدائه في مسار واحد، وتتفوق على التدريب التقليدي للنماذج الصغيرة.",
    "ai": true
+  },
+  {
+   "id": "8e49ed977203",
+   "company": "huggingface",
+   "kind": "blog",
+   "title": "Evaluating agents entirely on the Hub",
+   "summary": "",
+   "url": "https://huggingface.co/blog/agent-evals-on-the-hub",
+   "image": "https://huggingface.co/blog/assets/agent-evals-on-the-hub/thumbnail.png",
+   "published": "2026-11-28T00:00:00Z",
+   "found": "2026-12-03T14:08:53Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "e60e9d4684f8",
@@ -15360,44 +15390,6 @@
    "ar_title": "سامسونغ تعرض أجهزة منزلية بالذكاء الاصطناعي في فعاليات The Brief العالمية",
    "ar_summary": "نظمت سامسونغ ندوات The Brief في خمس مناطق لعرض أجهزة منزلية ذكية تناسب كل بيئة.",
    "ai": true
-  },
-  {
-   "id": "84cd8d44e982",
-   "company": "huggingface",
-   "kind": "blog",
-   "title": "Hugging Face ❤️ TorchTPU: TPUs, Natively",
-   "summary": "",
-   "url": "https://huggingface.co/blog/hf-torchtpu",
-   "image": "https://huggingface.co/blog/assets/hf-torchtpu/thumbnail.png",
-   "published": "2026-10-20T00:00:00Z",
-   "found": "2026-11-03T18:30:31Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "ar_detail": true,
-   "ar_title": "Hugging Face تدعم TorchTPU: وحدات TPU بشكل أصيل",
-   "ar_summary": "مع TorchTPU أصبحت TPU جهازاً عادياً في PyTorch، وتعمل مكتبات Transformers وDiffusers عليها مباشرة.",
-   "ai": true,
-   "img_tried": true
-  },
-  {
-   "id": "f8471e3dcfd4",
-   "company": "cursor",
-   "kind": "blog",
-   "title": "Agent SDK",
-   "summary": "Define an agent as a folder of code, test it with evals, and deploy it to Cursor or your own infrastructure.",
-   "url": "https://cursor.com/changelog/agent-sdk",
-   "image": "https://ptht05hbb1ssoooe.public.blob.vercel-storage.com/OG%20Images/agent-sdk-changelog-og-krfALVPprmQ7C4sYpRVGoL7N2vR2pE.png",
-   "published": "2026-10-20T00:00:00Z",
-   "found": "2026-11-03T19:05:44Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "ar_detail": true,
-   "ar_title": "Cursor تطلق Agent SDK",
-   "ar_summary": "يتيح Agent SDK تعريف الوكيل كمجلد شيفرة واختباره بالتقييمات ونشره على Cursor أو بنيتك الخاصة.",
-   "ai": true,
-   "img_tried": true
   }
  ]
 }
