@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T01:47:58Z",
+ "updated": "2026-12-03T03:00:32Z",
  "categories": [
   {
    "key": "big",
@@ -385,6 +385,20 @@
   }
  },
  "items": [
+  {
+   "id": "7914c3fb48a4",
+   "company": "openai",
+   "kind": "video",
+   "title": "One more round of ideas | OpenAI at AWS re:Invent",
+   "summary": "Good company. Plenty to talk about. Keeping the conversations going after hours at AWS re:Invent. https://openai.com/events/aws-reinvent/",
+   "url": "https://www.youtube.com/shorts/4WYkWDsXSRI",
+   "image": "https://i1.ytimg.com/vi/4WYkWDsXSRI/hqdefault.jpg",
+   "published": "2026-12-03T02:47:25Z",
+   "found": "2026-12-03T03:00:32Z",
+   "importance": 0,
+   "fetched": true,
+   "img_tried": true
+  },
   {
    "id": "d8793150d128",
    "company": "openai",
