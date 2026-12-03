@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T03:00:32Z",
+ "updated": "2026-12-03T03:19:48Z",
  "categories": [
   {
    "key": "big",
@@ -397,7 +397,11 @@
    "found": "2026-12-03T03:00:32Z",
    "importance": 0,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "جولة أخرى من الأفكار | OpenAI في AWS re:Invent",
+   "ar_summary": "فيديو قصير من OpenAI يعرض استمرار النقاشات بعد ساعات الحضور الرسمية في مؤتمر AWS re:Invent، ضمن مشاركة الشركة في الحدث.",
+   "ai": true
   },
   {
    "id": "d8793150d128",
