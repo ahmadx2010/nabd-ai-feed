@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T18:36:35Z",
+ "updated": "2026-12-03T19:02:37Z",
  "categories": [
   {
    "key": "big",
@@ -685,6 +685,21 @@
    "ar_title": "Intuit وOpenAI تبنيان NightFalcon لتأمين مسارات العمل المعقدة",
    "ar_summary": "يجمع NightFalcon سياق أعمال Intuit مع قدرات OpenAI السيبرانية لأتمتة التحقيقات وتوجيه المعالجة. وأفادت Intuit بأن 87% من نتائجه كانت ثغرات مؤكدة تم إصلاحها.",
    "ai": true
+  },
+  {
+   "id": "7269235ed2cd",
+   "company": "gemini",
+   "kind": "blog",
+   "title": "3 Gemini holiday trends — and prompts to try",
+   "summary": "Three angled card overlays side-by-side: wrapped holiday presents under a tree on the left, a person taking a photo of cooking ingredients with a smartphone in the center, and a view of a city from an airplane window with a text prompt on the right.",
+   "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_Holiday_Trends.max-600x600.format-webp.webp",
+   "published": "2026-12-03T14:00:00Z",
+   "found": "2026-12-03T19:02:37Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "f291d67956b8",
@@ -1437,6 +1452,21 @@
    "ar_title": "رموز الذكاء الاصطناعي (Tokens) موضحة: تكلفة كل طلب",
    "ar_summary": "مقال تعريفي من Perplexity يشرح ما هي الرموز (Tokens) في نماذج الذكاء الاصطناعي وكيف تحدد تكلفة كل طلب.",
    "ai": true,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
+   "id": "a2e39694c126",
+   "company": "elevenlabs",
+   "kind": "blog",
+   "title": "NerdWallet now reaches new insurance leads in under a minute with ElevenAgents",
+   "summary": "NerdWallet's AI agent on ElevenAgents calls insurance shoppers within a minute of a quote request and hands qualified leads to licensed agents.",
+   "url": "https://elevenlabs.io/blog/nerdwallet",
+   "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/6gva4j3u4aa-elevenlabs-x-nerdwallet-cover.webp",
+   "published": "2026-12-02T12:00:00Z",
+   "found": "2026-12-03T19:02:37Z",
+   "importance": 0,
+   "detail": true,
    "fetched": true,
    "img_tried": true
   },
@@ -15373,44 +15403,6 @@
    "ar_title": "كازاخستان توسّع قدراتها الحاسوبية لمستقبلها في الذكاء الاصطناعي",
    "ar_summary": "تزامنًا مع زيارة Jensen Huang إلى أستانا، أعلنت NVIDIA عن انتقال منظومة الذكاء الاصطناعي في كازاخستان من الخطط إلى التنفيذ في البنية والنماذج والتطبيقات.",
    "ai": true
-  },
-  {
-   "id": "6430909168b5",
-   "company": "huggingface",
-   "kind": "blog",
-   "title": "Does Your Model Run on AWS Trainium? Look It Up",
-   "summary": "",
-   "url": "https://huggingface.co/blog/torch-neuronx-model-support",
-   "image": "https://huggingface.co/blog/assets/torch-neuronx-model-support/thumbnail.jpg",
-   "published": "2026-10-23T00:00:00Z",
-   "found": "2026-11-03T18:30:31Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "ar_detail": true,
-   "ar_title": "هل يعمل نموذجك على AWS Trainium؟ ابحث عنه",
-   "ar_summary": "أطلق Hugging Face مساحة تبين النماذج الشائعة التي تعمل دون تعديل على AWS Trainium عبر torch-neuronx.",
-   "ai": true,
-   "img_tried": true
-  },
-  {
-   "id": "95eb6975ad24",
-   "company": "huggingface",
-   "kind": "blog",
-   "title": "Turning Database Grading into RL Rewards: Post-Training Agents with ThinkingBox",
-   "summary": "",
-   "url": "https://huggingface.co/blog/microsoft/thinkingbox-training",
-   "image": "https://cdn-uploads.huggingface.co/production/uploads/64b8491203124195cd795cad/oS8I8qx7iBS8EcNIXR3q9.png",
-   "published": "2026-10-22T22:24:34Z",
-   "found": "2026-11-03T18:30:31Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "ar_detail": true,
-   "ar_title": "تحويل تقييم قواعد البيانات إلى مكافآت تعلم معزز لتدريب الوكلاء عبر ThinkingBox",
-   "ar_summary": "تعرض Microsoft وHugging Face كيف يمكن استخدام فحص حالة قاعدة البيانات النهائية كمكافأة لتدريب الوكلاء، مما رفع متوسط نجاح Qwen3.8-27B من 51.70% إلى 60.78%.",
-   "ai": true,
-   "img_tried": true
   }
  ]
 }
