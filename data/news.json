@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T15:59:10Z",
+ "updated": "2026-12-04T16:16:52Z",
  "categories": [
   {
    "key": "big",
@@ -385,6 +385,21 @@
   }
  },
  "items": [
+  {
+   "id": "b63b64f13a6a",
+   "company": "openai",
+   "kind": "video",
+   "title": "How GoDaddy scales security with OpenAI Daybreak",
+   "summary": "“It’s not humanly possible to scale security at the pace at which we are moving.” GoDaddy CISO Sarath Geethakumar shares how his team is using AI to help security keep pace with product development, from product design and threat modeling to code review and automated penetration testing. With OpenAI Daybreak, GoDaddy is bringing AI into everyday security work to help protect the millions of…",
+   "url": "https://www.youtube.com/watch?v=82q_tzFR-BI",
+   "image": "https://i1.ytimg.com/vi/82q_tzFR-BI/hqdefault.jpg",
+   "published": "2026-12-04T16:00:37Z",
+   "found": "2026-12-04T16:16:52Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
   {
    "id": "294380d1fa5d",
    "company": "huggingface",
@@ -15407,24 +15422,6 @@
    "importance": 2,
    "ar_title": "XREAL AURA: أول نظارات XR سلكية بنظام Android XR للعمل والترفيه",
    "ar_summary": "أطلقت غوغل وXREAL نظارات AURA، أول نظارات واقع ممتد سلكية تعمل بنظام Android XR وتدعم Gemini، والطلب متاح من اليوم في عدة دول.",
-   "ai": true,
-   "detail": true,
-   "fetched": true,
-   "ar_detail": true
-  },
-  {
-   "id": "d532f885a7b9",
-   "company": "google",
-   "kind": "blog",
-   "title": "Build and manage Connected Apps in one place",
-   "summary": "A split-screen graphic showing a Google search interface connecting to Gemini to confirm a dinner reservation.",
-   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/connected-apps-one-place/",
-   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_ConnectedApps_1027_2.max-600x600.format-webp.webp",
-   "published": "2026-10-28T17:00:00Z",
-   "found": "2026-11-03T18:30:31Z",
-   "importance": 1,
-   "ar_title": "غوغل تطلق منصة Connected Apps لبناء وإدارة التطبيقات المرتبطة بالبحث وGemini",
-   "ar_summary": "أطلقت غوغل نسخة تجريبية من منصة موحدة للمطورين لبناء تطبيقات تعمل داخل البحث وتطبيق Gemini، مع شركاء جدد مثل Adobe وCalm وPeloton.",
    "ai": true,
    "detail": true,
    "fetched": true,
