@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T22:05:23Z",
+ "updated": "2026-12-04T22:41:06Z",
  "categories": [
   {
    "key": "big",
@@ -1767,6 +1767,21 @@
    "ar_title": "كيف تستعد Cognition لمستقبل التشفير بعد تحذير وكالة الأمن القومي",
    "ar_summary": "يكتب مسؤول الأمن في Cognition عن تحذير NSA من اكتشافات من شركات ذكاء اصطناعي رائدة تؤثر في بعض أنظمة التشفير، ويشرح خطوات الشركة للانتقال إلى التشفير ما بعد الكمّي وتوصياته.",
    "ai": true
+  },
+  {
+   "id": "72aea8c7bfc8",
+   "company": "microsoft",
+   "kind": "blog",
+   "title": "Who controls AI in the classroom? What families and schools can expect from Microsoft",
+   "summary": "The post Who controls AI in the classroom? What families and schools can expect from Microsoft appeared first on Source .",
+   "url": "https://blogs.microsoft.com/on-the-issues/2026/12/02/ai-for-schools-what-families-and-schools-can-expect-from-microsoft/",
+   "image": "https://blogs.microsoft.com/wp-content/uploads/sites/5/2026/12/image-8-1024x683.jpg",
+   "published": "2026-12-02T22:11:08Z",
+   "found": "2026-12-04T22:41:06Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "4f4cd8230eaa",
@@ -15414,25 +15429,6 @@
    "ar_title": "Credit Saison تحقق عائدًا بنسبة 954% في تجربة ChatGPT Enterprise",
    "ar_summary": "حققت تجربة Credit Saison مع ChatGPT Enterprise عائدًا على الاستثمار بلغ 954%، وساعدت القيادات والموظفون على تعميم الاستخدام في الشركة.",
    "ai": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true
-  },
-  {
-   "id": "e1c742c1d925",
-   "company": "huggingface",
-   "kind": "blog",
-   "title": "Announcing Project ProtoStar: Making Publicly Funded Science AI-Ready",
-   "summary": "",
-   "url": "https://huggingface.co/blog/announcing-project-protostar",
-   "image": "https://huggingface.co/blog/assets/announcing-project-protostar/thumbnail.jpg",
-   "published": "2026-10-29T00:00:00Z",
-   "found": "2026-11-03T18:30:31Z",
-   "importance": 1,
-   "ar_title": "مشروع ProtoStar: جعل العلوم الممولة حكوميًا جاهزة للذكاء الاصطناعي",
-   "ar_summary": "أطلقت Hugging Face مع جامعات ومؤسسات مبادرة ProtoStar لإتاحة البيانات والنماذج والأكواد العلمية بصيغ جاهزة للذكاء الاصطناعي.",
-   "ai": true,
-   "detail": true,
    "fetched": true,
    "img_tried": true,
    "ar_detail": true
