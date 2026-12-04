@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T02:13:34Z",
+ "updated": "2026-12-04T02:14:37Z",
  "categories": [
   {
    "key": "big",
@@ -395,10 +395,14 @@
    "image": "https://blog.github.com/changelog-social/improvements.jpg",
    "published": "2026-12-04T01:29:34Z",
    "found": "2026-12-04T01:46:18Z",
-   "importance": 1,
+   "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "المصادقة من خادم إلى خادم في GitHub Copilot أصبحت متاحة للجميع",
+   "ar_summary": "أعلنت GitHub إتاحة المصادقة من خادم إلى خادم لـ Copilot بشكل عام، بعد أن كانت في المعاينة العامة منذ أكتوبر. تتيح للخدمات والوكلاء المبنية بحزمة Copilot SDK تنفيذ الطلبات نيابة عن المؤسسة دون الاعتماد على بيانات مستخدم مسجّل.",
+   "ai": true
   },
   {
    "id": "fe7f12bba6be",
@@ -448,10 +452,14 @@
    "image": "https://huggingface.co/blog/assets/qwen4/thumbnail.png",
    "published": "2026-12-04T00:00:00Z",
    "found": "2026-12-04T02:13:34Z",
-   "importance": 0,
+   "importance": 2,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "مرحبًا Qwen 4: ذكاء متقدم يعمل على الجهاز",
+   "ar_summary": "أطلق فريق Qwen التابع لعلي بابا نموذج Qwen4-35B-A3B على Hugging Face، وهو نموذج متعدد الوسائط بمعمارية MoE وسياق يصل إلى مليون رمز وبترخيص Apache-2.0، مع دعم فوري في أبرز أدوات التشغيل.",
+   "ai": true
   },
   {
    "id": "c42ad53669c7",
