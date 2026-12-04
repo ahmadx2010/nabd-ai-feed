@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T10:10:15Z",
+ "updated": "2026-12-04T10:38:24Z",
  "categories": [
   {
    "key": "big",
@@ -417,7 +417,11 @@
    "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "CodeQL 2.27.5 و2.27.6: دقة أعلى وتحديث JDK المضمّن",
+   "ar_summary": "أطلقت GitHub الإصدارين 2.27.5 و2.27.6 من CodeQL، وهما يضيفان كشف إلغاء التسلسل غير الآمن في Rust وتتبع مدخلات خوادم MCP، مع تحديث JDK المضمّن لمعالجة ثغرة Java4Shell.",
+   "ai": true
   },
   {
    "id": "51ae4dbed21d",
