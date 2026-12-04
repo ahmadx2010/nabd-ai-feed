@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T01:46:18Z",
+ "updated": "2026-12-04T02:13:34Z",
  "categories": [
   {
    "key": "big",
@@ -437,6 +437,21 @@
    "ar_title": "تحسينات صفحة نظرة عامة على طلبات السحب في GitHub للتعليقات والمراجعات",
    "ar_summary": "أطلقت GitHub تحسينات على صفحة Overview لطلبات السحب تتيح تحديث الفروع وإدارة قائمة الدمج ومتابعة التعليقات والمراجعات بسهولة أكبر. الصفحة متاحة في معاينة عامة.",
    "ai": true
+  },
+  {
+   "id": "dbb2285f26a4",
+   "company": "huggingface",
+   "kind": "blog",
+   "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+   "summary": "",
+   "url": "https://huggingface.co/blog/qwen4",
+   "image": "https://huggingface.co/blog/assets/qwen4/thumbnail.png",
+   "published": "2026-12-04T00:00:00Z",
+   "found": "2026-12-04T02:13:34Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "c42ad53669c7",
@@ -15398,25 +15413,6 @@
    "ar_detail": true,
    "ar_title": "كيف تساعد الشركات وكلاء الذكاء الاصطناعي على التعلم من بعضهم",
    "ar_summary": "بحثت Microsoft مع Keystone أكثر من 200 مؤسسة، ووجدت أن «العمود الفقري المعرفي» المشترك للوكلاء يرتبط بمكاسب أكبر في الهوامش.",
-   "ai": true,
-   "img_tried": true
-  },
-  {
-   "id": "db98bf59a6c7",
-   "company": "huggingface",
-   "kind": "blog",
-   "title": "Build specialized multimodal models with LFM3",
-   "summary": "",
-   "url": "https://huggingface.co/blog/LiquidAI/lfm3",
-   "image": "https://cdn-uploads.huggingface.co/production/uploads/644249b08443bce4c9890a0f/wEKXxH6qGa7vmHjn5KA-W.png",
-   "published": "2026-10-27T17:16:52Z",
-   "found": "2026-11-03T18:30:31Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "ar_detail": true,
-   "ar_title": "Liquid AI تطلق LFM3: نماذج متعددة الوسائط صغيرة للأجهزة الطرفية",
-   "ar_summary": "أطلقت Liquid AI عائلة LFM3 من ستة نماذج بحجم نحو 2 مليار معامل تغطي النص والرؤية والصوت على هيكل واحد.",
    "ai": true,
    "img_tried": true
   }
