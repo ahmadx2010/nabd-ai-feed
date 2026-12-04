@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T16:26:00Z",
+ "updated": "2026-12-04T16:45:11Z",
  "categories": [
   {
    "key": "big",
@@ -395,10 +395,14 @@
    "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/CommitmentTuning1_Continuum.png",
    "published": "2026-12-04T16:05:12Z",
    "found": "2026-12-04T16:26:00Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "ضبط الالتزام: تدريب نماذج الاستدلال دون شروحات مكتوبة للمنطق",
+   "ar_summary": "يقدّم باحثو Google عائلة من دوال الخسارة لما بعد التدريب تتحكم بها معلمة «الالتزام» تجمع بين التعلم المعزز والاحتمال الأقصى، وتتيح تعليم النماذج الاستدلال من أزواج سؤال وجواب فقط.",
+   "ai": true
   },
   {
    "id": "b63b64f13a6a",
@@ -413,7 +417,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "كيف توسّع GoDaddy أمنها باستخدام OpenAI Daybreak",
+   "ar_summary": "يشرح مدير أمن المعلومات في GoDaddy كيف يساعد OpenAI Daybreak فريقه على مواكبة وتيرة تطوير المنتجات، من نمذجة التهديدات إلى مراجعة الكود واختبار الاختراق الآلي.",
+   "ai": true
   },
   {
    "id": "9d2088865661",
@@ -425,10 +433,14 @@
    "image": "https://images.ctfassets.net/kftzwdyauwt9/6wcHLEkeEtCghCAbtZsWQS/f4328839de693e50df949dce0aeb57d9/expanding-ai-access-california-public-servants-social.png?w=1600&h=900&fit=fill",
    "published": "2026-12-04T16:00:00Z",
    "found": "2026-12-04T16:26:00Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "OpenAI توسّع إتاحة الذكاء الاصطناعي لموظفي القطاع العام في كاليفورنيا",
+   "ar_summary": "أعلنت OpenAI for Government اتفاقية مع ولاية كاليفورنيا لإتاحة أدواتها لموظفي الولاية والحكومات المحلية، مع ChatGPT Enterprise دون رسوم منصة شهرية للمستخدم وخصم 50% على الاستخدام.",
+   "ai": true
   },
   {
    "id": "294380d1fa5d",
