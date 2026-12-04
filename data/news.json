@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T17:11:48Z",
+ "updated": "2026-12-04T17:30:50Z",
  "categories": [
   {
    "key": "big",
@@ -546,10 +546,14 @@
    "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/m32ws1v43k-16x9-agentic-contact-center-report.webp",
    "published": "2026-12-04T12:00:00Z",
    "found": "2026-12-04T17:11:48Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "ElevenLabs تصدر تقريراً عن مركز الاتصال الوكيلي (Agentic Contact Center)",
+   "ar_summary": "أصدرت ElevenLabs تقريراً جديداً بعنوان «The Agentic Contact Center» يوضح ما يتغير عندما تعمل وكلاء الذكاء الاصطناعي إلى جانب موظفي مراكز الاتصال لحل المشكلات بسرعة أكبر.",
+   "ai": true
   },
   {
    "id": "d98813a9d1f4",
