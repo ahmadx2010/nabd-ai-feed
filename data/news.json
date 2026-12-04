@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T18:34:13Z",
+ "updated": "2026-12-04T19:02:34Z",
  "categories": [
   {
    "key": "big",
@@ -395,10 +395,14 @@
    "image": null,
    "published": "2026-12-04T18:06:50Z",
    "found": "2026-12-04T18:25:05Z",
-   "importance": 2,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "مايكروسوفت تطلق Copilot Code (معاينة) لمستخدمي Windows Insiders لبناء أدواتك الخاصة",
+   "ar_summary": "أتاحت مايكروسوفت ميزة Copilot Code بنسخة تجريبية لمشتركي Windows Insiders، وتتيح وصف أداة أو تطبيق بلغة طبيعية ليبنيه Copilot لك. تتوفر الميزة ضمن Microsoft 365 Premium وPro في الولايات المتحدة وكندا.",
+   "ai": true
   },
   {
    "id": "81a48f5fa886",
@@ -413,7 +417,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "GitHub تطلق عرض تغطية الكود للمستودعات بنسخة معاينة عامة",
+   "ar_summary": "أضافت GitHub Code Quality عرضاً لتغطية الكود لكل مستودع، يوضح نسبة الأسطر التي تنفذها الاختبارات وتطورها عبر الزمن مقارنة بهدف محدد.",
+   "ai": true
   },
   {
    "id": "6cb6460ef756",
@@ -447,7 +455,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "نهج Cohere للعلم المفتوح في بناء ذكاء اصطناعي يركّز على الإنسان",
+   "ar_summary": "تعرض Cohere كيف يمكّن نهجها المفتوح في البحث العلمي الباحثين من بناء ذكاء اصطناعي يفهم التعبير الإنساني، مع قصص من مجتمعها البحثي ومنحها.",
+   "ai": true
   },
   {
    "id": "964880bd9fec",
