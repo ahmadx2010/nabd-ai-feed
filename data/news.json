@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T23:17:56Z",
+ "updated": "2026-12-04T23:27:05Z",
  "categories": [
   {
    "key": "big",
@@ -403,6 +403,21 @@
    "ar_title": "يوتيوب تعزز حماية الفنانين وتكافئهم في عصر الموسيقى بالذكاء الاصطناعي",
    "ar_summary": "أعلن يوتيوب ثلاثة تحديثات: أداة لكشف تقليد أصوات المغنين بالذكاء الاصطناعي، واستبعاد المقطوعات المولّدة بالكامل من أرباح الاشتراكات، وتوصيات تقدّم الموسيقى البشرية.",
    "ai": true
+  },
+  {
+   "id": "72ffffecef72",
+   "company": "copilot",
+   "kind": "blog",
+   "title": "Billing contact email verification is now available",
+   "summary": "Billing email verification is now available as an additional guardrail for organizations and enterprise accounts. It helps confirm access to billing contact email addresses and gives admins visibilit… The post Billing contact email verification is now available appeared first on The GitHub Blog .",
+   "url": "https://blog.github.com/changelog/2026-12-04-billing-contact-emails-need-verification/",
+   "image": "https://blog.github.com/changelog-social/improvements.jpg",
+   "published": "2026-12-04T23:13:59Z",
+   "found": "2026-12-04T23:27:05Z",
+   "importance": 2,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "61748177362d",
@@ -1139,6 +1154,21 @@
    "ar_title": "مرحبًا Qwen 4: ذكاء متقدم يعمل على الجهاز",
    "ar_summary": "أطلق فريق Qwen التابع لعلي بابا نموذج Qwen4-35B-A3B على Hugging Face، وهو نموذج متعدد الوسائط بمعمارية MoE وسياق يصل إلى مليون رمز وبترخيص Apache-2.0، مع دعم فوري في أبرز أدوات التشغيل.",
    "ai": true
+  },
+  {
+   "id": "6c7d117aaa8b",
+   "company": "openai",
+   "kind": "blog",
+   "title": "Sierra completes 3 months of work in 2 days with Codex",
+   "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+   "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/5mpKOX08Mu3GehDy7Tc9Ts/67d3138e9e55851fb909c1ff4a566710/Sierra-SEO-1920.png?w=1600&h=900&fit=fill",
+   "published": "2026-12-04T00:00:00Z",
+   "found": "2026-12-04T23:27:05Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "c42ad53669c7",
@@ -15397,43 +15427,6 @@
    "detail": true,
    "fetched": true,
    "img_tried": true,
-   "ar_detail": true
-  },
-  {
-   "id": "19616655e2da",
-   "company": "elevenlabs",
-   "kind": "blog",
-   "title": "Introducing SFX v3 in ElevenCreative and ElevenAPI",
-   "summary": "SFX v3 is here: more reliable multi-sound prompts, more convincing music and vocals, and cleaner audio. Now in ElevenCreative and ElevenAPI.",
-   "url": "https://elevenlabs.io/blog/sound-effects-v3",
-   "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/4i9xsghce45-SFX-v3_-Thumbnail--1-.webp",
-   "published": "2026-10-29T12:00:00Z",
-   "found": "2026-11-03T19:05:44Z",
-   "importance": 1,
-   "ar_title": "SFX v3 في ElevenCreative وElevenAPI",
-   "ar_summary": "أطلقت ElevenLabs نموذج المؤثرات الصوتية SFX v3 بدقة أعلى مع الأوامر المتعددة وموسيقى وأصوات أكثر إقناعًا وجودة أنظف.",
-   "ai": true,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true
-  },
-  {
-   "id": "3b9dd560f229",
-   "company": "gemini",
-   "kind": "blog",
-   "title": "How to use Gemini to update your resume",
-   "summary": "Turn raw notes into high-impact, ATS-friendly resume bullets using Gemini. Follow these four steps to polish your professional profile. Get the details.",
-   "url": "https://blog.google/innovation-and-ai/products/gemini-app/update-resume-with-gemini/",
-   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/IO25_GeminiApp.max-600x600.format-webp.webp",
-   "published": "2026-10-29T11:33:00Z",
-   "found": "2026-11-03T18:30:31Z",
-   "importance": 0,
-   "ar_title": "كيف تستخدم Gemini لتحديث سيرتك الذاتية",
-   "ar_summary": "دليل من أربع خطوات لتحويل ملاحظاتك الخام إلى نقاط سيرة ذاتية مؤثرة ومتوافقة مع أنظمة ATS باستخدام Gemini.",
-   "ai": true,
-   "detail": true,
-   "fetched": true,
    "ar_detail": true
   }
  ]
