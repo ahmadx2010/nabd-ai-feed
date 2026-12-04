@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T19:02:34Z",
+ "updated": "2026-12-04T21:09:25Z",
  "categories": [
   {
    "key": "big",
@@ -385,6 +385,21 @@
   }
  },
  "items": [
+  {
+   "id": "171e9c3c3280",
+   "company": "copilot",
+   "kind": "blog",
+   "title": "GitHub Copilot in VS Code, November 2026 releases",
+   "summary": "This changelog highlights key updates from VS Code v1.145, v1.146, v1.147, and v1.148, shipped throughout November 2026. The post GitHub Copilot in VS Code, November 2026 releases appeared first on The GitHub Blog .",
+   "url": "https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases/",
+   "image": "https://blog.github.com/media/changelog/github-copilot-in-visual-studio-code-november-2026-releases/social.jpg",
+   "published": "2026-12-04T20:53:47Z",
+   "found": "2026-12-04T21:09:25Z",
+   "importance": 2,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
   {
    "id": "c652082e2ec5",
    "company": "microsoft",
@@ -15416,24 +15431,6 @@
    "detail": true,
    "fetched": true,
    "img_tried": true,
-   "ar_detail": true
-  },
-  {
-   "id": "e59c1ac4a994",
-   "company": "openai",
-   "kind": "video",
-   "title": "API credits, now in ChatGPT Pro and Business plans",
-   "summary": "Starting today, eligible ChatGPT Pro and Business subscribers can claim up to $500 per month in API credits to build apps and agents. Credit amounts depend on the plan. Pro plans get $100, $200 or $500 per month by tier. Business plans get $20 per paid Standard seat or $100 per paid Premium seat, pooled up to $500 per workspace.…",
-   "url": "https://www.youtube.com/watch?v=ujmyzWSj8IU",
-   "image": "https://i2.ytimg.com/vi/ujmyzWSj8IU/hqdefault.jpg",
-   "published": "2026-10-28T23:45:26Z",
-   "found": "2026-11-03T18:30:31Z",
-   "importance": 1,
-   "ar_title": "رصيد API ضمن اشتراكات ChatGPT Pro وBusiness",
-   "ar_summary": "يستطيع مشتركو ChatGPT Pro وBusiness المؤهلون المطالبة برصيد API حتى 500 دولار شهريًا لبناء التطبيقات والوكلاء.",
-   "ai": true,
-   "detail": true,
-   "fetched": true,
    "ar_detail": true
   }
  ]
