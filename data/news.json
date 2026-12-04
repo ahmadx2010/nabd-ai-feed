@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T23:27:05Z",
+ "updated": "2026-12-04T23:37:20Z",
  "categories": [
   {
    "key": "big",
@@ -414,10 +414,14 @@
    "image": "https://blog.github.com/changelog-social/improvements.jpg",
    "published": "2026-12-04T23:13:59Z",
    "found": "2026-12-04T23:27:05Z",
-   "importance": 2,
+   "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "GitHub تتيح التحقق من البريد الإلكتروني لجهات الاتصال الخاصة بالفوترة",
+   "ar_summary": "أطلقت GitHub ميزة التحقق من عناوين البريد الإلكتروني الخاصة بالفوترة للمؤسسات وحسابات المؤسسات الكبرى، لتأكيد الوصول إلى هذه العناوين وإظهار حالة التحقق للمشرفين. تستمر رسائل الفوترة بالوصول بغض النظر عن حالة التحقق.",
+   "ai": true
   },
   {
    "id": "61748177362d",
@@ -429,10 +433,14 @@
    "image": "https://blog.github.com/changelog-social/improvements.jpg",
    "published": "2026-12-04T22:59:55Z",
    "found": "2026-12-04T23:17:56Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "GitHub تفرض رموز وصول منتهية الصلاحية على التطبيقات الجديدة",
+   "ar_summary": "اعتبارًا من 5 يناير 2027، ستدعم تطبيقات GitHub وتطبيقات OAuth المسجّلة حديثًا رموز وصول المستخدم المنتهية الصلاحية فقط. لا تتأثر الرموز الصادرة قبل هذا التاريخ.",
+   "ai": true
   },
   {
    "id": "f893089fc8a5",
@@ -1168,7 +1176,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "Sierra تنجز عمل ثلاثة أشهر في يومين بفضل Codex",
+   "ar_summary": "استخدمت شركة Sierra أداة Codex من OpenAI لبناء منصة ذكاء اصطناعي داخلية باسم Pinecone تساعد الموظفين في إيجاد الإجابات وكتابة الشيفرة والتحضير للاجتماعات. تجاوزت نسبة الاستخدام 90% من الشركة خلال ثلاثة أشهر.",
+   "ai": true
   },
   {
    "id": "c42ad53669c7",
