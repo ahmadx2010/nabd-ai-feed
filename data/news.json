@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T22:51:18Z",
+ "updated": "2026-12-04T23:17:56Z",
  "categories": [
   {
    "key": "big",
@@ -403,6 +403,21 @@
    "ar_title": "يوتيوب تعزز حماية الفنانين وتكافئهم في عصر الموسيقى بالذكاء الاصطناعي",
    "ar_summary": "أعلن يوتيوب ثلاثة تحديثات: أداة لكشف تقليد أصوات المغنين بالذكاء الاصطناعي، واستبعاد المقطوعات المولّدة بالكامل من أرباح الاشتراكات، وتوصيات تقدّم الموسيقى البشرية.",
    "ai": true
+  },
+  {
+   "id": "61748177362d",
+   "company": "copilot",
+   "kind": "blog",
+   "title": "New GitHub Apps and OAuth apps require expiring user tokens",
+   "summary": "Starting January 5, 2027, newly registered GitHub Apps and OAuth apps support only expiring user access tokens. Tokens issued before then aren't affected. The post New GitHub Apps and OAuth apps require expiring user tokens appeared first on The GitHub Blog .",
+   "url": "https://blog.github.com/changelog/2026-12-04-require-expiring-user-tokens-for-new-github-apps-and-oauth-apps-ga-ga/",
+   "image": "https://blog.github.com/changelog-social/improvements.jpg",
+   "published": "2026-12-04T22:59:55Z",
+   "found": "2026-12-04T23:17:56Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "f893089fc8a5",
@@ -15419,24 +15434,6 @@
    "ai": true,
    "detail": true,
    "fetched": true,
-   "ar_detail": true
-  },
-  {
-   "id": "d28967fce9c6",
-   "company": "openai",
-   "kind": "blog",
-   "title": "How we detect frontier model misalignment",
-   "summary": "OpenAI uses layered monitoring to detect frontier model misalignment and unauthorized agent behavior so responders can intervene before incidents escalate.",
-   "url": "https://openai.com/index/how-we-detect-frontier-model-misalignment",
-   "image": null,
-   "published": "2026-10-29T09:00:00Z",
-   "found": "2026-11-03T18:30:31Z",
-   "importance": 1,
-   "ar_title": "كيف نكشف انحراف النماذج المتقدمة",
-   "ar_summary": "تستخدم OpenAI مراقبة متعددة الطبقات لكشف انحراف النماذج المتقدمة وسلوك الوكلاء غير المصرّح به قبل تفاقم الحوادث.",
-   "ai": true,
-   "fetched": true,
-   "img_tried": true,
    "ar_detail": true
   }
  ]
