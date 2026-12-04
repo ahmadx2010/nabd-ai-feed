@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T15:12:42Z",
+ "updated": "2026-12-04T15:30:57Z",
  "categories": [
   {
    "key": "big",
@@ -385,6 +385,21 @@
   }
  },
  "items": [
+  {
+   "id": "294380d1fa5d",
+   "company": "huggingface",
+   "kind": "blog",
+   "title": "Ash: a leading Physical AI model built for the edge",
+   "summary": "",
+   "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+   "image": "https://cdn-uploads.huggingface.co/production/uploads/68aea9113e6515ab6246bc1a/qlHcLMa3T031GlcmUkMbY.png",
+   "published": "2026-12-04T15:30:06Z",
+   "found": "2026-12-04T15:30:57Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
   {
    "id": "d4d278922055",
    "company": "deepmind",
@@ -15406,24 +15421,6 @@
    "detail": true,
    "fetched": true,
    "ar_detail": true
-  },
-  {
-   "id": "f03dd1041972",
-   "company": "amazon",
-   "kind": "blog",
-   "title": "Amazon's most advanced chip helps power the AI behind Prime 360—here's how",
-   "summary": "Amazon's purpose-built Trainium AI chip helps power the diffusion models that deliver NBA on Prime’s breakthrough highlight technology.",
-   "url": "https://www.aboutamazon.com/news/innovation/trainium-ai-chip-prime-360-nba-highlights?utm_source=rss",
-   "image": "https://assets.aboutamazon.com/dims4/default/289ec82/2147483647/strip/true/crop/700x394+0+0/resize/767x432!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2F74%2F6b%2F0682c5f54cbb942bb2fcada535bd%2Fezgif-resized.gif",
-   "published": "2026-10-28T16:00:00Z",
-   "found": "2026-11-03T19:05:44Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "ar_detail": true,
-   "ar_title": "شريحة Amazon المتقدمة تشغّل ذكاء Prime 360 للقطات NBA",
-   "ar_summary": "تساعد شريحة Trainium في تشغيل نماذج الانتشار خلف لقطات Prime 360 السينمائية في بث NBA على Prime.",
-   "ai": true
   }
  ]
 }
