@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T04:32:56Z",
+ "updated": "2026-12-04T04:58:31Z",
  "categories": [
   {
    "key": "big",
@@ -385,6 +385,21 @@
   }
  },
  "items": [
+  {
+   "id": "6f26e138129f",
+   "company": "elevenlabs",
+   "kind": "blog",
+   "title": "MatrixCloud builds natural, real-time AI agents for contact centers with ElevenAgents",
+   "summary": "MatrixCloud, a South Korean CCaaS provider, uses ElevenAgents to deliver fast, natural, multilingual customer conversations on one platform.",
+   "url": "https://elevenlabs.io/blog/matrixcloud-ai-contact-center",
+   "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/sffqyrov83-ElevenAgents-contact-center-integrations.webp",
+   "published": "2026-12-04T12:00:00Z",
+   "found": "2026-12-04T04:58:31Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
   {
    "id": "030f2d934ae9",
    "company": "openai",
@@ -15409,25 +15424,6 @@
    "ar_title": "حواسيب NVIDIA RTX Spark المحمولة تحصل على نماذج وأدوات وكلاء وألعاب جديدة",
    "ar_summary": "أعلنت NVIDIA أن حواسيب RTX Spark المحمولة متوفرة الآن من ASUS وDell وHP وLenovo وMicrosoft وMSI، مع نموذج Nemotron 3.5 Transcribe المفتوح وتحديثات جديدة للألعاب والوكلاء.",
    "ai": true
-  },
-  {
-   "id": "3f3621d9515c",
-   "company": "elevenlabs",
-   "kind": "blog",
-   "title": "Conversational AI in banking: Use cases, benefits, examples",
-   "summary": "Learn what conversational AI in banking is, how voice agents handle phone calls, use cases, core metrics, and how banks and fintechs use ElevenAgents today",
-   "url": "https://elevenlabs.io/blog/conversational-ai-in-banking",
-   "image": null,
-   "published": "2026-10-28T12:00:00Z",
-   "found": "2026-11-03T19:05:44Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "ar_detail": true,
-   "ar_title": "الذكاء الاصطناعي المحادثي في القطاع المصرفي: حالات الاستخدام والفوائد",
-   "ar_summary": "دليل من ElevenLabs يشرح كيف تستخدم البنوك وكلاء الصوت والدردشة لتقديم خدمة على مدار الساعة، وأهم المقاييس وحالات الاستخدام.",
-   "ai": true,
-   "img_tried": true
   }
  ]
 }
