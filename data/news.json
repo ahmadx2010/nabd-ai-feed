@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T18:06:32Z",
+ "updated": "2026-12-04T18:16:49Z",
  "categories": [
   {
    "key": "big",
@@ -398,7 +398,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "ابدأ مع «dots» في ChatGPT خلال 5 دقائق",
+   "ar_summary": "فيديو تعليمي من OpenAI يشرح كيفية إعداد «dot»، المساعد الاستباقي في ChatGPT الذي يواصل العمل بين المحادثات ويتعلم تفضيلاتك وينبهك عند الحاجة.",
+   "ai": true
   },
   {
    "id": "964880bd9fec",
@@ -568,6 +572,24 @@
    "ar_detail": true,
    "ar_title": "ElevenLabs تصدر تقريراً عن مركز الاتصال الوكيلي (Agentic Contact Center)",
    "ar_summary": "أصدرت ElevenLabs تقريراً جديداً بعنوان «The Agentic Contact Center» يوضح ما يتغير عندما تعمل وكلاء الذكاء الاصطناعي إلى جانب موظفي مراكز الاتصال لحل المشكلات بسرعة أكبر.",
+   "ai": true
+  },
+  {
+   "id": "78550e94630f",
+   "company": "perplexity",
+   "kind": "blog",
+   "title": "AI sycophancy: why chatbots agree with you (and how to stop it)",
+   "summary": "Perplexity explains AI sycophancy, where chatbots flatter or validate users at the expense of accuracy, and offers seven ways to reduce it.",
+   "url": "https://perplexity.ai/hub/blog/ai-sycophancy",
+   "image": null,
+   "published": "2026-12-04T12:00:00Z",
+   "found": "2026-12-04T18:16:49Z",
+   "importance": 0,
+   "via": "claude",
+   "detail": true,
+   "ar_detail": true,
+   "ar_title": "التملّق في الذكاء الاصطناعي: لماذا توافقك روبوتات الدردشة دائماً وكيف تتجنب ذلك",
+   "ar_summary": "تشرح Perplexity ظاهرة التملّق في الذكاء الاصطناعي، حيث تجامل النماذج المستخدم على حساب الدقة، وتقدّم سبع طرق للحد منها.",
    "ai": true
   },
   {
@@ -15409,25 +15431,6 @@
    "ai": true,
    "detail": true,
    "fetched": true,
-   "ar_detail": true
-  },
-  {
-   "id": "785ea5df4937",
-   "company": "microsoft",
-   "kind": "blog",
-   "title": "We’re redefining the SDLC for the agentic era. Lots of GitHub updates this morning at Universe [Read more]",
-   "summary": "The post We’re redefining the SDLC for the agentic era. Lots of GitHub updates this morning at Universe [Read more] appeared first on Source .",
-   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7521256785148706816/",
-   "image": "https://dms.licdn.com/playlist/vid/v2/D5605AQFI8obN6sQ-rQ/thumbnail-with-play-button-overlay-high/B56aGDfKnOIsC0-/0/1793207349140?e=2147483647&v=beta&t=QtXMk2gUqcqoBpeshkMhDQI8P085rbflNXWbwGSmmgw",
-   "published": "2026-10-28T18:00:00Z",
-   "found": "2026-11-03T18:30:31Z",
-   "importance": 1,
-   "ar_title": "ناديلا: إعادة تعريف دورة تطوير البرمجيات في عصر الوكلاء مع GitHub",
-   "ar_summary": "أعلنت GitHub في Universe تحديثات منها Copilot Fusion بتكلفة أقل حتى 77% وCopilot Projects لتنسيق وكلاء متعددين.",
-   "ai": true,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
    "ar_detail": true
   }
  ]
