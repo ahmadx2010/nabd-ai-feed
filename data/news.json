@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T16:45:11Z",
+ "updated": "2026-12-04T17:11:48Z",
  "categories": [
   {
    "key": "big",
@@ -535,6 +535,21 @@
    "ar_title": "ElevenLabs تتيح تشغيل خطوط إنتاج محتوى كاملة عبر واجهة الصور والفيديو",
    "ar_summary": "أعلنت ElevenLabs أن واجهة الصور والفيديو الجديدة تربط الصورة والفيديو والصوت والموسيقى والمؤثرات ومزامنة الشفاه في استدعاء API واحد. يمكن تصميم خط الإنتاج في ElevenCreative Flows ثم تشغيله من التطبيق.",
    "ai": true
+  },
+  {
+   "id": "2c2422776931",
+   "company": "elevenlabs",
+   "kind": "blog",
+   "title": "The agentic contact center: a new report from ElevenLabs",
+   "summary": "ElevenLabs’ new report, The Agentic Contact Center, shows what changes when AI agents work alongside contact center staff.",
+   "url": "https://elevenlabs.io/blog/agentic-contact-center-report",
+   "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/m32ws1v43k-16x9-agentic-contact-center-report.webp",
+   "published": "2026-12-04T12:00:00Z",
+   "found": "2026-12-04T17:11:48Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "d98813a9d1f4",
@@ -15414,24 +15429,6 @@
    "fetched": true,
    "ar_detail": true,
    "img_tried": true
-  },
-  {
-   "id": "a04b7e8be316",
-   "company": "meta",
-   "kind": "blog",
-   "title": "Meta Partners With Five US Universities to Accelerate Medical and Scientific Breakthroughs",
-   "summary": "Meta is bringing Superintelligence models, research funding, and direct researcher collaboration to US universities that are using our models to solve critical issues in science and medicine. The post Meta Partners With Five US Universities to Accelerate Medical and Scientific Breakthroughs appeared first on Meta Newsroom .",
-   "url": "https://about.fb.com/news/2026/10/meta-partners-with-five-us-universities-to-accelerate-medical-and-scientific-breakthroughs/",
-   "image": "https://about.fb.com/wp-content/uploads/2026/10/Meta-Partners-With-Five-US-Universities-to-Accelerate-Medical-and-Scientific-Breakthroughs_Header.jpg?fit=1920%2C1080",
-   "published": "2026-10-28T17:00:49Z",
-   "found": "2026-11-03T18:30:31Z",
-   "importance": 1,
-   "ar_title": "ميتا تتعاون مع خمس جامعات أمريكية لتسريع الاكتشافات الطبية والعلمية",
-   "ar_summary": "أعلنت ميتا شراكات مع خمس جامعات أمريكية بتمويل قدره 2 مليون دولار لدعم أبحاث تستخدم نماذجها في الطب والعلوم.",
-   "ai": true,
-   "detail": true,
-   "fetched": true,
-   "ar_detail": true
   }
  ]
 }
