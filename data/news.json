@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T04:58:31Z",
+ "updated": "2026-12-04T05:17:54Z",
  "categories": [
   {
    "key": "big",
@@ -398,7 +398,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "MatrixCloud تبني وكلاء ذكاء اصطناعي طبيعيين لمراكز الاتصال عبر ElevenAgents",
+   "ar_summary": "تستخدم MatrixCloud، مزوّد مراكز الاتصال السحابية الكوري الجنوبي، منصة ElevenAgents لتقديم محادثات سريعة وطبيعية ومتعددة اللغات على منصة واحدة.",
+   "ai": true
   },
   {
    "id": "030f2d934ae9",
