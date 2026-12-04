@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T15:30:57Z",
+ "updated": "2026-12-04T15:59:10Z",
  "categories": [
   {
    "key": "big",
@@ -395,10 +395,14 @@
    "image": "https://cdn-uploads.huggingface.co/production/uploads/68aea9113e6515ab6246bc1a/qlHcLMa3T031GlcmUkMbY.png",
    "published": "2026-12-04T15:30:06Z",
    "found": "2026-12-04T15:30:57Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "Ash: نموذج ذكاء اصطناعي مادي مدمج مصمم للعمل على أجهزة الحافة",
+   "ar_summary": "كشفت Multiverse Computing عن Ash، نموذج رؤية-لغة-فعل مضغوط مبني بتقنية CompactifAI على نموذج π0.5 المفتوح، وهو أصغر بنحو 60% من الأصلي ويعمل على حاسوب حافة عادي.",
+   "ai": true
   },
   {
    "id": "d4d278922055",
@@ -412,7 +416,11 @@
    "found": "2026-12-04T15:12:42Z",
    "importance": 0,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "كيف تعلّم صورة واحدة روبوتًا مهمة جديدة تمامًا",
+   "ar_summary": "مقطع قصير من DeepMind يعرض كيف يمكن لصورة واحدة أن تكفي لتعليم روبوت مهمة جديدة.",
+   "ai": true
   },
   {
    "id": "6f26e138129f",
