@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T22:41:06Z",
+ "updated": "2026-12-04T22:50:16Z",
  "categories": [
   {
    "key": "big",
@@ -405,6 +405,21 @@
    "ai": true
   },
   {
+   "id": "f893089fc8a5",
+   "company": "copilot",
+   "kind": "blog",
+   "title": "Copilot usage metrics API adds user pull request activity",
+   "summary": "The user-level 1-day and 28-day reports in the Copilot usage metrics API now include pull request activity for enterprises and organizations. Each user row includes a pull_requests object showing how… The post Copilot usage metrics API adds user pull request activity appeared first on The GitHub Blog .",
+   "url": "https://blog.github.com/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports/",
+   "image": "https://blog.github.com/changelog-social/improvements.jpg",
+   "published": "2026-12-04T22:38:42Z",
+   "found": "2026-12-04T22:50:16Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
    "id": "fe33c5c0cebf",
    "company": "amazon",
    "kind": "blog",
@@ -705,6 +720,21 @@
    "ar_title": "التملّق في الذكاء الاصطناعي: لماذا توافقك روبوتات الدردشة دائماً وكيف تتجنب ذلك",
    "ar_summary": "تشرح Perplexity ظاهرة التملّق في الذكاء الاصطناعي، حيث تجامل النماذج المستخدم على حساب الدقة، وتقدّم سبع طرق للحد منها.",
    "ai": true,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
+   "id": "f670e5086c45",
+   "company": "elevenlabs",
+   "kind": "blog",
+   "title": "AI in fintech: How voice agents handle calls across the customer lifecycle",
+   "summary": "Learn how AI in fintech works across onboarding, servicing, growth, and repayment, and how voice agents handle compliance on every call.",
+   "url": "https://elevenlabs.io/blog/ai-in-fintech",
+   "image": null,
+   "published": "2026-12-04T12:00:00Z",
+   "found": "2026-12-04T22:50:16Z",
+   "importance": 0,
+   "detail": true,
    "fetched": true,
    "img_tried": true
   },
@@ -15392,42 +15422,6 @@
    "importance": 1,
    "ar_title": "كيف نكشف انحراف النماذج المتقدمة",
    "ar_summary": "تستخدم OpenAI مراقبة متعددة الطبقات لكشف انحراف النماذج المتقدمة وسلوك الوكلاء غير المصرّح به قبل تفاقم الحوادث.",
-   "ai": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true
-  },
-  {
-   "id": "2d9928289658",
-   "company": "openai",
-   "kind": "blog",
-   "title": "How Ropes & Gray is developing AI for transactional diligence",
-   "summary": "Ropes & Gray is developing AI for transactional diligence with OpenAI. Lawyers review grouped documents, summaries, and reports before advising clients.",
-   "url": "https://openai.com/index/ropes-gray-ai-diligence",
-   "image": null,
-   "published": "2026-10-29T07:00:00Z",
-   "found": "2026-11-03T18:30:31Z",
-   "importance": 0,
-   "ar_title": "Ropes & Gray تطور الذكاء الاصطناعي للعناية الواجبة في الصفقات",
-   "ar_summary": "تطور شركة Ropes & Gray بالتعاون مع OpenAI أدوات ذكاء اصطناعي لمراجعة المستندات المجمعة والملخصات والتقارير قبل أن يقدم المحامون استشاراتهم.",
-   "ai": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true
-  },
-  {
-   "id": "6750c2461412",
-   "company": "openai",
-   "kind": "blog",
-   "title": "Credit Saison achieves 954% ROI in a ChatGPT Enterprise pilot",
-   "summary": "Credit Saison’s ChatGPT Enterprise pilot delivered 954% ROI. See how leaders and employees helped turn the results into companywide adoption.",
-   "url": "https://openai.com/index/credit-saison",
-   "image": null,
-   "published": "2026-10-29T00:00:00Z",
-   "found": "2026-11-03T18:30:31Z",
-   "importance": 0,
-   "ar_title": "Credit Saison تحقق عائدًا بنسبة 954% في تجربة ChatGPT Enterprise",
-   "ar_summary": "حققت تجربة Credit Saison مع ChatGPT Enterprise عائدًا على الاستثمار بلغ 954%، وساعدت القيادات والموظفون على تعميم الاستخدام في الشركة.",
    "ai": true,
    "fetched": true,
    "img_tried": true,
