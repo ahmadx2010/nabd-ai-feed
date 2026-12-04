@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T21:19:21Z",
+ "updated": "2026-12-04T21:46:08Z",
  "categories": [
   {
    "key": "big",
@@ -385,6 +385,21 @@
   }
  },
  "items": [
+  {
+   "id": "a734a4e1ea85",
+   "company": "google",
+   "kind": "blog",
+   "title": "How we're protecting and rewarding artists as AI changes music",
+   "summary": "",
+   "url": "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/youtube-logo.width-1600.format-.max-600x600.format-webp.webp",
+   "published": "2026-12-07T11:00:00Z",
+   "found": "2026-12-04T21:46:08Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
   {
    "id": "171e9c3c3280",
    "company": "copilot",
@@ -15417,25 +15432,6 @@
    "fetched": true,
    "ar_detail": true,
    "img_tried": true
-  },
-  {
-   "id": "85d975255b4f",
-   "company": "huggingface",
-   "kind": "blog",
-   "title": "Introducing AnySpeechRecognizer and AnyDecisionModel: Open Models for Speech and Decisions on Apple Platforms",
-   "summary": "",
-   "url": "https://huggingface.co/blog/anydecisionmodel",
-   "image": "https://huggingface.co/blog/assets/anydecisionmodel/banner.png",
-   "published": "2026-10-29T00:00:00Z",
-   "found": "2026-11-03T18:30:31Z",
-   "importance": 1,
-   "ar_title": "AnySpeechRecognizer وAnyDecisionModel: نماذج مفتوحة للكلام والقرارات على منصات Apple",
-   "ar_summary": "قدمت Hugging Face حزمتي Swift تتيحان اختيار محرك التعرف على الكلام ونماذج القرار وتشغيلها محليًا على أجهزة Apple.",
-   "ai": true,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true
   }
  ]
 }
