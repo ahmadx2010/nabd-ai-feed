@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T10:38:24Z",
+ "updated": "2026-12-04T13:04:17Z",
  "categories": [
   {
    "key": "big",
@@ -403,6 +403,21 @@
    "ar_title": "MatrixCloud تبني وكلاء ذكاء اصطناعي طبيعيين لمراكز الاتصال عبر ElevenAgents",
    "ar_summary": "تستخدم MatrixCloud، مزوّد مراكز الاتصال السحابية الكوري الجنوبي، منصة ElevenAgents لتقديم محادثات سريعة وطبيعية ومتعددة اللغات على منصة واحدة.",
    "ai": true
+  },
+  {
+   "id": "d98813a9d1f4",
+   "company": "cohere",
+   "kind": "blog",
+   "title": "Sovereign AI in Germany | Cohere",
+   "summary": "Learn why sovereign AI matters for German enterprises, how regulations shape AI adoption, and how Cohere enables greater control over AI deployment.",
+   "url": "https://cohere.com/blog/sovereign-ai-in-germany",
+   "image": "https://cdn.sanity.io/images/rjtqmwfu/web3-prod/a08b18d89194fae23d98328e10a4114990f7dfa5-3840x2160.png?rect=0,72,3840,2016&w=1200&h=630&q=80&fit=crop&auto=format",
+   "published": "2026-12-04T10:37:00Z",
+   "found": "2026-12-04T13:04:17Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "3d0d6af7e988",
@@ -15408,25 +15423,6 @@
    "ar_detail": true,
    "ar_title": "GitHub Enterprise يتضمن الآن الوصول إلى GitHub Copilot",
    "ar_summary": "يمكن للمؤسسات عبر فرق GitHub أو Microsoft الحصول على Copilot ضمن GitHub Enterprise لكل مستخدم مرخّص.",
-   "ai": true,
-   "img_tried": true
-  },
-  {
-   "id": "adf1996fc970",
-   "company": "copilot",
-   "kind": "blog",
-   "title": "Security extension for the GitHub Copilot app",
-   "summary": "You can now work through your repository’s GitHub code scanning alerts without leaving the GitHub Copilot app. The new GitHub security extension, now in public preview, lets you find the… The post Security extension for the GitHub Copilot app appeared first on The GitHub Blog .",
-   "url": "https://github.blog/changelog/2026-10-28-security-extension-for-the-github-copilot-app",
-   "image": "https://github.blog/wp-content/uploads/2026/11/679183361-35ff63da-9551-4d66-bbc5-6df787729297.jpg",
-   "published": "2026-10-28T15:45:00Z",
-   "found": "2026-11-03T19:05:44Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "ar_detail": true,
-   "ar_title": "إضافة أمان لتطبيق GitHub Copilot",
-   "ar_summary": "إضافة GitHub security بمعاينة عامة تتيح معالجة تنبيهات code scanning داخل تطبيق Copilot.",
    "ai": true,
    "img_tried": true
   }
