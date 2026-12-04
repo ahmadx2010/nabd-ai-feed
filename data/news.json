@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T22:50:16Z",
+ "updated": "2026-12-04T22:51:18Z",
  "categories": [
   {
    "key": "big",
@@ -417,7 +417,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "واجهة مقاييس استخدام Copilot تضيف نشاط طلبات السحب لكل مستخدم",
+   "ar_summary": "أضافت GitHub بيانات طلبات السحب (Pull Requests) إلى تقارير المستخدمين اليومية وكل 28 يوماً في واجهة مقاييس استخدام Copilot، لتظهر عدد ما أنشأه كل مستخدم وراجعه ودمجه، ومقدار مشاركة Copilot في ذلك.",
+   "ai": true
   },
   {
    "id": "fe33c5c0cebf",
@@ -736,7 +740,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "الذكاء الاصطناعي في التقنية المالية: كيف تدير وكلاء الصوت المكالمات طوال رحلة العميل",
+   "ar_summary": "تشرح ElevenLabs كيف يمكن لوكلاء الصوت المعتمدين على بيانات حسابات موثقة أن يتولوا المكالمات في الخدمات المالية، من التسجيل والخدمة إلى السداد، مع الالتزام بالامتثال التنظيمي.",
+   "ai": true
   },
   {
    "id": "d98813a9d1f4",
@@ -1808,10 +1816,14 @@
    "image": "https://blogs.microsoft.com/wp-content/uploads/sites/5/2026/12/image-8-1024x683.jpg",
    "published": "2026-12-02T22:11:08Z",
    "found": "2026-12-04T22:41:06Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "من يتحكم بالذكاء الاصطناعي في الفصل؟ ما تتوقعه العائلات والمدارس من Microsoft",
+   "ar_summary": "نشرت Microsoft دليل «Understanding AI for Schools» الذي يشرح بلغة بسيطة كيف تعمل منتجاتها التعليمية الذكية وما مدى تحكم المدارس بها، بعد توقيعها معياراً وطنياً للسلامة والخصوصية مع الاتحاد الأمريكي للمعلمين.",
+   "ai": true
   },
   {
    "id": "4f4cd8230eaa",
