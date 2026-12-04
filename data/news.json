@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T03:08:52Z",
+ "updated": "2026-12-04T03:46:21Z",
  "categories": [
   {
    "key": "big",
@@ -398,7 +398,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "التفويض المدمج عبر Decisions في GPT-Live",
+   "ar_summary": "درس يشرح دمج GPT-Live مع واجهة Decisions API للحصول على إجابات سريعة عن أسئلة محددة مسبقًا، مع أنواع الأسئلة المدعومة ومحفزات المراقبة أثناء المكالمة.",
+   "ai": true
   },
   {
    "id": "a375fbc1dcbf",
@@ -413,7 +417,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "التفويض المدمج عبر Responses في GPT-Live",
+   "ar_summary": "درس يوضح كيف يفوّض GPT-Live المهام المعقدة إلى الخلفية بينما تستمر المحادثة، ويقارن بين التفويض المدمج وتفويض العميل.",
+   "ai": true
   },
   {
    "id": "ca389adea9da",
@@ -428,7 +436,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "تقييم أداء GPT-Live",
+   "ar_summary": "الدرس الأخير في السلسلة يشرح تقييم GPT-Live من ناحيتي جودة المحادثة وإنجاز المهام، مع إطار Crawl وWalk وRun.",
+   "ai": true
   },
   {
    "id": "6d59750eb470",
@@ -443,7 +455,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "تفويض العميل في GPT-Live",
+   "ar_summary": "درس يشرح استخدام تفويض العميل للتحكم في السياق المرسل إلى الخلفية والنتائج المعادة إلى GPT-Live.",
+   "ai": true
   },
   {
    "id": "e9c8c062b15b",
@@ -458,7 +474,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "تخصيص GPT-Live",
+   "ar_summary": "درس عن تخصيص وكيل صوتي مبني على GPT-Live: اختيار الأصوات، وبدء المكالمة، وكتابة التعليمات بفعالية.",
+   "ai": true
   },
   {
    "id": "0ec35e8f5e4e",
@@ -473,7 +493,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "ابنِ أول تطبيق صوتي باستخدام GPT-Live",
+   "ar_summary": "درس يشرح بث الصوت المباشر والفرق بين WebSocket وWebRTC وربط المتصفح والخادم بـ GPT-Live.",
+   "ai": true
   },
   {
    "id": "9b6802ab7ec2",
@@ -488,7 +512,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "تطور الوكلاء الصوتيين",
+   "ar_summary": "درس يستعرض تطور الوكلاء الصوتيين من الأنظمة المتسلسلة إلى GPT Realtime ثم GPT-Live والتغييرات المعمارية فيه.",
+   "ai": true
   },
   {
    "id": "4d3629503a3e",
@@ -500,10 +528,14 @@
    "image": "https://i1.ytimg.com/vi/87DwPZhcdTQ/hqdefault.jpg",
    "published": "2026-12-04T02:50:04Z",
    "found": "2026-12-04T03:08:52Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "تعرّف على GPT-Live",
+   "ar_summary": "مقدمة لسلسلة دروس GPT-Live: النموذج يستمع أثناء التحدث ويستجيب للمقاطعات ويواصل المحادثة بينما يتولى نموذج آخر المهام المعقدة.",
+   "ai": true
   },
   {
    "id": "b0122dfe1eb7",

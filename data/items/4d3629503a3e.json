@@ -1,3 +1,4 @@
 {
- "body": "Welcome to this tutorial series on GPT-Live. We’ll see how it listens while speaking, responds to interruptions, and keeps the conversation going while another model handles more complex work. We’ll also give an overview of the course. 00:00 Meet GPT-Live 00:18 Handling interruptions 01:03 Delegation 02:03 Course outline Explore the full course and try this lesson’s interactive tutorial. https://developers.openai.com/api/training/gpt-live#1-meet-gpt-live"
+ "body": "Welcome to this tutorial series on GPT-Live. We’ll see how it listens while speaking, responds to interruptions, and keeps the conversation going while another model handles more complex work. We’ll also give an overview of the course. 00:00 Meet GPT-Live 00:18 Handling interruptions 01:03 Delegation 02:03 Course outline Explore the full course and try this lesson’s interactive tutorial. https://developers.openai.com/api/training/gpt-live#1-meet-gpt-live",
+ "ar_body": "تفتتح OpenAI سلسلة دروس عن GPT-Live.\n\n• الاستماع أثناء التحدث\n• التعامل مع المقاطعات\n• تفويض الأعمال المعقدة إلى نموذج آخر\n• نظرة عامة على مخطط الدورة\n\nتقدم السلسلة مدخلًا عمليًا لبناء تطبيقات صوتية."
 }

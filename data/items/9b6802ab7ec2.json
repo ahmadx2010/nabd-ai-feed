@@ -1,3 +1,4 @@
 {
- "body": "In this lesson, we’ll explore how voice agents have evolved, from cascaded systems to GPT Realtime and GPT-Live. We’ll compare how each approach handles conversation and look at the architectural changes that make GPT-Live different. 00:00 Cascaded voice systems 01:21 Realtime voice models 02:20 GPT-Live Explore the full course and try this lesson’s interactive tutorial. https://developers.openai.com/api/training/gpt-live#2-evolution-of-voice-agents"
+ "body": "In this lesson, we’ll explore how voice agents have evolved, from cascaded systems to GPT Realtime and GPT-Live. We’ll compare how each approach handles conversation and look at the architectural changes that make GPT-Live different. 00:00 Cascaded voice systems 01:21 Realtime voice models 02:20 GPT-Live Explore the full course and try this lesson’s interactive tutorial. https://developers.openai.com/api/training/gpt-live#2-evolution-of-voice-agents",
+ "ar_body": "يستعرض الدرس تطور الوكلاء الصوتيين.\n\n• الأنظمة الصوتية المتسلسلة\n• نماذج الصوت اللحظية\n• ما يميز بنية GPT-Live\n\nيساعد على فهم سبب اختلاف GPT-Live في التعامل مع المحادثة."
 }
