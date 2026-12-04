@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T07:25:05Z",
+ "updated": "2026-12-04T07:35:19Z",
  "categories": [
   {
    "key": "big",
@@ -417,7 +417,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "ابنِ مواقع يستخدمها الآخرون | البدء مع ChatGPT Sites · الحلقة 2",
+   "ar_summary": "حلقة تشرح كيف يخزّن الموقع قائمة مشتريات مشتركة ويحدّثها للجميع، وكيفية تحديد من يستطيع استخدام الموقع أو تعديله.",
+   "ai": true
   },
   {
    "id": "3397d065d2c3",
@@ -432,7 +436,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "اربط الأدوات بموقعك | البدء مع ChatGPT Sites · الحلقة 3",
+   "ar_summary": "تعرض الحلقة كيفية ربط Stripe وHubSpot وLinear وSlack بالموقع، وأي حساب يستخدمه الموقع عند الاتصال بأداة أخرى.",
+   "ai": true
   },
   {
    "id": "c34910cb5ffb",
@@ -447,7 +455,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "أضف الذكاء الاصطناعي إلى موقعك | البدء مع ChatGPT Sites · الحلقة 4",
+   "ar_summary": "تشرح الحلقة كيفية استخدام OpenAI API داخل الموقع نفسه، واختيار النموذج، وكيف تختلف فوترة الـAPI عن اشتراك ChatGPT.",
+   "ai": true
   },
   {
    "id": "639f42c54fbb",
@@ -462,7 +474,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "عدّل مواقعك عبر dot | البدء مع ChatGPT Sites · الحلقة 5",
+   "ar_summary": "تُظهر الحلقة كيف تطلب من dot إجراء تغييرات على موقعك أثناء تنقلك، مثل تفعيل الوضع الداكن، وكيف تضبط التعليمات المخصصة لمعاينة التغييرات.",
+   "ai": true
   },
   {
    "id": "7881a60fcc44",
@@ -477,7 +493,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "ابنِ أول موقع لك | البدء مع ChatGPT Sites · الحلقة 1",
+   "ar_summary": "أولى حلقات سلسلة تعليمية لبناء مواقع بـChatGPT Sites دون خبرة برمجية، عبر بناء تطبيق لتخطيط الجري وتسجيله.",
+   "ai": true
   },
   {
    "id": "030f2d934ae9",
