@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T13:04:17Z",
+ "updated": "2026-12-04T13:31:35Z",
  "categories": [
   {
    "key": "big",
@@ -403,6 +403,21 @@
    "ar_title": "MatrixCloud تبني وكلاء ذكاء اصطناعي طبيعيين لمراكز الاتصال عبر ElevenAgents",
    "ar_summary": "تستخدم MatrixCloud، مزوّد مراكز الاتصال السحابية الكوري الجنوبي، منصة ElevenAgents لتقديم محادثات سريعة وطبيعية ومتعددة اللغات على منصة واحدة.",
    "ai": true
+  },
+  {
+   "id": "98d96d9d65d4",
+   "company": "elevenlabs",
+   "kind": "blog",
+   "title": "ElevenLabs earns Spain’s highest government security certification to support the Spanish public sector",
+   "summary": "ElevenLabs is certified at ENS High, Spain's top security level, so Spanish public bodies can now consider ElevenAgents",
+   "url": "https://elevenlabs.io/blog/elevenlabs-ens-high-certification-spain",
+   "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/mhcsndu8j7r-ENS-High-certified_cover_v2--1-.webp",
+   "published": "2026-12-04T12:00:00Z",
+   "found": "2026-12-04T13:31:35Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "d98813a9d1f4",
@@ -15405,25 +15420,6 @@
    "ai": true,
    "detail": true,
    "fetched": true,
-   "img_tried": true
-  },
-  {
-   "id": "393d97d2e447",
-   "company": "copilot",
-   "kind": "blog",
-   "title": "GitHub Enterprise now includes access to GitHub Copilot",
-   "summary": "Enterprises working with a GitHub or Microsoft account team can now get Copilot included with GitHub Enterprise for every licensed user. Previously, you had to manage two things: how many… The post GitHub Enterprise now includes access to GitHub Copilot appeared first on The GitHub Blog .",
-   "url": "https://github.blog/changelog/2026-10-28-github-enterprise-now-includes-access-to-github-copilot",
-   "image": "https://github.blog/wp-content/uploads/2026/10/Changelog_NewRelease_Unfurl_Centered_GitHubEnterpriseCopilot.jpg",
-   "published": "2026-10-28T15:50:00Z",
-   "found": "2026-11-03T19:05:44Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "ar_detail": true,
-   "ar_title": "GitHub Enterprise يتضمن الآن الوصول إلى GitHub Copilot",
-   "ar_summary": "يمكن للمؤسسات عبر فرق GitHub أو Microsoft الحصول على Copilot ضمن GitHub Enterprise لكل مستخدم مرخّص.",
-   "ai": true,
    "img_tried": true
   }
  ]
