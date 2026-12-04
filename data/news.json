@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T00:42:23Z",
+ "updated": "2026-12-04T01:18:12Z",
  "categories": [
   {
    "key": "big",
@@ -385,6 +385,21 @@
   }
  },
  "items": [
+  {
+   "id": "fe7f12bba6be",
+   "company": "openai",
+   "kind": "video",
+   "title": "Build Something Real with ChatGPT Sites",
+   "summary": "Pilates instructor Geetha Bheema thought she needed a perfect prompt. Instead, she talked through what she wanted and built a class planner with ChatGPT Sites. The class she shows here has 13 exercises and runs 37 minutes. At the same Singapore hackathon, Bryan Wee turned ten-cent can returns into his first 3D game, and Dhanvin G built Side Quest to suggest things to do around the city based on…",
+   "url": "https://www.youtube.com/watch?v=XpP1A9elAGU",
+   "image": "https://i1.ytimg.com/vi/XpP1A9elAGU/hqdefault.jpg",
+   "published": "2026-12-04T01:00:17Z",
+   "found": "2026-12-04T01:18:12Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
   {
    "id": "713344c5ee26",
    "company": "copilot",
@@ -15398,24 +15413,6 @@
    "ar_detail": true,
    "ar_title": "Genie 4: جيل جديد من محاكاة العوالم من Google DeepMind",
    "ar_summary": "كشفت DeepMind عن Genie 4، أكثر نماذج العوالم واقعية وتفاعلًا، المبني على Gemini، بمعاينة بحثية للمختبِرين الموثوقين.",
-   "ai": true
-  },
-  {
-   "id": "6cf6ca19286e",
-   "company": "nvidia",
-   "kind": "blog",
-   "title": "NVIDIA and Oracle Expand NVIDIA Vera Rubin to Multi-Gigawatt Scale and Bring NVIDIA Vera CPU to Oracle Cloud Infrastructure",
-   "summary": "NVIDIA and Oracle today announced plans to expand Oracle Cloud Infrastructure (OCI) Superclusters with NVIDIA Vera Rubin NVL72 systems to multi-gigawatt scale, supporting growing customer demand for AI training, inference and agentic applications.",
-   "url": "https://nvidianews.nvidia.com/news/nvidia-and-oracle-expand-nvidia-vera-rubin-to-multi-gigawatt-scale-and-bring-nvidia-vera-cpu-to-oracle-cloud-infrastructure",
-   "image": "https://iprsoftwaremedia.com/219/files/202610/504a33442ba2c6832992b7ea1255ccc2/6adfdd4c3d6332394404e329_oracle-nvidia/oracle-nvidia_thmb.jpg?v=0a5d2559-28eb-4cf3-bd23-0f249074bf5b",
-   "published": "2026-10-27T16:00:00Z",
-   "found": "2026-11-03T18:30:31Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "ar_detail": true,
-   "ar_title": "NVIDIA وOracle توسعان Vera Rubin إلى مستوى عدة جيجاواط وتجلبان Vera CPU إلى OCI",
-   "ar_summary": "أعلنت NVIDIA وOracle توسيع عناقيد OCI Superclusters بأنظمة Vera Rubin NVL72 إلى مستوى متعدد الجيجاواط، مع إتاحة معالجات Vera على بنية Oracle السحابية.",
    "ai": true
   }
  ]
