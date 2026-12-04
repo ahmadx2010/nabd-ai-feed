@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T07:35:19Z",
+ "updated": "2026-12-04T10:10:15Z",
  "categories": [
   {
    "key": "big",
@@ -403,6 +403,21 @@
    "ar_title": "MatrixCloud تبني وكلاء ذكاء اصطناعي طبيعيين لمراكز الاتصال عبر ElevenAgents",
    "ar_summary": "تستخدم MatrixCloud، مزوّد مراكز الاتصال السحابية الكوري الجنوبي، منصة ElevenAgents لتقديم محادثات سريعة وطبيعية ومتعددة اللغات على منصة واحدة.",
    "ai": true
+  },
+  {
+   "id": "3d0d6af7e988",
+   "company": "copilot",
+   "kind": "blog",
+   "title": "CodeQL 2.27.5/6 improves precision and updates bundled JDK",
+   "summary": "CodeQL is the static analysis engine behind GitHub code scanning, which finds and remediates security issues in your code. We've recently released CodeQL 2.27.5 and 2.27.6. CodeQL 2.27.5 brings detec… The post CodeQL 2.27.5/6 improves precision and updates bundled JDK appeared first on The GitHub Blog .",
+   "url": "https://blog.github.com/changelog/2026-12-04-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk/",
+   "image": "https://blog.github.com/changelog-social/improvements.jpg",
+   "published": "2026-12-04T09:57:29Z",
+   "found": "2026-12-04T10:10:15Z",
+   "importance": 1,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "51ae4dbed21d",
@@ -15408,25 +15423,6 @@
    "ar_detail": true,
    "ar_title": "إضافة أمان لتطبيق GitHub Copilot",
    "ar_summary": "إضافة GitHub security بمعاينة عامة تتيح معالجة تنبيهات code scanning داخل تطبيق Copilot.",
-   "ai": true,
-   "img_tried": true
-  },
-  {
-   "id": "3a09379f6ade",
-   "company": "copilot",
-   "kind": "blog",
-   "title": "GitHub intelligence puts your code, context, and history to work",
-   "summary": "Agents should understand more than your codebase—they should understand how your team works. Your preferences, repository conventions, skills, and custom instructions guide how changes should be made, while code in… The post GitHub intelligence puts your code, context, and history to work appeared first on The GitHub Blog .",
-   "url": "https://github.blog/changelog/2026-10-28-github-intelligence-puts-your-code-context-and-history-to-work",
-   "image": "https://github.blog/wp-content/uploads/2026/11/Changelog_NewRelease_Unfurl_GitHubIntelligence.jpg",
-   "published": "2026-10-28T15:40:00Z",
-   "found": "2026-11-03T19:05:44Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "ar_detail": true,
-   "ar_title": "GitHub intelligence: ذاكرة وسياق لوكلاء البرمجة",
-   "ar_summary": "تقدم GitHub طبقة سياق وتعلم تضم ذاكرة Copilot (متاحة عمومًا) وميزة Dreaming والبحث في الكود خارج المستودع.",
    "ai": true,
    "img_tried": true
   }
