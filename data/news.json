@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T21:46:08Z",
+ "updated": "2026-12-04T21:55:17Z",
  "categories": [
   {
    "key": "big",
@@ -396,6 +396,21 @@
    "published": "2026-12-07T11:00:00Z",
    "found": "2026-12-04T21:46:08Z",
    "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
+   "id": "fe33c5c0cebf",
+   "company": "amazon",
+   "kind": "blog",
+   "title": "Introducing Chronos-3: Steering forecasts with natural language",
+   "summary": "Forecast steering lets time series foundation models use textual context that numerical covariates alone can’t capture.",
+   "url": "https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language",
+   "image": "https://cdn.amazon.science/dims4/default/a9037ec/2147483647/strip/true/crop/1200x630+0+23/resize/1200x630!/quality/90/?url=https%3A%2F%2Famzn-science-production-science.s3.us-east-1.amazonaws.com%2Fscience%2F90%2F2f%2F3662f2714528ab0c8b2b70911dff%2F02-text-forecast-easter-monday.gif",
+   "published": "2026-12-04T21:43:06Z",
+   "found": "2026-12-04T21:55:17Z",
+   "importance": 2,
    "detail": true,
    "fetched": true,
    "img_tried": true
@@ -15413,25 +15428,6 @@
    "fetched": true,
    "img_tried": true,
    "ar_detail": true
-  },
-  {
-   "id": "a1765f446c5b",
-   "company": "huggingface",
-   "kind": "blog",
-   "title": "Welcome Le Chonk: Mistral Large 4 on Hugging Face",
-   "summary": "",
-   "url": "https://huggingface.co/blog/mistral-large4",
-   "image": "https://huggingface.co/blog/assets/ml4/thumbnail.png",
-   "published": "2026-10-29T00:00:00Z",
-   "found": "2026-11-03T18:30:31Z",
-   "importance": 2,
-   "ar_title": "مرحباً Le Chonk: Mistral Large 4 على Hugging Face",
-   "ar_summary": "Mistral Large 4 نموذج متعدد الوسائط ومتعدد اللغات بتقنية MoE بنحو تريليون معامل و1M رمز سياق، وقوي في الأمن السيبراني والبرمجة.",
-   "ai": true,
-   "detail": true,
-   "fetched": true,
-   "ar_detail": true,
-   "img_tried": true
   }
  ]
 }
