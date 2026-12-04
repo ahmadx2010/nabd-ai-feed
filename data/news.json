@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T04:03:45Z",
+ "updated": "2026-12-04T04:31:56Z",
  "categories": [
   {
    "key": "big",
@@ -397,7 +397,11 @@
    "found": "2026-12-04T04:03:45Z",
    "importance": 0,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "لمحة من داخل مختبر الابتكار | OpenAI في AWS re:Invent",
+   "ar_summary": "مقطع قصير من OpenAI يعرض لمحة من مختبر الابتكار الخاص بها خلال مؤتمر AWS re:Invent، تحت شعار «قليل من التعلم وكثير من البناء».",
+   "ai": true
   },
   {
    "id": "5a8bbb6cc6ec",
