@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T21:09:25Z",
+ "updated": "2026-12-04T21:19:21Z",
  "categories": [
   {
    "key": "big",
@@ -395,10 +395,14 @@
    "image": "https://blog.github.com/media/changelog/github-copilot-in-visual-studio-code-november-2026-releases/social.jpg",
    "published": "2026-12-04T20:53:47Z",
    "found": "2026-12-04T21:09:25Z",
-   "importance": 2,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "GitHub Copilot في VS Code: أبرز إصدارات نوفمبر 2026",
+   "ar_summary": "استعرضت GitHub أهم تحديثات إصدارات VS Code من 1.145 إلى 1.148 التي صدرت خلال نوفمبر 2026. تركّز التحديثات على توسيع عمل الوكلاء الأذكياء مع المتصفحات والبيئات البعيدة وتسهيل إدارة المهام المتوازية.",
+   "ai": true
   },
   {
    "id": "c652082e2ec5",
