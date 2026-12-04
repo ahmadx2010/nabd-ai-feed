@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T15:02:06Z",
+ "updated": "2026-12-04T15:12:42Z",
  "categories": [
   {
    "key": "big",
@@ -385,6 +385,20 @@
   }
  },
  "items": [
+  {
+   "id": "d4d278922055",
+   "company": "deepmind",
+   "kind": "video",
+   "title": "How 1 photo can teach a robot a brand-new task",
+   "summary": "",
+   "url": "https://www.youtube.com/shorts/3fdXzARBH3s",
+   "image": "https://i4.ytimg.com/vi/3fdXzARBH3s/hqdefault.jpg",
+   "published": "2026-12-04T14:51:39Z",
+   "found": "2026-12-04T15:12:42Z",
+   "importance": 0,
+   "fetched": true,
+   "img_tried": true
+  },
   {
    "id": "6f26e138129f",
    "company": "elevenlabs",
@@ -15410,25 +15424,6 @@
    "ar_title": "شريحة Amazon المتقدمة تشغّل ذكاء Prime 360 للقطات NBA",
    "ar_summary": "تساعد شريحة Trainium في تشغيل نماذج الانتشار خلف لقطات Prime 360 السينمائية في بث NBA على Prime.",
    "ai": true
-  },
-  {
-   "id": "194ab4b69c2c",
-   "company": "copilot",
-   "kind": "blog",
-   "title": "Route and orchestrate models with GitHub Copilot Fusion",
-   "summary": "GitHub Copilot Fusion is generally available. Instead of picking a model for each task, choose Copilot Fusion and let Copilot intelligently route and orchestrate which models it uses for you.… The post Route and orchestrate models with GitHub Copilot Fusion appeared first on The GitHub Blog .",
-   "url": "https://github.blog/changelog/2026-10-28-route-and-orchestrate-models-with-github-copilot-fusion",
-   "image": "https://github.blog/wp-content/uploads/2026/11/683299408-b1d020a6-0c6d-49a5-ab57-5434d64fb7f9.png",
-   "published": "2026-10-28T16:00:00Z",
-   "found": "2026-11-03T19:05:44Z",
-   "importance": 2,
-   "detail": true,
-   "fetched": true,
-   "ar_detail": true,
-   "ar_title": "GitHub Copilot Fusion متاح للجميع لتوجيه النماذج وتنسيقها تلقائيًا",
-   "ar_summary": "أصبح Copilot Fusion متاحًا عمومًا ويختار النماذج ويوزع العمل بينها تلقائيًا، بأداء قريب من Claude Code بنصف التكلفة.",
-   "ai": true,
-   "img_tried": true
   }
  ]
 }
