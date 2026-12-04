@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T17:30:50Z",
+ "updated": "2026-12-04T18:06:32Z",
  "categories": [
   {
    "key": "big",
@@ -385,6 +385,21 @@
   }
  },
  "items": [
+  {
+   "id": "6cb6460ef756",
+   "company": "openai",
+   "kind": "video",
+   "title": "Get started with dots in 5 minutes",
+   "summary": "Meet your dot, a proactive assistant in ChatGPT that keeps working between chats, learns how you like things done, and checks in when something needs your attention. In this video, we’ll show you how to set up and personalize your dot, connect your email and calendar, and hand off your first task. You can reach your dot in ChatGPT on web, desktop, and mobile. And protip, users in the U.S.,…",
+   "url": "https://www.youtube.com/watch?v=HyOg_PdrvGg",
+   "image": "https://i1.ytimg.com/vi/HyOg_PdrvGg/hqdefault.jpg",
+   "published": "2026-12-04T18:00:05Z",
+   "found": "2026-12-04T18:06:32Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
   {
    "id": "964880bd9fec",
    "company": "google",
@@ -15414,25 +15429,6 @@
    "fetched": true,
    "img_tried": true,
    "ar_detail": true
-  },
-  {
-   "id": "b0da25ea6c1a",
-   "company": "gemini",
-   "kind": "blog",
-   "title": "Gemini 4 Carbon: Our next frontier model",
-   "summary": "",
-   "url": "https://deepmind.google/blog/gemini-4-carbon-our-next-frontier-model/",
-   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_carbon_102726_social_share.width-1300.png",
-   "published": "2026-10-28T17:00:58Z",
-   "found": "2026-11-03T18:30:31Z",
-   "importance": 2,
-   "ar_title": "Gemini 4 Carbon: نموذجنا الرائد التالي",
-   "ar_summary": "أعلنت Google DeepMind عن Gemini 4 Carbon، أقوى نماذجها بقدرات متقدمة في الأمن السيبراني والمهام طويلة الأمد، ويتاح أولاً لمدافعين سيبرانيين مختارين.",
-   "ai": true,
-   "detail": true,
-   "fetched": true,
-   "ar_detail": true,
-   "img_tried": true
   }
  ]
 }
