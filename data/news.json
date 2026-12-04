@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T01:18:12Z",
+ "updated": "2026-12-04T01:28:31Z",
  "categories": [
   {
    "key": "big",
@@ -398,7 +398,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "ابنِ شيئًا حقيقيًا باستخدام ChatGPT Sites",
+   "ar_summary": "فيديو من OpenAI يعرض كيف بنت مدرّبة بيلاتس مخطط حصص باستخدام ChatGPT Sites بمجرد الحديث عما تريده دون كتابة موجّه مثالي. ويستعرض أيضًا مشاريع أخرى من هاكاثون في سنغافورة.",
+   "ai": true
   },
   {
    "id": "713344c5ee26",
@@ -413,7 +417,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "تحسينات صفحة نظرة عامة على طلبات السحب في GitHub للتعليقات والمراجعات",
+   "ar_summary": "أطلقت GitHub تحسينات على صفحة Overview لطلبات السحب تتيح تحديث الفروع وإدارة قائمة الدمج ومتابعة التعليقات والمراجعات بسهولة أكبر. الصفحة متاحة في معاينة عامة.",
+   "ai": true
   },
   {
    "id": "c42ad53669c7",
