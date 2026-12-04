@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T13:31:35Z",
+ "updated": "2026-12-04T13:41:45Z",
  "categories": [
   {
    "key": "big",
@@ -414,10 +414,14 @@
    "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/mhcsndu8j7r-ENS-High-certified_cover_v2--1-.webp",
    "published": "2026-12-04T12:00:00Z",
    "found": "2026-12-04T13:31:35Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "ElevenLabs تحصل على أعلى شهادة أمنية حكومية في إسبانيا (ENS High)",
+   "ar_summary": "حصلت ElevenLabs على شهادة ENS بمستوى High، وهو أعلى مستوى في إطار الأمن الوطني الإسباني، ما يتيح للجهات العامة الإسبانية النظر في اعتماد ElevenAgents.",
+   "ai": true
   },
   {
    "id": "d98813a9d1f4",
@@ -432,7 +436,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "الذكاء الاصطناعي السيادي في ألمانيا: كيف تحافظ الشركات على السيطرة",
+   "ar_summary": "تشرح Cohere أهمية الذكاء الاصطناعي السيادي للمؤسسات الألمانية، وتأثير اللوائح على تبنيه، وكيف تمنح الشركات تحكماً أكبر في نشر أنظمتها.",
+   "ai": true
   },
   {
    "id": "3d0d6af7e988",
