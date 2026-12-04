@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T18:25:05Z",
+ "updated": "2026-12-04T18:34:13Z",
  "categories": [
   {
    "key": "big",
@@ -433,6 +433,21 @@
    "ar_title": "ابدأ مع «dots» في ChatGPT خلال 5 دقائق",
    "ar_summary": "فيديو تعليمي من OpenAI يشرح كيفية إعداد «dot»، المساعد الاستباقي في ChatGPT الذي يواصل العمل بين المحادثات ويتعلم تفضيلاتك وينبهك عند الحاجة.",
    "ai": true
+  },
+  {
+   "id": "f621337983d6",
+   "company": "cohere",
+   "kind": "blog",
+   "title": "Cohere's Open Science Approach to Human-Centered AI",
+   "summary": "Discover how Cohere's open science empowers researchers to build AI that understands human expression. Join the movement shaping AI's future.",
+   "url": "https://cohere.com/blog/the-cohere-effect",
+   "image": "https://cdn.sanity.io/images/rjtqmwfu/web3-prod/3a5488bf4317da6cbf6ab2e4de69593b7430a488-3840x2160.png?rect=0,72,3840,2016&w=1200&h=630&q=80&fit=crop&auto=format",
+   "published": "2026-12-04T17:36:00Z",
+   "found": "2026-12-04T18:34:13Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "964880bd9fec",
@@ -15407,25 +15422,6 @@
    "ai": true,
    "detail": true,
    "fetched": true,
-   "ar_detail": true
-  },
-  {
-   "id": "cdfba1037a44",
-   "company": "microsoft",
-   "kind": "blog",
-   "title": "Just wrapped our earnings call. It was a fast start to our fiscal year. Microsoft Cloud revenue surpassed $63B, with growth accelerating to 30% YoY. Lots of innovation as we build the new tech stack…",
-   "summary": "The post Just wrapped our earnings call. It was a fast start to our fiscal year. Microsoft Cloud revenue surpassed $63B, with growth accelerating to 30% YoY. Lots of innovation as we build the new tech stack for the agentic wave. [Read more] appeared first on Source .",
-   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7521344259774660609/",
-   "image": "https://media.licdn.com/dms/image/v2/D5622AQG_rOvBCcD-2g/feedshare-image-high-res/B56aGEuv74HoAY-/0/1793228210196?e=2147483647&v=beta&t=PazwIkvhVVLPyARcOUiCe2nCl_Glqxw518oC-6eWawo",
-   "published": "2026-10-28T23:15:00Z",
-   "found": "2026-11-03T18:30:31Z",
-   "importance": 1,
-   "ar_title": "ناديلا: إيرادات Microsoft Cloud تتجاوز 63 مليار دولار بنمو 30%",
-   "ar_summary": "أعلن ساتيا ناديلا بعد مكالمة الأرباح أن إيرادات Microsoft Cloud تجاوزت 63 مليار دولار بنمو 30%، مع أكبر تحديث لـCopilot حتى الآن.",
-   "ai": true,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
    "ar_detail": true
   }
  ]
