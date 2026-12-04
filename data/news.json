@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T00:04:58Z",
+ "updated": "2026-12-04T00:41:52Z",
  "categories": [
   {
    "key": "big",
@@ -385,6 +385,21 @@
   }
  },
  "items": [
+  {
+   "id": "713344c5ee26",
+   "company": "copilot",
+   "kind": "blog",
+   "title": "Pull request Overview updates for comments and reviews",
+   "summary": "You can now update branches, manage the merge queue, and scan comments and reviews more easily on the pull request Overview page. The post Pull request Overview updates for comments and reviews appeared first on The GitHub Blog .",
+   "url": "https://blog.github.com/changelog/2026-12-03-pull-request-overview-page-improvements-nov-16-30-public-preview/",
+   "image": "https://blog.github.com/changelog-social/improvements.jpg",
+   "published": "2026-12-04T00:30:02Z",
+   "found": "2026-12-04T00:41:52Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
   {
    "id": "c42ad53669c7",
    "company": "nvidia",
@@ -15393,24 +15408,6 @@
    "ar_detail": true,
    "ar_title": "NVIDIA وOracle توسعان Vera Rubin إلى مستوى عدة جيجاواط وتجلبان Vera CPU إلى OCI",
    "ar_summary": "أعلنت NVIDIA وOracle توسيع عناقيد OCI Superclusters بأنظمة Vera Rubin NVL72 إلى مستوى متعدد الجيجاواط، مع إتاحة معالجات Vera على بنية Oracle السحابية.",
-   "ai": true
-  },
-  {
-   "id": "993dac35f314",
-   "company": "replit",
-   "kind": "blog",
-   "title": "Anyone can now bring their ideas into the company codebase",
-   "summary": "Save a seat to hear directly from our product team in a webinar on November 5! Since we launched the first generally available coding agent in 2024, almost anyone can build an app. But changing your company’s core product is still out of reach for anyone outside engineering, and that bottleneck has only grown as more people build. The people who know what should change in a product often sit…",
-   "url": "https://replit.com/blog/anyone-can-bring-ideas-to-company-codebase",
-   "image": "https://cdn.sanity.io/images/bj34pdbp/migration/013bc1ad1b9f5911b76fe44d5bac3720f69eb51a-7680x4320.jpg",
-   "published": "2026-10-27T15:30:00Z",
-   "found": "2026-11-03T19:05:44Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "ar_detail": true,
-   "ar_title": "Replit: يمكن لأي شخص الآن المساهمة بأفكاره في كود الشركة عبر Cloud Agents",
-   "ar_summary": "أطلقت Replit ميزة Cloud Agents التي تتيح لغير المهندسين اقتراح تغييرات على الكود الأساسي للشركة بلغة عادية، مع معاينة حية وطلبات دمج تخضع لمراجعة المهندسين.",
    "ai": true
   }
  ]
