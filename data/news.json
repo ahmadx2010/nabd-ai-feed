@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T14:54:02Z",
+ "updated": "2026-12-04T15:02:06Z",
  "categories": [
   {
    "key": "big",
@@ -433,10 +433,14 @@
    "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/sws3qo79yfj-api.webp",
    "published": "2026-12-04T12:00:00Z",
    "found": "2026-12-04T14:54:02Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "ElevenLabs تتيح تشغيل خطوط إنتاج محتوى كاملة عبر واجهة الصور والفيديو",
+   "ar_summary": "أعلنت ElevenLabs أن واجهة الصور والفيديو الجديدة تربط الصورة والفيديو والصوت والموسيقى والمؤثرات ومزامنة الشفاه في استدعاء API واحد. يمكن تصميم خط الإنتاج في ElevenCreative Flows ثم تشغيله من التطبيق.",
+   "ai": true
   },
   {
    "id": "d98813a9d1f4",
@@ -2812,7 +2816,11 @@
    "found": "2026-12-04T14:54:02Z",
    "importance": 0,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "تبنّي الذكاء الاصطناعي يحتاج ثقافة تغيير لا مجرد تدريب",
+   "ar_summary": "مقال على مدونة Microsoft يناقش أن نجاح تبنّي الذكاء الاصطناعي في المؤسسات يتطلب ثقافة تغيير شاملة وليس التدريب وحده.",
+   "ai": true
   },
   {
    "id": "eafeadbeb060",
