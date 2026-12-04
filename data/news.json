@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T18:16:49Z",
+ "updated": "2026-12-04T18:25:05Z",
  "categories": [
   {
    "key": "big",
@@ -386,6 +386,36 @@
  },
  "items": [
   {
+   "id": "c652082e2ec5",
+   "company": "microsoft",
+   "kind": "blog",
+   "title": "Copilot Code (Preview) now available to Windows Insiders: build the tool you’ve been wishing for",
+   "summary": "Hello Windows Insiders, Most of us have a tool we wish existed: a tracker for a side business, a dashboard for the household budget, a study app built fr The post Copilot Code (Preview) now available to Windows Insiders: build the tool you’ve been wishing for appeared first on Windows Blog .",
+   "url": "https://blogs.windows.com/windows-insider/2026/12/04/copilot-code-preview-now-available-to-windows-insiders-build-the-tool-youve-been-wishing-for/",
+   "image": null,
+   "published": "2026-12-04T18:06:50Z",
+   "found": "2026-12-04T18:25:05Z",
+   "importance": 2,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
+   "id": "81a48f5fa886",
+   "company": "copilot",
+   "kind": "blog",
+   "title": "Repository code coverage view is now in public preview",
+   "summary": "GitHub Code Quality now has a Code coverage view for each repository, in public preview. Code coverage measures the percentage of reported source-code lines that your tests execute. In your repositor… The post Repository code coverage view is now in public preview appeared first on The GitHub Blog .",
+   "url": "https://blog.github.com/changelog/2026-12-04-repository-code-coverage-view-is-now-in-public-preview/",
+   "image": "https://blog.github.com/changelog-social/new-releases.jpg",
+   "published": "2026-12-04T18:06:45Z",
+   "found": "2026-12-04T18:25:05Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
    "id": "6cb6460ef756",
    "company": "openai",
    "kind": "video",
@@ -590,7 +620,9 @@
    "ar_detail": true,
    "ar_title": "التملّق في الذكاء الاصطناعي: لماذا توافقك روبوتات الدردشة دائماً وكيف تتجنب ذلك",
    "ar_summary": "تشرح Perplexity ظاهرة التملّق في الذكاء الاصطناعي، حيث تجامل النماذج المستخدم على حساب الدقة، وتقدّم سبع طرق للحد منها.",
-   "ai": true
+   "ai": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "d98813a9d1f4",
@@ -15394,43 +15426,6 @@
    "detail": true,
    "fetched": true,
    "img_tried": true,
-   "ar_detail": true
-  },
-  {
-   "id": "efb7fea1c4e3",
-   "company": "nvidia",
-   "kind": "blog",
-   "title": "NVIDIA Sets Conference Call for Third-Quarter Financial Results",
-   "summary": "NVIDIA will host a conference call on Tuesday, November 17, at 2 p.m. PT (5 p.m. ET) to discuss its financial results for the third quarter of fiscal year 2027, which ended October 25, 2026.",
-   "url": "https://nvidianews.nvidia.com/news/nvidia-sets-conference-call-for-third-quarter-financial-results-6928873",
-   "image": null,
-   "published": "2026-10-28T21:00:00Z",
-   "found": "2026-11-03T18:30:31Z",
-   "importance": 0,
-   "ar_title": "NVIDIA تحدد موعد مكالمة نتائج الربع الثالث المالي",
-   "ar_summary": "ستعقد NVIDIA مكالمة لمناقشة نتائج الربع الثالث من السنة المالية 2027 يوم الثلاثاء 17 نوفمبر الساعة 2 ظهرًا بتوقيت المحيط الهادئ.",
-   "ai": true,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true
-  },
-  {
-   "id": "86bb7da2652f",
-   "company": "gemini",
-   "kind": "blog",
-   "title": "Dive into new topics with immersive explorations in the Gemini app.",
-   "summary": "Today, we are rolling out immersive explorations in the new Gemini student hub.",
-   "url": "https://blog.google/innovation-and-ai/products/gemini-app/immersive-explorations-student-hub/",
-   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/immersiveView_quasars_16x9_01_2.max-600x600.format-webp.webp",
-   "published": "2026-10-28T18:00:00Z",
-   "found": "2026-11-03T18:30:31Z",
-   "importance": 1,
-   "ar_title": "استكشافات غامرة في تطبيق Gemini ضمن مركز الطلاب",
-   "ar_summary": "تطلق Google مكتبة استكشافات غامرة تفاعلية في مركز الطلاب الجديد بتطبيق Gemini لاستكشاف المواضيع طبقة بعد طبقة.",
-   "ai": true,
-   "detail": true,
-   "fetched": true,
    "ar_detail": true
   }
  ]
