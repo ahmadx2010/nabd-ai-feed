@@ -1,0 +1,3 @@
+{
+ "body": "In this lesson, we’ll explore how GPT-Live delegates more complex work to a backend while the conversation continues. We’ll compare built-in and client delegation, then configure the Responses integration and follow a request through the backend and its tools. 00:00 Introduction to delegation 00:32 Built-in and client delegation 01:15 Application responsibilities 01:33 Configuring Responses delegation 02:13 Delegation and tool calls Explore the full course and try this lesson’s interactive tutorial. https://developers.openai.com/api/training/gpt-live#5-built-in-delegation-with-responses"
+}

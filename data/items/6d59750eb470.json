@@ -1,0 +1,3 @@
+{
+ "body": "In this lesson, we’ll use client delegation to control what context is sent to the backend and what results are passed back to GPT-Live. We’ll see how our application handles delegation requests and sends updates as the backend works. 00:00 Client delegation 00:37 Sideband connection 00:55 Handling delegation requests 01:20 Sending updates to GPT-Live 01:59 Reviewing backend results Explore the full course and try this lesson’s interactive tutorial. https://developers.openai.com/api/training/gpt-live#7-client-delegation"
+}
