@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T03:46:21Z",
+ "updated": "2026-12-04T04:03:45Z",
  "categories": [
   {
    "key": "big",
@@ -385,6 +385,20 @@
   }
  },
  "items": [
+  {
+   "id": "030f2d934ae9",
+   "company": "openai",
+   "kind": "video",
+   "title": "A peek inside the Innovation Lab | OpenAI at AWS re:Invent",
+   "summary": "A little learning, a lot of building. https://openai.com/events/aws-reinvent/",
+   "url": "https://www.youtube.com/shorts/Rfe_6ItDEiI",
+   "image": "https://i3.ytimg.com/vi/Rfe_6ItDEiI/hqdefault.jpg",
+   "published": "2026-12-04T03:46:51Z",
+   "found": "2026-12-04T04:03:45Z",
+   "importance": 0,
+   "fetched": true,
+   "img_tried": true
+  },
   {
    "id": "5a8bbb6cc6ec",
    "company": "openai",
@@ -15408,25 +15422,6 @@
    "ar_detail": true,
    "ar_title": "الذكاء الاصطناعي المحادثي في القطاع المصرفي: حالات الاستخدام والفوائد",
    "ar_summary": "دليل من ElevenLabs يشرح كيف تستخدم البنوك وكلاء الصوت والدردشة لتقديم خدمة على مدار الساعة، وأهم المقاييس وحالات الاستخدام.",
-   "ai": true,
-   "img_tried": true
-  },
-  {
-   "id": "00787c6ce357",
-   "company": "elevenlabs",
-   "kind": "blog",
-   "title": "Lettuce cuts creative ad production from over a week to under a minute with ElevenLabs",
-   "summary": "Lettuce uses Ads Engine in ElevenCreative to generate Meta ad variants in 45 seconds, cutting creative costs by 75% and cost per lead by 40-60%.",
-   "url": "https://elevenlabs.io/blog/lettuce",
-   "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/ijcihre29q-Blog-Template1920---ElevenLabs-x-Lettuce.webp",
-   "published": "2026-10-28T12:00:00Z",
-   "found": "2026-11-03T19:05:44Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "ar_detail": true,
-   "ar_title": "Lettuce تقلص إنتاج الإعلانات من أسبوع إلى أقل من دقيقة مع ElevenLabs",
-   "ar_summary": "تستخدم Lettuce أداة Ads Engine من ElevenCreative لتوليد نسخ إعلانات Meta في 45 ثانية، مع خفض تكاليف الإبداع بنحو 75%.",
    "ai": true,
    "img_tried": true
   }
