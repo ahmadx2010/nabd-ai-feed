@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T00:41:52Z",
+ "updated": "2026-12-04T00:42:23Z",
  "categories": [
   {
    "key": "big",
@@ -410,10 +410,14 @@
    "image": "https://iprsoftwaremedia.com/219/files/202612/8b2abb91d7405ef8d0716ce76eb29b41/6b1200ec3d6332349c300c3f_GTC_DC_Gilad_Shainer_1-842x450/GTC_DC_Gilad_Shainer_1-842x450_thmb.jpg?v=1ad4282e-7215-4c13-a472-de5ebe3b19af",
    "published": "2026-12-03T23:53:06Z",
    "found": "2026-12-04T00:04:58Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "جيلاد شاينر من NVIDIA: الشبكة تحوّل رفوف الخوادم إلى «حاسوب واحد»",
+   "ar_summary": "قال جيلاد شاينر، نائب الرئيس الأول للشبكات في NVIDIA، خلال GTC واشنطن إن مصانع الذكاء الفائق تعمل كوحدة حوسبة واحدة تربطها خمس شبكات مصممة معاً، مع التوجه نحو البصريات المدمجة لخفض استهلاك الطاقة.",
+   "ai": true
   },
   {
    "id": "091dc7ed3810",
@@ -425,10 +429,14 @@
    "image": "https://blog.github.com/media/changelog/copilot-code-review-dependency-scans/header.jpeg",
    "published": "2026-12-03T23:47:58Z",
    "found": "2026-12-04T00:04:58Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "مراجعة كود Copilot تفحص الثغرات والتراخيص في التبعيات",
+   "ar_summary": "أصبحت مراجعة الكود في GitHub Copilot قادرة على تنبيه المطور إلى تبعية خطرة في طلب الدمج نفسه قبل دمجها. الميزتان في المعاينة العامة.",
+   "ai": true
   },
   {
    "id": "28e8020381b2",
