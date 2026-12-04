@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T13:41:45Z",
+ "updated": "2026-12-04T14:54:02Z",
  "categories": [
   {
    "key": "big",
@@ -422,6 +422,21 @@
    "ar_title": "ElevenLabs تحصل على أعلى شهادة أمنية حكومية في إسبانيا (ENS High)",
    "ar_summary": "حصلت ElevenLabs على شهادة ENS بمستوى High، وهو أعلى مستوى في إطار الأمن الوطني الإسباني، ما يتيح للجهات العامة الإسبانية النظر في اعتماد ElevenAgents.",
    "ai": true
+  },
+  {
+   "id": "cff372674c42",
+   "company": "elevenlabs",
+   "kind": "blog",
+   "title": "Get more from the image and video API by running full content pipelines",
+   "summary": "Chain image, video, voice, music, sound effects, and lip sync in one API call. Build pipelines in ElevenCreative Flows and run them from your app.",
+   "url": "https://elevenlabs.io/blog/image-video-api",
+   "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/sws3qo79yfj-api.webp",
+   "published": "2026-12-04T12:00:00Z",
+   "found": "2026-12-04T14:54:02Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "d98813a9d1f4",
@@ -2784,6 +2799,20 @@
    "ar_title": "IBM تحسّن وكيل CUGA عبر هندسة الإطار المحيط بالنموذج بدل تغيير النموذج",
    "ar_summary": "اختبرت IBM وكيلها المفتوح CUGA على معيار VAKRA مع نموذج GPT-OSS-120B، وحسّنت طريقة اختيار الأدوات وتنفيذ المهام فارتفع نجاحه في المهام متعددة الخطوات من 19% إلى 52.8%.",
    "ai": true
+  },
+  {
+   "id": "c40c7dec55e4",
+   "company": "microsoft",
+   "kind": "blog",
+   "title": "AI adoption takes a culture of change, not just training",
+   "summary": "The post AI adoption takes a culture of change, not just training appeared first on Source .",
+   "url": "https://www.microsoft.com/en-us/microsoft-cloud/blog/general/2026/12/01/ai-adoption-takes-a-culture-of-change-not-just-training/",
+   "image": "https://www.microsoft.com/en-us/microsoft-cloud/blog/wp-content/uploads/2026/12/AI-Adoption-7-scaled.jpg",
+   "published": "2026-12-01T15:40:00Z",
+   "found": "2026-12-04T14:54:02Z",
+   "importance": 0,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "eafeadbeb060",
@@ -15391,43 +15420,6 @@
    "ar_title": "GitHub Copilot Fusion متاح للجميع لتوجيه النماذج وتنسيقها تلقائيًا",
    "ar_summary": "أصبح Copilot Fusion متاحًا عمومًا ويختار النماذج ويوزع العمل بينها تلقائيًا، بأداء قريب من Claude Code بنصف التكلفة.",
    "ai": true,
-   "img_tried": true
-  },
-  {
-   "id": "dc49fe8911d9",
-   "company": "replit",
-   "kind": "blog",
-   "title": "Replit’s Architecture Behind Secure Agent Work",
-   "summary": "Last week’s security disclosures offered a glimpse of the challenges ahead. Critical flaws surfaced across software that much of the internet depends on. AI agents are making vulnerabilities faster and easier to find, while the time from discovery to exploitation continues to shrink. Companies increasingly need agents both to defend against threats and to transform how work gets done. As agents…",
-   "url": "https://replit.com/blog/architecture-behind-secure-agent-work",
-   "image": "https://cdn.sanity.io/images/bj34pdbp/migration/0e62d793269ed45f561a7d2d5023f81475793ed0-6400x3600.png",
-   "published": "2026-10-28T16:00:00Z",
-   "found": "2026-11-03T19:05:44Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "ar_detail": true,
-   "ar_title": "معمارية Replit لعمل الوكلاء الآمن",
-   "ar_summary": "تشرح Replit كيف منعت عزلة بنيتها استغلال ثغرات النواة المعلنة، وتقدم Agent Habitat لتوفير ضوابط أمنية للوكلاء.",
-   "ai": true
-  },
-  {
-   "id": "f3aa6dba8d09",
-   "company": "copilot",
-   "kind": "blog",
-   "title": "GitHub Copilot app, Universe releases",
-   "summary": "Work doesn’t always fit in a single repository or session. A feature can span several repositories. A launch plan can pull in specs, designs, and assets without touching a repository… The post GitHub Copilot app, Universe releases appeared first on The GitHub Blog .",
-   "url": "https://github.blog/changelog/2026-10-28-github-copilot-app-universe-releases",
-   "image": "https://github.blog/wp-content/uploads/2026/11/685514709-41f0ff65-b075-454a-a844-00d288bb4bc1.jpg",
-   "published": "2026-10-28T15:55:00Z",
-   "found": "2026-11-03T19:05:44Z",
-   "importance": 1,
-   "ar_detail": true,
-   "ar_title": "تطبيق GitHub Copilot: مشاريع ووكلاء متعددون واستخدام الحاسوب",
-   "ar_summary": "أطلق GitHub في معاينة عامة ميزة المشاريع في تطبيق Copilot، مع ميزة استخدام الحاسوب للتحكم بتطبيقات سطح المكتب.",
-   "ai": true,
-   "detail": true,
-   "fetched": true,
    "img_tried": true
   }
  ]
