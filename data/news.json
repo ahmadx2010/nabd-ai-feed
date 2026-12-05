@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T14:51:55Z",
+ "updated": "2026-12-05T17:27:06Z",
  "categories": [
   {
    "key": "big",
@@ -441,6 +441,21 @@
    "ar_title": "أبحاث آبل: CoRe لتعلّم تمثيل سياقي مشترك للفهم والتوليد",
    "ar_summary": "قدّمت آبل نموذج CoRe الذي يتعلّم تمثيلًا سياقيًا واحدًا للصور وآخر للنصوص، يُستخدمان معًا في الفهم والتوليد، ويُدرَّب من الصفر بحجم 383 مليون معامل فقط.",
    "ai": true
+  },
+  {
+   "id": "e60e38ec0b08",
+   "company": "anthropic",
+   "kind": "blog",
+   "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+   "summary": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
+   "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+   "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
+   "published": "2026-12-05T00:00:00Z",
+   "found": "2026-12-05T17:27:06Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "72ffffecef72",
@@ -15417,25 +15432,6 @@
    "importance": 0,
    "ar_title": "تعرّف على Chat: مساعد Suno Studio المدمج",
    "ar_summary": "يقدم Suno Studio مساعدًا مدمجًا اسمه Chat ينجز مهام مثل إعادة تسمية المسارات وضبط المستويات وتقديم ملاحظات على المشروع.",
-   "ai": true,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true
-  },
-  {
-   "id": "f3538b6fb36f",
-   "company": "huggingface",
-   "kind": "blog",
-   "title": "Granite Switch 4.1.1 — Update models like you update software",
-   "summary": "",
-   "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-1",
-   "image": "https://cdn-uploads.huggingface.co/production/uploads/662836b742709fe826510597/az6afuuoAkyiMImufSePe.png",
-   "published": "2026-10-29T13:37:07Z",
-   "found": "2026-11-03T18:30:31Z",
-   "importance": 0,
-   "ar_title": "Granite Switch 4.1.1: حدّث النماذج كما تحدّث البرمجيات",
-   "ar_summary": "أصدرت IBM تحديثًا تصحيحيًا متوافقًا مع 4.1 يضم نموذج Granite Speech محدَّثًا لـ10 لغات ومحوّل Decision محسّنًا.",
    "ai": true,
    "detail": true,
    "fetched": true,
