@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T01:07:37Z",
+ "updated": "2026-12-05T01:08:35Z",
  "categories": [
   {
    "key": "big",
@@ -414,10 +414,14 @@
    "image": "https://cdn.sanity.io/images/bj34pdbp/migration/f955e85ce08ab304227a8e4b4263ff5040c18409-1200x560.png",
    "published": "2026-12-05T00:00:00Z",
    "found": "2026-12-05T01:07:37Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "Replit تحوّل تطبيقاتها إلى التشفير المقاوم للحوسبة الكمّية قبل «Y2Q»",
+   "ar_summary": "أعلنت Replit أنها فعّلت التبادل الهجين للمفاتيح المقاوم للحوسبة الكمّية لجميع التطبيقات المنشورة على منصتها، بعد تحذير وكالات أمريكية من أن موعد كسر التشفير الحالي قد يقترب إلى 2027–2028.",
+   "ai": true
   },
   {
    "id": "72ffffecef72",
