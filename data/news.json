@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T23:37:20Z",
+ "updated": "2026-12-05T01:07:37Z",
  "categories": [
   {
    "key": "big",
@@ -403,6 +403,21 @@
    "ar_title": "يوتيوب تعزز حماية الفنانين وتكافئهم في عصر الموسيقى بالذكاء الاصطناعي",
    "ar_summary": "أعلن يوتيوب ثلاثة تحديثات: أداة لكشف تقليد أصوات المغنين بالذكاء الاصطناعي، واستبعاد المقطوعات المولّدة بالكامل من أرباح الاشتراكات، وتوصيات تقدّم الموسيقى البشرية.",
    "ai": true
+  },
+  {
+   "id": "83018d27805e",
+   "company": "replit",
+   "kind": "blog",
+   "title": "Encryption just had its Y2K moment. And Replit is ready",
+   "summary": "You probably remember Y2K. The world worried computers would fail when the clock hit 2000. Then midnight came, and almost nothing happened, because engineers did the work ahead of time. Encryption has had an analogous version since the mid-1990s: Y2Q, the date at which quantum computers are able to break the asymmetric encryption that protects most of the internet. That’s the encryption that…",
+   "url": "https://replit.com/blog/encryption-y2k-moment",
+   "image": "https://cdn.sanity.io/images/bj34pdbp/migration/f955e85ce08ab304227a8e4b4263ff5040c18409-1200x560.png",
+   "published": "2026-12-05T00:00:00Z",
+   "found": "2026-12-05T01:07:37Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "72ffffecef72",
@@ -15416,25 +15431,6 @@
    "importance": 0,
    "ar_title": "ما هو تبادل الأدوار في الذكاء الاصطناعي الحواري؟ دليل للتدفق الطبيعي",
    "ar_summary": "تشرح ElevenLabs كيف يقرر وكيل الصوت متى يتكلم ومتى يصمت ومتى يستمع، وكيف تُعالج المقاطعة وتُقاس جودة الحوار وتُضبط.",
-   "ai": true,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true
-  },
-  {
-   "id": "c0db2f78e6f9",
-   "company": "elevenlabs",
-   "kind": "blog",
-   "title": "How we use ElevenAgents to save 1,200 hours a month in daily operations",
-   "summary": "How we use ElevenAgents to save 1,200 hours a month in daily operations across GTM, product, support, and engineering",
-   "url": "https://elevenlabs.io/blog/internal-ops-agents",
-   "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/namnay44d3-Internal-ops-agent-cover.webp",
-   "published": "2026-10-29T12:00:00Z",
-   "found": "2026-11-03T19:05:44Z",
-   "importance": 0,
-   "ar_title": "كيف توفر ElevenLabs 1200 ساعة شهريًا باستخدام وكلاء ElevenAgents داخليًا",
-   "ar_summary": "تقول ElevenLabs إن وكلاءها الداخليين يوفرون أكثر من 1200 ساعة شهريًا ويجيبون عن أكثر من 5000 سؤال ويفتحون عشرات التذاكر.",
    "ai": true,
    "detail": true,
    "fetched": true,
