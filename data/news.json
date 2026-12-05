@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T14:50:57Z",
+ "updated": "2026-12-05T14:51:55Z",
  "categories": [
   {
    "key": "big",
@@ -436,7 +436,11 @@
    "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "أبحاث آبل: CoRe لتعلّم تمثيل سياقي مشترك للفهم والتوليد",
+   "ar_summary": "قدّمت آبل نموذج CoRe الذي يتعلّم تمثيلًا سياقيًا واحدًا للصور وآخر للنصوص، يُستخدمان معًا في الفهم والتوليد، ويُدرَّب من الصفر بحجم 383 مليون معامل فقط.",
+   "ai": true
   },
   {
    "id": "72ffffecef72",
