@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T20:39:01Z",
+ "updated": "2026-12-05T20:58:07Z",
  "categories": [
   {
    "key": "big",
@@ -490,10 +490,14 @@
    "image": "https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/6b1474f5defe3f3b5a58500f_2026-12-05-step-5-api-guide-og-image.png",
    "published": "2026-12-05T00:00:00Z",
    "found": "2026-12-05T20:39:01Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "نموذج Step 5 من StepFun متاح عبر Together AI: الأسعار ونافذة سياق بحجم مليون رمز",
+   "ar_summary": "أتاحت Together AI نموذج Step 5 من StepFun عبر واجهتها البرمجية بسعر 1.00 دولار لكل مليون رمز إدخال و2.70 دولار لكل مليون رمز إخراج، مع نافذة سياق تبلغ مليون رمز. يقدّم المقال شرحاً للتسعير وأمثلة برمجية مجرّبة.",
+   "ai": true
   },
   {
    "id": "72ffffecef72",
