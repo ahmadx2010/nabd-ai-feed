@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T02:48:29Z",
+ "updated": "2026-12-05T03:25:43Z",
  "categories": [
   {
    "key": "big",
@@ -1778,10 +1778,14 @@
    "image": "https://blogs.microsoft.com/wp-content/uploads/sites/5/2026/12/FY27_Q2_CELA-HQ_Legal-Services-Corporation-Announcement-Header_OP5-1024x576.png",
    "published": "2026-12-03T00:10:00Z",
    "found": "2026-12-05T02:48:29Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "سبع منظمات للمساعدة القانونية تختبر قدرة الذكاء الاصطناعي على خدمة مزيد من الناس",
+   "ar_summary": "أعلنت مؤسسة الخدمات القانونية (LSC) بدعم من مايكروسوفت عن برنامج تجريبي لمدة عام تختبر فيه سبع منظمات للمساعدة القانونية المدنية استخدام Microsoft 365 Copilot بشكل مسؤول. تدعم مايكروسوفت البرنامج بمنحة قدرها 200 ألف دولار.",
+   "ai": true
   },
   {
    "id": "3f6fc0ce8e63",
