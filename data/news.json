@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T17:55:22Z",
+ "updated": "2026-12-05T20:39:01Z",
  "categories": [
   {
    "key": "big",
@@ -479,6 +479,21 @@
    "ar_title": "بيان مشترك من Anthropic وOpenAI حول التطورات الأخيرة في التشفير",
    "ar_summary": "اكتشف باحثون في Anthropic وOpenAI نقاط ضعف في بعض أنظمة التشفير أثناء اختبار نماذج غير مطلقة، وتدعم الشركتان الانتقال السريع إلى التشفير ما بعد الكمّي.",
    "ai": true
+  },
+  {
+   "id": "4fae83403793",
+   "company": "together",
+   "kind": "blog",
+   "title": "StepFun Step 5 API: pricing, context window and code",
+   "summary": "StepFun Step 5 API on Together AI: $1.00 per 1M input tokens, $2.70 per 1M output and a 1M-token context window. Model string, job costs and tested code.",
+   "url": "https://www.together.ai/blog/step-5-api",
+   "image": "https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/6b1474f5defe3f3b5a58500f_2026-12-05-step-5-api-guide-og-image.png",
+   "published": "2026-12-05T00:00:00Z",
+   "found": "2026-12-05T20:39:01Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "72ffffecef72",
@@ -15419,24 +15434,6 @@
    "importance": 1,
    "ar_title": "إنشاء المستندات وتعديلها مباشرة داخل Gemini",
    "ar_summary": "صار بإمكان مستخدمي Gemini إنشاء ومعاينة وتعديل المستندات وPDF والعروض والجداول والأكواد داخل المحادثة بمحرر بملء الشاشة.",
-   "ai": true,
-   "detail": true,
-   "fetched": true,
-   "ar_detail": true
-  },
-  {
-   "id": "baf7193e75c1",
-   "company": "nvidia",
-   "kind": "blog",
-   "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
-   "summary": "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended. Developers are combining frontier AI models with NVIDIA Omniverse libraries to help carry out that work — building applications for exploring scenarios, investigating failures and improving designs. Developers direct AI agents through […]",
-   "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
-   "image": "https://blogs.nvidia.com/wp-content/uploads/2026/10/Copy-of-nvidia-ov-x-astra-4up-KV-r1-press-4k-r2-scaled.png",
-   "published": "2026-10-29T16:00:35Z",
-   "found": "2026-11-03T18:30:31Z",
-   "importance": 1,
-   "ar_title": "مطورون يحوّلون الأفكار إلى محاكاة بوكلاء ذكاء اصطناعي متقدمين مع Omniverse",
-   "ar_summary": "يستخدم المطورون نماذج متقدمة مثل GPT-6 Astra مع مكتبات NVIDIA Omniverse لبناء تطبيقات محاكاة بتعليمات بلغة طبيعية.",
    "ai": true,
    "detail": true,
    "fetched": true,
