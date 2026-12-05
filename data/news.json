@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T01:08:35Z",
+ "updated": "2026-12-05T02:48:29Z",
  "categories": [
   {
    "key": "big",
@@ -1767,6 +1767,21 @@
    "ar_title": "بناء تطبيق Pico Cam باستخدام Codex",
    "ar_summary": "يروي المطوّر Soon Tiac Ching كيف صنع تطبيق الكاميرا Pico Cam بمساعدة Codex، بما في ذلك صوت قرص الفلتر المستخرج من تسجيل مشط.",
    "ai": true
+  },
+  {
+   "id": "57f7856c73a5",
+   "company": "microsoft",
+   "kind": "blog",
+   "title": "7 legal aid groups test whether AI can help them serve more people",
+   "summary": "The post 7 legal aid groups test whether AI can help them serve more people appeared first on Source .",
+   "url": "https://blogs.microsoft.com/on-the-issues/2026/12/02/legal-services-corporation-and-microsoft-announce-one-year-ai-legal-aid-pilot/",
+   "image": "https://blogs.microsoft.com/wp-content/uploads/sites/5/2026/12/FY27_Q2_CELA-HQ_Legal-Services-Corporation-Announcement-Header_OP5-1024x576.png",
+   "published": "2026-12-03T00:10:00Z",
+   "found": "2026-12-05T02:48:29Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "3f6fc0ce8e63",
@@ -15420,25 +15435,6 @@
    "ai": true,
    "detail": true,
    "fetched": true,
-   "ar_detail": true
-  },
-  {
-   "id": "e68704a5f0fc",
-   "company": "elevenlabs",
-   "kind": "blog",
-   "title": "What is turn taking in conversational AI: A guide to natural flow",
-   "summary": "Turn taking decides when a voice agent speaks, pauses, or listens. Learn how it works, how barge-in is handled, and how to measure and tune it.",
-   "url": "https://elevenlabs.io/blog/what-is-turn-taking",
-   "image": null,
-   "published": "2026-10-29T12:00:00Z",
-   "found": "2026-11-03T19:05:44Z",
-   "importance": 0,
-   "ar_title": "ما هو تبادل الأدوار في الذكاء الاصطناعي الحواري؟ دليل للتدفق الطبيعي",
-   "ar_summary": "تشرح ElevenLabs كيف يقرر وكيل الصوت متى يتكلم ومتى يصمت ومتى يستمع، وكيف تُعالج المقاطعة وتُقاس جودة الحوار وتُضبط.",
-   "ai": true,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
    "ar_detail": true
   }
  ]
