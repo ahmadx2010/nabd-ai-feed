@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T17:27:06Z",
+ "updated": "2026-12-05T17:54:19Z",
  "categories": [
   {
    "key": "big",
@@ -403,6 +403,21 @@
    "ar_title": "يوتيوب تعزز حماية الفنانين وتكافئهم في عصر الموسيقى بالذكاء الاصطناعي",
    "ar_summary": "أعلن يوتيوب ثلاثة تحديثات: أداة لكشف تقليد أصوات المغنين بالذكاء الاصطناعي، واستبعاد المقطوعات المولّدة بالكامل من أرباح الاشتراكات، وتوصيات تقدّم الموسيقى البشرية.",
    "ai": true
+  },
+  {
+   "id": "819f28e69b8a",
+   "company": "openai",
+   "kind": "blog",
+   "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+   "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+   "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/2MJtI9kaVZZBILsFWfrO3Y/820e9939bd9ffdd70ee79e74cca8b6de/joint-statement-openai-anthropic-cryptography-social.png?w=1600&h=900&fit=fill",
+   "published": "2026-12-05T09:00:00Z",
+   "found": "2026-12-05T17:54:19Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "83018d27805e",
@@ -15417,25 +15432,6 @@
    "ai": true,
    "detail": true,
    "fetched": true,
-   "ar_detail": true
-  },
-  {
-   "id": "12f53f82bf25",
-   "company": "suno",
-   "kind": "blog",
-   "title": "Meet Chat: Our In-house Studio Assistant",
-   "summary": "Like a studio assistant, Chat can streamline your sessions, inspire ideas and more!",
-   "url": "https://suno.com/blog/studio-chat-assistant",
-   "image": "https://cdn.sanity.io/images/cl7b1q1i/production/fc8af4d734f5a625daf3e957d7cdee3f1b2aa3fc-1920x1080.jpg?rect=0,36,1920,1008&w=1200&h=630&fit=crop&auto=format",
-   "published": "2026-10-29T16:00:00Z",
-   "found": "2026-11-03T19:05:44Z",
-   "importance": 0,
-   "ar_title": "تعرّف على Chat: مساعد Suno Studio المدمج",
-   "ar_summary": "يقدم Suno Studio مساعدًا مدمجًا اسمه Chat ينجز مهام مثل إعادة تسمية المسارات وضبط المستويات وتقديم ملاحظات على المشروع.",
-   "ai": true,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
    "ar_detail": true
   }
  ]
