@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T17:54:19Z",
+ "updated": "2026-12-05T17:55:22Z",
  "categories": [
   {
    "key": "big",
@@ -414,10 +414,14 @@
    "image": "https://images.ctfassets.net/kftzwdyauwt9/2MJtI9kaVZZBILsFWfrO3Y/820e9939bd9ffdd70ee79e74cca8b6de/joint-statement-openai-anthropic-cryptography-social.png?w=1600&h=900&fit=fill",
    "published": "2026-12-05T09:00:00Z",
    "found": "2026-12-05T17:54:19Z",
-   "importance": 0,
+   "importance": 2,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "بيان مشترك من OpenAI وAnthropic حول التطورات الأخيرة في التشفير",
+   "ar_summary": "أبلغت OpenAI وAnthropic عن نقاط ضعف في بعض أنظمة التشفير المستخدمة على الإنترنت، وتدعمان التسريع في اعتماد معايير NIST للتشفير ما بعد الكمّي التي لا تتأثر بهذه الثغرات.",
+   "ai": true
   },
   {
    "id": "83018d27805e",
@@ -467,10 +471,14 @@
    "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
    "published": "2026-12-05T00:00:00Z",
    "found": "2026-12-05T17:27:06Z",
-   "importance": 0,
+   "importance": 2,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "بيان مشترك من Anthropic وOpenAI حول التطورات الأخيرة في التشفير",
+   "ar_summary": "اكتشف باحثون في Anthropic وOpenAI نقاط ضعف في بعض أنظمة التشفير أثناء اختبار نماذج غير مطلقة، وتدعم الشركتان الانتقال السريع إلى التشفير ما بعد الكمّي.",
+   "ai": true
   },
   {
    "id": "72ffffecef72",
