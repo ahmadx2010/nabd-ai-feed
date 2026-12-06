@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T20:58:07Z",
+ "updated": "2026-12-06T22:24:56Z",
  "categories": [
   {
    "key": "big",
@@ -403,6 +403,20 @@
    "ar_title": "يوتيوب تعزز حماية الفنانين وتكافئهم في عصر الموسيقى بالذكاء الاصطناعي",
    "ar_summary": "أعلن يوتيوب ثلاثة تحديثات: أداة لكشف تقليد أصوات المغنين بالذكاء الاصطناعي، واستبعاد المقطوعات المولّدة بالكامل من أرباح الاشتراكات، وتوصيات تقدّم الموسيقى البشرية.",
    "ai": true
+  },
+  {
+   "id": "50e449932a20",
+   "company": "langchain",
+   "kind": "blog",
+   "title": "Unreasonable Effectiveness Of Ticketing Systems For Agents",
+   "summary": "",
+   "url": "https://blog.langchain.com/blog/unreasonable-effectiveness-of-ticketing-systems-for-agents",
+   "image": null,
+   "published": "2026-12-06T22:24:56Z",
+   "found": "2026-12-06T22:24:56Z",
+   "importance": 0,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "819f28e69b8a",
@@ -15420,24 +15434,6 @@
    "importance": 0,
    "ar_title": "ChatGPT Enterprise في Zendesk: توظيف بيانات الشركة",
    "ar_summary": "تبني فرق Zendesk نحو 600 تطبيق، ويتاح ChatGPT Enterprise لكل موظف لاستجواب البيانات مباشرة.",
-   "ai": true,
-   "detail": true,
-   "fetched": true,
-   "ar_detail": true
-  },
-  {
-   "id": "40ee4ff935a1",
-   "company": "gemini",
-   "kind": "blog",
-   "title": "You can now generate, preview, and edit documents, PDFs, presentations, spreadsheets, and more directly in Gemini.",
-   "summary": "Generate, edit, and preview PDFs or Docs directly in Gemini. Use the new full-screen editor to refine your files today. See what's new in Gemini.",
-   "url": "https://blog.google/innovation-and-ai/products/gemini-app/edit-files-directly/",
-   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/fileGen2.0-thumbnail-resize.max-600x600.format-webp.webp",
-   "published": "2026-10-29T16:15:00Z",
-   "found": "2026-11-03T18:30:31Z",
-   "importance": 1,
-   "ar_title": "إنشاء المستندات وتعديلها مباشرة داخل Gemini",
-   "ar_summary": "صار بإمكان مستخدمي Gemini إنشاء ومعاينة وتعديل المستندات وPDF والعروض والجداول والأكواد داخل المحادثة بمحرر بملء الشاشة.",
    "ai": true,
    "detail": true,
    "fetched": true,
