@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T22:53:02Z",
+ "updated": "2026-12-06T23:37:46Z",
  "categories": [
   {
    "key": "big",
@@ -403,6 +403,21 @@
    "ar_title": "يوتيوب تعزز حماية الفنانين وتكافئهم في عصر الموسيقى بالذكاء الاصطناعي",
    "ar_summary": "أعلن يوتيوب ثلاثة تحديثات: أداة لكشف تقليد أصوات المغنين بالذكاء الاصطناعي، واستبعاد المقطوعات المولّدة بالكامل من أرباح الاشتراكات، وتوصيات تقدّم الموسيقى البشرية.",
    "ai": true
+  },
+  {
+   "id": "be75c40092e5",
+   "company": "cursor",
+   "kind": "blog",
+   "title": "Multiplayer Agents Everywhere you Work",
+   "summary": "Cloud Agents are now built for multiplayer teamwork and steering by default across Slack, Microsoft Teams, Linear, GitHub, and Jira. They run as team service accounts with per-user auth, attribution, and billing.",
+   "url": "https://cursor.com/changelog/multiplayer-slack",
+   "image": "https://ptht05hbb1ssoooe.public.blob.vercel-storage.com/assets/og/opengraph-default.png",
+   "published": "2026-12-07T00:00:00Z",
+   "found": "2026-12-06T23:37:46Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "50e449932a20",
@@ -15423,24 +15438,6 @@
    "detail": true,
    "fetched": true,
    "img_tried": true,
-   "ar_detail": true
-  },
-  {
-   "id": "a0c8bc8caa04",
-   "company": "openai",
-   "kind": "video",
-   "title": "ChatGPT Enterprise at Zendesk: Putting Company Data to Work",
-   "summary": "“We have about 600 applications that have been built by different people in the company.” At Zendesk, teams across sales, marketing, and operations are building applications for their own work. ChatGPT Enterprise is available to every employee, and business users are asking questions about their data directly. In sales, an AI agent connects product usage and tickets per agent to surface expansion…",
-   "url": "https://www.youtube.com/watch?v=L6pzlo1QvoM",
-   "image": "https://i1.ytimg.com/vi/L6pzlo1QvoM/hqdefault.jpg",
-   "published": "2026-10-29T16:23:43Z",
-   "found": "2026-11-03T18:30:31Z",
-   "importance": 0,
-   "ar_title": "ChatGPT Enterprise في Zendesk: توظيف بيانات الشركة",
-   "ar_summary": "تبني فرق Zendesk نحو 600 تطبيق، ويتاح ChatGPT Enterprise لكل موظف لاستجواب البيانات مباشرة.",
-   "ai": true,
-   "detail": true,
-   "fetched": true,
    "ar_detail": true
   }
  ]
