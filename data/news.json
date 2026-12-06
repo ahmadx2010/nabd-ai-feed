@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T22:24:56Z",
+ "updated": "2026-12-06T22:53:02Z",
  "categories": [
   {
    "key": "big",
@@ -416,7 +416,11 @@
    "found": "2026-12-06T22:24:56Z",
    "importance": 0,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "الفعالية غير المتوقعة لأنظمة التذاكر في عمل وكلاء الذكاء الاصطناعي",
+   "ar_summary": "مقالة على مدونة LangChain تتناول استخدام أنظمة التذاكر (Ticketing) لتنظيم عمل وكلاء الذكاء الاصطناعي وتتبع مهامهم.",
+   "ai": true
   },
   {
    "id": "819f28e69b8a",
