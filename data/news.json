@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T15:02:06Z",
+ "updated": "2026-12-07T15:39:20Z",
  "categories": [
   {
    "key": "big",
@@ -528,10 +528,14 @@
    "image": "https://devin.ai/images/blog/red-teaming/cover.png",
    "published": "2026-12-07T00:00:00Z",
    "found": "2026-12-07T15:02:06Z",
-   "importance": 2,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "إطلاق Devin Red Teaming: اختبر أنظمتك هجوميًا قبل المهاجمين",
+   "ar_summary": "أطلقت Devin أداة Red Teaming المتاحة للجميع، وهي وكلاء ذكاء اصطناعي مستقلون يختبرون أنظمتك الحية كما يفعل المهاجم، ويثبتون كل ثغرة ويفتحون طلبات دمج بالإصلاحات.",
+   "ai": true
   },
   {
    "id": "50e449932a20",
