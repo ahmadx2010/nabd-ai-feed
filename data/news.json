@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T16:06:10Z",
+ "updated": "2026-12-07T16:15:19Z",
  "categories": [
   {
    "key": "big",
@@ -385,6 +385,21 @@
   }
  },
  "items": [
+  {
+   "id": "ba0a4b3cc02a",
+   "company": "manus",
+   "kind": "blog",
+   "title": "Manus 2.0 Ranks #1 on DesignArena’s Slides Leaderboard",
+   "summary": "Manus 2.0 ranked first overall on the December 7 DesignArena slides leaderboard, with an Elo rating of 1315 and a 61.8% win rate across more than 2,400 blind comparisons.",
+   "url": "https://manus.im/blog/manus-design-arena-slides",
+   "image": "https://files.manuscdn.com/assets/dashboard/materials/2026/12/07/6ef4d21b5026c2e2f66a192c4a1f861ba8d786e5dd98533ea9ad302c86b7ca2e.webp",
+   "published": "2026-12-07T16:15:19Z",
+   "found": "2026-12-07T16:15:19Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
   {
    "id": "a309e17eedca",
    "company": "cohere",
@@ -15422,23 +15437,6 @@
    "ar_summary": "تدمج Breakthrough Listen ومعهد SETI وكلاء ذكاء اصطناعي مع منصة NVIDIA Holoscan لتشغيل تلسكوب Allen Telescope Array ومعالجة بياناته بطلب نصي واحد.",
    "ai": true,
    "detail": true,
-   "fetched": true,
-   "ar_detail": true
-  },
-  {
-   "id": "094c331a98fa",
-   "company": "deepmind",
-   "kind": "blog",
-   "title": "Speeding up planning decisions with AI",
-   "summary": "Google DeepMind and UK government work together to reduce planning assessment times",
-   "url": "https://deepmind.google/blog/speeding-up-planning-decisions-with-ai/",
-   "image": "https://lh3.googleusercontent.com/AnSfPLyNIwSu1XsT_WUP3aYfQrc9jo8lwlotms7NmryT7RhWXnwdF4_zzYBMlJOcNT1U_ZbDMCM7AzpnFDPeYKJDardybJGlm447xeEXo1eQqgjCEg=w528-h297-n-nu-rw-lo",
-   "published": "2026-10-30T14:18:30Z",
-   "found": "2026-11-03T18:30:31Z",
-   "importance": 1,
-   "ar_title": "تسريع قرارات التخطيط العمراني بالذكاء الاصطناعي",
-   "ar_summary": "تتعاون Google DeepMind مع الحكومة البريطانية لتقليص أوقات تقييم طلبات التخطيط.",
-   "ai": true,
    "fetched": true,
    "ar_detail": true
   }
