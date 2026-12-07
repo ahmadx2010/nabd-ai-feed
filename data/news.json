@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T13:48:27Z",
+ "updated": "2026-12-07T14:06:40Z",
  "categories": [
   {
    "key": "big",
@@ -395,6 +395,21 @@
    "image": "https://cdn.sanity.io/images/rjtqmwfu/web3-prod/37b39b4dbc602a7cf4db2d5034439fec63629787-3840x2160.png?rect=0,72,3840,2016&w=1200&h=630&q=80&fit=crop&auto=format",
    "published": "2026-12-07T14:00:59Z",
    "found": "2026-12-07T13:48:27Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
+   "id": "8591967bb565",
+   "company": "meta",
+   "kind": "blog",
+   "title": "Meet Muse: Your Personal AI Agent, Now in the EU",
+   "summary": "From booking a ski weekend in the French Alps to finding the fashion from your saved Reels in Milan, or sourcing handmade gifts at Berlin’s Christmas markets to suit the people on your list – Muse can help you get it done. And from today, Meta’s personal AI agent is available in the EU. It’s simple to use. Chat with Muse in the app or directly in WhatsApp, tell it what it needs to get done, check…",
+   "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
+   "image": "https://about.fb.com/wp-content/uploads/2026/12/Jolly-EU-2-1.png?fit=3276%2C4095",
+   "published": "2026-12-07T14:00:55Z",
+   "found": "2026-12-07T14:06:40Z",
    "importance": 0,
    "detail": true,
    "fetched": true,
@@ -15421,24 +15436,6 @@
    "importance": 1,
    "ar_title": "تسهيل تعبير المواقع عن تفضيلاتها بشأن تدريب الذكاء الاصطناعي",
    "ar_summary": "ستحترم OpenAI إشارة مشتركة في ملف robots.txt تتيح لأصحاب المواقع إبلاغ مزوّدي الذكاء الاصطناعي المشاركين بتفضيلاتهم حول التدريب.",
-   "ai": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true
-  },
-  {
-   "id": "c7606af40dbb",
-   "company": "openai",
-   "kind": "blog",
-   "title": "Community safety report and new protections for teens",
-   "summary": "OpenAI is strengthening violence prevention in ChatGPT with expanded safeguards, earlier interventions, and a new commitment to public safety reporting.",
-   "url": "https://openai.com/index/community-safety-report-and-new-protections-for-teens",
-   "image": null,
-   "published": "2026-10-30T09:00:00Z",
-   "found": "2026-11-03T18:30:31Z",
-   "importance": 1,
-   "ar_title": "تقرير السلامة المجتمعية وحمايات جديدة للمراهقين",
-   "ar_summary": "تعزّز OpenAI منع العنف في ChatGPT بضمانات موسعة وتدخلات مبكرة والتزام جديد بإصدار تقارير السلامة العامة.",
    "ai": true,
    "fetched": true,
    "img_tried": true,
