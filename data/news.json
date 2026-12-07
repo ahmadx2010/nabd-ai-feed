@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T02:04:29Z",
+ "updated": "2026-12-07T02:40:49Z",
  "categories": [
   {
    "key": "big",
@@ -396,6 +396,21 @@
    "published": "2026-12-07T12:00:00Z",
    "found": "2026-12-07T02:04:29Z",
    "importance": 2,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
+   "id": "941421d0ed5a",
+   "company": "elevenlabs",
+   "kind": "blog",
+   "title": "What's new in Flows: video editing, voice design, smarter setup and a cleaner canvas",
+   "summary": "What's new in Flows December 2026 update.",
+   "url": "https://elevenlabs.io/blog/whats-new-in-flows",
+   "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/7mycpvjmpej-what-s-new-in-flows_-landscape.webp",
+   "published": "2026-12-07T12:00:00Z",
+   "found": "2026-12-07T02:40:49Z",
+   "importance": 0,
    "detail": true,
    "fetched": true,
    "img_tried": true
@@ -15418,24 +15433,6 @@
    "ar_summary": "تشارك Meta مع CNIB لتوفير نظارات الذكاء الاصطناعي للكنديين المكفوفين أو ضعاف البصر.",
    "ai": true,
    "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true
-  },
-  {
-   "id": "7bf0065ceb16",
-   "company": "openai",
-   "kind": "blog",
-   "title": "An updated Model Spec for more capable and beneficial AI",
-   "summary": "OpenAI’s updated Model Spec outlines five core values to guide more capable AI toward sound judgment, human agency, and faithfulness to human intent.",
-   "url": "https://openai.com/index/updated-model-spec",
-   "image": null,
-   "published": "2026-10-29T17:00:00Z",
-   "found": "2026-11-03T18:30:31Z",
-   "importance": 1,
-   "ar_title": "Model Spec محدَّث لذكاء اصطناعي أكثر قدرة ونفعًا",
-   "ar_summary": "حدّثت OpenAI وثيقة Model Spec لتحدد خمس قيم أساسية توجّه النماذج نحو حكم سليم واحترام الاستقلالية البشرية والالتزام بنوايا الإنسان.",
-   "ai": true,
    "fetched": true,
    "img_tried": true,
    "ar_detail": true
