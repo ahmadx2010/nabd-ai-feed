@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T05:07:37Z",
+ "updated": "2026-12-07T13:48:27Z",
  "categories": [
   {
    "key": "big",
@@ -385,6 +385,21 @@
   }
  },
  "items": [
+  {
+   "id": "a309e17eedca",
+   "company": "cohere",
+   "kind": "blog",
+   "title": "Cohere Transcribe 2: Leading Open-Weight Speech Recognition",
+   "summary": "Cohere Transcribe 2 has the lowest English word error rate of any open-weight model. It now comes with a 450M Nano model and word-level timestamps.",
+   "url": "https://cohere.com/blog/transcribe-2",
+   "image": "https://cdn.sanity.io/images/rjtqmwfu/web3-prod/37b39b4dbc602a7cf4db2d5034439fec63629787-3840x2160.png?rect=0,72,3840,2016&w=1200&h=630&q=80&fit=crop&auto=format",
+   "published": "2026-12-07T14:00:59Z",
+   "found": "2026-12-07T13:48:27Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
   {
    "id": "782365844844",
    "company": "elevenlabs",
@@ -15424,24 +15439,6 @@
    "importance": 1,
    "ar_title": "تقرير السلامة المجتمعية وحمايات جديدة للمراهقين",
    "ar_summary": "تعزّز OpenAI منع العنف في ChatGPT بضمانات موسعة وتدخلات مبكرة والتزام جديد بإصدار تقارير السلامة العامة.",
-   "ai": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true
-  },
-  {
-   "id": "d2282bcce162",
-   "company": "openai",
-   "kind": "blog",
-   "title": "Fair use benefits everyone",
-   "summary": "OpenAI shares excerpts from court briefs by creators, academics, accessibility advocates, and legal experts, among others, on how fair use supports AI training and innovation.",
-   "url": "https://openai.com/index/fair-use-benefits-everyone",
-   "image": null,
-   "published": "2026-10-30T00:00:00Z",
-   "found": "2026-11-03T18:30:31Z",
-   "importance": 1,
-   "ar_title": "OpenAI: الاستخدام العادل يفيد الجميع",
-   "ar_summary": "تنشر OpenAI مقتطفات من مذكرات قضائية لمبدعين وأكاديميين وخبراء قانون حول دعم الاستخدام العادل لتدريب الذكاء الاصطناعي.",
    "ai": true,
    "fetched": true,
    "img_tried": true,
