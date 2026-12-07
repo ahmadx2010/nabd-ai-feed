@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T17:10:22Z",
+ "updated": "2026-12-07T17:11:49Z",
  "categories": [
   {
    "key": "big",
@@ -398,7 +398,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "كيف تساعد نماذج Cohere المفتوحة أداة Lemy على دعم العاملين في الخطوط الأمامية",
+   "ar_summary": "تعتمد أداة Lemy من nuAmple على نماذج Cohere وEmbed وRerank لمساعدة الأخصائيين الاجتماعيين على إيجاد خدمات المجتمع الموثوقة خلال ثوانٍ.",
+   "ai": true
   },
   {
    "id": "0d5f0719e6b2",
@@ -410,10 +414,14 @@
    "image": "https://blog.github.com/media/blog/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/header.png",
    "published": "2026-12-07T16:54:29Z",
    "found": "2026-12-07T17:10:22Z",
-   "importance": 0,
+   "importance": 2,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "Copilot Fusion: الأول بين وكلاء البرمجة وبثلث التكلفة",
+   "ar_summary": "أعلنت GitHub إتاحة Copilot Fusion لجميع الخطط، وهو يختار النماذج وسير العمل ومستوى التفكير لكل خطوة في مهام البرمجة. تصدّر مؤشر Artificial Analysis لوكلاء البرمجة بتكلفة أقل بكثير.",
+   "ai": true
   },
   {
    "id": "ba0a4b3cc02a",
@@ -508,6 +516,24 @@
    "ar_detail": true,
    "ar_title": "تحديث Flows من ElevenLabs: تحرير فيديو وتصميم أصوات وواجهة أنظف",
    "ar_summary": "يضيف تحديث ديسمبر 2026 لـ Flows محرر فيديو Studio داخل لوحة العمل، وعقدة Voice Design لتصميم الأصوات، ووكيلاً يبني المونتاج تلقائياً، إضافة إلى تفضيلات مشتركة وتحسين الجودة.",
+   "ai": true
+  },
+  {
+   "id": "06f52a1cf904",
+   "company": "perplexity",
+   "kind": "blog",
+   "title": "Deterministic AI: definitions, limits, and how close a model can get",
+   "summary": "Perplexity explains deterministic vs probabilistic AI and how to make language model outputs more consistent.",
+   "url": "https://www.perplexity.ai/hub/blog/deterministic-ai",
+   "image": null,
+   "published": "2026-12-07T12:00:00Z",
+   "found": "2026-12-07T17:11:49Z",
+   "importance": 0,
+   "via": "claude",
+   "detail": true,
+   "ar_detail": true,
+   "ar_title": "الذكاء الاصطناعي الحتمي: التعريف والحدود ومدى اقتراب النماذج منه",
+   "ar_summary": "تشرح Perplexity الفرق بين الذكاء الاصطناعي الحتمي والاحتمالي، وكيف يمكن جعل نماذج اللغة أقرب إلى الثبات في المخرجات.",
    "ai": true
   },
   {
@@ -1850,7 +1876,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "تحديث التمويل في عصر الذكاء الاصطناعي: أربعة دروس من رحلة مايكروسوفت",
+   "ar_summary": "تشارك مايكروسوفت أربعة أسس لنجاح الذكاء الاصطناعي في قسم المالية: البيانات والعمليات والأمان والامتثال والثقافة.",
+   "ai": true
   },
   {
    "id": "c794660dc50f",
@@ -15422,25 +15452,6 @@
    "ar_summary": "فيديو ترويجي من OpenAI يدعو إلى التفكير في المستقبل الذي نريد بناءه بالذكاء الاصطناعي.",
    "ai": true,
    "fetched": true,
-   "ar_detail": true
-  },
-  {
-   "id": "b2263e9f8412",
-   "company": "huggingface",
-   "kind": "blog",
-   "title": "nemotron-halloween",
-   "summary": "",
-   "url": "https://huggingface.co/blog/nvidia/nemotron-halloween",
-   "image": "https://cdn-uploads.huggingface.co/production/uploads/6ab2a746c7d0655b3d8dfbb9/fownH6rn05tSp1jDBTz8m.png",
-   "published": "2026-10-30T17:57:24Z",
-   "found": "2026-11-03T18:30:31Z",
-   "importance": 0,
-   "ar_title": "بناء بيت مسكون بنماذج NVIDIA Nemotron المفتوحة",
-   "ar_summary": "مشروع MonsterHouse إسقاط تفاعلي بمناسبة الهالوين يتحدث مع الأطفال بصوت قرصان غاضب باستخدام نماذج Nemotron على محطة عمل واحدة.",
-   "ai": true,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
    "ar_detail": true
   }
  ]
