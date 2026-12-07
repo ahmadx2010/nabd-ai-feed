@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T16:15:19Z",
+ "updated": "2026-12-07T16:25:42Z",
  "categories": [
   {
    "key": "big",
@@ -395,10 +395,14 @@
    "image": "https://files.manuscdn.com/assets/dashboard/materials/2026/12/07/6ef4d21b5026c2e2f66a192c4a1f861ba8d786e5dd98533ea9ad302c86b7ca2e.webp",
    "published": "2026-12-07T16:15:19Z",
    "found": "2026-12-07T16:15:19Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "Manus 2.0 يتصدر قائمة DesignArena لتصميم الشرائح",
+   "ar_summary": "حلّ Manus 2.0 في المرتبة الأولى إجمالاً على قائمة DesignArena للشرائح بتاريخ 7 ديسمبر، بتقييم Elo بلغ 1315 ونسبة فوز 61.8% في أكثر من 2400 مقارنة عمياء.",
+   "ai": true
   },
   {
    "id": "a309e17eedca",
@@ -562,10 +566,14 @@
    "image": "https://huggingface.co/blog/assets/harness-adapters-for-all/thumbnail.png",
    "published": "2026-12-07T00:00:00Z",
    "found": "2026-12-07T15:47:58Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "محوّلات الأطر (Harness Adapters) لتحسين النماذج المفتوحة في أدوات الوكلاء",
+   "ar_summary": "تعرض Hugging Face كيف يدرّب المجتمع محوّلات صغيرة تساعد النماذج مفتوحة الأوزان على العمل بشكل أفضل داخل أدوات مثل Pi وCodex CLI، مع وصفة لتدريب محوّل لأي نموذج.",
+   "ai": true
   },
   {
    "id": "241e48724855",
@@ -577,10 +585,14 @@
    "image": "https://mlr.cdn-apple.com/media/Home_1200x630_48225d82e9.png",
    "published": "2026-12-07T00:00:00Z",
    "found": "2026-12-07T16:06:10Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "أبحاث Apple: استخدام المعايير (Rubrics) كمعلومات مميزة في التوليد المفتوح",
+   "ar_summary": "تقترح Apple توسيع التقطير الذاتي أثناء السياسة (OPSD) إلى التوليد المفتوح باستخدام معايير تقييم كمعلومات مميزة، وتتفوق الطريقة على التعلم المعزز بالمعايير كمكافأة.",
+   "ai": true
   },
   {
    "id": "50e449932a20",
