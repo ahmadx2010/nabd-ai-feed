@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T17:19:59Z",
+ "updated": "2026-12-07T17:57:24Z",
  "categories": [
   {
    "key": "big",
@@ -402,6 +402,24 @@
    "ar_detail": true,
    "ar_title": "كيف تساعد نماذج Cohere المفتوحة أداة Lemy على دعم العاملين في الخطوط الأمامية",
    "ar_summary": "تعتمد أداة Lemy من nuAmple على نماذج Cohere وEmbed وRerank لمساعدة الأخصائيين الاجتماعيين على إيجاد خدمات المجتمع الموثوقة خلال ثوانٍ.",
+   "ai": true
+  },
+  {
+   "id": "1941264eb3ae",
+   "company": "perplexity",
+   "kind": "blog",
+   "title": "How Perplexity defends at machine speed",
+   "summary": "Perplexity's CISO argues security teams are overwhelmed by alerts and proposes AI agents that investigate alerts, prepare fixes and carry out approved containment, with humans approving consequential actions.",
+   "url": "https://www.perplexity.ai/hub/blog/how-perplexity-defends-at-machine-speed",
+   "image": null,
+   "published": "2026-12-07T20:00:00Z",
+   "found": "2026-12-07T17:57:24Z",
+   "importance": 1,
+   "via": "claude",
+   "detail": true,
+   "ar_detail": true,
+   "ar_title": "كيف تدافع Perplexity بسرعة الآلة: وكلاء ذكاء اصطناعي لفرز التنبيهات الأمنية",
+   "ar_summary": "يرى مدير أمن المعلومات في Perplexity أن فرق الأمن غارقة في التنبيهات، ويقترح وكلاء ذكاء اصطناعي يحققون في التنبيهات ويجهزون الإصلاحات وينفذون الاحتواء المعتمد، على أن يوافق البشر على الإجراءات المهمة.",
    "ai": true
   },
   {
@@ -15437,23 +15455,6 @@
    "ai": true,
    "fetched": true,
    "img_tried": true,
-   "ar_detail": true
-  },
-  {
-   "id": "959f3bc27116",
-   "company": "openai",
-   "kind": "video",
-   "title": "There are many futures. Which do you want to build?",
-   "summary": "",
-   "url": "https://www.youtube.com/watch?v=o4D1J1YWjhg",
-   "image": "https://i4.ytimg.com/vi/o4D1J1YWjhg/hqdefault.jpg",
-   "published": "2026-10-30T20:17:12Z",
-   "found": "2026-11-03T18:30:31Z",
-   "importance": 0,
-   "ar_title": "هناك مستقبلات كثيرة، أيها تريد أن تبنيه؟",
-   "ar_summary": "فيديو ترويجي من OpenAI يدعو إلى التفكير في المستقبل الذي نريد بناءه بالذكاء الاصطناعي.",
-   "ai": true,
-   "fetched": true,
    "ar_detail": true
   }
  ]
