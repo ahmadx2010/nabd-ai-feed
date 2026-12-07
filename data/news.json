@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T02:40:49Z",
+ "updated": "2026-12-07T02:41:58Z",
  "categories": [
   {
    "key": "big",
@@ -398,7 +398,11 @@
    "importance": 2,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "ElevenLabs تطلق «المؤثرات الصوتية» في ElevenCreative لتصميم بيئة الصوت",
+   "ar_summary": "أضافت ElevenLabs ميزة Audio Effects داخل ElevenCreative تتيح اختيار الفلتر والضجيج والمساحة والمسافة والتوزيع الصوتي مباشرة عند توليد الصوت. تغني الميزة عن برامج التحرير الصوتي المنفصلة.",
+   "ai": true
   },
   {
    "id": "941421d0ed5a",
@@ -413,7 +417,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "تحديث Flows من ElevenLabs: تحرير فيديو وتصميم أصوات وواجهة أنظف",
+   "ar_summary": "يضيف تحديث ديسمبر 2026 لـ Flows محرر فيديو Studio داخل لوحة العمل، وعقدة Voice Design لتصميم الأصوات، ووكيلاً يبني المونتاج تلقائياً، إضافة إلى تفضيلات مشتركة وتحسين الجودة.",
+   "ai": true
   },
   {
    "id": "a734a4e1ea85",
