@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T15:39:20Z",
+ "updated": "2026-12-07T15:47:58Z",
  "categories": [
   {
    "key": "big",
@@ -536,6 +536,21 @@
    "ar_title": "إطلاق Devin Red Teaming: اختبر أنظمتك هجوميًا قبل المهاجمين",
    "ar_summary": "أطلقت Devin أداة Red Teaming المتاحة للجميع، وهي وكلاء ذكاء اصطناعي مستقلون يختبرون أنظمتك الحية كما يفعل المهاجم، ويثبتون كل ثغرة ويفتحون طلبات دمج بالإصلاحات.",
    "ai": true
+  },
+  {
+   "id": "40bcf391c440",
+   "company": "huggingface",
+   "kind": "blog",
+   "title": "Harness Adapters for All, Now!",
+   "summary": "",
+   "url": "https://huggingface.co/blog/harness-adapters-for-all",
+   "image": "https://huggingface.co/blog/assets/harness-adapters-for-all/thumbnail.png",
+   "published": "2026-12-07T00:00:00Z",
+   "found": "2026-12-07T15:47:58Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "50e449932a20",
@@ -15425,25 +15440,6 @@
    "importance": 0,
    "ar_title": "التحويل الدافئ مقابل البارد: كيف تختار؟",
    "ar_summary": "دليل من ElevenLabs يشرح الفرق بين نقل المكالمة مع سياق للمستلم أو بدونه، وكيف تسلم وكلاء الصوت المكالمات للبشر.",
-   "ai": true,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true
-  },
-  {
-   "id": "626d6f539a19",
-   "company": "elevenlabs",
-   "kind": "blog",
-   "title": "TELUS Digital cut early cancellations by more than half with ElevenAgents",
-   "summary": "TELUS Digital uses ElevenAgents to call new internet customers in their first 90 days, cutting early cancellations by more than half",
-   "url": "https://elevenlabs.io/blog/telus-digital-early-cancellations",
-   "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/z3wmynt60ch-Telus-Digital--Square.webp",
-   "published": "2026-10-30T12:00:00Z",
-   "found": "2026-11-03T19:05:44Z",
-   "importance": 0,
-   "ar_title": "TELUS Digital تخفض الإلغاءات المبكرة لأكثر من النصف مع ElevenAgents",
-   "ar_summary": "تستخدم TELUS Digital وكيلًا صوتيًا للاتصال بعملاء الإنترنت الجدد في أول 90 يومًا، فانخفضت الإلغاءات إلى أقل من نصف المعدل.",
    "ai": true,
    "detail": true,
    "fetched": true,
