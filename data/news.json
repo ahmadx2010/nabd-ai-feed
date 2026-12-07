@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T17:57:24Z",
+ "updated": "2026-12-07T18:05:50Z",
  "categories": [
   {
    "key": "big",
@@ -420,7 +420,24 @@
    "ar_detail": true,
    "ar_title": "كيف تدافع Perplexity بسرعة الآلة: وكلاء ذكاء اصطناعي لفرز التنبيهات الأمنية",
    "ar_summary": "يرى مدير أمن المعلومات في Perplexity أن فرق الأمن غارقة في التنبيهات، ويقترح وكلاء ذكاء اصطناعي يحققون في التنبيهات ويجهزون الإصلاحات وينفذون الاحتواء المعتمد، على أن يوافق البشر على الإجراءات المهمة.",
-   "ai": true
+   "ai": true,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
+   "id": "10a8e707666a",
+   "company": "googlelabs",
+   "kind": "blog",
+   "title": "Pomelli can now turn your photos and video clips into short promo videos.",
+   "summary": "Pomelli from Google Labs now turns photos and phone clips into promo videos, highlight reels, and motion images. Get the details and try it.",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/pomelli-features-update/",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Static_Blog_Team_Post.max-600x600.format-webp.webp",
+   "published": "2026-12-07T18:00:00Z",
+   "found": "2026-12-07T18:05:50Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "0d5f0719e6b2",
@@ -15434,24 +15451,6 @@
    "importance": 0,
    "ar_title": "OpenAI تعيّن دان دريسكول مستشارًا أول لتحديث الأمن القومي",
    "ar_summary": "عيّنت OpenAI دان دريسكول لتقديم المشورة بشأن الذكاء الاصطناعي المسؤول في تحديث الأمن القومي والمرونة السيبرانية والتعاون مع حلفاء أمريكا.",
-   "ai": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true
-  },
-  {
-   "id": "598c6194c0d3",
-   "company": "openai",
-   "kind": "blog",
-   "title": "Qodo builds context into AI code review with Codex",
-   "summary": "Qodo brings company knowledge and coding standards into Codex, helping developers catch P0 issues across repositories before opening a pull request.",
-   "url": "https://openai.com/index/qodo-codex-plugin",
-   "image": null,
-   "published": "2026-11-02T00:00:00Z",
-   "found": "2026-11-03T18:30:31Z",
-   "importance": 0,
-   "ar_title": "Qodo تضيف السياق إلى مراجعة الكود مع Codex",
-   "ar_summary": "تدمج Qodo معرفة الشركة ومعايير البرمجة في Codex لمساعدة المطورين على اكتشاف المشكلات الحرجة قبل فتح طلب الدمج.",
    "ai": true,
    "fetched": true,
    "img_tried": true,
