@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T14:06:40Z",
+ "updated": "2026-12-07T14:07:38Z",
  "categories": [
   {
    "key": "big",
@@ -395,10 +395,14 @@
    "image": "https://cdn.sanity.io/images/rjtqmwfu/web3-prod/37b39b4dbc602a7cf4db2d5034439fec63629787-3840x2160.png?rect=0,72,3840,2016&w=1200&h=630&q=80&fit=crop&auto=format",
    "published": "2026-12-07T14:00:59Z",
    "found": "2026-12-07T13:48:27Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "Cohere تطلق Transcribe 2: أدق نموذج مفتوح الأوزان للتعرف على الكلام",
+   "ar_summary": "أعلنت Cohere عن Transcribe 2 الذي يحقق أقل معدل خطأ في الكلمات بين النماذج المفتوحة الأوزان للإنجليزية، مع نموذج Nano صغير بحجم 450 مليون معامل وطوابع زمنية على مستوى الكلمة.",
+   "ai": true
   },
   {
    "id": "8591967bb565",
@@ -410,10 +414,14 @@
    "image": "https://about.fb.com/wp-content/uploads/2026/12/Jolly-EU-2-1.png?fit=3276%2C4095",
    "published": "2026-12-07T14:00:55Z",
    "found": "2026-12-07T14:06:40Z",
-   "importance": 0,
+   "importance": 2,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "Meta تطلق وكيلها الشخصي Muse في الاتحاد الأوروبي",
+   "ar_summary": "أصبح Muse، وكيل الذكاء الاصطناعي الشخصي من Meta، متاحاً في دول الاتحاد الأوروبي داخل التطبيق وعبر واتساب، ويعمل بنموذج Muse Spark وينفذ المهام بموافقة المستخدم.",
+   "ai": true
   },
   {
    "id": "782365844844",
