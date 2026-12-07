@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T16:43:01Z",
+ "updated": "2026-12-07T17:01:13Z",
  "categories": [
   {
    "key": "big",
@@ -1821,6 +1821,21 @@
    "ar_title": "روري كيليهر من NVIDIA: وكلاء الذكاء الاصطناعي يصلون إلى سرير المريض والمختبر",
    "ar_summary": "قال روري كيليهر من NVIDIA في جلسة بمؤتمر GTC واشنطن إن «الوكلاء الخارقين» المتخصصين يمكنهم سد نقص متوقع بـ11 مليون عامل صحي بحلول 2030 وتسريع الاكتشافات الطبية.",
    "ai": true
+  },
+  {
+   "id": "86bc97f20867",
+   "company": "microsoft",
+   "kind": "blog",
+   "title": "Modernizing finance for the AI era: Four lessons from Microsoft’s transformation journey",
+   "summary": "The post Modernizing finance for the AI era: Four lessons from Microsoft’s transformation journey appeared first on Source .",
+   "url": "https://news.microsoft.com/source/asia/2026/12/02/modernizing-finance-for-the-ai-era-four-lessons-from-microsofts-transformation-journey/",
+   "image": "https://news.microsoft.com/source/asia/wp-content/uploads/2026/12/Mandys-Image_Cover.jpeg",
+   "published": "2026-12-03T16:00:00Z",
+   "found": "2026-12-07T17:01:13Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "c794660dc50f",
@@ -15422,24 +15437,6 @@
    "url": "https://www.youtube.com/shorts/7TtGMileCus",
    "image": "https://i4.ytimg.com/vi/7TtGMileCus/hqdefault.jpg",
    "published": "2026-10-30T15:24:48Z",
-   "found": "2026-11-03T18:30:31Z",
-   "importance": 0,
-   "ar_title": "كيف تحول Gen البيانات إلى قرارات عبر ChatGPT Work",
-   "ar_summary": "يقول هووي شو من Gen إن ChatGPT Work قصّر دورة التغذية الراجعة لتحليل تجربة المنتج خلال ساعات من الإطلاق.",
-   "ai": true,
-   "detail": true,
-   "fetched": true,
-   "ar_detail": true
-  },
-  {
-   "id": "cdb16d541078",
-   "company": "openai",
-   "kind": "video",
-   "title": "How Gen uses ChatGPT Work to turn data Into decisions | OpenAI",
-   "summary": "“Before ChatGPT Work, we were walking. Now with ChatGPT Work, we are running.” For Gen's Howie Xu, that means understanding how a new product’s onboarding experience is working within two or three hours of release. Finding answers used to mean repeated handoffs across teams, functions, and time zones. ChatGPT Work is shortening that feedback loop. Watch how Howie turns business data into…",
-   "url": "https://www.youtube.com/watch?v=Oi9DHk57KeQ",
-   "image": "https://i4.ytimg.com/vi/Oi9DHk57KeQ/hqdefault.jpg",
-   "published": "2026-10-30T15:22:47Z",
    "found": "2026-11-03T18:30:31Z",
    "importance": 0,
    "ar_title": "كيف تحول Gen البيانات إلى قرارات عبر ChatGPT Work",
