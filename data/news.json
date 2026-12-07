@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T18:05:50Z",
+ "updated": "2026-12-07T18:43:16Z",
  "categories": [
   {
    "key": "big",
@@ -434,10 +434,14 @@
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Static_Blog_Team_Post.max-600x600.format-webp.webp",
    "published": "2026-12-07T18:00:00Z",
    "found": "2026-12-07T18:05:50Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "Pomelli من Google Labs يحوّل صورك ومقاطعك إلى فيديوهات ترويجية قصيرة",
+   "ar_summary": "أضافت أداة Pomelli التسويقية التجريبية من Google Labs ثلاثة أنواع جديدة من الفيديو: فيديو ترويجي من الصور، وملخص لأبرز لقطات الهاتف، وصور متحركة. الميزات مجانية ومتاحة بالإنجليزية.",
+   "ai": true
   },
   {
    "id": "0d5f0719e6b2",
