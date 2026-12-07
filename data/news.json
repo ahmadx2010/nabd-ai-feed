@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T23:38:43Z",
+ "updated": "2026-12-07T02:04:29Z",
  "categories": [
   {
    "key": "big",
@@ -385,6 +385,21 @@
   }
  },
  "items": [
+  {
+   "id": "782365844844",
+   "company": "elevenlabs",
+   "kind": "blog",
+   "title": "Introducing Audio Effects in ElevenCreative",
+   "summary": "Choose where the voice is, what it's coming through and what's happening around it, then generate.",
+   "url": "https://elevenlabs.io/blog/introducing-audio-effects",
+   "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/jg2rtsdk64-audio-effects_-landscape.webp",
+   "published": "2026-12-07T12:00:00Z",
+   "found": "2026-12-07T02:04:29Z",
+   "importance": 2,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
   {
    "id": "a734a4e1ea85",
    "company": "google",
@@ -15421,25 +15436,6 @@
    "ar_title": "Model Spec محدَّث لذكاء اصطناعي أكثر قدرة ونفعًا",
    "ar_summary": "حدّثت OpenAI وثيقة Model Spec لتحدد خمس قيم أساسية توجّه النماذج نحو حكم سليم واحترام الاستقلالية البشرية والالتزام بنوايا الإنسان.",
    "ai": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true
-  },
-  {
-   "id": "3898a3075801",
-   "company": "amazon",
-   "kind": "blog",
-   "title": "Speeding up language models for travel applications",
-   "summary": "Two optimization techniques, when combined, can significantly improve a model’s speed and cost effectiveness without sacrificing quality.",
-   "url": "https://www.amazon.science/blog/speeding-up-language-models-for-travel-applications",
-   "image": "https://cdn.amazon.science/dims4/default/f2f66a8/2147483647/strip/true/crop/6617x3474+0+124/resize/1200x630!/quality/90/?url=https%3A%2F%2Famzn-science-production-science.s3.us-east-1.amazonaws.com%2Fscience%2Fa6%2F93%2F01de2f8d495eb2ee8f2b371a2a9e%2Fsmart-filters-16x9.png",
-   "published": "2026-10-29T16:51:26Z",
-   "found": "2026-11-03T19:05:44Z",
-   "importance": 1,
-   "ar_title": "تسريع النماذج اللغوية لتطبيقات السفر",
-   "ar_summary": "دمج تقطير المعرفة مع Medusa-2 أنتج نموذجًا صغيرًا بجودة نموذج 70 مليار معامل وأسرع 10 إلى 20 مرة، بالتعاون مع Booking.com.",
-   "ai": true,
-   "detail": true,
    "fetched": true,
    "img_tried": true,
    "ar_detail": true
