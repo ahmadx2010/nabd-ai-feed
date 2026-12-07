@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T15:47:58Z",
+ "updated": "2026-12-07T16:06:10Z",
  "categories": [
   {
    "key": "big",
@@ -547,6 +547,21 @@
    "image": "https://huggingface.co/blog/assets/harness-adapters-for-all/thumbnail.png",
    "published": "2026-12-07T00:00:00Z",
    "found": "2026-12-07T15:47:58Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
+   "id": "241e48724855",
+   "company": "apple",
+   "kind": "blog",
+   "title": "Rubrics as Privileged Information for Open-Ended Generation",
+   "summary": "On-policy self-distillation (OPSD), where a single model acts as both student and teacher with different contexts, has shown promise in verifiable domains like math, where hard privileged information (PI) in the form of ground-truth answers structurally constrains valid continuations. We extend OPSD to open-ended generation using soft PI in the form of rubrics that guide preferences but admit…",
+   "url": "https://machinelearning.apple.com/research/rubrics-privileged-information",
+   "image": "https://mlr.cdn-apple.com/media/Home_1200x630_48225d82e9.png",
+   "published": "2026-12-07T00:00:00Z",
+   "found": "2026-12-07T16:06:10Z",
    "importance": 0,
    "detail": true,
    "fetched": true,
@@ -15425,25 +15440,6 @@
    "ar_summary": "تتعاون Google DeepMind مع الحكومة البريطانية لتقليص أوقات تقييم طلبات التخطيط.",
    "ai": true,
    "fetched": true,
-   "ar_detail": true
-  },
-  {
-   "id": "bac9edc458a4",
-   "company": "elevenlabs",
-   "kind": "blog",
-   "title": "Warm transfer vs cold transfer: choosing the right call",
-   "summary": "Learn the difference between a warm transfer vs cold transfer, when to use each, and how AI voice agents hand calls to a human with full context.",
-   "url": "https://elevenlabs.io/blog/warm-transfer-vs-cold-transfer",
-   "image": null,
-   "published": "2026-10-30T12:00:00Z",
-   "found": "2026-11-03T19:05:44Z",
-   "importance": 0,
-   "ar_title": "التحويل الدافئ مقابل البارد: كيف تختار؟",
-   "ar_summary": "دليل من ElevenLabs يشرح الفرق بين نقل المكالمة مع سياق للمستلم أو بدونه، وكيف تسلم وكلاء الصوت المكالمات للبشر.",
-   "ai": true,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
    "ar_detail": true
   }
  ]
