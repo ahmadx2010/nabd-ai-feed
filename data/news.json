@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T16:25:42Z",
+ "updated": "2026-12-07T16:43:01Z",
  "categories": [
   {
    "key": "big",
@@ -385,6 +385,21 @@
   }
  },
  "items": [
+  {
+   "id": "66544c793cf5",
+   "company": "cohere",
+   "kind": "blog",
+   "title": "How Cohere’s open models help Lemy support frontline workers",
+   "summary": "Discover how Lemmy pairs Cohere’s open models, Embed, and Rerank to help frontline caseworkers find trusted community resources in seconds.",
+   "url": "https://cohere.com/blog/how-coheres-ai-helps-lemy-support-frontline-workers",
+   "image": "https://cdn.sanity.io/images/rjtqmwfu/web3-prod/d48bb494fec6eae11dcd20ba0c24072bdfc513a1-3840x2160.png?rect=0,72,3840,2016&w=1200&h=630&q=80&fit=crop&auto=format",
+   "published": "2026-12-07T21:57:00Z",
+   "found": "2026-12-07T16:43:01Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
   {
    "id": "ba0a4b3cc02a",
    "company": "manus",
@@ -15429,24 +15444,6 @@
    "importance": 0,
    "ar_title": "كيف تحول Gen البيانات إلى قرارات عبر ChatGPT Work",
    "ar_summary": "يقول هووي شو من Gen إن ChatGPT Work قصّر دورة التغذية الراجعة لتحليل تجربة المنتج خلال ساعات من الإطلاق.",
-   "ai": true,
-   "detail": true,
-   "fetched": true,
-   "ar_detail": true
-  },
-  {
-   "id": "4a4bcbde667c",
-   "company": "nvidia",
-   "kind": "blog",
-   "title": "Things That Go Beep in the Night: Agentic AI Joins the Search for Extraterrestrial Signals",
-   "summary": "While science fiction lore tells us that humans will meet extraterrestrial life in the form of little green men, the detail that should raise hairs this Halloween is this: the search for extraterrestrial intelligence took a major leap forward with AI, and it increasingly focuses on AI agents built by humans listening for AI agents […]",
-   "url": "https://blogs.nvidia.com/blog/ai-joins-the-search-for-extraterrestrial-signals/",
-   "image": "https://blogs.nvidia.com/wp-content/uploads/2026/10/IMG_1607-ATA-2023-CREDIT-Joe-Marfia-scaled.jpg",
-   "published": "2026-10-30T15:00:10Z",
-   "found": "2026-11-03T18:30:31Z",
-   "importance": 1,
-   "ar_title": "الذكاء الاصطناعي الوكيلي ينضم إلى البحث عن إشارات الكائنات الفضائية",
-   "ar_summary": "تدمج Breakthrough Listen ومعهد SETI وكلاء ذكاء اصطناعي مع منصة NVIDIA Holoscan لتشغيل تلسكوب Allen Telescope Array ومعالجة بياناته بطلب نصي واحد.",
    "ai": true,
    "detail": true,
    "fetched": true,
