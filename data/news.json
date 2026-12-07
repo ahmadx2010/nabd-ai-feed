@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T14:07:38Z",
+ "updated": "2026-12-07T15:02:06Z",
  "categories": [
   {
    "key": "big",
@@ -517,6 +517,21 @@
    "ar_title": "Cursor تطلق وكلاء سحابيين متعددي اللاعبين في Slack وTeams وLinear وGitHub وJira",
    "ar_summary": "أصبحت الوكلاء السحابيون في Cursor مصممين للعمل الجماعي والتوجيه المشترك افتراضياً عبر Slack وMicrosoft Teams وLinear وGitHub وJira. تعمل الوكلاء بحسابات خدمة مملوكة للفريق مع مصادقة ونسب وفوترة لكل مستخدم.",
    "ai": true
+  },
+  {
+   "id": "ccb9636bde92",
+   "company": "windsurf",
+   "kind": "blog",
+   "title": "Introducing Devin Red Teaming: Attack Yourself First | Devin",
+   "summary": "Devin Red Teaming is generally available: autonomous agents test your live systems like an attacker would, prove every finding, and open pull requests with the fixes.",
+   "url": "https://windsurf.com/blog/red-teaming",
+   "image": "https://devin.ai/images/blog/red-teaming/cover.png",
+   "published": "2026-12-07T00:00:00Z",
+   "found": "2026-12-07T15:02:06Z",
+   "importance": 2,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "50e449932a20",
@@ -15427,24 +15442,6 @@
    "ar_summary": "تستخدم TELUS Digital وكيلًا صوتيًا للاتصال بعملاء الإنترنت الجدد في أول 90 يومًا، فانخفضت الإلغاءات إلى أقل من نصف المعدل.",
    "ai": true,
    "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true
-  },
-  {
-   "id": "25cc4c9bb2e3",
-   "company": "openai",
-   "kind": "blog",
-   "title": "Making it easier for websites to express AI training preferences",
-   "summary": "OpenAI will honor a shared robots.txt signal to help website operators communicate their AI training preferences to participating providers.",
-   "url": "https://openai.com/index/helping-websites-express-ai-training-preferences",
-   "image": null,
-   "published": "2026-10-30T09:30:00Z",
-   "found": "2026-11-03T18:30:31Z",
-   "importance": 1,
-   "ar_title": "تسهيل تعبير المواقع عن تفضيلاتها بشأن تدريب الذكاء الاصطناعي",
-   "ar_summary": "ستحترم OpenAI إشارة مشتركة في ملف robots.txt تتيح لأصحاب المواقع إبلاغ مزوّدي الذكاء الاصطناعي المشاركين بتفضيلاتهم حول التدريب.",
-   "ai": true,
    "fetched": true,
    "img_tried": true,
    "ar_detail": true
