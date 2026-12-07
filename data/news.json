@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T17:01:13Z",
+ "updated": "2026-12-07T17:10:22Z",
  "categories": [
   {
    "key": "big",
@@ -395,6 +395,21 @@
    "image": "https://cdn.sanity.io/images/rjtqmwfu/web3-prod/d48bb494fec6eae11dcd20ba0c24072bdfc513a1-3840x2160.png?rect=0,72,3840,2016&w=1200&h=630&q=80&fit=crop&auto=format",
    "published": "2026-12-07T21:57:00Z",
    "found": "2026-12-07T16:43:01Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
+   "id": "0d5f0719e6b2",
+   "company": "copilot",
+   "kind": "blog",
+   "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+   "summary": "Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here's how we built it, and how it ranked first on the Artificial Analysis Coding Agent Index. The post Copilot Fusion: #1 among coding agents, at one-third the cost appeared first on The GitHub Blog .",
+   "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+   "image": "https://blog.github.com/media/blog/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/header.png",
+   "published": "2026-12-07T16:54:29Z",
+   "found": "2026-12-07T17:10:22Z",
    "importance": 0,
    "detail": true,
    "fetched": true,
@@ -15426,24 +15441,6 @@
    "detail": true,
    "fetched": true,
    "img_tried": true,
-   "ar_detail": true
-  },
-  {
-   "id": "59fa43cbb1dd",
-   "company": "openai",
-   "kind": "video",
-   "title": "How Gen uses ChatGPT Work to turn data Into decisions | OpenAI",
-   "summary": "“Before ChatGPT Work, we were walking. Now with ChatGPT Work, we are running.” For Gen's Howie Xu, that means understanding how a new product’s onboarding experience is working within two or three hours of release. Finding answers used to mean repeated handoffs across teams, functions, and time zones. ChatGPT Work is shortening that feedback loop. Watch how Howie turns business data into…",
-   "url": "https://www.youtube.com/shorts/7TtGMileCus",
-   "image": "https://i4.ytimg.com/vi/7TtGMileCus/hqdefault.jpg",
-   "published": "2026-10-30T15:24:48Z",
-   "found": "2026-11-03T18:30:31Z",
-   "importance": 0,
-   "ar_title": "كيف تحول Gen البيانات إلى قرارات عبر ChatGPT Work",
-   "ar_summary": "يقول هووي شو من Gen إن ChatGPT Work قصّر دورة التغذية الراجعة لتحليل تجربة المنتج خلال ساعات من الإطلاق.",
-   "ai": true,
-   "detail": true,
-   "fetched": true,
    "ar_detail": true
   }
  ]
