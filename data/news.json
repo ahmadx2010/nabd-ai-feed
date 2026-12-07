@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T04:13:21Z",
+ "updated": "2026-12-07T04:59:18Z",
  "categories": [
   {
    "key": "big",
@@ -971,6 +971,24 @@
    "ar_detail": true,
    "ar_title": "الذكاء الاصطناعي في التقنية المالية: كيف تدير وكلاء الصوت المكالمات طوال رحلة العميل",
    "ar_summary": "تشرح ElevenLabs كيف يمكن لوكلاء الصوت المعتمدين على بيانات حسابات موثقة أن يتولوا المكالمات في الخدمات المالية، من التسجيل والخدمة إلى السداد، مع الالتزام بالامتثال التنظيمي.",
+   "ai": true
+  },
+  {
+   "id": "ed911eca189b",
+   "company": "anthropic",
+   "kind": "news",
+   "title": "Measuring model capabilities for pacing the frontier",
+   "summary": "Jared Kaplan responds to OpenAI's proposal to use pretraining loss as a scaling limit, arguing loss is a weak gate and proposing multiple metrics instead.",
+   "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+   "image": null,
+   "published": "2026-12-04T12:00:00Z",
+   "found": "2026-12-07T04:59:18Z",
+   "importance": 1,
+   "via": "claude",
+   "detail": true,
+   "ar_detail": true,
+   "ar_title": "أنثروبيك: كيف نقيس قدرات النماذج لضبط وتيرة التقدم في الحدود القصوى؟",
+   "ar_summary": "يرد جاريد كابلان على اقتراح OpenAI اعتماد خسارة التدريب المسبق حدًّا للتوسع، ويرى أنها مقياس ضعيف، ويقترح بدلًا منها مقاييس متعددة تشمل القدرات الكلية وقدرة النماذج على تجنب المراقبة ومدى تسريع الذكاء الاصطناعي لأبحاثه.",
    "ai": true
   },
   {
@@ -15425,24 +15443,6 @@
    "ai": true,
    "fetched": true,
    "img_tried": true,
-   "ar_detail": true
-  },
-  {
-   "id": "237e37ca214f",
-   "company": "openai",
-   "kind": "video",
-   "title": "ChatGPT Enterprise at Zendesk: Putting Company Data to Work",
-   "summary": "“We have about 600 applications that have been built by different people in the company.” At Zendesk, teams across sales, marketing, and operations are building applications for their own work. ChatGPT Enterprise is available to every employee, and business users are asking questions about their data directly. In sales, an AI agent connects product usage and tickets per agent to surface expansion…",
-   "url": "https://www.youtube.com/shorts/GNYHDltnwZQ",
-   "image": "https://i4.ytimg.com/vi/GNYHDltnwZQ/hqdefault.jpg",
-   "published": "2026-10-29T22:48:11Z",
-   "found": "2026-11-03T18:30:31Z",
-   "importance": 0,
-   "ar_title": "ChatGPT Enterprise في Zendesk: توظيف بيانات الشركة",
-   "ar_summary": "تبني فرق Zendesk نحو 600 تطبيق، ويتاح ChatGPT Enterprise لكل موظف لاستجواب البيانات مباشرة.",
-   "ai": true,
-   "detail": true,
-   "fetched": true,
    "ar_detail": true
   }
  ]
