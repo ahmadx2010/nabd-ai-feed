@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T02:41:58Z",
+ "updated": "2026-12-07T03:36:00Z",
  "categories": [
   {
    "key": "big",
@@ -441,6 +441,21 @@
    "ar_title": "يوتيوب تعزز حماية الفنانين وتكافئهم في عصر الموسيقى بالذكاء الاصطناعي",
    "ar_summary": "أعلن يوتيوب ثلاثة تحديثات: أداة لكشف تقليد أصوات المغنين بالذكاء الاصطناعي، واستبعاد المقطوعات المولّدة بالكامل من أرباح الاشتراكات، وتوصيات تقدّم الموسيقى البشرية.",
    "ai": true
+  },
+  {
+   "id": "0341b460bf7a",
+   "company": "meta",
+   "kind": "blog",
+   "title": "One-year update on Meta’s compliance with Australia’s social media ban",
+   "summary": "From December 2025 to 30 November 2026, we removed access to more than 1.5 million Facebook and Instagram accounts in Australia that we assessed as belonging to people under 16. Throughout 2026, we’ve strengthened AI detection, made reporting easier and improved measures to prevent re-registration. We continue to test and refine these measures to improve our approach. Ahead of the first…",
+   "url": "https://about.fb.com/news/2026/12/one-year-update-on-metas-compliance-with-australias-social-media-ban/",
+   "image": null,
+   "published": "2026-12-07T03:33:51Z",
+   "found": "2026-12-07T03:36:00Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "be75c40092e5",
@@ -15424,25 +15439,6 @@
    "ai": true,
    "detail": true,
    "fetched": true,
-   "ar_detail": true
-  },
-  {
-   "id": "589b6ae4a109",
-   "company": "meta",
-   "kind": "blog",
-   "title": "The Future Is for Everyone: Meta and CNIB Partner to Support Canadians Who Are Blind, Deafblind or Have Low Vision",
-   "summary": "We believe the future is for everyone. That’s why Meta is partnering with CNIB – a non-profit founded in 1918 that empowers Canadians impacted by blindness to live their dreams – to help bring the benefit of AI glasses to more Canadians who are blind, Deafblind or have low vision. The goal of the partnership is to help people who are blind, Deafblind or have low vision explore the possibilities…",
-   "url": "https://about.fb.com/news/2026/10/the-future-is-for-everyone-meta-and-cnib-partner-to-support-canadians-who-are-blind-deafblind-or-have-low-vision/",
-   "image": null,
-   "published": "2026-10-29T17:00:36Z",
-   "found": "2026-11-03T18:30:31Z",
-   "importance": 1,
-   "ar_title": "Meta وCNIB تدعمان الكنديين المكفوفين بنظارات الذكاء الاصطناعي",
-   "ar_summary": "تشارك Meta مع CNIB لتوفير نظارات الذكاء الاصطناعي للكنديين المكفوفين أو ضعاف البصر.",
-   "ai": true,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
    "ar_detail": true
   }
  ]
