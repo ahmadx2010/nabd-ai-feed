@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T05:29:46Z",
+ "updated": "2026-12-08T07:36:40Z",
  "categories": [
   {
    "key": "big",
@@ -385,6 +385,21 @@
   }
  },
  "items": [
+  {
+   "id": "58b934a41ffd",
+   "company": "huggingface",
+   "kind": "blog",
+   "title": "Post-quantum SSH on the Hub",
+   "summary": "",
+   "url": "https://huggingface.co/blog/ssh-post-quantum",
+   "image": "https://huggingface.co/blog/assets/ssh-post-quantum/thumbnail.png",
+   "published": "2026-12-08T00:00:00Z",
+   "found": "2026-12-08T07:36:40Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
   {
    "id": "9dc88386aad0",
    "company": "nvidia",
@@ -15443,24 +15458,6 @@
    "ai": true,
    "detail": true,
    "fetched": true,
-   "ar_detail": true
-  },
-  {
-   "id": "de4cf53f9db9",
-   "company": "openai",
-   "kind": "blog",
-   "title": "Scaling Git at OpenAI",
-   "summary": "How OpenAI built Pando, a Git-compatible backend designed for the scale of development that Codex makes possible.",
-   "url": "https://openai.com/index/scaling-git-at-openai",
-   "image": null,
-   "published": "2026-11-02T15:30:00Z",
-   "found": "2026-11-03T18:30:31Z",
-   "importance": 1,
-   "ar_title": "توسيع Git في OpenAI",
-   "ar_summary": "تشرح OpenAI كيف بنت Pando، واجهة خلفية متوافقة مع Git مصممة لحجم التطوير الذي يتيحه Codex.",
-   "ai": true,
-   "fetched": true,
-   "img_tried": true,
    "ar_detail": true
   }
  ]
