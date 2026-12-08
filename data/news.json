@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T19:49:58Z",
+ "updated": "2026-12-08T20:00:00Z",
  "categories": [
   {
    "key": "big",
@@ -397,7 +397,11 @@
    "found": "2026-12-08T19:40:48Z",
    "importance": 0,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "كيف تبني Cogent Security أول «مصنع دفاع سيبراني» أصلي بالذكاء الاصطناعي باستخدام LangSmith",
+   "ar_summary": "تعرض LangChain قصة عميلها Cogent Security التي تستخدم منصة LangSmith لبناء منظومة دفاع سيبراني قائمة على الذكاء الاصطناعي.",
+   "ai": true
   },
   {
    "id": "c0e2cfbd71a9",
@@ -412,7 +416,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "GitHub: كاشف جديد لأسرار Lightfield وتقليل الإنذارات الكاذبة لمفاتيح Google",
+   "ar_summary": "وسّع فحص الأسرار في GitHub تغطيته بإضافة كاشف لأسرار Lightfield، مع تحسين فلترة الإنذارات الكاذبة في كاشفات Google.",
+   "ai": true
   },
   {
    "id": "e00d251b2682",
