@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T19:14:17Z",
+ "updated": "2026-12-08T19:40:48Z",
  "categories": [
   {
    "key": "big",
@@ -385,6 +385,20 @@
   }
  },
  "items": [
+  {
+   "id": "53afc0830669",
+   "company": "langchain",
+   "kind": "blog",
+   "title": "How Cogent Security Is Building The First Ai Native Cyber Defense Factory With Langsmith",
+   "summary": "",
+   "url": "https://blog.langchain.com/blog/how-cogent-security-is-building-the-first-ai-native-cyber-defense-factory-with-langsmith",
+   "image": null,
+   "published": "2026-12-08T19:40:48Z",
+   "found": "2026-12-08T19:40:48Z",
+   "importance": 0,
+   "fetched": true,
+   "img_tried": true
+  },
   {
    "id": "e00d251b2682",
    "company": "openai",
@@ -15456,24 +15470,6 @@
    "ar_title": "المعلوماتية الكيميائية الوكيلية مع Google Antigravity",
    "ar_summary": "تعرض DeepMind كيف يسرّع Antigravity ومهارات الكيمياء المعلوماتية سير عمل اكتشاف الأدوية والبحث عن المركبات واقتراح حلقات كبيرة جديدة.",
    "ai": true,
-   "fetched": true,
-   "ar_detail": true
-  },
-  {
-   "id": "1afe3cf65797",
-   "company": "openai",
-   "kind": "video",
-   "title": "Glean on privacy and OpenAI Private Intelligence",
-   "summary": "Glean co-founder and CTO T.R. Vishwanath discusses customer control of data and Glean’s work with OpenAI on the Private Safety Processing preview. Learn more about OpenAI Private Intelligence: https://openai.com/business/private-intelligence/",
-   "url": "https://www.youtube.com/shorts/JR7xBi2kJjY",
-   "image": "https://i3.ytimg.com/vi/JR7xBi2kJjY/hqdefault.jpg",
-   "published": "2026-11-03T16:51:36Z",
-   "found": "2026-11-03T18:30:31Z",
-   "importance": 0,
-   "ar_title": "Glean عن الخصوصية وOpenAI Private Intelligence",
-   "ar_summary": "مقطع قصير يناقش فيه CTO في Glean تحكم العملاء ببياناتهم والعمل مع OpenAI.",
-   "ai": true,
-   "detail": true,
    "fetched": true,
    "ar_detail": true
   }
