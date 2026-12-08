@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T14:38:19Z",
+ "updated": "2026-12-08T14:46:55Z",
  "categories": [
   {
    "key": "big",
@@ -421,6 +421,20 @@
    "ar_title": "ميلينيوم توسّع استخدامها لنماذج OpenAI وخبرتها",
    "ar_summary": "أعلنت OpenAI اتفاقاً متعدد السنوات يوسّع وصول شركة الاستثمار Millennium إلى ChatGPT وCodex وخبرات OpenAI.",
    "ai": true,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
+   "id": "82fcfc71c65e",
+   "company": "elevenlabs",
+   "kind": "blog",
+   "title": "Ryanair goes from script to voiceover in 10 minutes with ElevenCreative",
+   "summary": "Ryanair’s creative team voices ad campaigns in five European markets and 200+ help center videos with Text to Speech in ElevenCreative.",
+   "url": "https://elevenlabs.io/blog/ryanair",
+   "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/0nqwusjw5lp-Blog-Template1920-ElevenCreative-x-Ryanair.webp",
+   "published": "2026-12-08T12:00:00Z",
+   "found": "2026-12-08T14:46:55Z",
+   "importance": 0,
    "fetched": true,
    "img_tried": true
   },
@@ -15444,24 +15458,6 @@
    "importance": 1,
    "ar_title": "OpenAI تستعد لسباق أمني جديد لتعزيز دفاعاتها",
    "ar_summary": "تحضّر OpenAI لسباق أمني داخلي جديد بالتعاون مع Cathedral Systems لاختبار دفاعاتها وتقويتها باستخدام الذكاء الاصطناعي.",
-   "ai": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true
-  },
-  {
-   "id": "6fd6ad7938fa",
-   "company": "openai",
-   "kind": "blog",
-   "title": "Rewarding defenders with bigger bug bounties",
-   "summary": "OpenAI is raising Security Bug Bounty rewards and introducing report quality, loyalty, and priority campaign bonuses for independent security researchers.",
-   "url": "https://openai.com/index/rewarding-defenders-with-bigger-bug-bounties",
-   "image": null,
-   "published": "2026-11-02T18:00:00Z",
-   "found": "2026-11-03T18:30:31Z",
-   "importance": 1,
-   "ar_title": "مكافآت أكبر للمدافعين: OpenAI ترفع جوائز اكتشاف الثغرات",
-   "ar_summary": "رفعت OpenAI مكافآت برنامج Security Bug Bounty وأضافت مكافآت لجودة التقارير والولاء وحملات الأولوية للباحثين الأمنيين المستقلين.",
    "ai": true,
    "fetched": true,
    "img_tried": true,
