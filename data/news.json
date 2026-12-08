@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T16:10:22Z",
+ "updated": "2026-12-08T16:18:49Z",
  "categories": [
   {
    "key": "big",
@@ -385,6 +385,21 @@
   }
  },
  "items": [
+  {
+   "id": "f86062a39cd2",
+   "company": "nvidia",
+   "kind": "blog",
+   "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
+   "summary": "Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models. Inside NVIDIA, Perplexity’s agent platform helps teams work faster and more accurately by connecting internal knowledge with outside research, from field operations and executive strategy to cookie compliance and operations…",
+   "url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
+   "image": "https://blogs.nvidia.com/wp-content/uploads/2026/12/logo-lockup-social-perplexity-press-1920x1080-6050229-r2.png",
+   "published": "2026-12-08T16:12:03Z",
+   "found": "2026-12-08T16:18:49Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
   {
    "id": "a9f52dcfcf70",
    "company": "openai",
@@ -15446,24 +15461,6 @@
    "ar_summary": "تقترح Hugging Face معيار «Model Integration Contracts» يعتمد نماذج مصغرة لاختبار تكامل النماذج على المعالج بتكلفة منخفضة، بعد أن مر خطأ في UMT5 قرابة شهرين دون اكتشاف.",
    "ai": true,
    "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true
-  },
-  {
-   "id": "3d509e27bae2",
-   "company": "openai",
-   "kind": "blog",
-   "title": "OpenAI appoints Jill Hazelbaker as Chief Corporate Affairs Officer",
-   "summary": "Jill Hazelbaker will join OpenAI as Chief Corporate Affairs Officer, leading the company’s global communications and corporate positioning.",
-   "url": "https://openai.com/index/jill-hazelbaker-chief-corporate-affairs-officer",
-   "image": null,
-   "published": "2026-11-03T00:00:00Z",
-   "found": "2026-11-03T23:40:00Z",
-   "importance": 1,
-   "ar_title": "OpenAI تعين جيل هازلبيكر رئيسةً للشؤون المؤسسية",
-   "ar_summary": "ستنضم جيل هازلبيكر إلى OpenAI بمنصب الرئيس التنفيذي للشؤون المؤسسية، وتقود الاتصالات العالمية وتموضع الشركة.",
-   "ai": true,
    "fetched": true,
    "img_tried": true,
    "ar_detail": true
