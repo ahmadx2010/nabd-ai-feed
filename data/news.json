@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T07:36:40Z",
+ "updated": "2026-12-08T07:46:33Z",
  "categories": [
   {
    "key": "big",
@@ -398,7 +398,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "Hugging Face تعتمد SSH مقاوماً للحوسبة الكمّية على Hub",
+   "ar_summary": "ستدوّر Hugging Face مفاتيح مضيف SSH للخوادم hf.co وssh.hf.space وssh.hf.jobs يوم 9 ديسمبر 2026، وتتضمن المفاتيح الجديدة مفتاحاً مقاوماً للحوسبة الكمّية. كما يمكن للمستخدمين إضافة مفاتيح SSH كمّية اختيارياً.",
+   "ai": true
   },
   {
    "id": "9dc88386aad0",
