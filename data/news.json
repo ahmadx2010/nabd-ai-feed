@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T16:00:07Z",
+ "updated": "2026-12-08T16:10:22Z",
  "categories": [
   {
    "key": "big",
@@ -397,7 +397,11 @@
    "found": "2026-12-08T15:50:58Z",
    "importance": 0,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "كيف أنقذ ChatGPT حفل زفافي",
+   "ar_summary": "فيديو قصير من OpenAI يعرض إنشاء موقع لحفل زفاف باستخدام ChatGPT Sites، مع رابط لتعلّم البناء به.",
+   "ai": true
   },
   {
    "id": "926ef7e1e573",
@@ -428,10 +432,14 @@
    "image": "https://assets.lovable.dev/content/news/covers/redesigned-security-view.jpg",
    "published": "2026-12-08T14:00:00Z",
    "found": "2026-12-08T15:50:58Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "Lovable تعيد تصميم واجهة الأمان في مشاريعك",
+   "ar_summary": "أعادت Lovable تصميم عرض الأمان ليسهل رؤية الفحوصات التي أجرتها، والبدء بالمشكلات الحرجة، واختبار كل إصلاح قبل النشر.",
+   "ai": true
   },
   {
    "id": "e46b53ddde72",
@@ -481,10 +489,14 @@
    "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/9raakpg3bod-memory-routines-blog-cover-landscape.webp",
    "published": "2026-12-08T12:00:00Z",
    "found": "2026-12-08T16:00:07Z",
-   "importance": 2,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "ElevenLabs تطلق «الذاكرة» و«الروتينات» في ElevenAgents",
+   "ar_summary": "أعلنت ElevenLabs ميزتي الذاكرة والروتينات بنسخة تجريبية داخل ElevenAgents. الذاكرة تحفظ سياق العميل بين المحادثات، والروتينات تنفّذ المهام التشغيلية قبل المحادثة وبعدها.",
+   "ai": true
   },
   {
    "id": "1cf4cebc6bf6",
@@ -1846,10 +1858,14 @@
    "image": "https://quantum.scene7.com/is/image/quantum/QuantumEntanglementBlog_Card_Image_1280x820",
    "published": "2026-12-04T00:23:00Z",
    "found": "2026-12-08T15:32:46Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "قصة التشابك الكمي الخفية في اختراقات الذكاء الاصطناعي الأخيرة",
+   "ar_summary": "مقال لماتياس كريستاندل من Microsoft Quantum يربط إنجازات حديثة للذكاء الاصطناعي في نظرية التعقيد بقياس التشابك الكمي.",
+   "ai": true
   },
   {
    "id": "dbb2285f26a4",
