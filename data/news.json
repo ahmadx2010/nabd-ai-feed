@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T22:18:00Z",
+ "updated": "2026-12-08T22:35:27Z",
  "categories": [
   {
    "key": "big",
@@ -385,6 +385,36 @@
   }
  },
  "items": [
+  {
+   "id": "94f28cd590f8",
+   "company": "google",
+   "kind": "blog",
+   "title": "Global models, local rivers: our flood forecasting pilot with the WMO",
+   "summary": "Climate & Sustainability",
+   "url": "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/",
+   "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/WMOFloodPilots1_RiverNetwork.png",
+   "published": "2026-12-08T22:34:04Z",
+   "found": "2026-12-08T22:35:27Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
+   "id": "1dc7e3cfdd23",
+   "company": "copilot",
+   "kind": "blog",
+   "title": "Dependabot self-hosted runners will require Docker 23+",
+   "summary": "Starting February 1, 2027, Dependabot updates on self-hosted runners using Docker will require Docker Engine 23.0.0 or higher (released February 2023). If you manually pull Dependabot images for an a… The post Dependabot self-hosted runners will require Docker 23+ appeared first on The GitHub Blog .",
+   "url": "https://blog.github.com/changelog/2026-12-08-dependabot-will-require-docker-v23-or-higher-ga/",
+   "image": "https://blog.github.com/changelog-social/improvements.jpg",
+   "published": "2026-12-08T22:21:55Z",
+   "found": "2026-12-08T22:35:27Z",
+   "importance": 1,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
   {
    "id": "fc52e55b6af7",
    "company": "copilot",
@@ -15450,43 +15480,6 @@
    "ar_summary": "يتيح Daybreak Red نموذج GPT-5.6 Cyber للعملاء المعتمدين في AWS GovCloud عبر Amazon Bedrock لأعمال الأمن السيبراني المصرح بها.",
    "ai": true,
    "img_tried": true
-  },
-  {
-   "id": "0f281cabd4f6",
-   "company": "copilot",
-   "kind": "blog",
-   "title": "BYOK and enterprise custom models in the Copilot usage API",
-   "summary": "The Copilot usage metrics API now shows bring your own key (BYOK) usage across GitHub Copilot, so you can separate it from Copilot-hosted model usage. Reports cover two kinds of… The post BYOK and enterprise custom models in the Copilot usage API appeared first on The GitHub Blog .",
-   "url": "https://github.blog/changelog/2026-11-03-byok-and-enterprise-custom-models-in-the-copilot-usage-api",
-   "image": "https://github.blog/wp-content/uploads/2026/11/692697342-1fcb18df-03bf-4266-a109-f6f85f5e2427.jpeg",
-   "published": "2026-11-04T00:32:19Z",
-   "found": "2026-11-04T03:19:31Z",
-   "importance": 0,
-   "ar_title": "واجهة استخدام Copilot تعرض الآن استخدام BYOK والنماذج المخصصة",
-   "ar_summary": "أضاف GitHub إلى واجهة مقاييس Copilot فصلًا لاستخدام مفاتيح BYOK والنماذج المخصصة عن النماذج المستضافة.",
-   "ai": true,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true
-  },
-  {
-   "id": "493a258a2758",
-   "company": "together",
-   "kind": "blog",
-   "title": "Polymorphic Inference: self-tuning inference for open models",
-   "summary": "Models, traffic and chips are constantly changing. Polymorphic Inference adapts to each, and Together Compiler uses AI agents to keep production inference tuned.",
-   "url": "https://www.together.ai/blog/polymorphic-inference",
-   "image": "https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/6aeabb2d32c073ccbc87444e_Polymorphic_Inference_OG_1200x630.png",
-   "published": "2026-11-04T00:00:00Z",
-   "found": "2026-11-04T14:00:33Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "ar_detail": true,
-   "ar_title": "الاستدلال متعدد الأشكال: استدلال ذاتي الضبط للنماذج المفتوحة",
-   "ar_summary": "تقدم Together AI مفهوم Polymorphic Inference الذي يتكيف مع تغير النماذج وحركة الطلبات والعتاد، باستخدام وكلاء ذكاء اصطناعي.",
-   "ai": true
   }
  ]
 }
