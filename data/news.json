@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T21:12:44Z",
+ "updated": "2026-12-08T21:31:57Z",
  "categories": [
   {
    "key": "big",
@@ -395,10 +395,14 @@
    "image": "https://i1.ytimg.com/vi/Tn1YRvsZ8bQ/hqdefault.jpg",
    "published": "2026-12-08T20:45:35Z",
    "found": "2026-12-08T21:03:36Z",
-   "importance": 2,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "إضافة ChatGPT للعقارات متاحة الآن",
+   "ar_summary": "أطلقت OpenAI إضافة «وكيل عقارات» لـ ChatGPT مع إضافات شريكة تساعد على بناء مواقع بحث عن المنازل وصياغة متابعات للمشترين وإعداد قوائم إغلاق الصفقات.",
+   "ai": true
   },
   {
    "id": "170c13f7447a",
@@ -523,10 +527,14 @@
    "image": "https://images.ctfassets.net/kftzwdyauwt9/3CVU88rLjMFTtBOWozIHvQ/1b46d9532542cbe2c7d68a33cef7df8c/vulnerability-response-with-ai-social.png?w=1600&h=900&fit=fill",
    "published": "2026-12-08T18:00:00Z",
    "found": "2026-12-08T21:12:44Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "توسيع نطاق الاستجابة المنسقة للثغرات الحرجة باستخدام Codex",
+   "ar_summary": "تشرح OpenAI كيف تستخدم Codex ونماذجها المتقدمة لتنسيق الاستجابة للثغرات، وتقييم المخاطر عبر المنتجات المختلفة، واختبار وسائل الحماية قبل توفر الإصلاحات.",
+   "ai": true
   },
   {
    "id": "b871f11bef2c",
