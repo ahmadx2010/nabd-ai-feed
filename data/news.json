@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T04:43:01Z",
+ "updated": "2026-12-08T05:29:46Z",
  "categories": [
   {
    "key": "big",
@@ -395,10 +395,14 @@
    "image": "https://iprsoftwaremedia.com/219/files/202612/91f3c39c7fff56e8f7a0cdbc535c4339/6b173bfe3d6332e0b853e52b_26gtc-dc-dc61328-rrb-2-reindustrializing-america-advanced-semiconductors_DAN16502-1-842x450/26gtc-dc-dc61328-rrb-2-reindustrializing-america-advanced-semiconductors_DAN16502-1-842x450_thmb.jpg?v=7d0b0ea8-62f8-48c4-af68-ca7811f613d6",
    "published": "2026-12-07T23:05:46Z",
    "found": "2026-12-08T04:43:01Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "موردو NVIDIA: التصنيع الأمريكي بحاجة إلى القوى العاملة الماهرة",
+   "ar_summary": "ناقش ممثلو Amkor وCorning وMicron وRockwell Automation في GTC واشنطن إعادة تصنيع الصناعات المتقدمة في أمريكا، مؤكدين أهمية العمالة الماهرة والأتمتة والمحاكاة.",
+   "ai": true
   },
   {
    "id": "f54128ca3bfc",
@@ -410,10 +414,14 @@
    "image": "https://blogs.nvidia.com/wp-content/uploads/2026/12/agentic-ai-social-neurips-corp-blog-1920x1080-6014689-1.jpg",
    "published": "2026-12-07T22:09:17Z",
    "found": "2026-12-08T04:43:01Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "NVIDIA تقدم نماذج مفتوحة للباحثين في مؤتمر NeurIPS",
+   "ar_summary": "تعرض NVIDIA في NeurIPS نماذج مفتوحة منها Nemotron-Labs-Sigma لتوليد النص بكتل، وفاز بحث Nemotron-Cascade بجائزة أفضل ورقة، مع أكثر من 150 ورقة وورشة.",
+   "ai": true
   },
   {
    "id": "66544c793cf5",
@@ -444,10 +452,14 @@
    "image": "https://i3.ytimg.com/vi/rS0mS78XcGY/hqdefault.jpg",
    "published": "2026-12-07T20:26:37Z",
    "found": "2026-12-08T04:43:01Z",
-   "importance": 2,
+   "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "كيف تبني FurtherAI وكلاء ذكاء اصطناعي لقطاع التأمين باستخدام GPT-6",
+   "ar_summary": "تستخدم FurtherAI نموذج GPT-6 وحزمة OpenAI Agents SDK لبناء وكلاء ذكاء اصطناعي ينجزون معاملات التأمين، مثل تغيير العنوان، من المكالمة حتى تحديث الوثيقة.",
+   "ai": true
   },
   {
    "id": "1941264eb3ae",
@@ -501,7 +513,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "Google وKaggle تطلقان دورة مجانية لتقييم وكلاء الذكاء الاصطناعي",
+   "ar_summary": "أعلنت Google وKaggle دورة مجانية من خمسة أيام لتقييم الوكلاء تُقام من 25 إلى 29 يناير 2027، والتسجيل مفتوح الآن.",
+   "ai": true
   },
   {
    "id": "8b65bf15933f",
@@ -513,10 +529,14 @@
    "image": "https://cdn.sanity.io/images/cl7b1q1i/production/addffd411a38fc966a2adc0d2833e12ce14c8d7d-1920x1080.png?rect=0,36,1920,1008&w=1200&h=630&fit=crop&auto=format",
    "published": "2026-12-07T17:18:00Z",
    "found": "2026-12-08T04:43:01Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "Suno تعرض مبادئها لدعم الإبداع البشري وإنهاء تحقيق الدخل من الموسيقى منخفضة الجهد",
+   "ar_summary": "تؤيد Suno توجه YouTube لاستبعاد المقاطع المولّدة بالكامل بالذكاء الاصطناعي من تحقيق الدخل، وتطرح مبادئ تجعل تحقيق الدخل مرتبطًا بالجهد والنية البشرية لا بالأداة.",
+   "ai": true
   },
   {
    "id": "0d5f0719e6b2",
@@ -665,7 +685,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "الذكاء الاصطناعي في المدفوعات: كيف تدعم وكلاء الصوت دورة حياة التاجر",
+   "ar_summary": "دليل من ElevenLabs يشرح استخدام وكلاء الصوت في المدفوعات، من أخذ بيانات البطاقات ومعالجة النزاعات إلى مكالمات استعادة التجار الخاملين، مع مثال Razorpay.",
+   "ai": true
   },
   {
    "id": "a734a4e1ea85",
@@ -791,10 +815,14 @@
    "image": "https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/6b17278c87c0f4e95c9719c5_2026-12-07-kimi-k3-1-pro-api-guide-og-image.png",
    "published": "2026-12-07T00:00:00Z",
    "found": "2026-12-08T04:43:01Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "Kimi K3.1 Pro متاح عبر Together AI بسعر 2 دولار لكل مليون رمز إدخال",
+   "ar_summary": "أصبح نموذج Kimi K3.1 Pro المفتوح الأوزان من Moonshot AI متاحًا عبر Together AI بنافذة سياق 1M رمز وتسعير 2 دولار للإدخال و10 دولارات للإخراج لكل مليون رمز.",
+   "ai": true
   },
   {
    "id": "50e449932a20",
