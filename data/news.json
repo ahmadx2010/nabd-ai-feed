@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T14:28:19Z",
+ "updated": "2026-12-08T14:38:19Z",
  "categories": [
   {
    "key": "big",
@@ -395,10 +395,14 @@
    "image": "https://blogs.microsoft.com/wp-content/uploads/2026/12/OPTION-A_MOB_BANNER-1024x576.png",
    "published": "2026-12-08T14:21:50Z",
    "found": "2026-12-08T14:28:19Z",
-   "importance": 0,
+   "importance": 2,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "مايكروسوفت: سلامة الذكاء الاصطناعي لا تحتمل الانتظار ونحتاج إلى تحرك جريء الآن",
+   "ar_summary": "نشرت مايكروسوفت ورقة بيضاء وجمعت قادة في واشنطن لدعم تشريع شامل لسلامة الذكاء الاصطناعي من الحزبين في النصف الأول من 2027، مقترحة خمس خطوات لحماية الجمهور.",
+   "ai": true
   },
   {
    "id": "e46b53ddde72",
