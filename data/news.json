@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T08:13:19Z",
+ "updated": "2026-12-08T08:32:32Z",
  "categories": [
   {
    "key": "big",
@@ -398,7 +398,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "لماذا تستعين الشركات بشريك معتمد من Lovable لبناء برمجيات مخصصة",
+   "ar_summary": "تشرح Lovable كيف يعمل برنامج الشركاء الذي يضم أكثر من 2,300 فرد ووكالة، وكيف يمكن للشركات توظيف شريك معتمد لبناء برمجيات مخصصة على المنصة.",
+   "ai": true
   },
   {
    "id": "58b934a41ffd",
