@@ -1,3 +1,4 @@
 {
- "body": "Allen Chen put Codex agents to work on permissions for Pinecone, Sierra’s internal AI platform. They produced more than 100 pull requests in two days. Allen estimates the overhaul would have taken him at least three months without Codex. Read Sierra’s story: https://openai.com/business/customer-stories/sierra-internal-ai-codex/"
+ "body": "Allen Chen put Codex agents to work on permissions for Pinecone, Sierra’s internal AI platform. They produced more than 100 pull requests in two days. Allen estimates the overhaul would have taken him at least three months without Codex. Read Sierra’s story: https://openai.com/business/customer-stories/sierra-internal-ai-codex/",
+ "ar_body": "مقطع قصير عن تجربة Sierra مع Codex.\n\n• عمل وكلاء Codex على صلاحيات Pinecone، المنصة الداخلية للذكاء الاصطناعي في Sierra.\n• أنتجوا أكثر من 100 طلب دمج خلال يومين.\n• يقدّر ألن تشن أن إعادة البناء كانت ستستغرق ثلاثة أشهر على الأقل بدون Codex.\n\nمثال سريع على تسريع التطوير بوكلاء البرمجة."
 }

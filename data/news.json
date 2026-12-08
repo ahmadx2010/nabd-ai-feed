@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T18:55:03Z",
+ "updated": "2026-12-08T19:14:17Z",
  "categories": [
   {
    "key": "big",
@@ -398,7 +398,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "كيف استخدمت Sierra أداة Codex لاختبار أكثر من 100 طلب دمج",
+   "ar_summary": "أعاد المهندس ألن تشن بناء نظام التحكم بالوصول حسب الأدوار في منصة Pinecone الداخلية لدى Sierra خلال يومين بمساعدة Codex، وهي مهمة قدّر أنها كانت ستستغرق ثلاثة أشهر على الأقل.",
+   "ai": true
   },
   {
    "id": "75cae45c50a0",
@@ -413,7 +417,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "كيف بنت Sierra نظام التحكم بالوصول حسب الأدوار في يومين باستخدام Codex",
+   "ar_summary": "وضع ألن تشن وكلاء Codex للعمل على صلاحيات منصة Pinecone الداخلية في Sierra، فأنتجوا أكثر من 100 طلب دمج خلال يومين، في عمل كان سيستغرق ثلاثة أشهر على الأقل.",
+   "ai": true
   },
   {
    "id": "b871f11bef2c",
@@ -727,10 +735,14 @@
    "image": "https://images.ctfassets.net/kftzwdyauwt9/wGvW7AaxivnlRvLvZU7CE/146fd791b18b52b67dbb0a3692357a72/square.png?w=1600&h=900&fit=fill",
    "published": "2026-12-08T08:00:00Z",
    "found": "2026-12-08T18:36:49Z",
-   "importance": 1,
+   "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "كيف تبني Perplexity وتؤمّن منصتها للبحث بالذكاء الاصطناعي باستخدام Codex وDaybreak",
+   "ar_summary": "تعرض OpenAI قصة Perplexity التي يعتمد مستخدموها على GPT-6 Astra وGPT-6 Sol لإنجاز مهام معقدة، بينما يستخدم مهندسوها Codex وDaybreak لبناء البرمجيات وتأمينها.",
+   "ai": true
   },
   {
    "id": "28a6d7f3643b",
