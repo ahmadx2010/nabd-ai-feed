@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T23:03:31Z",
+ "updated": "2026-12-08T23:48:32Z",
  "categories": [
   {
    "key": "big",
@@ -385,6 +385,21 @@
   }
  },
  "items": [
+  {
+   "id": "ed45b1a91146",
+   "company": "openai",
+   "kind": "video",
+   "title": "Now available: ChatGPT for Real Estate",
+   "summary": "Just listed 🏡: ChatGPT for Real Estate. Here’s what our new Real Estate Agent plugin and partner plugins can help you do: - Build personalized home search sites - Draft buyer follow-ups with Cloze and Follow Up Boss - Virtually stage rooms with Pedra and QuickStage - Build closing checklists from Docusign and BoldTrail BackOffice Take busywork off your plate so you can spend more time with…",
+   "url": "https://www.youtube.com/watch?v=5dsbNngehvs",
+   "image": "https://i2.ytimg.com/vi/5dsbNngehvs/hqdefault.jpg",
+   "published": "2026-12-08T23:25:27Z",
+   "found": "2026-12-08T23:48:32Z",
+   "importance": 2,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
   {
    "id": "94f28cd590f8",
    "company": "google",
@@ -15470,24 +15485,6 @@
    "ar_title": "ألف مسار أقل نحو صلاحيات الجذر: OpenAI تكتشف ثغرات في نواة لينكس",
    "ar_summary": "بنت OpenAI خط أنابيب مستقلًا اكتشف وتحقق وولّد إصلاحات لـ 948 ثغرة تصعيد صلاحيات محلية في نواة لينكس.",
    "ai": true
-  },
-  {
-   "id": "75679f5aa60b",
-   "company": "openai",
-   "kind": "blog",
-   "title": "Daybreak Red is now available in AWS GovCloud (US-East)",
-   "summary": "Daybreak Red brings GPT-5.6 Cyber to approved customers in AWS GovCloud (US-East) through Amazon Bedrock for authorized cybersecurity work.",
-   "url": "https://openai.com/index/daybreak-red-aws-govcloud",
-   "image": null,
-   "published": "2026-11-04T07:00:00Z",
-   "found": "2026-11-04T15:13:59Z",
-   "importance": 1,
-   "fetched": true,
-   "ar_detail": true,
-   "ar_title": "Daybreak Red متاح الآن في AWS GovCloud (US-East)",
-   "ar_summary": "يتيح Daybreak Red نموذج GPT-5.6 Cyber للعملاء المعتمدين في AWS GovCloud عبر Amazon Bedrock لأعمال الأمن السيبراني المصرح بها.",
-   "ai": true,
-   "img_tried": true
   }
  ]
 }
