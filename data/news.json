@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T14:46:55Z",
+ "updated": "2026-12-08T15:24:15Z",
  "categories": [
   {
    "key": "big",
@@ -436,7 +436,11 @@
    "found": "2026-12-08T14:46:55Z",
    "importance": 0,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "رايان إير تنتج التعليق الصوتي لإعلاناتها في 10 دقائق بفضل ElevenCreative",
+   "ar_summary": "يستخدم فريق الإبداع في رايان إير أداة تحويل النص إلى كلام في ElevenCreative لإنتاج التعليقات الصوتية لحملاتها الإعلانية في خمس أسواق أوروبية وأكثر من 200 فيديو لمركز المساعدة.",
+   "ai": true
   },
   {
    "id": "1cf4cebc6bf6",
