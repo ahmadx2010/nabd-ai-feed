@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T23:49:42Z",
+ "updated": "2026-12-08T23:58:03Z",
  "categories": [
   {
    "key": "big",
@@ -1218,7 +1218,9 @@
    "ar_detail": true,
    "ar_title": "Perplexity تطلق «زملاء عمل» جاهزين من الذكاء الاصطناعي",
    "ar_summary": "أعلنت Perplexity عن Teammates الجاهزين، وهم وكلاء ذكاء اصطناعي بسير عمل وجداول وقواعد موافقة مضبوطة مسبقاً، ويعملون على Perplexity Computer. تتوفر 31 وظيفة لمشتركي Max.",
-   "ai": true
+   "ai": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "8b65bf15933f",
