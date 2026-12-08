@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T20:08:37Z",
+ "updated": "2026-12-08T20:17:47Z",
  "categories": [
   {
    "key": "big",
@@ -385,6 +385,21 @@
   }
  },
  "items": [
+  {
+   "id": "170c13f7447a",
+   "company": "copilot",
+   "kind": "blog",
+   "title": "Secure your repository in two minutes with gh secure",
+   "summary": "Meet gh secure, a free command line extension that turns on the core security settings for a public repository in one pass. The post Secure your repository in two minutes with gh secure appeared first on The GitHub Blog .",
+   "url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/",
+   "image": "https://blog.github.com/media/blog/secure-your-repository-in-two-minutes-gh-secure/header.png",
+   "published": "2026-12-08T20:06:26Z",
+   "found": "2026-12-08T20:17:47Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
   {
    "id": "7f54199f24ce",
    "company": "huggingface",
@@ -15452,24 +15467,6 @@
    "importance": 0,
    "ar_title": "Qodo تجلب سياق الشركة إلى مراجعة الكود في Codex",
    "ar_summary": "إضافة Qodo لـ Codex تضيف معايير الكود والسياق ومراجعة مستقلة لكشف الأخطاء عبر المستودعات.",
-   "ai": true,
-   "detail": true,
-   "fetched": true,
-   "ar_detail": true
-  },
-  {
-   "id": "d84f2d409b05",
-   "company": "openai",
-   "kind": "video",
-   "title": "ChatGPT Voice is now in Finances",
-   "summary": "ChatGPT Voice 🤝 Finances. Securely connect your accounts through Finances, then talk through your finances on topics like what subscriptions you're paying for, discuss which you’d like to keep and what you could save by cancelling. Try it: chatgpt.com/finances",
-   "url": "https://www.youtube.com/watch?v=63pcV4z0DwI",
-   "image": "https://i3.ytimg.com/vi/63pcV4z0DwI/hqdefault.jpg",
-   "published": "2026-11-03T18:04:51Z",
-   "found": "2026-11-03T18:30:31Z",
-   "importance": 1,
-   "ar_title": "ChatGPT Voice متاح الآن في Finances",
-   "ar_summary": "يمكنك الآن التحدث صوتياً مع ChatGPT حول أموالك بعد ربط حساباتك بأمان عبر ميزة Finances.",
    "ai": true,
    "detail": true,
    "fetched": true,
