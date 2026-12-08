@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T16:18:49Z",
+ "updated": "2026-12-08T16:56:01Z",
  "categories": [
   {
    "key": "big",
@@ -395,10 +395,14 @@
    "image": "https://blogs.nvidia.com/wp-content/uploads/2026/12/logo-lockup-social-perplexity-press-1920x1080-6050229-r2.png",
    "published": "2026-12-08T16:12:03Z",
    "found": "2026-12-08T16:18:49Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "Perplexity Computer يعمل على حوسبة NVIDIA المتسارعة لرفع الإنتاجية داخل NVIDIA",
+   "ar_summary": "توسّع Perplexity وكلاءها من السحابة إلى أجهزة المستخدمين المحلية عبر Perplexity Computer، بالاعتماد على حوسبة NVIDIA المتسارعة ونماذج Nemotron المفتوحة. وتستخدم فرق NVIDIA المنصة لربط المعرفة الداخلية بالبحث الخارجي وتسريع العمل.",
+   "ai": true
   },
   {
    "id": "a9f52dcfcf70",
