@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T17:04:43Z",
+ "updated": "2026-12-08T17:13:57Z",
  "categories": [
   {
    "key": "big",
@@ -454,6 +454,21 @@
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/1920x1080_Holiday_Sweaters.max-600x600.format-webp.webp",
    "published": "2026-12-08T17:00:00Z",
    "found": "2026-12-08T17:04:43Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
+   "id": "2539737451c2",
+   "company": "google",
+   "kind": "blog",
+   "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+   "summary": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
+   "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Trends_and_Holiday_Google_Analy.max-600x600.format-webp.webp",
+   "published": "2026-12-08T17:00:00Z",
+   "found": "2026-12-08T17:13:57Z",
    "importance": 0,
    "detail": true,
    "fetched": true,
@@ -15424,25 +15439,6 @@
    "fetched": true,
    "ar_detail": true,
    "img_tried": true
-  },
-  {
-   "id": "0e889c44fa0a",
-   "company": "elevenlabs",
-   "kind": "blog",
-   "title": "What is call transcription? A practical business guide",
-   "summary": "Learn what call transcription is, how it works, and how to transcribe phone calls with AI. Compare software types and see a sample transcript.",
-   "url": "https://elevenlabs.io/blog/what-is-call-transcription",
-   "image": null,
-   "published": "2026-11-03T12:00:00Z",
-   "found": "2026-11-03T19:05:44Z",
-   "importance": 0,
-   "ar_title": "ما هو نسخ المكالمات؟ دليل عملي للشركات",
-   "ar_summary": "دليل من ElevenLabs يشرح نسخ المكالمات بالذكاء الاصطناعي وكيفية عمله واستخداماته.",
-   "ai": true,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true
   }
  ]
 }
