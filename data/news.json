@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T21:03:36Z",
+ "updated": "2026-12-08T21:12:44Z",
  "categories": [
   {
    "key": "big",
@@ -512,6 +512,21 @@
    "ar_title": "كيف بنت Sierra نظام التحكم بالوصول حسب الأدوار في يومين باستخدام Codex",
    "ar_summary": "وضع ألن تشن وكلاء Codex للعمل على صلاحيات منصة Pinecone الداخلية في Sierra، فأنتجوا أكثر من 100 طلب دمج خلال يومين، في عمل كان سيستغرق ثلاثة أشهر على الأقل.",
    "ai": true
+  },
+  {
+   "id": "32a73805d662",
+   "company": "openai",
+   "kind": "blog",
+   "title": "Scaling a coordinated response to critical vulnerabilities",
+   "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+   "url": "https://openai.com/index/vulnerability-response-with-ai",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/3CVU88rLjMFTtBOWozIHvQ/1b46d9532542cbe2c7d68a33cef7df8c/vulnerability-response-with-ai-social.png?w=1600&h=900&fit=fill",
+   "published": "2026-12-08T18:00:00Z",
+   "found": "2026-12-08T21:12:44Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "b871f11bef2c",
@@ -15456,24 +15471,6 @@
    "importance": 0,
    "ar_title": "LangSmith BYOC على AWS وGoogle Cloud وAzure",
    "ar_summary": "تدوينة من LangChain عن نشر LangSmith ضمن بيئة العميل السحابية على AWS وGoogle Cloud وAzure.",
-   "ai": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true
-  },
-  {
-   "id": "1f46abcfa59f",
-   "company": "langchain",
-   "kind": "blog",
-   "title": "Human Insight Strategic Advantage Agents",
-   "summary": "",
-   "url": "https://blog.langchain.com/blog/human-insight-strategic-advantage-agents",
-   "image": null,
-   "published": "2026-11-03T23:40:00Z",
-   "found": "2026-11-03T23:40:00Z",
-   "importance": 0,
-   "ar_title": "البصيرة البشرية ميزة استراتيجية في عصر الوكلاء",
-   "ar_summary": "تدوينة من LangChain حول دور البصيرة البشرية كميزة استراتيجية مع وكلاء الذكاء الاصطناعي.",
    "ai": true,
    "fetched": true,
    "img_tried": true,
