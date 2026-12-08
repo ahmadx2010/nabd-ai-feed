@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T15:50:58Z",
+ "updated": "2026-12-08T16:00:07Z",
  "categories": [
   {
    "key": "big",
@@ -470,6 +470,21 @@
    "ar_title": "رايان إير تنتج التعليق الصوتي لإعلاناتها في 10 دقائق بفضل ElevenCreative",
    "ar_summary": "يستخدم فريق الإبداع في رايان إير أداة تحويل النص إلى كلام في ElevenCreative لإنتاج التعليقات الصوتية لحملاتها الإعلانية في خمس أسواق أوروبية وأكثر من 200 فيديو لمركز المساعدة.",
    "ai": true
+  },
+  {
+   "id": "ec9449626276",
+   "company": "elevenlabs",
+   "kind": "blog",
+   "title": "Introducing Memory and Routines in ElevenAgents",
+   "summary": "Memory carries context between interactions. Routines run the operations before and after conversations. Now in beta in ElevenAgents.",
+   "url": "https://elevenlabs.io/blog/memory-and-routines",
+   "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/9raakpg3bod-memory-routines-blog-cover-landscape.webp",
+   "published": "2026-12-08T12:00:00Z",
+   "found": "2026-12-08T16:00:07Z",
+   "importance": 2,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "1cf4cebc6bf6",
@@ -15436,25 +15451,6 @@
    "fetched": true,
    "img_tried": true,
    "ar_detail": true
-  },
-  {
-   "id": "f20aa0a9a1f2",
-   "company": "apple",
-   "kind": "blog",
-   "title": "Attention to Mamba: A Recipe for Cross-Architecture Distillation",
-   "summary": "State Space Models (SSMs) such as Mamba have become a popular alternative to Transformer models, due to their reduced memory consumption and higher throughput at generation compared to their Attention-based counterparts. On the other hand, the community has built up a considerable body of knowledge on how to train Transformers, and many pretrained Transformer models are readily available. To…",
-   "url": "https://machinelearning.apple.com/research/attention-mamba-distillation",
-   "image": "https://mlr.cdn-apple.com/media/Home_1200x630_48225d82e9.png",
-   "published": "2026-11-03T00:00:00Z",
-   "found": "2026-11-10T20:02:13Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "من Attention إلى Mamba: وصفة لتقطير المعرفة بين البنى المختلفة",
-   "ar_summary": "تقدم أبحاث Apple طريقة من مرحلتين لتقطير نموذج Transformer إلى نموذج Mamba دون كتل انتباه، مع الحفاظ على معظم أدائه.",
-   "ai": true
   }
  ]
 }
