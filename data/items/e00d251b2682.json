@@ -1,0 +1,3 @@
+{
+ "body": "Sierra engineer Allen Chen rebuilt role-based access controls for Pinecone, the company’s internal AI platform, in two days with Codex. He estimates the work would have taken him at least three months without it. Allen explains how Codex agents wrote pull requests in parallel and how he had Codex test each one in a browser. Before rolling out 80 permissions across Sierra, he could see which scenarios Codex had checked. Read Sierra’s story: https://openai.com/business/customer-stories/sierra-internal-ai-codex/"
+}

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T18:36:49Z",
+ "updated": "2026-12-08T18:55:03Z",
  "categories": [
   {
    "key": "big",
@@ -385,6 +385,36 @@
   }
  },
  "items": [
+  {
+   "id": "e00d251b2682",
+   "company": "openai",
+   "kind": "video",
+   "title": "How Sierra used Codex to test 100+ pull requests",
+   "summary": "Sierra engineer Allen Chen rebuilt role-based access controls for Pinecone, the company’s internal AI platform, in two days with Codex. He estimates the work would have taken him at least three months without it. Allen explains how Codex agents wrote pull requests in parallel and how he had Codex test each one in a browser. Before rolling out 80 permissions across Sierra, he could see which…",
+   "url": "https://www.youtube.com/watch?v=xs5EmF0Wg_g",
+   "image": "https://i1.ytimg.com/vi/xs5EmF0Wg_g/hqdefault.jpg",
+   "published": "2026-12-08T18:38:59Z",
+   "found": "2026-12-08T18:55:03Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
+   "id": "75cae45c50a0",
+   "company": "openai",
+   "kind": "video",
+   "title": "How Sierra built role-based access control in 2 days with Codex",
+   "summary": "Allen Chen put Codex agents to work on permissions for Pinecone, Sierra’s internal AI platform. They produced more than 100 pull requests in two days. Allen estimates the overhaul would have taken him at least three months without Codex. Read Sierra’s story: https://openai.com/business/customer-stories/sierra-internal-ai-codex/",
+   "url": "https://www.youtube.com/shorts/jMTZpXBFiaw",
+   "image": "https://i3.ytimg.com/vi/jMTZpXBFiaw/hqdefault.jpg",
+   "published": "2026-12-08T18:37:36Z",
+   "found": "2026-12-08T18:55:03Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
   {
    "id": "b871f11bef2c",
    "company": "langchain",
@@ -15434,43 +15464,6 @@
    "detail": true,
    "fetched": true,
    "ar_detail": true
-  },
-  {
-   "id": "2baa2e0273f5",
-   "company": "openai",
-   "kind": "video",
-   "title": "Glean on privacy and OpenAI Private Intelligence",
-   "summary": "Using more capable AI starts with confidence that your data stays under your control. For Glean’s customers, privacy is a priority. Glean co-founder and CTO Vishwanath T R shares how Glean and OpenAI have worked together to help meet those needs, including through the Private Safety Processing preview. Learn more about OpenAI Private Intelligence: https://openai.com/business/private-intelligence/",
-   "url": "https://www.youtube.com/watch?v=2h16j4K_NbA",
-   "image": "https://i3.ytimg.com/vi/2h16j4K_NbA/hqdefault.jpg",
-   "published": "2026-11-03T16:46:37Z",
-   "found": "2026-11-03T18:30:31Z",
-   "importance": 0,
-   "ar_title": "Glean عن الخصوصية وOpenAI Private Intelligence",
-   "ar_summary": "يشرح CTO في Glean كيف تعمل الشركة مع OpenAI لتلبية احتياجات الخصوصية.",
-   "ai": true,
-   "detail": true,
-   "fetched": true,
-   "ar_detail": true
-  },
-  {
-   "id": "bc4177032a04",
-   "company": "huggingface",
-   "kind": "blog",
-   "title": "Palette: teaching a small model to build decks in your design language",
-   "summary": "",
-   "url": "https://huggingface.co/blog/ibm-research/palette-deck-building",
-   "image": "https://cdn-uploads.huggingface.co/production/uploads/63890e3843d8b0797a0ad606/5pHD09UHuAK-6OyKGKimD.png",
-   "published": "2026-11-03T16:35:36Z",
-   "found": "2026-11-03T18:30:31Z",
-   "importance": 1,
-   "ar_title": "Palette: تعليم نموذج صغير بناء عروض تقديمية بلغة تصميمك",
-   "ar_summary": "دربت IBM نموذجاً مفتوحاً من 20 مليار معامل لبناء العروض التقديمية وفق لغة IBM Design، ويتصدر في مجالين من ثلاثة على PresentBench.",
-   "ai": true,
-   "detail": true,
-   "fetched": true,
-   "ar_detail": true,
-   "img_tried": true
   }
  ]
 }
