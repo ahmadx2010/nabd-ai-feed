@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T21:31:57Z",
+ "updated": "2026-12-08T21:58:40Z",
  "categories": [
   {
    "key": "big",
@@ -385,6 +385,21 @@
   }
  },
  "items": [
+  {
+   "id": "5390ccb451a0",
+   "company": "copilot",
+   "kind": "blog",
+   "title": "Secret scanning for GitHub Actions workflow logs is generally available",
+   "summary": "Secret scanning alerts for GitHub Actions workflow logs are now generally available. They flag supported secrets exposed in workflow logs, in addition to the masking that Actions already applies. The post Secret scanning for GitHub Actions workflow logs is generally available appeared first on The GitHub Blog .",
+   "url": "https://blog.github.com/changelog/2026-12-08-secret-scanning-alerts-for-github-actions-workflow-logs/",
+   "image": "https://blog.github.com/media/changelog/secret-scanning-alerts-for-github-actions-workflow-logs/header.png",
+   "published": "2026-12-08T21:48:06Z",
+   "found": "2026-12-08T21:58:40Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
   {
    "id": "3cd148fe9fa6",
    "company": "openai",
@@ -934,6 +949,21 @@
    "ar_title": "Hugging Face تعتمد SSH مقاوماً للحوسبة الكمّية على Hub",
    "ar_summary": "ستدوّر Hugging Face مفاتيح مضيف SSH للخوادم hf.co وssh.hf.space وssh.hf.jobs يوم 9 ديسمبر 2026، وتتضمن المفاتيح الجديدة مفتاحاً مقاوماً للحوسبة الكمّية. كما يمكن للمستخدمين إضافة مفاتيح SSH كمّية اختيارياً.",
    "ai": true
+  },
+  {
+   "id": "4894ace62280",
+   "company": "windsurf",
+   "kind": "blog",
+   "title": "Systems engineering at a new pace with OpenMBEE, NASA JPL & Devin | Devin",
+   "summary": "Engineers from the OpenMBEE community built OpenSysML, the first open runtime for SysML v2, in 10 weeks with Devin, which authored 80.8% of the project's 17,228 commits.",
+   "url": "https://windsurf.com/blog/opensysml",
+   "image": "https://devin.ai/images/blog/opensysml/cover.jpg",
+   "published": "2026-12-08T00:00:00Z",
+   "found": "2026-12-08T21:58:40Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "9dc88386aad0",
@@ -15447,42 +15477,6 @@
    "ar_title": "DevRev تقدّم خدمة ذاتية مستقلة للمؤسسات بالاعتماد على GPT-6.1 Sol",
    "ar_summary": "تستخدم DevRev نموذج GPT-6.1 Sol لتشغيل منتجي Computer وOperator، محققةً توازنًا بين جودة الاستدلال والسرعة والتكلفة في خدمة العملاء للمؤسسات.",
    "ai": true
-  },
-  {
-   "id": "0a437d67f2ef",
-   "company": "openai",
-   "kind": "blog",
-   "title": "Introducing Images 2.6",
-   "summary": "Images 2.6 brings faster image generation, GIF creation, more precise editing, and new API controls across ChatGPT, Codex, and the API.",
-   "url": "https://openai.com/index/introducing-images-2-6",
-   "image": null,
-   "published": "2026-11-04T00:00:00Z",
-   "found": "2026-11-05T00:14:33Z",
-   "importance": 2,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "OpenAI تطلق Images 2.6 لتوليد الصور بشكل أسرع وتحرير أدق",
-   "ar_summary": "أعلنت OpenAI عن Images 2.6 الذي يقدّم توليد صور أسرع، وإنشاء صور GIF، وتحريرًا أكثر دقة، مع عناصر تحكم جديدة في واجهة API، ويتوفر في ChatGPT وCodex وAPI.",
-   "ai": true
-  },
-  {
-   "id": "af325869114f",
-   "company": "langchain",
-   "kind": "blog",
-   "title": "Langsmith Byoc Aws Gc Azure",
-   "summary": "",
-   "url": "https://blog.langchain.com/blog/langsmith-byoc-aws-gc-azure",
-   "image": null,
-   "published": "2026-11-03T23:40:00Z",
-   "found": "2026-11-03T23:40:00Z",
-   "importance": 0,
-   "ar_title": "LangSmith BYOC على AWS وGoogle Cloud وAzure",
-   "ar_summary": "تدوينة من LangChain عن نشر LangSmith ضمن بيئة العميل السحابية على AWS وGoogle Cloud وAzure.",
-   "ai": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true
   }
  ]
 }
