@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T19:40:48Z",
+ "updated": "2026-12-08T19:49:58Z",
  "categories": [
   {
    "key": "big",
@@ -396,6 +396,21 @@
    "published": "2026-12-08T19:40:48Z",
    "found": "2026-12-08T19:40:48Z",
    "importance": 0,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
+   "id": "c0e2cfbd71a9",
+   "company": "copilot",
+   "kind": "blog",
+   "title": "New Lightfield detector, fewer Google false positives",
+   "summary": "This update expands secret scanning's detection coverage: The post New Lightfield detector, fewer Google false positives appeared first on The GitHub Blog .",
+   "url": "https://blog.github.com/changelog/2026-12-08-secret-scanning-adds-lightfield-cuts-google-false-positives-ga/",
+   "image": "https://blog.github.com/media/changelog/secret-scanning-adds-lightfield-cuts-google-false-positives-ga/header.png",
+   "published": "2026-12-08T19:32:08Z",
+   "found": "2026-12-08T19:49:58Z",
+   "importance": 0,
+   "detail": true,
    "fetched": true,
    "img_tried": true
   },
@@ -15455,23 +15470,6 @@
    "fetched": true,
    "ar_detail": true,
    "img_tried": true
-  },
-  {
-   "id": "7b04a568c5ad",
-   "company": "deepmind",
-   "kind": "blog",
-   "title": "Agentic cheminformatics with Google Antigravity",
-   "summary": "Learn how Google Antigravity and our Cheminformatics Skills accelerate drug discovery workflows, search compounds, and propose novel rigidified macrocycles.",
-   "url": "https://deepmind.google/blog/agentic-cheminformatics-with-google-antigravity/",
-   "image": "https://lh3.googleusercontent.com/UFTBrp1IrRBrc6_f4ibNgtV35iY8F2iTYaqOb1lzR-qZNy-Mb5726xrLKTozohfdZ_3quHe50uyn8z-Wh_Eril_8CVh7py7gH0188sl_EXkoJknlqg=w528-h297-n-nu-rw-lo",
-   "published": "2026-11-03T17:01:49Z",
-   "found": "2026-11-03T18:30:31Z",
-   "importance": 1,
-   "ar_title": "المعلوماتية الكيميائية الوكيلية مع Google Antigravity",
-   "ar_summary": "تعرض DeepMind كيف يسرّع Antigravity ومهارات الكيمياء المعلوماتية سير عمل اكتشاف الأدوية والبحث عن المركبات واقتراح حلقات كبيرة جديدة.",
-   "ai": true,
-   "fetched": true,
-   "ar_detail": true
   }
  ]
 }
