@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T22:35:27Z",
+ "updated": "2026-12-08T23:03:31Z",
  "categories": [
   {
    "key": "big",
@@ -395,10 +395,14 @@
    "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/WMOFloodPilots1_RiverNetwork.png",
    "published": "2026-12-08T22:34:04Z",
    "found": "2026-12-08T22:35:27Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "نماذج عالمية لأنهار محلية: مشروع Google التجريبي مع WMO للتنبؤ بالفيضانات",
+   "ar_summary": "تعاونت Google مع المنظمة العالمية للأرصاد الجوية ووكالات وطنية في التشيك ونيجيريا وأوروغواي وفيتنام لتقييم نماذج تعلّم آلي عالمية للتنبؤ بالفيضانات إلى جانب الأنظمة الوطنية التشغيلية.",
+   "ai": true
   },
   {
    "id": "1dc7e3cfdd23",
@@ -410,10 +414,14 @@
    "image": "https://blog.github.com/changelog-social/improvements.jpg",
    "published": "2026-12-08T22:21:55Z",
    "found": "2026-12-08T22:35:27Z",
-   "importance": 1,
+   "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "Dependabot على المشغّلات المستضافة ذاتيًا سيتطلب Docker 23 أو أحدث",
+   "ar_summary": "اعتبارًا من 1 فبراير 2027 ستتطلب تحديثات Dependabot على المشغّلات المستضافة ذاتيًا إصدار Docker Engine 23.0.0 أو أعلى. ستفشل المهام على الإصدارات الأقدم بعد دخول الشرط حيّز التنفيذ.",
+   "ai": true
   },
   {
    "id": "fc52e55b6af7",
