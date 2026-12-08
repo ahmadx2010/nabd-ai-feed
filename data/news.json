@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T20:45:02Z",
+ "updated": "2026-12-08T20:46:06Z",
  "categories": [
   {
    "key": "big",
@@ -395,10 +395,14 @@
    "image": "https://blog.github.com/media/blog/secure-your-repository-in-two-minutes-gh-secure/header.png",
    "published": "2026-12-08T20:06:26Z",
    "found": "2026-12-08T20:17:47Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "GitHub تطلق gh secure لتأمين المستودع في دقيقتين",
+   "ar_summary": "قدّم مختبر GitHub Security Lab إضافة مجانية لسطر أوامر GitHub باسم gh secure تفعّل إعدادات الأمان الأساسية للمستودع العام دفعة واحدة. تساعد المشرفين على حماية مشاريعهم دون التنقل بين إعدادات متعددة.",
+   "ai": true
   },
   {
    "id": "7f54199f24ce",
@@ -410,10 +414,14 @@
    "image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/UVYoZDibbfOsHTn8i1wGv.png",
    "published": "2026-12-08T20:06:21Z",
    "found": "2026-12-08T20:08:37Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "SPECTER3: نماذج تضمين للبحث العلمي واسترجاع براءات الاختراع",
+   "ar_summary": "أعلن معهد Allen للذكاء الاصطناعي عن SPECTER3، عائلة نماذج تضمين للأوراق العلمية وبراءات الاختراع، مع مجموعة SPECTER-Bench للتقييم. تهدف إلى تحسين عمليات البحث التي يجريها العلماء ووكلاء البحث الآليون.",
+   "ai": true
   },
   {
    "id": "53afc0830669",
@@ -786,7 +794,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "معهد Knowmad يحوّل الأبحاث المفتوحة إلى نسخ صوتية بتقنية ElevenLabs",
+   "ar_summary": "يستخدم معهد Knowmad الألماني تقنية تحويل النص إلى كلام من ElevenLabs لإنتاج نسخ صوتية كاملة لأوراق بحثية مفتوحة بالإنجليزية والإسبانية والألمانية.",
+   "ai": true
   },
   {
    "id": "1cf4cebc6bf6",
