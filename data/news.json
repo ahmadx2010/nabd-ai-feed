@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T15:24:15Z",
+ "updated": "2026-12-08T15:32:46Z",
  "categories": [
   {
    "key": "big",
@@ -1791,6 +1791,21 @@
    "ar_title": "تحسينات صفحة نظرة عامة على طلبات السحب في GitHub للتعليقات والمراجعات",
    "ar_summary": "أطلقت GitHub تحسينات على صفحة Overview لطلبات السحب تتيح تحديث الفروع وإدارة قائمة الدمج ومتابعة التعليقات والمراجعات بسهولة أكبر. الصفحة متاحة في معاينة عامة.",
    "ai": true
+  },
+  {
+   "id": "59db43491edc",
+   "company": "microsoft",
+   "kind": "blog",
+   "title": "The quantum entanglement story hidden in AI’s recent breakthroughs",
+   "summary": "The post The quantum entanglement story hidden in AI’s recent breakthroughs appeared first on Source .",
+   "url": "https://quantum.microsoft.com/en-us/insights/blogs/quantum-entanglement-story-hidden-in-recent-ai-breakthroughs",
+   "image": "https://quantum.scene7.com/is/image/quantum/QuantumEntanglementBlog_Card_Image_1280x820",
+   "published": "2026-12-04T00:23:00Z",
+   "found": "2026-12-08T15:32:46Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "dbb2285f26a4",
@@ -15448,24 +15463,6 @@
    "fetched": true,
    "ar_detail": true,
    "img_tried": true
-  },
-  {
-   "id": "262cfa35f430",
-   "company": "openai",
-   "kind": "blog",
-   "title": "Preparing our next security sprint to harden OpenAI",
-   "summary": "OpenAI is preparing its next internal security sprint with Cathedral Systems to test and strengthen its defenses using AI.",
-   "url": "https://openai.com/index/preparing-our-next-security-sprint-to-harden-openai",
-   "image": null,
-   "published": "2026-11-02T18:00:00Z",
-   "found": "2026-11-03T18:30:31Z",
-   "importance": 1,
-   "ar_title": "OpenAI تستعد لسباق أمني جديد لتعزيز دفاعاتها",
-   "ar_summary": "تحضّر OpenAI لسباق أمني داخلي جديد بالتعاون مع Cathedral Systems لاختبار دفاعاتها وتقويتها باستخدام الذكاء الاصطناعي.",
-   "ai": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true
   }
  ]
 }
