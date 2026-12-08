@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T20:00:00Z",
+ "updated": "2026-12-08T20:08:37Z",
  "categories": [
   {
    "key": "big",
@@ -385,6 +385,21 @@
   }
  },
  "items": [
+  {
+   "id": "7f54199f24ce",
+   "company": "huggingface",
+   "kind": "blog",
+   "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+   "summary": "",
+   "url": "https://huggingface.co/blog/allenai/specter3",
+   "image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/UVYoZDibbfOsHTn8i1wGv.png",
+   "published": "2026-12-08T20:06:21Z",
+   "found": "2026-12-08T20:08:37Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
   {
    "id": "53afc0830669",
    "company": "langchain",
@@ -15459,25 +15474,6 @@
    "detail": true,
    "fetched": true,
    "ar_detail": true
-  },
-  {
-   "id": "a55665cf4895",
-   "company": "huggingface",
-   "kind": "blog",
-   "title": "StateBench: Testing how language models track state changes over long documents",
-   "summary": "",
-   "url": "https://huggingface.co/blog/allenai/statebench",
-   "image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/5g9HfQLFFaQE0fslWrxh0.png",
-   "published": "2026-11-03T17:15:21Z",
-   "found": "2026-11-03T18:30:31Z",
-   "importance": 1,
-   "ar_title": "StateBench: اختبار تتبع النماذج لتغيّر الحالة في المستندات الطويلة",
-   "ar_summary": "قدم Ai2 معياراً لقياس قدرة النماذج على تتبع تغيّر حالة الكيانات في السياقات الطويلة، ويُظهر أن النماذج الرائدة تتعثر في الأشكال الأصعب.",
-   "ai": true,
-   "detail": true,
-   "fetched": true,
-   "ar_detail": true,
-   "img_tried": true
   }
  ]
 }
