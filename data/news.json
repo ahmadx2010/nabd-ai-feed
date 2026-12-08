@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T20:46:06Z",
+ "updated": "2026-12-08T21:03:36Z",
  "categories": [
   {
    "key": "big",
@@ -385,6 +385,21 @@
   }
  },
  "items": [
+  {
+   "id": "3cd148fe9fa6",
+   "company": "openai",
+   "kind": "video",
+   "title": "Now available: the ChatGPT for Real Estate plugin",
+   "summary": "Here's what our new Real Estate Agent plugin and partner plugins can help you do ⤵️ - Build personalized home search sites - Draft buyer follow-ups with Cloze and Follow Up Boss - Virtually stage rooms with Pedra and Quickstage - Build closing checklists from DocuSign and BoldTrail Backoffice Take busywork off your plate so you can spend more time with clients:…",
+   "url": "https://www.youtube.com/watch?v=Tn1YRvsZ8bQ",
+   "image": "https://i1.ytimg.com/vi/Tn1YRvsZ8bQ/hqdefault.jpg",
+   "published": "2026-12-08T20:45:35Z",
+   "found": "2026-12-08T21:03:36Z",
+   "importance": 2,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
   {
    "id": "170c13f7447a",
    "company": "copilot",
@@ -15462,23 +15477,6 @@
    "ai": true,
    "fetched": true,
    "img_tried": true,
-   "ar_detail": true
-  },
-  {
-   "id": "07cdeba3c4cd",
-   "company": "openai",
-   "kind": "video",
-   "title": "TamaGPT",
-   "summary": "You don't need to be an engineer to make hardware. Want to make something physical? Let GPT-6 Astra help you bring it to life.",
-   "url": "https://www.youtube.com/watch?v=NCxD-qsQcN0",
-   "image": "https://i3.ytimg.com/vi/NCxD-qsQcN0/hqdefault.jpg",
-   "published": "2026-11-03T18:30:30Z",
-   "found": "2026-11-03T19:05:44Z",
-   "importance": 0,
-   "ar_title": "TamaGPT: صناعة عتاد مع GPT-6 Astra",
-   "ar_summary": "فيديو من OpenAI يظهر كيف يساعد GPT-6 Astra غير المهندسين على صناعة أجهزة مادية.",
-   "ai": true,
-   "fetched": true,
    "ar_detail": true
   }
  ]
