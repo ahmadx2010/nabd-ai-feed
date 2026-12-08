@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T20:17:47Z",
+ "updated": "2026-12-08T20:45:02Z",
  "categories": [
   {
    "key": "big",
@@ -772,6 +772,21 @@
    "ar_title": "ElevenLabs تطلق «الذاكرة» و«الروتينات» في ElevenAgents",
    "ar_summary": "أعلنت ElevenLabs ميزتي الذاكرة والروتينات بنسخة تجريبية داخل ElevenAgents. الذاكرة تحفظ سياق العميل بين المحادثات، والروتينات تنفّذ المهام التشغيلية قبل المحادثة وبعدها.",
    "ai": true
+  },
+  {
+   "id": "76aebb5ab19f",
+   "company": "elevenlabs",
+   "kind": "blog",
+   "title": "Knowmad Institut brings audio to open science research",
+   "summary": "Knowmad Institut uses ElevenLabs Text to Speech to turn open-access research papers into audio editions in English, Spanish, and German.",
+   "url": "https://elevenlabs.io/blog/knowmad-institut-verbatim-audiopapers",
+   "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/zv2voeticpd-Logo-Knowmad--2-.svg",
+   "published": "2026-12-08T12:00:00Z",
+   "found": "2026-12-08T20:45:02Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "1cf4cebc6bf6",
@@ -15451,24 +15466,6 @@
    "ar_title": "TamaGPT: صناعة عتاد مع GPT-6 Astra",
    "ar_summary": "فيديو من OpenAI يظهر كيف يساعد GPT-6 Astra غير المهندسين على صناعة أجهزة مادية.",
    "ai": true,
-   "fetched": true,
-   "ar_detail": true
-  },
-  {
-   "id": "60196b10dd33",
-   "company": "openai",
-   "kind": "video",
-   "title": "Qodo brings company context into Codex code review",
-   "summary": "Qodo’s Codex plugin brings company context, codebase standards, and independent review into the development workflow. It helps developers catch bugs across repositories, where a change can look right in one codebase and break a service in another. In Behind the Build, co-founder Itamar Friedman and AI DevRel lead Nnenna Ndukwe discuss how they’re building with GPT-6 Astra and their vision for a…",
-   "url": "https://www.youtube.com/watch?v=yC72iQx6rM0",
-   "image": "https://i2.ytimg.com/vi/yC72iQx6rM0/hqdefault.jpg",
-   "published": "2026-11-03T18:11:23Z",
-   "found": "2026-11-03T18:30:31Z",
-   "importance": 0,
-   "ar_title": "Qodo تجلب سياق الشركة إلى مراجعة الكود في Codex",
-   "ar_summary": "إضافة Qodo لـ Codex تضيف معايير الكود والسياق ومراجعة مستقلة لكشف الأخطاء عبر المستودعات.",
-   "ai": true,
-   "detail": true,
    "fetched": true,
    "ar_detail": true
   }
