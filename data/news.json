@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T07:46:33Z",
+ "updated": "2026-12-08T08:13:19Z",
  "categories": [
   {
    "key": "big",
@@ -385,6 +385,21 @@
   }
  },
  "items": [
+  {
+   "id": "1cf4cebc6bf6",
+   "company": "lovable",
+   "kind": "blog",
+   "title": "Why businesses should hire a Lovable partner to build custom software | Lovable",
+   "summary": "Lovable puts fully custom software within reach, and you don't have to build it alone. Learn how the Lovable Partner Program works and how to hire a certified partner.",
+   "url": "https://lovable.dev/blog/why-businesses-should-hire-a-lovable-partner",
+   "image": "https://assets.lovable.dev/content/news/covers/why-businesses-should-hire-a-lovable-partner-v2.png",
+   "published": "2026-12-08T08:00:00Z",
+   "found": "2026-12-08T08:13:19Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
   {
    "id": "58b934a41ffd",
    "company": "huggingface",
@@ -15441,24 +15456,6 @@
    "importance": 1,
    "ar_title": "أبرز أخبار الذكاء الاصطناعي من Google في أكتوبر 2026",
    "ar_summary": "ملخص شهري لأبرز إعلانات Google في أكتوبر، يتصدرها Gemini 4 Argon وGemini 4 Carbon ونموذج العوالم Genie 4.",
-   "ai": true,
-   "detail": true,
-   "fetched": true,
-   "ar_detail": true
-  },
-  {
-   "id": "050eb04e45a8",
-   "company": "openai",
-   "kind": "video",
-   "title": "Coinbase on OpenAI Private Intelligence",
-   "summary": "For Coinbase, putting frontier AI to work starts with control over its data. Every employee has access to the latest OpenAI models. In this video, Rob Witoff explains why security, guardrails, and zero data retention are central to that trust. As he puts it: “It’s still our data.” OpenAI Private Intelligence gives businesses stronger controls over their data while using our most capable models.…",
-   "url": "https://www.youtube.com/watch?v=Amm9ySSET4c",
-   "image": "https://i2.ytimg.com/vi/Amm9ySSET4c/hqdefault.jpg",
-   "published": "2026-11-02T16:59:21Z",
-   "found": "2026-11-03T18:30:31Z",
-   "importance": 0,
-   "ar_title": "Coinbase تتحدث عن OpenAI Private Intelligence",
-   "ar_summary": "يشرح روب ويتوف كيف يمنح الأمان وعدم الاحتفاظ بالبيانات Coinbase السيطرة على بياناتها أثناء استخدام أحدث نماذج OpenAI.",
    "ai": true,
    "detail": true,
    "fetched": true,
