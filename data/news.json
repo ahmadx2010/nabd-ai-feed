@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T18:28:36Z",
+ "updated": "2026-12-08T18:36:49Z",
  "categories": [
   {
    "key": "big",
@@ -688,6 +688,21 @@
    "ai": true
   },
   {
+   "id": "cc87b25e8611",
+   "company": "openai",
+   "kind": "blog",
+   "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+   "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+   "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/wGvW7AaxivnlRvLvZU7CE/146fd791b18b52b67dbb0a3692357a72/square.png?w=1600&h=900&fit=fill",
+   "published": "2026-12-08T08:00:00Z",
+   "found": "2026-12-08T18:36:49Z",
+   "importance": 1,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
    "id": "28a6d7f3643b",
    "company": "perplexity",
    "kind": "blog",
@@ -703,7 +718,9 @@
    "ar_detail": true,
    "ar_title": "Perplexity تطلق «Teammates» للدفاع الأمني المستمر للمؤسسات",
    "ar_summary": "أعلنت Perplexity أن فريقها الأمني يعتمد على Teammates في معظم عملياته اليومية، وبدأت تقدم الأدوات نفسها مع إضافات أمنية جاهزة للفرق الأمنية في الشركات عبر Perplexity Enterprise.",
-   "ai": true
+   "ai": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "9fe17732eaaa",
@@ -721,7 +738,9 @@
    "ar_detail": true,
    "ar_title": "العلامات المائية للذكاء الاصطناعي: كيف تعمل وماذا تثبت",
    "ar_summary": "شرح من Perplexity لكيفية عمل العلامات المائية في محتوى الذكاء الاصطناعي، وطرق التحقق منها، وحدود ما تثبته.",
-   "ai": true
+   "ai": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "58b934a41ffd",
@@ -15452,24 +15471,6 @@
    "fetched": true,
    "ar_detail": true,
    "img_tried": true
-  },
-  {
-   "id": "c90cd6cc0c02",
-   "company": "nvidia",
-   "kind": "blog",
-   "title": "AI Is Changing How Semiconductor Fabs Work — and Engineers Are Moving Faster Because of It",
-   "summary": "Demand for advanced chips is rising. The processes to build them are getting more complex. And the margin for error is shrinking. For engineers, understanding how a process change will behave, how a material will interact with a new step, how a defect maps back to a root cause are critical, challenging steps in semiconductor […]",
-   "url": "https://blogs.nvidia.com/blog/ai-semiconductor-fabs/",
-   "image": "https://blogs.nvidia.com/wp-content/uploads/2026/11/ai-semiconductor-fab-still-1920x1080-1.jpg",
-   "published": "2026-11-03T16:00:45Z",
-   "found": "2026-11-03T18:30:31Z",
-   "importance": 1,
-   "ar_title": "الذكاء الاصطناعي يغيّر عمل مصانع أشباه الموصلات",
-   "ar_summary": "تشرح NVIDIA كيف تسرّع الحوسبة والذكاء الاصطناعي الفيزيائي والوكلاء والتوائم الرقمية عمل مهندسي تصنيع الرقائق.",
-   "ai": true,
-   "detail": true,
-   "fetched": true,
-   "ar_detail": true
   }
  ]
 }
