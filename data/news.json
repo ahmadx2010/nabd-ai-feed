@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T21:58:40Z",
+ "updated": "2026-12-08T22:16:54Z",
  "categories": [
   {
    "key": "big",
@@ -385,6 +385,36 @@
   }
  },
  "items": [
+  {
+   "id": "fc52e55b6af7",
+   "company": "copilot",
+   "kind": "blog",
+   "title": "Dependabot alerts now pause on inactive repositories",
+   "summary": "GitHub now turns off Dependabot alerts on most repositories with no activity in the past year. Their existing alerts are archived, not deleted, and you can restore them at any time. With vulnerabilit… The post Dependabot alerts now pause on inactive repositories appeared first on The GitHub Blog .",
+   "url": "https://blog.github.com/changelog/2026-12-08-dependabot-alerts-on-inactive-repos-on-github-com-move-to-cold-storage-ga/",
+   "image": "https://blog.github.com/changelog-social/improvements.jpg",
+   "published": "2026-12-08T21:56:45Z",
+   "found": "2026-12-08T22:16:54Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
+   "id": "7a54ac3fc8a9",
+   "company": "copilot",
+   "kind": "blog",
+   "title": "Manage custom pattern dry runs via REST API",
+   "summary": "You can now start, monitor, and request cancellation of secret scanning custom pattern dry runs with the REST API. The post Manage custom pattern dry runs via REST API appeared first on The GitHub Blog .",
+   "url": "https://blog.github.com/changelog/2026-12-08-manage-custom-pattern-dry-runs-via-rest-api/",
+   "image": "https://blog.github.com/changelog-social/improvements.jpg",
+   "published": "2026-12-08T21:56:25Z",
+   "found": "2026-12-08T22:16:54Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
   {
    "id": "5390ccb451a0",
    "company": "copilot",
@@ -15440,42 +15470,6 @@
    "ar_detail": true,
    "ar_title": "الاستدلال متعدد الأشكال: استدلال ذاتي الضبط للنماذج المفتوحة",
    "ar_summary": "تقدم Together AI مفهوم Polymorphic Inference الذي يتكيف مع تغير النماذج وحركة الطلبات والعتاد، باستخدام وكلاء ذكاء اصطناعي.",
-   "ai": true
-  },
-  {
-   "id": "94fc66559302",
-   "company": "together",
-   "kind": "blog",
-   "title": "Together Compiler: Continuous Compilation for AI inference",
-   "summary": "Together Compiler uses agents and persistent engines to optimize open models in under 24 hours, delivering 1.3 to 3x higher throughput as traffic changes.",
-   "url": "https://www.together.ai/blog/together-compiler-continuous-compilation-for-ai-inference",
-   "image": "https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/6aead6f8d7e2304104f29687_TKCC_OG_1200x630-dark.jpg",
-   "published": "2026-11-04T00:00:00Z",
-   "found": "2026-11-04T14:00:33Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "ar_detail": true,
-   "ar_title": "Together Compiler: تجميع مستمر لاستدلال الذكاء الاصطناعي",
-   "ar_summary": "أطلقت Together AI مترجم Together Compiler الذي يحسّن النماذج المفتوحة في أقل من 24 ساعة ويرفع الإنتاجية بين 1.3 و3 أضعاف.",
-   "ai": true
-  },
-  {
-   "id": "bf25be8f8779",
-   "company": "openai",
-   "kind": "blog",
-   "title": "DevRev delivers autonomous self-service with GPT-6.1 Sol",
-   "summary": "DevRev uses GPT-6.1 Sol to power Computer and Operator, balancing reasoning, speed, and cost for enterprise service.",
-   "url": "https://openai.com/index/devrev-enterprise-self-service",
-   "image": null,
-   "published": "2026-11-04T00:00:00Z",
-   "found": "2026-11-04T22:24:07Z",
-   "importance": 0,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "DevRev تقدّم خدمة ذاتية مستقلة للمؤسسات بالاعتماد على GPT-6.1 Sol",
-   "ar_summary": "تستخدم DevRev نموذج GPT-6.1 Sol لتشغيل منتجي Computer وOperator، محققةً توازنًا بين جودة الاستدلال والسرعة والتكلفة في خدمة العملاء للمؤسسات.",
    "ai": true
   }
  ]
