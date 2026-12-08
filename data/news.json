@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T22:16:54Z",
+ "updated": "2026-12-08T22:18:00Z",
  "categories": [
   {
    "key": "big",
@@ -398,7 +398,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "GitHub توقف تنبيهات Dependabot مؤقتاً في المستودعات غير النشطة",
+   "ar_summary": "أوقفت GitHub تنبيهات Dependabot في معظم المستودعات التي لم تشهد نشاطاً خلال العام الماضي، مع أرشفة التنبيهات الحالية بدل حذفها. يمكن استعادتها في أي وقت.",
+   "ai": true
   },
   {
    "id": "7a54ac3fc8a9",
@@ -413,7 +417,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "إدارة التجارب الجافة للأنماط المخصصة في فحص الأسرار عبر REST API",
+   "ar_summary": "صار بإمكان المطورين تشغيل ومتابعة وإلغاء التجارب الجافة لأنماط فحص الأسرار المخصصة عبر واجهة REST API من GitHub.",
+   "ai": true
   },
   {
    "id": "5390ccb451a0",
@@ -425,10 +433,14 @@
    "image": "https://blog.github.com/media/changelog/secret-scanning-alerts-for-github-actions-workflow-logs/header.png",
    "published": "2026-12-08T21:48:06Z",
    "found": "2026-12-08T21:58:40Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "فحص الأسرار في سجلات GitHub Actions متاح للجميع",
+   "ar_summary": "أصبحت تنبيهات فحص الأسرار لسجلات سير عمل GitHub Actions متاحة عموماً، وهي تكشف الأسرار المدعومة المكشوفة في السجلات إضافة إلى التعتيم الذي تطبقه Actions.",
+   "ai": true
   },
   {
    "id": "3cd148fe9fa6",
@@ -990,10 +1002,14 @@
    "image": "https://devin.ai/images/blog/opensysml/cover.jpg",
    "published": "2026-12-08T00:00:00Z",
    "found": "2026-12-08T21:58:40Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "بناء OpenSysML خلال 10 أسابيع مع Devin: أول بيئة تشغيل مفتوحة للغة SysML v2",
+   "ar_summary": "بنى مهندسون من مجتمع OpenMBEE مشروع OpenSysML، أول بيئة تشغيل مفتوحة للغة SysML v2، خلال 10 أسابيع بمساعدة Devin الذي كتب 80.8% من 17,228 عملية commit.",
+   "ai": true
   },
   {
    "id": "9dc88386aad0",
