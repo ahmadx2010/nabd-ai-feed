@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T13:07:13Z",
+ "updated": "2026-12-08T13:15:27Z",
  "categories": [
   {
    "key": "big",
@@ -392,7 +392,7 @@
    "title": "Millennium expands access to OpenAI models and expertise",
    "summary": "OpenAI announced a multiyear agreement expanding Millennium's access to ChatGPT, Codex, and OpenAI expertise.",
    "url": "https://openai.com/index/millennium-expands-openai-access/",
-   "image": null,
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/5pt7orUcBpvyslllK9o1Wx/0ebb634a9199ac3dc43c8b18035b6aba/millennium-expands-openai-access-social.png?w=1600&h=900&fit=fill",
    "published": "2026-12-08T12:00:00Z",
    "found": "2026-12-08T13:07:13Z",
    "importance": 0,
@@ -401,7 +401,9 @@
    "ar_detail": true,
    "ar_title": "ميلينيوم توسّع استخدامها لنماذج OpenAI وخبرتها",
    "ar_summary": "أعلنت OpenAI اتفاقاً متعدد السنوات يوسّع وصول شركة الاستثمار Millennium إلى ChatGPT وCodex وخبرات OpenAI.",
-   "ai": true
+   "ai": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "1cf4cebc6bf6",
