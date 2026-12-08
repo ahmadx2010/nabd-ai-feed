@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T08:32:32Z",
+ "updated": "2026-12-08T13:07:13Z",
  "categories": [
   {
    "key": "big",
@@ -385,6 +385,24 @@
   }
  },
  "items": [
+  {
+   "id": "e46b53ddde72",
+   "company": "openai",
+   "kind": "news",
+   "title": "Millennium expands access to OpenAI models and expertise",
+   "summary": "OpenAI announced a multiyear agreement expanding Millennium's access to ChatGPT, Codex, and OpenAI expertise.",
+   "url": "https://openai.com/index/millennium-expands-openai-access/",
+   "image": null,
+   "published": "2026-12-08T12:00:00Z",
+   "found": "2026-12-08T13:07:13Z",
+   "importance": 0,
+   "via": "claude",
+   "detail": true,
+   "ar_detail": true,
+   "ar_title": "ميلينيوم توسّع استخدامها لنماذج OpenAI وخبرتها",
+   "ar_summary": "أعلنت OpenAI اتفاقاً متعدد السنوات يوسّع وصول شركة الاستثمار Millennium إلى ChatGPT وCodex وخبرات OpenAI.",
+   "ai": true
+  },
   {
    "id": "1cf4cebc6bf6",
    "company": "lovable",
@@ -15445,24 +15463,6 @@
    "detail": true,
    "fetched": true,
    "img_tried": true,
-   "ar_detail": true
-  },
-  {
-   "id": "b810030289ed",
-   "company": "google",
-   "kind": "blog",
-   "title": "The latest AI news we announced in October 2026",
-   "summary": "Animated carousel of images from AI posts in October",
-   "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-october-2026/",
-   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Oct_AI_Recap_social.max-600x600.format-webp.webp",
-   "published": "2026-11-02T17:45:00Z",
-   "found": "2026-11-03T18:30:31Z",
-   "importance": 1,
-   "ar_title": "أبرز أخبار الذكاء الاصطناعي من Google في أكتوبر 2026",
-   "ar_summary": "ملخص شهري لأبرز إعلانات Google في أكتوبر، يتصدرها Gemini 4 Argon وGemini 4 Carbon ونموذج العوالم Genie 4.",
-   "ai": true,
-   "detail": true,
-   "fetched": true,
    "ar_detail": true
   }
  ]
