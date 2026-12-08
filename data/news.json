@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T17:13:57Z",
+ "updated": "2026-12-08T17:42:41Z",
  "categories": [
   {
    "key": "big",
@@ -397,7 +397,11 @@
    "found": "2026-12-08T17:04:43Z",
    "importance": 0,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "بناء وكلاء ذكاء اصطناعي دائمين",
+   "ar_summary": "مقال جديد على مدونة LangChain بعنوان «Building Persistent Agents» حول بناء وكلاء يحتفظون بحالتهم عبر الجلسات.",
+   "ai": true
   },
   {
    "id": "17662738ce30",
@@ -409,10 +413,14 @@
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/NB3Flow_Thumbnail.max-600x600.format-webp.webp",
    "published": "2026-12-08T17:00:00Z",
    "found": "2026-12-08T17:04:43Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "Nano Banana 3 يصل إلى Google Flow مع محرر صور وأدوات جديدة",
+   "ar_summary": "تدمج جوجل Nano Banana 3 في Flow مع محرر صور تفاعلي وثماني أدوات جديدة لتحرير الصور بدقة، تشمل استخراج الطبقات والمتجهات SVG.",
+   "ai": true
   },
   {
    "id": "279f7439f928",
@@ -427,7 +435,11 @@
    "importance": 2,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "Nano Banana 3 وتجربة صور جديدة كلياً في تطبيق Gemini",
+   "ar_summary": "أطلقت جوجل نموذج الصور Nano Banana 3 داخل تطبيق Gemini مع معرض قوالب وأنماط مخصصة ومحرر يتعرف على الكائنات الفردية للتعديل الدقيق.",
+   "ai": true
   },
   {
    "id": "e57e32f7c1be",
@@ -439,10 +451,14 @@
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nano-banana__blog-header-no-bra.max-600x600.format-webp.webp",
    "published": "2026-12-08T17:00:00Z",
    "found": "2026-12-08T17:04:43Z",
-   "importance": 0,
+   "importance": 2,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "Nano Banana 3 يمنح صورك تحكماً إبداعياً دقيقاً",
+   "ar_summary": "كشفت جوجل عن Nano Banana 3، أدق نماذجها للصور حتى الآن، ويتيح تعديل أي كائن دون المساس ببقية المشهد، مع خلفيات شفافة وثبات أفضل للشخصيات.",
+   "ai": true
   },
   {
    "id": "6beea8712156",
@@ -454,10 +470,14 @@
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/1920x1080_Holiday_Sweaters.max-600x600.format-webp.webp",
    "published": "2026-12-08T17:00:00Z",
    "found": "2026-12-08T17:04:43Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "إنشاء الصور وتعديلها في بحث جوجل عبر Nano Banana 3",
+   "ar_summary": "بدأت جوجل إتاحة Nano Banana 3 عالمياً في بحث جوجل، لإنشاء الصور وتعديلها خطوة بخطوة مع دعم الخلفيات الشفافة.",
+   "ai": true
   },
   {
    "id": "2539737451c2",
@@ -472,7 +492,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "راجع نتائج 2026 قبل التخطيط لـ2027 عبر Ask Advisor في Google Analytics",
+   "ar_summary": "تقدم جوجل ميزة Ask Advisor في Google Analytics، تجربة حوارية مبنية على Gemini تساعد على مراجعة أداء العام وتشخيص أسبابه.",
+   "ai": true
   },
   {
    "id": "ac2a038703e9",
@@ -487,7 +511,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "Nano Banana 3: مصمم للعمل الإبداعي",
+   "ar_summary": "فيديو يعرض Nano Banana 3 الذي يفهم أجزاء الصورة ليتيح عزل العناصر ونقلها وتغيير حجمها مع بقاء بقية الصورة متسقة.",
+   "ai": true
   },
   {
    "id": "f86062a39cd2",
@@ -555,10 +583,14 @@
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nano-banana__blog-header__light__16-9.width-1300.png",
    "published": "2026-12-08T14:20:38Z",
    "found": "2026-12-08T17:04:43Z",
-   "importance": 0,
+   "importance": 2,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "Nano Banana 3 يمنح صورك تحكماً إبداعياً دقيقاً",
+   "ar_summary": "كشفت ديب مايند عن Nano Banana 3، أدق نماذج الصور لديها، ويتيح تعديل أي كائن مع بقاء المشهد سليماً، إضافة إلى خلفيات شفافة وثبات أفضل للشخصيات.",
+   "ai": true
   },
   {
    "id": "217e5f8f1b67",
