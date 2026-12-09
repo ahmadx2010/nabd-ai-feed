@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T18:46:07Z",
+ "updated": "2026-12-09T18:47:08Z",
  "categories": [
   {
    "key": "big",
@@ -398,7 +398,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "البرمجة الإبداعية: من حفلات الـ algorave إلى الحوسبة الكمّية",
+   "ar_summary": "حلقة من بودكاست GitHub مع الفنانة الحاسوبية والمطوّرة Char Stiles عن البرمجة الإبداعية، واستخدامها للذكاء الاصطناعي، وأهمية مواصلة التعلّم دون حصر النفس في مسار واحد.",
+   "ai": true
   },
   {
    "id": "f4cbcc3118e5",
@@ -413,7 +417,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "من يستطيع بناء تطبيقات الويب؟ ماث بيلمان من Netlify يتحدث عن Codex",
+   "ar_summary": "يرى الرئيس التنفيذي لـ Netlify أن أي شخص معتاد على جداول البيانات يمكن أن يصبح بانياً لتطبيقات الويب، عبر وكلاء البرمجة مثل Codex ثم نشر التطبيق على Netlify.",
+   "ai": true
   },
   {
    "id": "2fdb070d0002",
@@ -425,10 +433,14 @@
    "image": "https://i2.ytimg.com/vi/q3b7xJ_6svY/hqdefault.jpg",
    "published": "2026-12-09T18:10:59Z",
    "found": "2026-12-09T18:27:56Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "كيف توسّع وكلاء البرمجة مثل Codex جمهور Netlify",
+   "ar_summary": "بفضل Codex وغيره من وكلاء البرمجة تستقبل Netlify نحو 95 ألف مستخدم جديد يومياً، ويقول رئيسها التنفيذي إن الجمهور المحتمل توسّع من 17 مليون مطوّر محترف إلى مليارات الأشخاص.",
+   "ai": true
   },
   {
    "id": "0a8648f18de9",
@@ -634,7 +646,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "Great Learning تبني فريق مبيعات مدعوماً بالذكاء الاصطناعي عبر ElevenAgents",
+   "ar_summary": "استخدمت Great Learning منصة ElevenAgents لإجراء أكثر من 15 ألف محادثة صوتية في أربعة أسواق، مع تحويل مباشر إلى مستشار بشري عند الحاجة.",
+   "ai": true
   },
   {
    "id": "8bf5d914983a",
