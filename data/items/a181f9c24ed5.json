@@ -1,0 +1,4 @@
+{
+ "body": "The article explains non-human identities (NHIs): software, devices and AI agents that prove what they are and receive permissions. It lists five types and risks such as excessive privileges and long-lived credentials, and proposes four steps: inventory, assign ownership, review, retire.",
+ "ar_body": "يشرح المقال مفهوم الهويات غير البشرية (NHI)، أي البرمجيات والأجهزة ووكلاء الذكاء الاصطناعي التي تثبت هويتها وتحصل على صلاحيات وصول.\n\n• الأنواع الخمسة: حسابات خدمات التطبيقات، وهويات أحمال العمل، وهويات البنية التحتية، وهويات الأجهزة، وهويات الوكلاء.\n• المخاطر: هويات تُنشأ خارج رقابة تقنية المعلومات، وصلاحيات زائدة، وبيانات اعتماد تبقى صالحة بعد انتهاء الحاجة.\n• الخطة: الجرد، وتعيين مالك، والمراجعة الدورية، ثم الإيقاف.\n\nأهمية الخبر: مع تزايد الوكلاء الآليين تصبح حوكمة هوياتهم أولوية أمنية."
+}

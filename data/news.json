@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T17:14:09Z",
+ "updated": "2026-12-09T17:15:42Z",
  "categories": [
   {
    "key": "big",
@@ -395,10 +395,14 @@
    "image": "https://cdn-uploads.huggingface.co/production/uploads/649d9ad1500fd8d51a675a93/bU3HqSuURgkn_11rg9haM.png",
    "published": "2026-12-09T17:04:49Z",
    "found": "2026-12-09T17:05:00Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "وكلاء CUGA من IBM يستيقظون وحدهم ويرسلون تقاريرهم إلى Discord",
+   "ar_summary": "تعرض IBM كيف يمكن لوكيل CUGA المفتوح المصدر أن يبدأ العمل تلقائياً عبر جدول زمني أو إشارة من نظام آخر، ثم يرد في تطبيق الدردشة الذي يستخدمه الفريق مثل Discord وSlack.",
+   "ai": true
   },
   {
    "id": "9ca8b522ff15",
@@ -410,10 +414,14 @@
    "image": "https://blog.github.com/wp-content/uploads/2021/06/GitHub-Bug-Bounty_for-social.png",
    "published": "2026-12-09T17:01:50Z",
    "found": "2026-12-09T17:14:09Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "12 عاماً على برنامج مكافآت الثغرات في GitHub: رقم قياسي بـ 100 ألف دولار",
+   "ar_summary": "استعرض GitHub حصاد 2026 لبرنامج مكافآت الثغرات، مع مكافآت بلغت 967,280 دولاراً وأعلى مكافأة فردية في تاريخه وقدرها 100 ألف دولار، وسط ارتفاع كبير في البلاغات بسبب البحث بمساعدة الذكاء الاصطناعي.",
+   "ai": true
   },
   {
    "id": "3c6f4e392762",
@@ -447,7 +455,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "7 طرق لتخفيف ضغط تخطيط حفل الزفاف باستخدام Gemini",
+   "ar_summary": "تشرح Google سبع طرق لاستخدام Gemini في تخطيط الزفاف، من لوحات الإلهام والميزانية إلى البحث عن القاعات وإعداد مخطط الجلوس.",
+   "ai": true
   },
   {
    "id": "5a09dc82b646",
@@ -459,10 +471,14 @@
    "image": "https://cdn.sanity.io/images/2gpum2i6/production/e1fb7931efc1f69f0ba35a076a65dfbf2c37075f-2400x1260.webp?w=1200&h=630&q=85&fm=jpg",
    "published": "2026-12-09T16:46:42Z",
    "found": "2026-12-09T16:46:42Z",
-   "importance": 0,
+   "importance": 2,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "Black Forest Labs تطلق FLUX 3.1 Video: الأول في تحويل المراجع إلى فيديو",
+   "ar_summary": "أطلقت Black Forest Labs نموذج FLUX 3.1 Video الذي يتصدر ترتيب Design Arena لتحويل المراجع إلى فيديو، ويدمج الصور والمقاطع والصوت في طلب واحد لإنتاج فيديو بصوت.",
+   "ai": true
   },
   {
    "id": "cb517d005a38",
@@ -500,6 +516,42 @@
    "ar_detail": true,
    "ar_title": "ElevenLabs تطلق ElevenAI: تطبيق مكتبي لملاحظات الاجتماعات والإملاء الصوتي",
    "ar_summary": "كشفت ElevenLabs عن ElevenAI، تطبيق مكتبي يجمع الإملاء الصوتي وتدوين الاجتماعات في مكان واحد، ويربط ما تقرره الفرق بأدوات الذكاء الاصطناعي والوكلاء التي تستخدمها.",
+   "ai": true
+  },
+  {
+   "id": "9f7d104bead9",
+   "company": "perplexity",
+   "kind": "blog",
+   "title": "Teammates now work together, and with your whole team",
+   "summary": "Perplexity launches multiplayer Teammates: colleagues and multiple Teammates can work together in one shared Project workspace, available to Max subscribers.",
+   "url": "https://www.perplexity.ai/hub/blog/multiplayer-teammates",
+   "image": null,
+   "published": "2026-12-09T12:00:00Z",
+   "found": "2026-12-09T17:15:42Z",
+   "importance": 1,
+   "via": "claude",
+   "detail": true,
+   "ar_detail": true,
+   "ar_title": "Perplexity تطلق «Teammates» متعددي المستخدمين للعمل الجماعي",
+   "ar_summary": "أطلقت Perplexity ميزة Teammates الجماعية التي تتيح للزملاء وعدة وكلاء ذكاء اصطناعي العمل معاً في مساحة مشروع مشتركة. الميزة متاحة اليوم لمشتركي Max على الويب.",
+   "ai": true
+  },
+  {
+   "id": "a181f9c24ed5",
+   "company": "perplexity",
+   "kind": "blog",
+   "title": "What is a non-human identity (NHI)? How to govern the #1 identity threat",
+   "summary": "Explainer on non-human identities (service accounts, workloads, AI agents) and a four-step governance plan.",
+   "url": "https://www.perplexity.ai/hub/blog/non-human-identity",
+   "image": null,
+   "published": "2026-12-09T12:00:00Z",
+   "found": "2026-12-09T17:15:42Z",
+   "importance": 0,
+   "via": "claude",
+   "detail": true,
+   "ar_detail": true,
+   "ar_title": "ما هي الهويات غير البشرية (NHI) وكيف تتم حوكمتها؟",
+   "ar_summary": "مقال تعليمي من Perplexity يشرح الهويات غير البشرية مثل حسابات الخدمات ووكلاء الذكاء الاصطناعي، ويقترح خطة من أربع خطوات لحوكمتها.",
    "ai": true
   },
   {
@@ -15441,43 +15493,6 @@
    "ar_detail": true,
    "ar_title": "Cursor تتيح بناء تطبيقات حية ونشرها مباشرة",
    "ar_summary": "أطلقت Cursor ميزة لبناء تطبيقات ويب ونشرها من داخل المحرر عبر وكلاء سحابيين يتولون قاعدة البيانات والمصادقة والاستضافة، مع مشاركتها برابط.",
-   "ai": true
-  },
-  {
-   "id": "c0d7b0808284",
-   "company": "openai",
-   "kind": "blog",
-   "title": "Franklin Templeton uses OpenAI to support investment research",
-   "summary": "Starting with equity research, Franklin Templeton is developing AI workflows to help portfolio managers compare research views and examine investment risks.",
-   "url": "https://openai.com/index/franklin-templeton",
-   "image": null,
-   "published": "2026-11-05T00:00:00Z",
-   "found": "2026-11-06T01:17:07Z",
-   "importance": 0,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "Franklin Templeton تستخدم OpenAI لدعم أبحاث الاستثمار",
-   "ar_summary": "تطوّر Franklin Templeton بدءاً من أبحاث الأسهم مسارات عمل بالذكاء الاصطناعي تساعد مديري المحافظ على مقارنة وجهات النظر البحثية وفحص مخاطر الاستثمار.",
-   "ai": true
-  },
-  {
-   "id": "bde8352b29cd",
-   "company": "openai",
-   "kind": "video",
-   "title": "GPT-Image-2.6: Faster image generation with Flare and Sunburst",
-   "summary": "We’re bringing GPT-Image-2.6 to Codex and the API. In the API, the 2.6 versions of Flare and Sunburst generate images 50% faster than before. Use Flare for a quick first pass on a poster or product shot. At low image quality, it can generate an image in as little as six seconds. When you need details to stay consistent across edits, use Sunburst at medium or high quality. Try changing a product’s…",
-   "url": "https://www.youtube.com/watch?v=9ZxCOHkfn_8",
-   "image": "https://i2.ytimg.com/vi/9ZxCOHkfn_8/hqdefault.jpg",
-   "published": "2026-11-04T23:42:40Z",
-   "found": "2026-11-05T00:15:00Z",
-   "importance": 2,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "GPT-Image-2.6: توليد صور أسرع مع Flare وSunburst",
-   "ar_summary": "أعلنت OpenAI عن إتاحة GPT-Image-2.6 في Codex وواجهة API، حيث يولّد نموذجا Flare وSunburst الصور بسرعة أكبر بنسبة 50%.",
    "ai": true
   }
  ]
