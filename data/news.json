@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T17:05:00Z",
+ "updated": "2026-12-09T17:14:09Z",
  "categories": [
   {
    "key": "big",
@@ -395,6 +395,21 @@
    "image": "https://cdn-uploads.huggingface.co/production/uploads/649d9ad1500fd8d51a675a93/bU3HqSuURgkn_11rg9haM.png",
    "published": "2026-12-09T17:04:49Z",
    "found": "2026-12-09T17:05:00Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
+   "id": "9ca8b522ff15",
+   "company": "copilot",
+   "kind": "blog",
+   "title": "12 years of the GitHub Security Bug Bounty program",
+   "summary": "2026 was a year of change for our bug bounty program. From our highest bounty ever to a restructured program built around the researchers we work with most, here's a look back at what we accomplished together. The post 12 years of the GitHub Security Bug Bounty program appeared first on The GitHub Blog .",
+   "url": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/",
+   "image": "https://blog.github.com/wp-content/uploads/2021/06/GitHub-Bug-Bounty_for-social.png",
+   "published": "2026-12-09T17:01:50Z",
+   "found": "2026-12-09T17:14:09Z",
    "importance": 0,
    "detail": true,
    "fetched": true,
@@ -15463,24 +15478,6 @@
    "ar_detail": true,
    "ar_title": "GPT-Image-2.6: توليد صور أسرع مع Flare وSunburst",
    "ar_summary": "أعلنت OpenAI عن إتاحة GPT-Image-2.6 في Codex وواجهة API، حيث يولّد نموذجا Flare وSunburst الصور بسرعة أكبر بنسبة 50%.",
-   "ai": true
-  },
-  {
-   "id": "56dd15d9b848",
-   "company": "openai",
-   "kind": "video",
-   "title": "Messi asks ChatGPT to reimagine his room",
-   "summary": "Messi wanted this empty room to feel a little more like him, but wasn’t sure where to start. So he asked ChatGPT for some ideas. Try it yourself: “Reimagine this room in my style. Surprise me.”",
-   "url": "https://www.youtube.com/shorts/6IttBmI4P9M",
-   "image": "https://i3.ytimg.com/vi/6IttBmI4P9M/hqdefault.jpg",
-   "published": "2026-11-04T19:25:46Z",
-   "found": "2026-11-04T19:39:59Z",
-   "importance": 0,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "ميسي يطلب من ChatGPT إعادة تخيل غرفته",
-   "ar_summary": "فيديو قصير يظهر ليونيل ميسي وهو يستخدم ChatGPT للحصول على أفكار لتصميم غرفة فارغة بأسلوبه الخاص.",
    "ai": true
   }
  ]
