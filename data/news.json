@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T14:20:01Z",
+ "updated": "2026-12-09T14:57:10Z",
  "categories": [
   {
    "key": "big",
@@ -451,10 +451,14 @@
    "image": "https://huggingface.co/blog/assets/recall-eval/thumbnail.jpg",
    "published": "2026-12-09T00:00:00Z",
    "found": "2026-12-09T14:20:01Z",
-   "importance": 2,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "Hugging Face تطلق recall-eval: مقياس لقدرة ذاكرة وكلاء البرمجة على إيجاد الإجابات",
+   "ar_summary": "قدّمت Hugging Face مجموعة بيانات recall-eval لقياس مدى قدرة أدوات الذاكرة على العثور على الإجابات داخل سجلات جلسات وكلاء البرمجة الحقيقية. تضم المجموعة 676 سؤالاً بثلاث لغات مع مُقيِّم جاهز وأداة أساس للمقارنة.",
+   "ai": true
   },
   {
    "id": "ed45b1a91146",
