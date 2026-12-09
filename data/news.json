@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T17:51:07Z",
+ "updated": "2026-12-09T18:02:57Z",
  "categories": [
   {
    "key": "big",
@@ -397,7 +397,11 @@
    "found": "2026-12-09T17:51:07Z",
    "importance": 0,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "LangSmith Managed Agents: وكلاء مُدارون من LangChain",
+   "ar_summary": "نشرت LangChain مقالاً جديداً بعنوان «Langsmith Managed Agents» عن الوكلاء المُدارين ضمن منصة LangSmith.",
+   "ai": true
   },
   {
    "id": "ea9365aaf40a",
@@ -1359,10 +1363,14 @@
    "image": "https://blog.github.com/changelog-social/new-releases.jpg",
    "published": "2026-12-07T23:47:58Z",
    "found": "2026-12-09T17:51:07Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "تحديث نوفمبر لـ GitHub Copilot في Visual Studio بتحكم أكبر في السياق والصلاحيات والأدوات",
+   "ar_summary": "أعلنت GitHub عن تحديث نوفمبر 2026 لـ Copilot داخل Visual Studio 2026، ويمنح المطورين تحكماً أكبر في السياق والصلاحيات والأدوات، مع حل تعارضات Git بالذكاء الاصطناعي ومراجعة أسهل لطلبات الدمج.",
+   "ai": true
   },
   {
    "id": "9dc88386aad0",
@@ -2041,10 +2049,14 @@
    "image": "https://microsoft.ai/wp-content/uploads/2026/12/Transcribe_2.5_Header_2.jpg",
    "published": "2026-12-04T18:31:00Z",
    "found": "2026-12-09T17:32:54Z",
-   "importance": 0,
+   "importance": 2,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "مايكروسوفت تطلق MAI Transcribe 2.5: تحويل الكلام إلى نص في ثوانٍ",
+   "ar_summary": "أطلقت مايكروسوفت نموذج MAI Transcribe 2.5 لتحويل الكلام إلى نص، ويدعم 65 لغة وبسعر 0.10 دولار للساعة، ويعالج ساعة صوت في أقل من 6 ثوانٍ مع دقة أعلى.",
+   "ai": true
   },
   {
    "id": "c652082e2ec5",
@@ -2134,7 +2146,11 @@
    "found": "2026-12-09T17:23:42Z",
    "importance": 0,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "4 طرق تستفيد بها المدارس من الذكاء الاصطناعي مع حماية بيانات الطلاب",
+   "ar_summary": "تنشر مايكروسوفت مقالاً تعليمياً يعرض أربع طرق لتوظيف الذكاء الاصطناعي في المدارس مع حماية بيانات الطلاب.",
+   "ai": true
   },
   {
    "id": "964880bd9fec",
