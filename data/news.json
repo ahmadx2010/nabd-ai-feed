@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T05:01:41Z",
+ "updated": "2026-12-09T05:02:40Z",
  "categories": [
   {
    "key": "big",
@@ -435,7 +435,11 @@
    "found": "2026-12-09T05:01:41Z",
    "importance": 0,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "LangChain: المقيِّم المواطن والمطوّر في تقييم وكلاء الذكاء الاصطناعي",
+   "ar_summary": "نشرت LangChain مقالاً في مدونتها بعنوان «Citizen Evaluator Developer» يتناول دور المقيِّمين من غير المطورين إلى جانب المطورين في تقييم تطبيقات الوكلاء.",
+   "ai": true
   },
   {
    "id": "ed45b1a91146",
