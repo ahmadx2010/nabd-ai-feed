@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T16:55:50Z",
+ "updated": "2026-12-09T17:05:00Z",
  "categories": [
   {
    "key": "big",
@@ -385,6 +385,21 @@
   }
  },
  "items": [
+  {
+   "id": "ea9365aaf40a",
+   "company": "huggingface",
+   "kind": "blog",
+   "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+   "summary": "",
+   "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+   "image": "https://cdn-uploads.huggingface.co/production/uploads/649d9ad1500fd8d51a675a93/bU3HqSuURgkn_11rg9haM.png",
+   "published": "2026-12-09T17:04:49Z",
+   "found": "2026-12-09T17:05:00Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
   {
    "id": "3c6f4e392762",
    "company": "google",
@@ -15466,25 +15481,6 @@
    "ar_detail": true,
    "ar_title": "ميسي يطلب من ChatGPT إعادة تخيل غرفته",
    "ar_summary": "فيديو قصير يظهر ليونيل ميسي وهو يستخدم ChatGPT للحصول على أفكار لتصميم غرفة فارغة بأسلوبه الخاص.",
-   "ai": true
-  },
-  {
-   "id": "a05548ef29e1",
-   "company": "copilot",
-   "kind": "blog",
-   "title": "GitHub Copilot is now available in Xcode’s coding assistant",
-   "summary": "You can now work with GitHub Copilot directly in Xcode’s built-in coding assistant, bringing Copilot into your native Xcode workflow. The integration is now in public preview, available starting with… The post GitHub Copilot is now available in Xcode’s coding assistant appeared first on The GitHub Blog .",
-   "url": "https://github.blog/changelog/2026-11-04-github-copilot-is-now-available-in-xcodes-coding-assistant",
-   "image": "https://github.blog/wp-content/uploads/2026/11/694394305-f9d288c4-2862-48ff-aadf-b307e5ead674.png",
-   "published": "2026-11-04T19:10:40Z",
-   "found": "2026-11-04T20:16:20Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "GitHub Copilot متاح الآن في مساعد البرمجة داخل Xcode",
-   "ar_summary": "أعلنت GitHub إتاحة Copilot مباشرة داخل مساعد البرمجة المدمج في Xcode، بنسخة معاينة عامة ابتداءً من Xcode 27.3 beta.",
    "ai": true
   }
  ]
