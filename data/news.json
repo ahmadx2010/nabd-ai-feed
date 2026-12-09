@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T16:18:50Z",
+ "updated": "2026-12-09T16:28:55Z",
  "categories": [
   {
    "key": "big",
@@ -395,10 +395,14 @@
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/01_Body_Photo_-_Policy_Compass_.max-600x600.format-webp.webp",
    "published": "2026-12-09T17:00:00Z",
    "found": "2026-12-09T16:09:41Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "غوغل تشارك في تصميم مساعد بحثي بالذكاء الاصطناعي لصانعي السياسات في جنوب أفريقيا",
+   "ar_summary": "تتعاون Google Research مع رئاسة جنوب أفريقيا ومختبر الابتكار في السياسات بجامعة ستيلينبوش لتصميم Policy Compass، مساعد مبكر يساعد صانعي القرار على اختبار مسودات السياسات ببيانات عامة وتقدير أثرها الاقتصادي.",
+   "ai": true
   },
   {
    "id": "cb517d005a38",
@@ -410,10 +414,14 @@
    "image": "https://images.ctfassets.net/kftzwdyauwt9/1bnaBYCERiCxW37ZXdSIFr/77e342c3a6ef97573d2b02a24a586029/mazda-openai-automotive-design-astra-social.png?w=1600&h=900&fit=fill",
    "published": "2026-12-09T16:00:00Z",
    "found": "2026-12-09T16:18:50Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "مازدا وOpenAI تعيدان التفكير في تصميم السيارات باستخدام Astra",
+   "ar_summary": "تعاونت OpenAI مع مازدا لاستخدام وكلاء Astra في تصميم السيارات، فاختبر الوكيل أشكال مكوّنات التصادم وحسّن الانسيابية الهوائية عبر المحاكاة.",
+   "ai": true
   },
   {
    "id": "da7d744c1861",
@@ -425,10 +433,14 @@
    "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/zi17qygor2b-Main-Page-Thumbnail--10-.webp",
    "published": "2026-12-09T12:00:00Z",
    "found": "2026-12-09T16:00:32Z",
-   "importance": 2,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "ElevenLabs تطلق ElevenAI: تطبيق مكتبي لملاحظات الاجتماعات والإملاء الصوتي",
+   "ar_summary": "كشفت ElevenLabs عن ElevenAI، تطبيق مكتبي يجمع الإملاء الصوتي وتدوين الاجتماعات في مكان واحد، ويربط ما تقرره الفرق بأدوات الذكاء الاصطناعي والوكلاء التي تستخدمها.",
+   "ai": true
   },
   {
    "id": "8bf5d914983a",
