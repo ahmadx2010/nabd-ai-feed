@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T17:15:42Z",
+ "updated": "2026-12-09T17:23:42Z",
  "categories": [
   {
    "key": "big",
@@ -534,7 +534,9 @@
    "ar_detail": true,
    "ar_title": "Perplexity تطلق «Teammates» متعددي المستخدمين للعمل الجماعي",
    "ar_summary": "أطلقت Perplexity ميزة Teammates الجماعية التي تتيح للزملاء وعدة وكلاء ذكاء اصطناعي العمل معاً في مساحة مشروع مشتركة. الميزة متاحة اليوم لمشتركي Max على الويب.",
-   "ai": true
+   "ai": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "a181f9c24ed5",
@@ -552,7 +554,9 @@
    "ar_detail": true,
    "ar_title": "ما هي الهويات غير البشرية (NHI) وكيف تتم حوكمتها؟",
    "ar_summary": "مقال تعليمي من Perplexity يشرح الهويات غير البشرية مثل حسابات الخدمات ووكلاء الذكاء الاصطناعي، ويقترح خطة من أربع خطوات لحوكمتها.",
-   "ai": true
+   "ai": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "8bf5d914983a",
@@ -2073,6 +2077,20 @@
    "ar_title": "نهج Cohere للعلم المفتوح في بناء ذكاء اصطناعي يركّز على الإنسان",
    "ar_summary": "تعرض Cohere كيف يمكّن نهجها المفتوح في البحث العلمي الباحثين من بناء ذكاء اصطناعي يفهم التعبير الإنساني، مع قصص من مجتمعها البحثي ومنحها.",
    "ai": true
+  },
+  {
+   "id": "2b63f9dafd04",
+   "company": "microsoft",
+   "kind": "blog",
+   "title": "4 ways schools can put AI to work while protecting student data",
+   "summary": "The post 4 ways schools can put AI to work while protecting student data appeared first on Source .",
+   "url": "https://www.microsoft.com/en-us/education/blog/2026/12/expanding-the-impact-of-ai-in-k12-education/",
+   "image": "https://www.microsoft.com/en-us/education/blog/wp-content/uploads/2026/12/Expand-impact-AI-K12-2.jpg",
+   "published": "2026-12-04T17:06:49Z",
+   "found": "2026-12-09T17:23:42Z",
+   "importance": 0,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "964880bd9fec",
@@ -15474,25 +15492,6 @@
    "ar_detail": true,
    "ar_title": "استرجاع أسرع لـ RAG أكثر كفاءة",
    "ar_summary": "بحث من Apple قُدم في ICML 2026 يدرّب شبكات عصبية صغيرة لتوجيه الاستعلامات نحو أفضل تطابق بسرعة أكبر في البحث بالضرب الداخلي الأقصى (MIPS).",
-   "ai": true
-  },
-  {
-   "id": "5d176638f112",
-   "company": "cursor",
-   "kind": "blog",
-   "title": "Build Live Apps in Cursor",
-   "summary": "Build and deploy web apps directly in Cursor with cloud agents handling hosting, database, auth, and deployment.",
-   "url": "https://cursor.com/changelog/build-live-apps",
-   "image": "https://ptht05hbb1ssoooe.public.blob.vercel-storage.com/assets/changelog/opengraph-changelog-11-05-26.png",
-   "published": "2026-11-05T00:00:00Z",
-   "found": "2026-11-05T21:00:38Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "Cursor تتيح بناء تطبيقات حية ونشرها مباشرة",
-   "ar_summary": "أطلقت Cursor ميزة لبناء تطبيقات ويب ونشرها من داخل المحرر عبر وكلاء سحابيين يتولون قاعدة البيانات والمصادقة والاستضافة، مع مشاركتها برابط.",
    "ai": true
   }
  ]
