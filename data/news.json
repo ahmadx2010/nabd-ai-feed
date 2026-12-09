@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T18:18:48Z",
+ "updated": "2026-12-09T18:27:56Z",
  "categories": [
   {
    "key": "big",
@@ -385,6 +385,36 @@
   }
  },
  "items": [
+  {
+   "id": "f4cbcc3118e5",
+   "company": "openai",
+   "kind": "video",
+   "title": "Who can build for the web? Netlify’s Matt Biilmann on Codex",
+   "summary": "Netlify co-founder and CEO Matt Biilmann sees anyone comfortable with a spreadsheet as a potential web app builder. He explains how people use coding agents like Codex to build an app, then bring it to Netlify to run it and share it with the world. Watch full video here: https://youtu.be/q3b7xJ_6svY",
+   "url": "https://www.youtube.com/shorts/Inf8K0wTALQ",
+   "image": "https://i2.ytimg.com/vi/Inf8K0wTALQ/hqdefault.jpg",
+   "published": "2026-12-09T18:14:05Z",
+   "found": "2026-12-09T18:27:56Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
+   "id": "2fdb070d0002",
+   "company": "openai",
+   "kind": "video",
+   "title": "How coding agents like Codex are expanding Netlify’s audience",
+   "summary": "Thanks to Codex and other coding agents, Netlify is onboarding an average of 95,000 new users a day. Netlify helps people publish apps on the web and keep improving them once they’re live. Co-founder and CEO Matt Biilmann says coding agents have expanded Netlify’s potential audience from 17 million professional developers to billions of people.",
+   "url": "https://www.youtube.com/watch?v=q3b7xJ_6svY",
+   "image": "https://i2.ytimg.com/vi/q3b7xJ_6svY/hqdefault.jpg",
+   "published": "2026-12-09T18:10:59Z",
+   "found": "2026-12-09T18:27:56Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
   {
    "id": "0a8648f18de9",
    "company": "langchain",
@@ -15455,42 +15485,6 @@
    "ar_detail": true,
    "ar_title": "OpenAI تضع معيارًا جديدًا لبنية الذكاء الاصطناعي المسؤولة",
    "ar_summary": "تعلن OpenAI عن «الميثاق المجتمعي الوطني» و«مخطط سياسة مراكز الحوسبة» لحماية الموارد المحلية وخلق الوظائف وتوجيه تطوير بنية الذكاء الاصطناعي بمسؤولية.",
-   "ai": true
-  },
-  {
-   "id": "3a6958fef9c2",
-   "company": "microsoft",
-   "kind": "blog",
-   "title": "People first, then technology: Lessons from cities leading on AI",
-   "summary": "The post People first, then technology: Lessons from cities leading on AI appeared first on Source .",
-   "url": "https://www.microsoft.com/en-us/microsoft-cloud/blog/government/2026/11/03/frontier-government-people-first-lessons-from-cities-around-the-world/",
-   "image": "https://www.microsoft.com/en-us/microsoft-cloud/blog/wp-content/uploads/2026/11/AI-momentum-city-governments-2-1024x576.png",
-   "published": "2026-11-05T00:46:00Z",
-   "found": "2026-11-05T15:01:29Z",
-   "importance": 0,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "الناس أولاً ثم التقنية: دروس من مدن رائدة في الذكاء الاصطناعي",
-   "ar_summary": "تنشر مايكروسوفت مقالاً ضمن مدونتها الحكومية يستعرض دروساً من مدن حول العالم تقود تبنّي الذكاء الاصطناعي، مع التأكيد على أن الإنسان يأتي قبل التقنية.",
-   "ai": true
-  },
-  {
-   "id": "1f9981de5700",
-   "company": "openai",
-   "kind": "blog",
-   "title": "Flipsnack grows product signups with conversion optimization",
-   "summary": "Flipsnack focused its ChatGPT Ads campaigns on getting people to try its product, growing registrations while lowering the cost per signup.",
-   "url": "https://openai.com/ads/customers/flipsnack",
-   "image": null,
-   "published": "2026-11-05T00:45:15Z",
-   "found": "2026-11-05T23:54:25Z",
-   "importance": 0,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "Flipsnack تنمّي تسجيلات المنتج عبر تحسين التحويل",
-   "ar_summary": "ركّزت Flipsnack حملاتها في إعلانات ChatGPT على دفع المستخدمين لتجربة المنتج، فزادت التسجيلات وانخفضت تكلفة كل تسجيل.",
    "ai": true
   }
  ]
