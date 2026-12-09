@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T05:02:40Z",
+ "updated": "2026-12-09T14:20:01Z",
  "categories": [
   {
    "key": "big",
@@ -440,6 +440,21 @@
    "ar_title": "LangChain: المقيِّم المواطن والمطوّر في تقييم وكلاء الذكاء الاصطناعي",
    "ar_summary": "نشرت LangChain مقالاً في مدونتها بعنوان «Citizen Evaluator Developer» يتناول دور المقيِّمين من غير المطورين إلى جانب المطورين في تقييم تطبيقات الوكلاء.",
    "ai": true
+  },
+  {
+   "id": "26005cd2c688",
+   "company": "huggingface",
+   "kind": "blog",
+   "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+   "summary": "",
+   "url": "https://huggingface.co/blog/recall-eval",
+   "image": "https://huggingface.co/blog/assets/recall-eval/thumbnail.jpg",
+   "published": "2026-12-09T00:00:00Z",
+   "found": "2026-12-09T14:20:01Z",
+   "importance": 2,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "ed45b1a91146",
@@ -15473,24 +15488,6 @@
    "ar_title": "نموذجا Embed 5 وRerank 5 من Cohere متاحان الآن عبر OpenRouter",
    "ar_summary": "أعلنت Cohere أن نموذجَي الاسترجاع Embed 5 وRerank 5 أصبحا متاحين عبر OpenRouter بواجهة API واحدة وفوترة موحدة دون حاجة إلى حزم إضافية.",
    "ai": true
-  },
-  {
-   "id": "3a06f84c0f51",
-   "company": "openai",
-   "kind": "blog",
-   "title": "OpenAI to acquire Pierre Computer Company, Inc.",
-   "summary": "OpenAI will acquire Pierre Computer Company, expanding Codex’s tools for building, understanding, and reviewing code.",
-   "url": "https://openai.com/index/openai-to-acquire-pierre",
-   "image": null,
-   "published": "2026-11-04T14:30:00Z",
-   "found": "2026-11-04T15:04:51Z",
-   "importance": 2,
-   "fetched": true,
-   "ar_detail": true,
-   "ar_title": "OpenAI تستحوذ على شركة Pierre Computer لتعزيز أدوات Codex",
-   "ar_summary": "أعلنت OpenAI عزمها الاستحواذ على شركة Pierre Computer Company لتوسيع أدوات Codex في بناء الشيفرة البرمجية وفهمها ومراجعتها.",
-   "ai": true,
-   "img_tried": true
   }
  ]
 }
