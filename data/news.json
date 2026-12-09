@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T16:00:32Z",
+ "updated": "2026-12-09T16:09:41Z",
  "categories": [
   {
    "key": "big",
@@ -385,6 +385,21 @@
   }
  },
  "items": [
+  {
+   "id": "3c6f4e392762",
+   "company": "google",
+   "kind": "blog",
+   "title": "We’re co-designing an AI research assistant for policymakers.",
+   "summary": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/01_Body_Photo_-_Policy_Compass_.max-600x600.format-webp.webp",
+   "published": "2026-12-09T17:00:00Z",
+   "found": "2026-12-09T16:09:41Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
   {
    "id": "da7d744c1861",
    "company": "elevenlabs",
@@ -15470,25 +15485,6 @@
    "ar_title": "كيف تبني Figma تحليلات ذاتية الخدمة بالتعاون مع OpenAI",
    "ar_summary": "في تجربة أولية مع OpenAI، تبني Figma سياقاً مشتركاً يتيح للمسوّقين معرفة أداء الحملات دون انتظار بناء لوحات معلومات جديدة.",
    "ai": true
-  },
-  {
-   "id": "ccf4ad643fca",
-   "company": "suno",
-   "kind": "blog",
-   "title": "Start Songs with MIDI",
-   "summary": "Create music on Suno using a MIDI file as your starting point",
-   "url": "https://suno.com/blog/MIDI-in-create",
-   "image": "https://cdn.sanity.io/images/cl7b1q1i/production/a5da456a682e0f8821e74530c8c95c868685394c-1920x1080.jpg?rect=0,36,1920,1008&w=1200&h=630&fit=crop&auto=format",
-   "published": "2026-11-04T16:45:00Z",
-   "found": "2026-11-04T16:54:30Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "ar_detail": true,
-   "ar_title": "Suno تتيح بدء الأغنية من ملف MIDI",
-   "ar_summary": "أضافت Suno إمكانية بدء إنشاء أغنية من ملف MIDI عبر سحبه وإفلاته في صفحة Create. يمنح ذلك المستخدم نقطة انطلاق أدق من النص أو الصوت.",
-   "ai": true,
-   "img_tried": true
   }
  ]
 }
