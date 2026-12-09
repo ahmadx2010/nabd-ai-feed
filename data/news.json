@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T16:28:55Z",
+ "updated": "2026-12-09T16:46:42Z",
  "categories": [
   {
    "key": "big",
@@ -403,6 +403,21 @@
    "ar_title": "غوغل تشارك في تصميم مساعد بحثي بالذكاء الاصطناعي لصانعي السياسات في جنوب أفريقيا",
    "ar_summary": "تتعاون Google Research مع رئاسة جنوب أفريقيا ومختبر الابتكار في السياسات بجامعة ستيلينبوش لتصميم Policy Compass، مساعد مبكر يساعد صانعي القرار على اختبار مسودات السياسات ببيانات عامة وتقدير أثرها الاقتصادي.",
    "ai": true
+  },
+  {
+   "id": "5a09dc82b646",
+   "company": "bfl",
+   "kind": "blog",
+   "title": "FLUX 3.1 Video: Ranked #1 for reference-to-video | Black Forest Labs",
+   "summary": "FLUX 3.1 Video ranks first on both Design Arena reference-to-video leaderboards. Combine images, clips and audio in one request and get video with sound.",
+   "url": "https://bfl.ai/blog/flux-3-1-video",
+   "image": "https://cdn.sanity.io/images/2gpum2i6/production/e1fb7931efc1f69f0ba35a076a65dfbf2c37075f-2400x1260.webp?w=1200&h=630&q=85&fm=jpg",
+   "published": "2026-12-09T16:46:42Z",
+   "found": "2026-12-09T16:46:42Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "cb517d005a38",
@@ -15475,25 +15490,6 @@
    "ar_title": "التداول الرشيق: كيف يساعد الذكاء الاصطناعي البشر على تحديد المناطق الرمادية",
    "ar_summary": "قدّم باحثو Google Research إطار «Agile Deliberation» لبناء مصنّفات صور للفئات الذاتية عبر حوار تفاعلي يساعد المستخدم على تحديد تعريفه وحالاته الحدّية. الكود متاح مفتوح المصدر على GitHub.",
    "ai": true
-  },
-  {
-   "id": "5afc49da7bd4",
-   "company": "huggingface",
-   "kind": "blog",
-   "title": "Dharma Field Extractor: Any Document In, Structured Fields in JSON Out",
-   "summary": "",
-   "url": "https://huggingface.co/blog/Dharma-AI/dharma-field-extractor",
-   "image": "https://cdn-uploads.huggingface.co/production/uploads/6a725daa5ca641a21ab61956/c1ik58RednXjcqrx5s2Fo.png",
-   "published": "2026-11-04T17:50:10Z",
-   "found": "2026-11-04T17:58:41Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "ar_detail": true,
-   "ar_title": "Dharma Field Extractor: نموذج يحوّل أي مستند إلى حقول JSON منظمة",
-   "ar_summary": "أطلق فريق Dharma نموذجاً من 2 مليار معامل يستخرج الحقول المطلوبة فقط من أي مستند ويعيدها بصيغة JSON، ويتفوق بحسب الفريق على نماذج LLM الرائدة بتكلفة أقل.",
-   "ai": true,
-   "img_tried": true
   }
  ]
 }
