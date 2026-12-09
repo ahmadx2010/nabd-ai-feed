@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T02:45:35Z",
+ "updated": "2026-12-09T05:01:41Z",
  "categories": [
   {
    "key": "big",
@@ -422,6 +422,20 @@
    "ar_title": "سامسونغ تستحوذ على Modexus Solutions لتعزيز حضورها في تبريد مراكز بيانات الذكاء الاصطناعي",
    "ar_summary": "أعلنت سامسونغ للإلكترونيات اتفاقًا نهائيًا للاستحواذ على شركة Modexus Solutions المتخصصة في تقنيات الإدارة الحرارية وحلول التكييف التجارية، بقيمة أسهم تقارب 14.5 مليار دولار، في إطار توسعها في تبريد مراكز البيانات.",
    "ai": true
+  },
+  {
+   "id": "9b66b17496b0",
+   "company": "langchain",
+   "kind": "blog",
+   "title": "Citizen Evaluator Developer",
+   "summary": "",
+   "url": "https://blog.langchain.com/blog/citizen-evaluator-developer",
+   "image": null,
+   "published": "2026-12-09T05:01:41Z",
+   "found": "2026-12-09T05:01:41Z",
+   "importance": 0,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "ed45b1a91146",
@@ -15473,24 +15487,6 @@
    "ar_summary": "أعلنت OpenAI عزمها الاستحواذ على شركة Pierre Computer Company لتوسيع أدوات Codex في بناء الشيفرة البرمجية وفهمها ومراجعتها.",
    "ai": true,
    "img_tried": true
-  },
-  {
-   "id": "8d682625501f",
-   "company": "lovable",
-   "kind": "blog",
-   "title": "How we built Lovable, and why we keep rebuilding it | Lovable",
-   "summary": "Anton Osika shares lessons from building Lovable through 100,000 pull requests, from matching agent freedom to model ability to faster feedback loops and stateful sandboxes.",
-   "url": "https://lovable.dev/blog/how-we-built-lovable-and-why-we-keep-rebuilding-it",
-   "image": "https://assets.lovable.dev/content/news/covers/how-we-built-lovable-2026-11-02.png",
-   "published": "2026-11-04T13:42:22Z",
-   "found": "2026-11-04T13:42:22Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "ar_detail": true,
-   "ar_title": "كيف بنينا Lovable ولماذا نعيد بناءه باستمرار",
-   "ar_summary": "يشارك Anton Osika دروسًا من بناء Lovable عبر أكثر من 100 ألف طلب سحب، منها مواءمة حرية الوكيل مع قدرة النموذج.",
-   "ai": true
   }
  ]
 }
