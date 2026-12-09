@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T22:36:26Z",
+ "updated": "2026-12-09T22:54:02Z",
  "categories": [
   {
    "key": "big",
@@ -422,6 +422,21 @@
    "ar_title": "Urban Company تضاعف دعم شركائها ست مرات بفضل وكلاء الصوت من ElevenLabs",
    "ar_summary": "تحل وكلاء الذكاء الاصطناعي الصوتيون المبنيون على ElevenLabs نحو 86% من استفسارات خدمة العملاء و55% من استفسارات تجربة الشركاء لدى Urban Company، منصة الخدمات المنزلية.",
    "ai": true
+  },
+  {
+   "id": "8fa1fce62a4a",
+   "company": "copilot",
+   "kind": "blog",
+   "title": "Severity filters for GitHub Copilot code review",
+   "summary": "You can now choose which comment severities GitHub Copilot code review posts on your pull requests, using a new repository setting. The post Severity filters for GitHub Copilot code review appeared first on The GitHub Blog .",
+   "url": "https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga/",
+   "image": "https://blog.github.com/media/changelog/filter-comments-by-severity-in-copilot-code-review-ga/filter-comments-by-severity-header.jpeg",
+   "published": "2026-12-09T22:36:10Z",
+   "found": "2026-12-09T22:54:02Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "ede7fc8631d5",
@@ -15481,25 +15496,6 @@
    "ar_detail": true,
    "ar_title": "Gemini Omni 1.2 Flash: سريع وأقل تكلفة مع مقاطع أطول",
    "ar_summary": "أطلقت Google DeepMind نموذج Gemini Omni 1.2 Flash لتوليد الفيديو بمقاطع تصل إلى 15 ثانية وتحرير عبر المحادثة وتخفيض للسعر بنسبة 30%.",
-   "ai": true
-  },
-  {
-   "id": "63c3d56bc72b",
-   "company": "gemini",
-   "kind": "blog",
-   "title": "Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips",
-   "summary": "Text \"Gemini Introducing Gemini Omni 1.2 Flash\" surroudned by images of a beehive, animals in conversation, a squid, and a woman walking down a street",
-   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/",
-   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-omni-1.2_FZLql41.max-600x600.format-webp.webp",
-   "published": "2026-11-05T17:00:00Z",
-   "found": "2026-11-05T17:11:02Z",
-   "importance": 2,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "Gemini Omni 1.2 Flash: سريع وأقل تكلفة مع مقاطع أطول",
-   "ar_summary": "أطلقت Google نموذج Gemini Omni 1.2 Flash لتوليد الفيديو بمقاطع تصل إلى 15 ثانية وتحرير عبر المحادثة وتخفيض للسعر بنسبة 30%. النموذج متاح عبر Gemini API وGoogle Vids وGemini for business.",
    "ai": true
   }
  ]
