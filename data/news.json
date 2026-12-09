@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T17:23:42Z",
+ "updated": "2026-12-09T17:32:54Z",
  "categories": [
   {
    "key": "big",
@@ -2001,6 +2001,21 @@
    "ar_title": "GitHub Copilot في VS Code: أبرز إصدارات نوفمبر 2026",
    "ar_summary": "استعرضت GitHub أهم تحديثات إصدارات VS Code من 1.145 إلى 1.148 التي صدرت خلال نوفمبر 2026. تركّز التحديثات على توسيع عمل الوكلاء الأذكياء مع المتصفحات والبيئات البعيدة وتسهيل إدارة المهام المتوازية.",
    "ai": true
+  },
+  {
+   "id": "a7a4aabf90b2",
+   "company": "microsoft",
+   "kind": "blog",
+   "title": "MAI Transcribe 2.5: Microsoft’s new AI model turns speech into text in seconds",
+   "summary": "The post MAI Transcribe 2.5: Microsoft’s new AI model turns speech into text in seconds appeared first on Source .",
+   "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+   "image": "https://microsoft.ai/wp-content/uploads/2026/12/Transcribe_2.5_Header_2.jpg",
+   "published": "2026-12-04T18:31:00Z",
+   "found": "2026-12-09T17:32:54Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "c652082e2ec5",
@@ -15473,25 +15488,6 @@
    "ar_detail": true,
    "ar_title": "Devin Review 2.0: مراجعة أرخص بنسبة 82% لكل طلب دمج",
    "ar_summary": "أطلقت الشركة Devin Review 2.0 وجعلته الأداة الافتراضية لمراجعة PR، بعد خفض تكلفة المراجعة 82% منذ أغسطس لتصبح 0.25-0.75 دولار.",
-   "ai": true
-  },
-  {
-   "id": "7a69c1b89eda",
-   "company": "apple",
-   "kind": "blog",
-   "title": "Faster Retrieval for Better, More Efficient RAG",
-   "summary": "Maximum inner product search (MIPS) sits at the core of recommendation systems, search, and retrieval-augmented generation (RAG). Given a query vector, MIPS systems search within a database of millions of candidate key vectors for the one that best matches the query. The original data point associated with that best-matching key is then used to handle the query: in RAG, the document that is best…",
-   "url": "https://machinelearning.apple.com/research/faster-retrieval",
-   "image": "https://mlr.cdn-apple.com/media/Home_1200x630_48225d82e9.png",
-   "published": "2026-11-05T00:00:00Z",
-   "found": "2026-11-05T17:38:53Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "استرجاع أسرع لـ RAG أكثر كفاءة",
-   "ar_summary": "بحث من Apple قُدم في ICML 2026 يدرّب شبكات عصبية صغيرة لتوجيه الاستعلامات نحو أفضل تطابق بسرعة أكبر في البحث بالضرب الداخلي الأقصى (MIPS).",
    "ai": true
   }
  ]
