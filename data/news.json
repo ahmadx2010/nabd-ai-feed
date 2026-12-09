@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T14:57:10Z",
+ "updated": "2026-12-09T16:00:32Z",
  "categories": [
   {
    "key": "big",
@@ -385,6 +385,21 @@
   }
  },
  "items": [
+  {
+   "id": "da7d744c1861",
+   "company": "elevenlabs",
+   "kind": "blog",
+   "title": "Introducing ElevenAI: Building for the hybrid workforce",
+   "summary": "Why we built ElevenAI, a desktop app for accurate meeting notes and dictation that connects what teams decide to their AI tools and agents.",
+   "url": "https://elevenlabs.io/blog/elevenai",
+   "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/zi17qygor2b-Main-Page-Thumbnail--10-.webp",
+   "published": "2026-12-09T12:00:00Z",
+   "found": "2026-12-09T16:00:32Z",
+   "importance": 2,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
   {
    "id": "8bf5d914983a",
    "company": "samsung",
@@ -15474,24 +15489,6 @@
    "ar_summary": "أضافت Suno إمكانية بدء إنشاء أغنية من ملف MIDI عبر سحبه وإفلاته في صفحة Create. يمنح ذلك المستخدم نقطة انطلاق أدق من النص أو الصوت.",
    "ai": true,
    "img_tried": true
-  },
-  {
-   "id": "a655af3d86e9",
-   "company": "cohere",
-   "kind": "blog",
-   "title": "Cohere retrieval models on OpenRouter",
-   "summary": "Access Cohere’s state-of-the-art retrieval models through a single API, with unified billing and no additional SDKs.",
-   "url": "https://cohere.com/blog/embed-rerank-5-openrouter",
-   "image": "https://cdn.sanity.io/images/rjtqmwfu/web3-prod/2bf7ca0269bb95916830cc2a5116d517ddf6353f-3840x2160.png?rect=0,72,3840,2016&w=1200&h=630&q=80&fit=crop&auto=format",
-   "published": "2026-11-04T15:00:00Z",
-   "found": "2026-11-04T15:04:25Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "ar_detail": true,
-   "ar_title": "نموذجا Embed 5 وRerank 5 من Cohere متاحان الآن عبر OpenRouter",
-   "ar_summary": "أعلنت Cohere أن نموذجَي الاسترجاع Embed 5 وRerank 5 أصبحا متاحين عبر OpenRouter بواجهة API واحدة وفوترة موحدة دون حاجة إلى حزم إضافية.",
-   "ai": true
   }
  ]
 }
