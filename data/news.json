@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T23:22:17Z",
+ "updated": "2026-12-09T23:39:53Z",
  "categories": [
   {
    "key": "big",
@@ -1520,6 +1520,21 @@
    "ar_title": "ما هو SDK؟ دليل عملي لتطوير أسرع",
    "ar_summary": "مقال تعليمي من ElevenLabs يشرح مفهوم حزمة تطوير البرمجيات (SDK) وكيف تختلف عن واجهة API، مع أمثلة لتطبيقات الصوت بلغات Python وJavaScript وSwift.",
    "ai": true
+  },
+  {
+   "id": "b3cded23a62a",
+   "company": "elevenlabs",
+   "kind": "blog",
+   "title": "Facile.it now checks 100% of back-office cases with ElevenAgents, up from about 10%",
+   "summary": "Facile.it uses ElevenAgents to check every back-office case, up from about 10%, and connect insurance callers to support right away.",
+   "url": "https://elevenlabs.io/blog/facile-it-agents",
+   "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/i2nax0ybt9r-elevenlabs-x-facile-it-customer-story-cover.webp",
+   "published": "2026-12-08T12:00:00Z",
+   "found": "2026-12-09T23:39:53Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "1cf4cebc6bf6",
@@ -15481,25 +15496,6 @@
    "ar_detail": true,
    "ar_title": "نماذج NVIDIA Cosmos 3 المفتوحة الجديدة لمحاكاة العالم التفاعلية",
    "ar_summary": "أضافت NVIDIA أربع نقاط تحقق مفتوحة الأوزان إلى عائلة Cosmos 3 لتوليد محاكاة تفاعلية ومشاهد قيادة متعددة الحساسات. تخدم النماذج أبحاث الروبوتات والسيارات ذاتية القيادة.",
-   "ai": true
-  },
-  {
-   "id": "80b8f077bc42",
-   "company": "openai",
-   "kind": "video",
-   "title": "How Mozilla strengthens Firefox security with GPT-6 Cyber",
-   "summary": "Mozilla used GPT-6 Cyber to uncover previously unknown high-severity vulnerabilities in Firefox and identify architectural improvements. Its team shipped fixes to millions of users, turning findings into protections for the people who depend on the software. Hear Brian Grinstead, Distinguished Engineer for Firefox, share Mozilla’s experience and what stronger AI can mean for software defense.",
-   "url": "https://www.youtube.com/watch?v=pXRZyOxbDL4",
-   "image": "https://i1.ytimg.com/vi/pXRZyOxbDL4/hqdefault.jpg",
-   "published": "2026-11-05T17:14:11Z",
-   "found": "2026-11-05T17:20:20Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "كيف تعزز Mozilla أمان Firefox باستخدام GPT-6 Cyber",
-   "ar_summary": "استخدمت Mozilla نموذج GPT-6 Cyber لاكتشاف ثغرات عالية الخطورة غير معروفة سابقًا في Firefox وتحديد تحسينات معمارية، ثم نشرت الإصلاحات لملايين المستخدمين.",
    "ai": true
   }
  ]
