@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T23:58:03Z",
+ "updated": "2026-12-09T01:58:55Z",
  "categories": [
   {
    "key": "big",
@@ -951,6 +951,21 @@
    "ar_title": "معهد Knowmad يحوّل الأبحاث المفتوحة إلى نسخ صوتية بتقنية ElevenLabs",
    "ar_summary": "يستخدم معهد Knowmad الألماني تقنية تحويل النص إلى كلام من ElevenLabs لإنتاج نسخ صوتية كاملة لأوراق بحثية مفتوحة بالإنجليزية والإسبانية والألمانية.",
    "ai": true
+  },
+  {
+   "id": "248b3a495e8b",
+   "company": "elevenlabs",
+   "kind": "blog",
+   "title": "What is an SDK? A practical guide to faster development",
+   "summary": "Learn what an SDK is, how it works, and how it differs from an API. See SDK examples for voice AI in Python, JavaScript, and Swift. What is an SDK guide",
+   "url": "https://elevenlabs.io/blog/what-is-an-sdk",
+   "image": null,
+   "published": "2026-12-08T12:00:00Z",
+   "found": "2026-12-09T01:58:55Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "1cf4cebc6bf6",
@@ -15471,25 +15486,6 @@
    "ar_detail": true,
    "ar_title": "تسعير وكلاء الصوت بالذكاء الاصطناعي: كم يكلّف عملك؟",
    "ar_summary": "دليل من ElevenLabs يشرح مكوّنات تكلفة وكلاء الصوت (المنصة والنموذج اللغوي والاتصالات) مع أسعار ElevenAgents وطريقة حساب العائد مقارنة بتكلفة الموظفين.",
-   "ai": true
-  },
-  {
-   "id": "dfaa3a304111",
-   "company": "elevenlabs",
-   "kind": "blog",
-   "title": "Fix speech to text accuracy problems with a smarter workflow",
-   "summary": "Learn why speech to text accuracy drops and how to fix it, from audio quality and accents to keyterm prompting, plus how to measure it with WER.",
-   "url": "https://elevenlabs.io/blog/fix-speech-to-text-accuracy-problems",
-   "image": null,
-   "published": "2026-11-04T12:00:00Z",
-   "found": "2026-11-05T03:26:53Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "كيف تحسّن دقة تحويل الكلام إلى نص عبر سير عمل أذكى",
-   "ar_summary": "دليل من ElevenLabs يشرح أسباب انخفاض دقة تحويل الكلام إلى نص وكيفية معالجتها، من جودة الصوت واللهجات إلى المصطلحات الخاصة وقياس الدقة بمعيار WER.",
    "ai": true
   }
  ]
