@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T16:46:42Z",
+ "updated": "2026-12-09T16:55:50Z",
  "categories": [
   {
    "key": "big",
@@ -403,6 +403,21 @@
    "ar_title": "غوغل تشارك في تصميم مساعد بحثي بالذكاء الاصطناعي لصانعي السياسات في جنوب أفريقيا",
    "ar_summary": "تتعاون Google Research مع رئاسة جنوب أفريقيا ومختبر الابتكار في السياسات بجامعة ستيلينبوش لتصميم Policy Compass، مساعد مبكر يساعد صانعي القرار على اختبار مسودات السياسات ببيانات عامة وتقدير أثرها الاقتصادي.",
    "ai": true
+  },
+  {
+   "id": "fe004cac0e32",
+   "company": "gemini",
+   "kind": "blog",
+   "title": "7 ways to take the stress out of wedding planning with Gemini",
+   "summary": "Various wedding inspiration images and a Gemini prompt reading: \"Using the attached floor plan and guest list, build an interactive seating chart that seats guests based on the following conditions...\"",
+   "url": "https://blog.google/products-and-platforms/products/gemini/wedding-planning-gemini/",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_Wedding_hero.max-600x600.format-webp.webp",
+   "published": "2026-12-09T17:00:00Z",
+   "found": "2026-12-09T16:55:50Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "5a09dc82b646",
@@ -15470,25 +15485,6 @@
    "ar_detail": true,
    "ar_title": "GitHub Copilot متاح الآن في مساعد البرمجة داخل Xcode",
    "ar_summary": "أعلنت GitHub إتاحة Copilot مباشرة داخل مساعد البرمجة المدمج في Xcode، بنسخة معاينة عامة ابتداءً من Xcode 27.3 beta.",
-   "ai": true
-  },
-  {
-   "id": "c4f5d2954769",
-   "company": "google",
-   "kind": "blog",
-   "title": "Agile Deliberation: How AI helps humans define the gray areas",
-   "summary": "Data Mining & Modeling",
-   "url": "https://research.google/blog/agile-deliberation-how-ai-helps-humans-define-the-gray-areas/",
-   "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/AgileDeliberation1_Thumbnail.png",
-   "published": "2026-11-04T18:07:05Z",
-   "found": "2026-11-04T18:17:16Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "التداول الرشيق: كيف يساعد الذكاء الاصطناعي البشر على تحديد المناطق الرمادية",
-   "ar_summary": "قدّم باحثو Google Research إطار «Agile Deliberation» لبناء مصنّفات صور للفئات الذاتية عبر حوار تفاعلي يساعد المستخدم على تحديد تعريفه وحالاته الحدّية. الكود متاح مفتوح المصدر على GitHub.",
    "ai": true
   }
  ]
