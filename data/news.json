@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T18:47:08Z",
+ "updated": "2026-12-09T19:22:47Z",
  "categories": [
   {
    "key": "big",
@@ -385,6 +385,21 @@
   }
  },
  "items": [
+  {
+   "id": "4fd2cc89ad01",
+   "company": "huggingface",
+   "kind": "blog",
+   "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+   "summary": "",
+   "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+   "image": "https://cdn-uploads.huggingface.co/production/uploads/6a725daa5ca641a21ab61956/xwsPBv6EmWbRSZIAiZMyB.png",
+   "published": "2026-12-09T19:14:53Z",
+   "found": "2026-12-09T19:22:47Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
   {
    "id": "6f38421ab656",
    "company": "copilot",
@@ -15479,25 +15494,6 @@
    "ar_detail": true,
    "ar_title": "شركة Merge تبني أدوات المنتج والأعمال بتقنيات OpenAI",
    "ar_summary": "تستخدم Merge نموذج GPT-6 Astra وChatGPT وCodex لمراجعة أكواد المنتج ودعم التسويق. كما تعتمد فرقها على الذكاء الاصطناعي لتخطيط عشاءات المسؤولين وإعداد تحديثات المبيعات.",
-   "ai": true
-  },
-  {
-   "id": "429ff381e1d6",
-   "company": "openai",
-   "kind": "video",
-   "title": "Introducing ChatGPT Images 2.6",
-   "summary": "Images, upgraded—introducing ChatGPT Images 2.6. Now with GIFs and reference images. Plus, two new models are coming to the API with 50% faster image generation. Images, upgraded—introducing ChatGPT Images 2.6. Now with GIFs and reference images. Plus, two new models are coming to the API with 50% faster image generation. https://openai.com/index/introducing-images-2-6/",
-   "url": "https://www.youtube.com/watch?v=bJldMYfRvMQ",
-   "image": "https://i3.ytimg.com/vi/bJldMYfRvMQ/hqdefault.jpg",
-   "published": "2026-11-05T02:32:21Z",
-   "found": "2026-11-05T03:45:04Z",
-   "importance": 2,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "OpenAI تطلق ChatGPT Images 2.6 مع دعم GIF والصور المرجعية",
-   "ar_summary": "أعلنت OpenAI عن ChatGPT Images 2.6 مع إمكانية إنشاء صور GIF واستخدام صور مرجعية. كما سيصل نموذجان جديدان إلى واجهة API بتوليد صور أسرع بنسبة 50%.",
    "ai": true
   }
  ]
