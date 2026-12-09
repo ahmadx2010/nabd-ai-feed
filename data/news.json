@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T21:04:51Z",
+ "updated": "2026-12-09T21:22:27Z",
  "categories": [
   {
    "key": "big",
@@ -765,6 +765,21 @@
    "ar_title": "سامسونغ تتقدم في شبكات AI RAN بكوريا على طريق الجيل السادس",
    "ar_summary": "أعلنت سامسونغ تقدمًا في تعاونها مع KT وSK Telecom في شبكات AI RAN، بنشر شبكات برمجية في مواقع صناعية وإتمام التكامل مع الروبوتات تمهيدًا لشبكات 6G الأصلية بالذكاء الاصطناعي.",
    "ai": true
+  },
+  {
+   "id": "e76431827bf2",
+   "company": "openai",
+   "kind": "blog",
+   "title": "How much water and electricity does AI use?",
+   "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
+   "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/7Aae6wokZ2a4HDnvg2n2sD/a3684220c0b37e946e680650fa819426/how-much-water-and-electricity-does-ai-use-social.png?w=1600&h=900&fit=fill",
+   "published": "2026-12-09T09:00:00Z",
+   "found": "2026-12-09T21:22:27Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "6347aa65efe4",
@@ -2567,6 +2582,21 @@
    "ar_title": "أنثروبيك: كيف نقيس قدرات النماذج لضبط وتيرة التقدم في الحدود القصوى؟",
    "ar_summary": "يرد جاريد كابلان على اقتراح OpenAI اعتماد خسارة التدريب المسبق حدًّا للتوسع، ويرى أنها مقياس ضعيف، ويقترح بدلًا منها مقاييس متعددة تشمل القدرات الكلية وقدرة النماذج على تجنب المراقبة ومدى تسريع الذكاء الاصطناعي لأبحاثه.",
    "ai": true,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
+   "id": "b84929a45a52",
+   "company": "elevenlabs",
+   "kind": "blog",
+   "title": "Prima cuts repeat calls in half on key customer requests with AI voice agents",
+   "summary": "Prima, a European insurer with 5 million customers, runs inbound calls and WhatsApp car insurance quotes on one ElevenAgents platform.",
+   "url": "https://elevenlabs.io/blog/prima",
+   "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/ieenusjfo3-elevenlabs-x-prima-cover.webp",
+   "published": "2026-12-04T12:00:00Z",
+   "found": "2026-12-09T21:22:27Z",
+   "importance": 0,
+   "detail": true,
    "fetched": true,
    "img_tried": true
   },
@@ -15461,44 +15491,6 @@
    "ar_detail": true,
    "ar_title": "جامعات أسترالية تُعدّ خريجين «أصلاء في الذكاء الاصطناعي»",
    "ar_summary": "توسّع جامعات أسترالية إتاحة ChatGPT لطلابها وتُدخل الذكاء الاصطناعي في التعليم والتعلّم، لإعداد الطلاب لسوق عمل يعتمد على الذكاء الاصطناعي.",
-   "ai": true
-  },
-  {
-   "id": "25f255575df3",
-   "company": "google",
-   "kind": "blog",
-   "title": "Detecting signs of hypertension using wearable sensors",
-   "summary": "Health & Bioscience",
-   "url": "https://research.google/blog/detecting-signs-of-hypertension-using-wearable-sensors/",
-   "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/Hypertension1_Overview.png",
-   "published": "2026-11-05T16:01:08Z",
-   "found": "2026-11-05T16:05:30Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "غوغل تكشف علامات ارتفاع ضغط الدم باستخدام حساسات الساعات الذكية",
-   "ar_summary": "قدمت Google Research نظام ذكاء اصطناعي باسم AI-PPG-ACC-HTN يكشف علامات ارتفاع ضغط الدم بشكل سلبي من حساسات الساعة الذكية دون معايرة بجهاز قياس بكُمّة. نُشرت الدراسة في Nature وبلغت دقته مستوى قريباً من الطرق التقليدية.",
-   "ai": true
-  },
-  {
-   "id": "9b11b10a55dd",
-   "company": "nvidia",
-   "kind": "blog",
-   "title": "The Wizard of Open Weights: Chris Alexiuk Makes AI Easy With Open Models",
-   "summary": "Chris Alexiuk has a simple rule about open source AI: If you believe in it, be loud about it. “We should be shouting about this technology from the rooftops,” said Alexiuk, a Toronto-based senior product research engineer in deep learning at NVIDIA who specializes in making open large language models (LLMs) practical for working developers. […]",
-   "url": "https://blogs.nvidia.com/blog/nvidia-life-chris-alexiuk/",
-   "image": "https://iprsoftwaremedia.com/219/files/202611/8e8eb039e80a44db2a9a03e70d57eb13/6aeca83f3d6332fa74322372_Chris-Alexiuk_portrait-842x450/Chris-Alexiuk_portrait-842x450_thmb.jpg?v=11d542fe-a06c-4daf-823c-46f63808a377",
-   "published": "2026-11-05T16:00:05Z",
-   "found": "2026-11-05T16:15:15Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "ساحر الأوزان المفتوحة: كريس أليكسيوك يبسّط الذكاء الاصطناعي بالنماذج المفتوحة",
-   "ar_summary": "تسلّط NVIDIA الضوء على كريس أليكسيوك، مهندس أبحاث المنتجات لديها، الذي يعلّم المطورين عبر يوتيوب كيفية بناء نماذج اللغة المفتوحة وتخصيصها ونشرها. ويدعو إلى الانفتاح الكامل في الذكاء الاصطناعي ويدعم عائلة Nemotron.",
    "ai": true
   }
  ]
