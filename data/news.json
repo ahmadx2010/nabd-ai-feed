@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T19:59:34Z",
+ "updated": "2026-12-09T20:17:45Z",
  "categories": [
   {
    "key": "big",
@@ -685,6 +685,21 @@
    "ar_title": "Great Learning تبني فريق مبيعات مدعوماً بالذكاء الاصطناعي عبر ElevenAgents",
    "ar_summary": "استخدمت Great Learning منصة ElevenAgents لإجراء أكثر من 15 ألف محادثة صوتية في أربعة أسواق، مع تحويل مباشر إلى مستشار بشري عند الحاجة.",
    "ai": true
+  },
+  {
+   "id": "b25a9fa28842",
+   "company": "elevenlabs",
+   "kind": "blog",
+   "title": "Cars24 uses ElevenAgents to power India’s largest voice-driven car retail operation",
+   "summary": "How Cars24 uses ElevenAgents to increase conversions, reduce operational gaps, and standardize quality across 300+ hubs.",
+   "url": "https://elevenlabs.io/blog/cars24",
+   "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/etfrbek1dxs-Cars24%20-%20Main.webp",
+   "published": "2026-12-09T11:30:00Z",
+   "found": "2026-12-09T20:17:45Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "8bf5d914983a",
@@ -15472,25 +15487,6 @@
    "ar_detail": true,
    "ar_title": "لعبة Hogwarts Legacy تحصل على ترقية NVIDIA DLSS 5 على GeForce NOW",
    "ar_summary": "وصلت تقنية DLSS 5 مع العرض العصبي الموجَّه ثلاثي الأبعاد إلى لعبة Hogwarts Legacy على خدمة GeForce NOW، مع إضاءة ومواد أكثر واقعية. كما تنضم لعبة World of Warcraft: Forever إلى الخدمة.",
-   "ai": true
-  },
-  {
-   "id": "9a44a8aa72aa",
-   "company": "elevenlabs",
-   "kind": "blog",
-   "title": "SRT file guide: Create, edit, and use subtitles in video",
-   "summary": "Learn what an SRT file is, how the SRT file format works, and how to open, edit, and create SRT files from audio or text. Compare SRT vs WebVTT.",
-   "url": "https://elevenlabs.io/blog/srt-file-guide",
-   "image": null,
-   "published": "2026-11-05T12:00:00Z",
-   "found": "2026-11-05T21:46:28Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "دليل ملفات SRT: إنشاء الترجمات وتحريرها واستخدامها في الفيديو",
-   "ar_summary": "دليل من ElevenLabs يشرح ماهية ملف SRT وطريقة عمله وكيفية فتحه وتحريره وإنشائه من الصوت أو النص، مع مقارنة بينه وبين WebVTT.",
    "ai": true
   }
  ]
