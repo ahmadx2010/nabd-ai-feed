@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T20:54:44Z",
+ "updated": "2026-12-09T21:04:51Z",
  "categories": [
   {
    "key": "big",
@@ -417,7 +417,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "Urban Company تضاعف دعم شركائها ست مرات بفضل وكلاء الصوت من ElevenLabs",
+   "ar_summary": "تحل وكلاء الذكاء الاصطناعي الصوتيون المبنيون على ElevenLabs نحو 86% من استفسارات خدمة العملاء و55% من استفسارات تجربة الشركاء لدى Urban Company، منصة الخدمات المنزلية.",
+   "ai": true
   },
   {
    "id": "4fd2cc89ad01",
@@ -505,10 +509,14 @@
    "image": "https://images.ctfassets.net/kftzwdyauwt9/6DVsyPAAqIbAIekonBYrY7/c3feed6f527e0580b14a9b3c8061d0b7/violence-interventions-in-chatgpt-social.png?w=1600&h=900&fit=fill",
    "published": "2026-12-09T18:00:00Z",
    "found": "2026-12-09T20:36:29Z",
-   "importance": 2,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "OpenAI وMoonshot تطلقان تدخلات مبكرة في ChatGPT للحد من الأذى المرتبط بالعنف",
+   "ar_summary": "كشفت OpenAI بالشراكة مع منظمة Moonshot المعنية بالسلامة على الإنترنت عن إجراءات جديدة في ChatGPT تشمل تحذيرات داخل المحادثة وإنهاء المحادثات المقلقة، وفي بعض الحالات إيقاف الوصول إلى الحساب مؤقتاً، بهدف الحد من الأذى المرتبط بالعنف.",
+   "ai": true
   },
   {
    "id": "0a8648f18de9",
