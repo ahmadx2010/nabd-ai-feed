@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T21:50:48Z",
+ "updated": "2026-12-09T22:35:27Z",
  "categories": [
   {
    "key": "big",
@@ -422,6 +422,21 @@
    "ar_title": "Urban Company تضاعف دعم شركائها ست مرات بفضل وكلاء الصوت من ElevenLabs",
    "ar_summary": "تحل وكلاء الذكاء الاصطناعي الصوتيون المبنيون على ElevenLabs نحو 86% من استفسارات خدمة العملاء و55% من استفسارات تجربة الشركاء لدى Urban Company، منصة الخدمات المنزلية.",
    "ai": true
+  },
+  {
+   "id": "ede7fc8631d5",
+   "company": "gemini",
+   "kind": "blog",
+   "title": "Try your Google AI Ultra plan in eligible coding agents",
+   "summary": "Minimal editorial banner showing the Gemini spark alongside Google AI Ultra, the line Use Gemini 4 directly in participating coding agents, and chips for Amp Code, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
+   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/google-ai-ultra-3p-hero-2784x15.max-600x600.format-webp_EbHudC1.webp",
+   "published": "2026-12-09T22:30:00Z",
+   "found": "2026-12-09T22:35:27Z",
+   "importance": 1,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "1d19ed9f426f",
@@ -15481,25 +15496,6 @@
    "ar_detail": true,
    "ar_title": "Gemini Omni 1.2 Flash: سريع وأقل تكلفة مع مقاطع أطول",
    "ar_summary": "أطلقت Google نموذج Gemini Omni 1.2 Flash لتوليد الفيديو بمقاطع تصل إلى 15 ثانية وتحرير عبر المحادثة وتخفيض للسعر بنسبة 30%. النموذج متاح عبر Gemini API وGoogle Vids وGemini for business.",
-   "ai": true
-  },
-  {
-   "id": "b0683f2a38d4",
-   "company": "gemini",
-   "kind": "blog",
-   "title": "Transform a quick drawing into a live app with Gemini.",
-   "summary": "Turn your sketches into functional apps using Gemini. Upload your drawings to the Canvas tool to generate and refine code instantly. Try it now.",
-   "url": "https://blog.google/innovation-and-ai/products/gemini-app/turn-drawings-into-apps-gemini/",
-   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Bring_your_paper_sketches_to_li.max-600x600.format-webp.webp",
-   "published": "2026-11-05T17:00:00Z",
-   "found": "2026-11-05T17:11:02Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "حوّل رسمة سريعة إلى تطبيق حي باستخدام Gemini",
-   "ar_summary": "يمكن رفع صورة لرسم يدوي لتطبيق أو لعبة إلى Gemini واستخدام أداة Canvas لتوليد الكود وتعديله فورًا.",
    "ai": true
   }
  ]
