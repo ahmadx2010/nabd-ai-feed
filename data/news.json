@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T19:32:19Z",
+ "updated": "2026-12-09T19:32:48Z",
  "categories": [
   {
    "key": "big",
@@ -410,10 +410,14 @@
    "image": "https://cdn-uploads.huggingface.co/production/uploads/6a725daa5ca641a21ab61956/xwsPBv6EmWbRSZIAiZMyB.png",
    "published": "2026-12-09T19:14:53Z",
    "found": "2026-12-09T19:22:47Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "ما الذي يمكن بناؤه في 24 ساعة بنماذج لغوية صغيرة على Lenovo ThinkStation PGX (NVIDIA GB10)",
+   "ar_summary": "يستعرض فريق شركة Dharma تجربته في هاكاثون نظمته Lenovo وNVIDIA، حيث دُرّب نموذجان وكُمّم نموذجان وشُغّلت أربعة نماذج معًا على جهاز واحد. يركّز المشروع على تمكين الشركات من استخدام المساعدات الذكية دون تسريب بياناتها الحساسة.",
+   "ai": true
   },
   {
    "id": "6f38421ab656",
