@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T17:32:54Z",
+ "updated": "2026-12-09T17:51:07Z",
  "categories": [
   {
    "key": "big",
@@ -385,6 +385,20 @@
   }
  },
  "items": [
+  {
+   "id": "0a8648f18de9",
+   "company": "langchain",
+   "kind": "blog",
+   "title": "Langsmith Managed Agents",
+   "summary": "",
+   "url": "https://blog.langchain.com/blog/langsmith-managed-agents",
+   "image": null,
+   "published": "2026-12-09T17:51:07Z",
+   "found": "2026-12-09T17:51:07Z",
+   "importance": 0,
+   "fetched": true,
+   "img_tried": true
+  },
   {
    "id": "ea9365aaf40a",
    "company": "huggingface",
@@ -1334,6 +1348,21 @@
    "ar_title": "بناء OpenSysML خلال 10 أسابيع مع Devin: أول بيئة تشغيل مفتوحة للغة SysML v2",
    "ar_summary": "بنى مهندسون من مجتمع OpenMBEE مشروع OpenSysML، أول بيئة تشغيل مفتوحة للغة SysML v2، خلال 10 أسابيع بمساعدة Devin الذي كتب 80.8% من 17,228 عملية commit.",
    "ai": true
+  },
+  {
+   "id": "eaddcded09da",
+   "company": "copilot",
+   "kind": "blog",
+   "title": "GitHub Copilot in Visual Studio — November update",
+   "summary": "You can now customize GitHub Copilot in Visual Studio with more control over context, permissions, and tools in the November 2026 update. The post GitHub Copilot in Visual Studio — November update appeared first on The GitHub Blog .",
+   "url": "https://blog.github.com/changelog/2026-12-07-github-copilot-in-visual-studio-november-update-2/",
+   "image": "https://blog.github.com/changelog-social/new-releases.jpg",
+   "published": "2026-12-07T23:47:58Z",
+   "found": "2026-12-09T17:51:07Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "9dc88386aad0",
@@ -15450,44 +15479,6 @@
    "ar_detail": true,
    "ar_title": "Phonon TTS: نموذج صوتي عالي الجودة يعمل على جهازك مباشرة ويتصدر المقاييس",
    "ar_summary": "تستعرض Hugging Face تفاصيل إطلاق Phonon، نموذج صغير لتحويل النص إلى كلام يعمل على الجهاز دون خادم أو إنترنت، وتشرح أداءه في لوحة Open TTS Leaderboard.",
-   "ai": true
-  },
-  {
-   "id": "927cb4004243",
-   "company": "mistral",
-   "kind": "blog",
-   "title": "Build Enterprise Agents, Workflows & Apps in Mistral Studio",
-   "summary": "Build and deploy enterprise agents, workflows and apps faster with Mistral Studio and Le Chonk full control over your models, data and infrastructure.",
-   "url": "https://mistral.ai/news/build-with-studio/",
-   "image": "https://mistral.ai/cms-media/api/media/file/Studio%20V2%20-%20smal%20thumbnail.png",
-   "published": "2026-11-05T00:00:00Z",
-   "found": "2026-11-05T15:47:21Z",
-   "importance": 2,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "Mistral تطلق وكلاء وتطبيقات مُدارة في Mistral Studio لبناء حلول الذكاء الاصطناعي للمؤسسات",
-   "ar_summary": "وسّعت Mistral منصة Mistral Studio بوكلاء وتطبيقات مُدارة وإمكانات جديدة للتدفقات وسياق المؤسسة ومراقبة الوكلاء وتقييمهم. وتعمل المنصة مع Mistral Large 4 ويمكن نشرها في السحابة أو VPC أو داخل المؤسسة.",
-   "ai": true
-  },
-  {
-   "id": "5c37530d0402",
-   "company": "windsurf",
-   "kind": "blog",
-   "title": "Devin Review 2.0 | Devin",
-   "summary": "Since August, we’ve cut the cost of reviewing a PR by 82%. Devin Review is now cheap and effective enough to run on every PR.",
-   "url": "https://windsurf.com/blog/devin-review-2",
-   "image": "https://devin.ai/images/blog/devin-review-2/cover.png",
-   "published": "2026-11-05T00:00:00Z",
-   "found": "2026-11-05T17:11:02Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "Devin Review 2.0: مراجعة أرخص بنسبة 82% لكل طلب دمج",
-   "ar_summary": "أطلقت الشركة Devin Review 2.0 وجعلته الأداة الافتراضية لمراجعة PR، بعد خفض تكلفة المراجعة 82% منذ أغسطس لتصبح 0.25-0.75 دولار.",
    "ai": true
   }
  ]
