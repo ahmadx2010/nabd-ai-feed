@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T01:58:55Z",
+ "updated": "2026-12-09T02:17:08Z",
  "categories": [
   {
    "key": "big",
@@ -385,6 +385,36 @@
   }
  },
  "items": [
+  {
+   "id": "8bf5d914983a",
+   "company": "samsung",
+   "kind": "blog",
+   "title": "Samsung Advances AI RAN in Korea on the Road to 6G",
+   "summary": "Samsung Electronics today announced progress in its AI RAN collaborations with KT and SK Telecom in Korea, moving from project kick-off to on-site network deployment and validation on the path to AI-native 6G. Following its recent selection as the sole global vendor for both of Korea’s “Hyper AI Network” projects, Samsung has now deployed its […]",
+   "url": "https://news.samsung.com/global/samsung-advances-ai-ran-in-korea-on-the-road-to-6g",
+   "image": "https://img.global.news.samsung.com/global/wp-content/uploads/2026/12/08215103/Samsung-Network-Solutions-AI-RAN-Road-to-6G_Thumb932-728x410.jpg",
+   "published": "2026-12-09T10:00:00Z",
+   "found": "2026-12-09T02:17:08Z",
+   "importance": 1,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
+   "id": "6347aa65efe4",
+   "company": "samsung",
+   "kind": "blog",
+   "title": "Samsung Electronics To Acquire Modexus Solutions, Expanding AI Data Center Cooling Solutions for Future Growth",
+   "summary": "Samsung Electronics today announced that it has agreed to acquire Modexus Solutions (“Modexus”), a global leader in thermal management technology and commercial HVAC solutions, as part of its strategic push to expand into data center cooling. Samsung signed a definitive agreement to acquire Modexus (NYSE: MOD) for an equity value of approximately USD 14.5 billion, […]",
+   "url": "https://news.samsung.com/global/samsung-electronics-to-acquire-modexus-solutions-expanding-ai-data-center-cooling-solutions-for-future-growth",
+   "image": "https://img.global.news.samsung.com/global/wp-content/uploads/2026/12/09080644/Samsung-Corporate-More-Stories-Modexus-Solutions-Acquisition_Thumb932-728x410.jpg",
+   "published": "2026-12-09T08:10:00Z",
+   "found": "2026-12-09T02:17:08Z",
+   "importance": 2,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
   {
    "id": "ed45b1a91146",
    "company": "openai",
@@ -15448,44 +15478,6 @@
    "ar_detail": true,
    "ar_title": "كيف بنينا Lovable ولماذا نعيد بناءه باستمرار",
    "ar_summary": "يشارك Anton Osika دروسًا من بناء Lovable عبر أكثر من 100 ألف طلب سحب، منها مواءمة حرية الوكيل مع قدرة النموذج.",
-   "ai": true
-  },
-  {
-   "id": "e28316334a91",
-   "company": "elevenlabs",
-   "kind": "blog",
-   "title": "ElevenAgents integrates natively with leading contact center platforms to deliver enterprise-ready agents",
-   "summary": "ElevenAgents now integrates natively with NiCE, Genesys Cloud, Amazon Connect, and Five9, and connects to any other platform over SIP.",
-   "url": "https://elevenlabs.io/blog/elevenagents-contact-center-integrations",
-   "image": null,
-   "published": "2026-11-04T12:00:00Z",
-   "found": "2026-11-04T16:54:30Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "ar_detail": true,
-   "ar_title": "ElevenAgents يتكامل مع منصات مراكز الاتصال الكبرى",
-   "ar_summary": "أعلنت ElevenLabs تكاملاً أصلياً لـ ElevenAgents مع NiCE وGenesys Cloud وAmazon Connect وFive9، ودعم أي منصة أخرى عبر SIP. يتيح ذلك للشركات إضافة وكلاء صوتيين دون تغيير بنيتها الحالية.",
-   "ai": true,
-   "img_tried": true
-  },
-  {
-   "id": "a239c4a01220",
-   "company": "elevenlabs",
-   "kind": "blog",
-   "title": "AI voice agent pricing: What it costs for your business",
-   "summary": "See AI voice agent pricing from $0 to custom Enterprise, what sets your price per minute, and how to calculate ROI against staffing costs.",
-   "url": "https://elevenlabs.io/blog/ai-voice-agent-pricing-guide",
-   "image": null,
-   "published": "2026-11-04T12:00:00Z",
-   "found": "2026-11-04T18:53:54Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "تسعير وكلاء الصوت بالذكاء الاصطناعي: كم يكلّف عملك؟",
-   "ar_summary": "دليل من ElevenLabs يشرح مكوّنات تكلفة وكلاء الصوت (المنصة والنموذج اللغوي والاتصالات) مع أسعار ElevenAgents وطريقة حساب العائد مقارنة بتكلفة الموظفين.",
    "ai": true
   }
  ]
