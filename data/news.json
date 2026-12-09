@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T16:09:41Z",
+ "updated": "2026-12-09T16:18:50Z",
  "categories": [
   {
    "key": "big",
@@ -395,6 +395,21 @@
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/01_Body_Photo_-_Policy_Compass_.max-600x600.format-webp.webp",
    "published": "2026-12-09T17:00:00Z",
    "found": "2026-12-09T16:09:41Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
+   "id": "cb517d005a38",
+   "company": "openai",
+   "kind": "blog",
+   "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+   "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+   "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/1bnaBYCERiCxW37ZXdSIFr/77e342c3a6ef97573d2b02a24a586029/mazda-openai-automotive-design-astra-social.png?w=1600&h=900&fit=fill",
+   "published": "2026-12-09T16:00:00Z",
+   "found": "2026-12-09T16:18:50Z",
    "importance": 0,
    "detail": true,
    "fetched": true,
@@ -15467,24 +15482,6 @@
    "ar_summary": "أطلق فريق Dharma نموذجاً من 2 مليار معامل يستخرج الحقول المطلوبة فقط من أي مستند ويعيدها بصيغة JSON، ويتفوق بحسب الفريق على نماذج LLM الرائدة بتكلفة أقل.",
    "ai": true,
    "img_tried": true
-  },
-  {
-   "id": "166d08d878ba",
-   "company": "openai",
-   "kind": "video",
-   "title": "How Figma Is Building Self-Serve Analytics with OpenAI",
-   "summary": "Marketers shouldn’t have to wait for a new dashboard to understand how a campaign is performing. In an early pilot with OpenAI, Figma is building shared context that helps marketers ask how campaigns are landing and whether they’re converting customers. Teams can get useful insights sooner, without waiting for someone to build a dashboard or metric. “OpenAI has unlocked the ability to deliver…",
-   "url": "https://www.youtube.com/watch?v=44GBqQGc-v0",
-   "image": "https://i1.ytimg.com/vi/44GBqQGc-v0/hqdefault.jpg",
-   "published": "2026-11-04T17:27:07Z",
-   "found": "2026-11-04T17:40:24Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "ar_detail": true,
-   "ar_title": "كيف تبني Figma تحليلات ذاتية الخدمة بالتعاون مع OpenAI",
-   "ar_summary": "في تجربة أولية مع OpenAI، تبني Figma سياقاً مشتركاً يتيح للمسوّقين معرفة أداء الحملات دون انتظار بناء لوحات معلومات جديدة.",
-   "ai": true
   }
  ]
 }
