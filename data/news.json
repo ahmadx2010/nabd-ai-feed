@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T20:17:45Z",
+ "updated": "2026-12-09T20:18:46Z",
  "categories": [
   {
    "key": "big",
@@ -398,7 +398,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "Pocket FM تمنح 300 ألف كاتب أدوات لإنتاج مسلسلات صوتية بتقنيات ElevenLabs",
+   "ar_summary": "تنتج Pocket FM المحتوى الصوتي أسرع بعشر مرات، وقد ولّدت أكثر من 50 مليار حرف بتقنيات ElevenLabs في أربع لغات هندية أو أكثر.",
+   "ai": true
   },
   {
    "id": "4fd2cc89ad01",
@@ -699,7 +703,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "Cars24 تستخدم ElevenAgents لتشغيل أكبر عملية بيع سيارات بالصوت في الهند",
+   "ar_summary": "تعتمد Cars24 على ElevenAgents لرفع التحويلات وتقليل الفجوات التشغيلية وتوحيد الجودة عبر أكثر من 300 مركز.",
+   "ai": true
   },
   {
    "id": "8bf5d914983a",
@@ -959,7 +967,11 @@
    "found": "2026-12-09T19:59:34Z",
    "importance": 0,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "ماذا يمكن أن تعلّم مزرعة في Minecraft الأطفال عن الذكاء الاصطناعي",
+   "ar_summary": "مقال من مايكروسوفت بمناسبة أسبوع تعليم علوم الحاسوب عن استخدام Minecraft لتعليم الأطفال مفاهيم الذكاء الاصطناعي.",
+   "ai": true
   },
   {
    "id": "53afc0830669",
