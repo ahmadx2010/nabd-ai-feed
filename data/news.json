@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T21:49:43Z",
+ "updated": "2026-12-09T21:50:48Z",
  "categories": [
   {
    "key": "big",
@@ -436,7 +436,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "بناء مسارات قرار ذكية باستخدام Decisions API من OpenAI",
+   "ar_summary": "تشرح إيزابيل والاس من OpenAI كيفية استخدام Decisions API لتوجيه تذاكر الدعم إلى الفوترة أو دعم المنتج أو التأهيل، مع ضبط حد للثقة لمراجعة الطلبات الغامضة بشريًا.",
+   "ai": true
   },
   {
    "id": "4fd2cc89ad01",
@@ -791,10 +795,14 @@
    "image": "https://images.ctfassets.net/kftzwdyauwt9/7Aae6wokZ2a4HDnvg2n2sD/a3684220c0b37e946e680650fa819426/how-much-water-and-electricity-does-ai-use-social.png?w=1600&h=900&fit=fill",
    "published": "2026-12-09T09:00:00Z",
    "found": "2026-12-09T21:22:27Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "كم من الماء والكهرباء يستهلك الذكاء الاصطناعي؟ دراسة جديدة من OpenAI",
+   "ar_summary": "نشرت OpenAI دراسة تقدّر الطاقة والماء والانبعاثات اللازمة للإجابة عن استفسارات ChatGPT وCodex في يوليو 2026، مع شرح المنهجية وحدودها.",
+   "ai": true
   },
   {
    "id": "6347aa65efe4",
@@ -2613,7 +2621,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "Prima تخفض المكالمات المتكررة إلى النصف بوكلاء صوتيين من ElevenLabs",
+   "ar_summary": "شركة التأمين الأوروبية Prima، التي تخدم 5 ملايين عميل، تدير المكالمات الواردة وعروض تأمين السيارات عبر واتساب على منصة ElevenAgents واحدة.",
+   "ai": true
   },
   {
    "id": "d98813a9d1f4",

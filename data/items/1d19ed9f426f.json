@@ -1,3 +1,4 @@
 {
- "body": "OpenAI’s Isabel Wallace shows how to use the Decisions API to route a support ticket to billing, product support, or onboarding. See how to set a confidence threshold so a teammate can review ambiguous requests. Try the Decisions Playground: https://platform.openai.com/decisions Read the guide: https://developers.openai.com/api/docs/guides/decisions"
+ "body": "OpenAI’s Isabel Wallace shows how to use the Decisions API to route a support ticket to billing, product support, or onboarding. See how to set a confidence threshold so a teammate can review ambiguous requests. Try the Decisions Playground: https://platform.openai.com/decisions Read the guide: https://developers.openai.com/api/docs/guides/decisions",
+ "ar_body": "في فيديو تعليمي جديد، تعرض إيزابيل والاس من OpenAI طريقة استخدام Decisions API لبناء مسارات قرار آلية.\n\n• توجيه تذكرة الدعم إلى الفريق المناسب: الفوترة أو دعم المنتج أو التأهيل.\n• ضبط حد للثقة (confidence threshold) بحيث تُحال الطلبات الغامضة إلى أحد أعضاء الفريق للمراجعة.\n• تتوفر ساحة تجريبية Decisions Playground ودليل للمطورين لتجربة الواجهة.\n\nيساعد هذا النهج الشركات على أتمتة الفرز مع إبقاء الإنسان في الحلقة عند الحاجة."
 }
