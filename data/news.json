@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T21:22:27Z",
+ "updated": "2026-12-09T21:49:43Z",
  "categories": [
   {
    "key": "big",
@@ -422,6 +422,21 @@
    "ar_title": "Urban Company تضاعف دعم شركائها ست مرات بفضل وكلاء الصوت من ElevenLabs",
    "ar_summary": "تحل وكلاء الذكاء الاصطناعي الصوتيون المبنيون على ElevenLabs نحو 86% من استفسارات خدمة العملاء و55% من استفسارات تجربة الشركاء لدى Urban Company، منصة الخدمات المنزلية.",
    "ai": true
+  },
+  {
+   "id": "1d19ed9f426f",
+   "company": "openai",
+   "kind": "video",
+   "title": "Build decision workflows with Decisions API",
+   "summary": "OpenAI’s Isabel Wallace shows how to use the Decisions API to route a support ticket to billing, product support, or onboarding. See how to set a confidence threshold so a teammate can review ambiguous requests. Try the Decisions Playground: https://platform.openai.com/decisions Read the guide: https://developers.openai.com/api/docs/guides/decisions",
+   "url": "https://www.youtube.com/watch?v=8Goad9DKtM0",
+   "image": "https://i1.ytimg.com/vi/8Goad9DKtM0/hqdefault.jpg",
+   "published": "2026-12-09T21:33:10Z",
+   "found": "2026-12-09T21:49:43Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "4fd2cc89ad01",
@@ -15473,24 +15488,6 @@
    "ar_detail": true,
    "ar_title": "حوّل رسمة سريعة إلى تطبيق حي باستخدام Gemini",
    "ar_summary": "يمكن رفع صورة لرسم يدوي لتطبيق أو لعبة إلى Gemini واستخدام أداة Canvas لتوليد الكود وتعديله فورًا.",
-   "ai": true
-  },
-  {
-   "id": "b58fee4edbbb",
-   "company": "openai",
-   "kind": "blog",
-   "title": "Australian universities are creating AI-native graduates",
-   "summary": "Australian universities are expanding access to ChatGPT and bringing AI into teaching and learning to prepare students for an AI-enabled workforce.",
-   "url": "https://openai.com/index/australian-universities-ai-native-graduates",
-   "image": null,
-   "published": "2026-11-05T17:00:00Z",
-   "found": "2026-11-06T02:11:53Z",
-   "importance": 0,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "جامعات أسترالية تُعدّ خريجين «أصلاء في الذكاء الاصطناعي»",
-   "ar_summary": "توسّع جامعات أسترالية إتاحة ChatGPT لطلابها وتُدخل الذكاء الاصطناعي في التعليم والتعلّم، لإعداد الطلاب لسوق عمل يعتمد على الذكاء الاصطناعي.",
    "ai": true
   }
  ]
