@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T22:54:02Z",
+ "updated": "2026-12-09T23:03:12Z",
  "categories": [
   {
    "key": "big",
@@ -780,6 +780,21 @@
    "ar_title": "Great Learning تبني فريق مبيعات مدعوماً بالذكاء الاصطناعي عبر ElevenAgents",
    "ar_summary": "استخدمت Great Learning منصة ElevenAgents لإجراء أكثر من 15 ألف محادثة صوتية في أربعة أسواق، مع تحويل مباشر إلى مستشار بشري عند الحاجة.",
    "ai": true
+  },
+  {
+   "id": "50a2b96eea76",
+   "company": "elevenlabs",
+   "kind": "blog",
+   "title": "Enterprise conversational AI buyer's guide for voice agents",
+   "summary": "Use this enterprise conversational AI buyer's guide to compare voice agent platforms on accuracy, pricing, integrations, security, scale, and contracts.",
+   "url": "https://elevenlabs.io/blog/enterprise-conversational-ai-buyers-guide",
+   "image": null,
+   "published": "2026-12-09T12:00:00Z",
+   "found": "2026-12-09T23:03:12Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "b25a9fa28842",
@@ -15477,25 +15492,6 @@
    "ar_detail": true,
    "ar_title": "كيف تعزز Mozilla أمان Firefox باستخدام GPT-6 Cyber",
    "ar_summary": "استخدمت Mozilla نموذج GPT-6 Cyber لاكتشاف ثغرات عالية الخطورة غير معروفة سابقًا في Firefox وتحديد تحسينات معمارية، ثم نشرت الإصلاحات لملايين المستخدمين.",
-   "ai": true
-  },
-  {
-   "id": "825a50d1c0ad",
-   "company": "gemini",
-   "kind": "blog",
-   "title": "Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips",
-   "summary": "",
-   "url": "https://deepmind.google/blog/gemini-omni-12-flash-fast-and-cost-effective-with-longer-clips/",
-   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-omni-1.2_FZLql41.width-1300.png",
-   "published": "2026-11-05T17:05:16Z",
-   "found": "2026-11-05T17:11:02Z",
-   "importance": 2,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "Gemini Omni 1.2 Flash: سريع وأقل تكلفة مع مقاطع أطول",
-   "ar_summary": "أطلقت Google DeepMind نموذج Gemini Omni 1.2 Flash لتوليد الفيديو بمقاطع تصل إلى 15 ثانية وتحرير عبر المحادثة وتخفيض للسعر بنسبة 30%.",
    "ai": true
   }
  ]
