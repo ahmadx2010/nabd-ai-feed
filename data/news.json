@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T02:17:08Z",
+ "updated": "2026-12-09T02:45:35Z",
  "categories": [
   {
    "key": "big",
@@ -398,7 +398,11 @@
    "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "سامسونغ تتقدم في شبكات AI RAN بكوريا على طريق الجيل السادس",
+   "ar_summary": "أعلنت سامسونغ تقدمًا في تعاونها مع KT وSK Telecom في شبكات AI RAN، بنشر شبكات برمجية في مواقع صناعية وإتمام التكامل مع الروبوتات تمهيدًا لشبكات 6G الأصلية بالذكاء الاصطناعي.",
+   "ai": true
   },
   {
    "id": "6347aa65efe4",
@@ -413,7 +417,11 @@
    "importance": 2,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "سامسونغ تستحوذ على Modexus Solutions لتعزيز حضورها في تبريد مراكز بيانات الذكاء الاصطناعي",
+   "ar_summary": "أعلنت سامسونغ للإلكترونيات اتفاقًا نهائيًا للاستحواذ على شركة Modexus Solutions المتخصصة في تقنيات الإدارة الحرارية وحلول التكييف التجارية، بقيمة أسهم تقارب 14.5 مليار دولار، في إطار توسعها في تبريد مراكز البيانات.",
+   "ai": true
   },
   {
    "id": "ed45b1a91146",
@@ -995,7 +1003,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "ما هو SDK؟ دليل عملي لتطوير أسرع",
+   "ar_summary": "مقال تعليمي من ElevenLabs يشرح مفهوم حزمة تطوير البرمجيات (SDK) وكيف تختلف عن واجهة API، مع أمثلة لتطبيقات الصوت بلغات Python وJavaScript وSwift.",
+   "ai": true
   },
   {
    "id": "1cf4cebc6bf6",
