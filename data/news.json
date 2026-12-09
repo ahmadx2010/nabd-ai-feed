@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T20:36:29Z",
+ "updated": "2026-12-09T20:54:44Z",
  "categories": [
   {
    "key": "big",
@@ -403,6 +403,21 @@
    "ar_title": "Pocket FM تمنح 300 ألف كاتب أدوات لإنتاج مسلسلات صوتية بتقنيات ElevenLabs",
    "ar_summary": "تنتج Pocket FM المحتوى الصوتي أسرع بعشر مرات، وقد ولّدت أكثر من 50 مليار حرف بتقنيات ElevenLabs في أربع لغات هندية أو أكثر.",
    "ai": true
+  },
+  {
+   "id": "379f2260c474",
+   "company": "elevenlabs",
+   "kind": "blog",
+   "title": "Urban Company scales partner support by 6x with voice agents",
+   "summary": "86% of CX queries 55% of partner experience queries are now resolved with AI agents powered by ElevenLabs",
+   "url": "https://elevenlabs.io/blog/urbancompany",
+   "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/ol5p3lvtcp-UC-1x1.webp",
+   "published": "2026-12-10T11:30:00Z",
+   "found": "2026-12-09T20:54:44Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "4fd2cc89ad01",
@@ -15476,25 +15491,6 @@
    "ar_detail": true,
    "ar_title": "ساحر الأوزان المفتوحة: كريس أليكسيوك يبسّط الذكاء الاصطناعي بالنماذج المفتوحة",
    "ar_summary": "تسلّط NVIDIA الضوء على كريس أليكسيوك، مهندس أبحاث المنتجات لديها، الذي يعلّم المطورين عبر يوتيوب كيفية بناء نماذج اللغة المفتوحة وتخصيصها ونشرها. ويدعو إلى الانفتاح الكامل في الذكاء الاصطناعي ويدعم عائلة Nemotron.",
-   "ai": true
-  },
-  {
-   "id": "abce147212c4",
-   "company": "nvidia",
-   "kind": "blog",
-   "title": "More Performance From Every Byte: How Full-Stack Codesign Solves AI’s Memory Challenge",
-   "summary": "Larger models, longer contexts and agentic applications are increasing GPU memory pressure while supply tightens and prices rise — a trend expected to continue through the near term. NVIDIA works closely with memory partners to rapidly adopt the latest memory technologies. NVIDIA was first to adopt HBM3e and HBM4 technologies into an accelerated computing stack. […]",
-   "url": "https://blogs.nvidia.com/blog/memory-full-stack-codesign/",
-   "image": "https://iprsoftwaremedia.com/219/files/202611/135acc2eca65af91f0417e0aee50a774/6aeca8473d6332fa74322379_memory-codesign-1920x1080-1-842x450/memory-codesign-1920x1080-1-842x450_thmb.jpg?v=1973dd6a-8e38-408b-8592-68b6ba933546",
-   "published": "2026-11-05T16:00:00Z",
-   "found": "2026-11-05T16:15:15Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "أداء أكبر لكل بايت: كيف يحلّ التصميم المشترك الشامل أزمة الذاكرة في الذكاء الاصطناعي",
-   "ar_summary": "تشرح NVIDIA أن النماذج الأكبر والسياقات الأطول والتطبيقات الوكيلة ترفع الضغط على ذاكرة GPU، وأن الحل هو التصميم المشترك لكل طبقات النظام. وتقول إن سعة HBM لكل معالج ارتفعت نحو 3% فقط من Blackwell Ultra إلى Vera Rubin بينما زاد الإنتاج لكل دولار حتى 30 ضعفاً.",
    "ai": true
   }
  ]
