@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T16:08:03Z",
+ "updated": "2026-12-10T16:09:07Z",
  "categories": [
   {
    "key": "big",
@@ -414,10 +414,14 @@
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Indiana_Geo.max-600x600.format-webp.webp",
    "published": "2026-12-10T16:00:00Z",
    "found": "2026-12-10T16:08:03Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "غوغل تعلن شراكة متعددة السنوات مع اتحاد المزارعين الأمريكي لدعم المزارعين",
+   "ar_summary": "أعلنت غوغل شراكة مع اتحاد المزارعين الأمريكي (AFBF) لدعم المزارعين والشركات الناشئة الريفية عبر التمويل والتدريب الرقمي المجاني وقنوات جديدة لتلقي ملاحظاتهم.",
+   "ai": true
   },
   {
    "id": "cf110853a2fa",
@@ -674,10 +678,14 @@
    "image": "https://huggingface.co/blog/assets/phonon-15-languages/thumbnail.png",
    "published": "2026-12-10T00:00:00Z",
    "found": "2026-12-10T15:40:47Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "نموذج Phonon لتحويل النص إلى كلام يدعم الآن 15 لغة بينها العربية",
+   "ar_summary": "وسّعت Hugging Face نموذج Phonon الصغير لتحويل النص إلى كلام ليشمل عشر لغات جديدة منها العربية، ليصبح المجموع 15 لغة، مع تفوقه في اختبارات الاستماع على نماذج محلية أخرى.",
+   "ai": true
   },
   {
    "id": "8fa1fce62a4a",
