@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T16:09:07Z",
+ "updated": "2026-12-10T16:26:42Z",
  "categories": [
   {
    "key": "big",
@@ -536,6 +536,21 @@
    "ai": true
   },
   {
+   "id": "5cbc00e188e1",
+   "company": "elevenlabs",
+   "kind": "blog",
+   "title": "How our AI customer success manager improved response time by 96%",
+   "summary": "We used ElevenAgents to build El, our AI CSM,. El is now a single front door to customer requests, solving 45% on its own.",
+   "url": "https://elevenlabs.io/blog/ai-csm",
+   "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/cdywc439g2-AI-CSM-Cover.webp",
+   "published": "2026-12-10T12:00:00Z",
+   "found": "2026-12-10T16:26:42Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
    "id": "9e582ed74f04",
    "company": "elevenlabs",
    "kind": "blog",
@@ -686,6 +701,21 @@
    "ar_title": "نموذج Phonon لتحويل النص إلى كلام يدعم الآن 15 لغة بينها العربية",
    "ar_summary": "وسّعت Hugging Face نموذج Phonon الصغير لتحويل النص إلى كلام ليشمل عشر لغات جديدة منها العربية، ليصبح المجموع 15 لغة، مع تفوقه في اختبارات الاستماع على نماذج محلية أخرى.",
    "ai": true
+  },
+  {
+   "id": "9bc9f09ce299",
+   "company": "apple",
+   "kind": "blog",
+   "title": "A Unified Framework for Probability Estimation of Data-Dependent Events",
+   "summary": "We study the general problem of estimating D(G(S)), the probability that an unknown distribution D assigns to an event determined by a sample S of n i.i.d. draws from D through a known mapping G. The estimation algorithm knows G and S but does not have access to any additional samples from D. This formulation captures classical missing mass, the data-dependent targets of adaptive data analysis…",
+   "url": "https://machinelearning.apple.com/research/unified-framework-probability-estimation",
+   "image": "https://mlr.cdn-apple.com/media/Home_1200x630_48225d82e9.png",
+   "published": "2026-12-10T00:00:00Z",
+   "found": "2026-12-10T16:26:42Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "8fa1fce62a4a",
@@ -15464,43 +15494,6 @@
    "ar_detail": true,
    "ar_title": "شارك أعمالك من ElevenMusic مباشرة على SoundCloud",
    "ar_summary": "أطلقت ElevenLabs تكاملًا مع SoundCloud يتيح نشر المقاطع المنشأة في ElevenMusic بخطوات قليلة. ويحصل مشتركو SoundCloud Artist Pro على ثلاثة أشهر مجانية من ElevenMusic.",
-   "ai": true
-  },
-  {
-   "id": "39cf968ded6c",
-   "company": "elevenlabs",
-   "kind": "blog",
-   "title": "Voice AI infrastructure: The 2026 stack explained",
-   "summary": "Explore every layer of voice AI infrastructure and AI agent architecture, from speech recognition to guardrails, with ElevenAgents examples.",
-   "url": "https://elevenlabs.io/blog/voice-ai-infrastructure-guide",
-   "image": null,
-   "published": "2026-11-06T12:00:00Z",
-   "found": "2026-11-06T22:00:36Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "البنية التحتية للذكاء الاصطناعي الصوتي: شرح مكوّنات المنظومة في 2026",
-   "ar_summary": "دليل من ElevenLabs يشرح كل طبقات البنية التحتية لوكلاء الصوت، من التعرف على الكلام إلى أدوات الحماية والمراقبة، مع أمثلة من ElevenAgents.",
-   "ai": true
-  },
-  {
-   "id": "bc8f9eac1966",
-   "company": "openai",
-   "kind": "blog",
-   "title": "Partnering with Hacktron to find vulnerabilities in OpenAI’s systems",
-   "summary": "OpenAI is partnering with Hacktron to find vulnerabilities, test connections with third-party services, and strengthen defenses with frontier AI.",
-   "url": "https://openai.com/index/partnering-with-hacktron",
-   "image": null,
-   "published": "2026-11-06T08:00:00Z",
-   "found": "2026-11-06T18:21:08Z",
-   "importance": 0,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "OpenAI تتعاون مع Hacktron لاكتشاف الثغرات في أنظمتها",
-   "ar_summary": "أعلنت OpenAI شراكة مع Hacktron لاكتشاف الثغرات الأمنية واختبار الاتصالات مع الخدمات الخارجية وتعزيز الدفاعات باستخدام الذكاء الاصطناعي المتقدم.",
    "ai": true
   }
  ]
