@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T01:39:28Z",
+ "updated": "2026-12-10T01:47:57Z",
  "categories": [
   {
    "key": "big",
@@ -422,6 +422,21 @@
    "ar_title": "Urban Company تضاعف دعم شركائها ست مرات بفضل وكلاء الصوت من ElevenLabs",
    "ar_summary": "تحل وكلاء الذكاء الاصطناعي الصوتيون المبنيون على ElevenLabs نحو 86% من استفسارات خدمة العملاء و55% من استفسارات تجربة الشركاء لدى Urban Company، منصة الخدمات المنزلية.",
    "ai": true
+  },
+  {
+   "id": "b25cf17518b7",
+   "company": "copilot",
+   "kind": "blog",
+   "title": "GitHub availability report: November 2026",
+   "summary": "In November, we experienced five incidents that resulted in degraded performance across GitHub services. The post GitHub availability report: November 2026 appeared first on The GitHub Blog .",
+   "url": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
+   "image": "https://blog.github.com/wp-content/uploads/2025/09/wallpaper-generic-blog-header.png",
+   "published": "2026-12-10T01:36:41Z",
+   "found": "2026-12-10T01:47:57Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "8fa1fce62a4a",
@@ -15482,24 +15497,6 @@
    "ar_detail": true,
    "ar_title": "معالج NVIDIA Vera يجمع أعلى إنتاجية وأسرع أداء للوكلاء الأذكياء",
    "ar_summary": "تقول NVIDIA إن معالجها Vera يوفر سرعة عالية للوكلاء الأذكياء مع كفاءة أعلى في استهلاك الطاقة مقارنة بمعالجات x86. وتشير إلى بدء شركاء مثل Perplexity استخدامه.",
-   "ai": true
-  },
-  {
-   "id": "c88b52d0b210",
-   "company": "openai",
-   "kind": "blog",
-   "title": "Cult.fit builds operational muscle with Codex",
-   "summary": "Cult.fit is using Codex to help teams across functions build tools, move faster, and change how work gets done.",
-   "url": "https://openai.com/index/cultfit-builds-with-codex",
-   "image": null,
-   "published": "2026-11-05T20:00:00Z",
-   "found": "2026-11-06T01:07:59Z",
-   "importance": 0,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "Cult.fit تعزز كفاءتها التشغيلية باستخدام Codex",
-   "ar_summary": "تستخدم شركة Cult.fit أداة Codex لمساعدة فرقها في مختلف الوظائف على بناء الأدوات وإنجاز العمل بسرعة أكبر وتغيير طريقة العمل.",
    "ai": true
   }
  ]
