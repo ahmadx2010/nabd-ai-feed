@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T15:22:02Z",
+ "updated": "2026-12-10T15:23:13Z",
  "categories": [
   {
    "key": "big",
@@ -414,10 +414,14 @@
    "image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/Wk_3rI123oP2lzt2RJjVt.png",
    "published": "2026-12-10T15:05:52Z",
    "found": "2026-12-10T15:12:51Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "Ai2 تدرّب الإصدار القادم من Olmo على وحدات TPU من Google Cloud",
+   "ar_summary": "كشف معهد Ai2 بالتعاون مع Google Cloud عن نظرة مبكرة على الإصدار القادم من Olmo، وهو نموذج مزيج خبراء بـ72.6 مليار معامل إجمالي. دُرّب على 14 تريليون رمز خلال 17.8 يومًا فقط.",
+   "ai": true
   },
   {
    "id": "6038bf24f14a",
@@ -429,10 +433,14 @@
    "image": "https://images.ctfassets.net/kftzwdyauwt9/5jEQZpUot57PqIUPJZOgCH/be3a1a57c4721b9ad05cb7de89fe6d33/investing-in-san-francisco-social.png?w=1600&h=900&fit=fill",
    "published": "2026-12-10T15:00:00Z",
    "found": "2026-12-10T15:22:02Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "OpenAI تلتزم بقروض تصل إلى 100 مليون دولار لبناء مساكن في سان فرانسيسكو",
+   "ar_summary": "تعهدت OpenAI بقروض تصل إلى 100 مليون دولار لصندوق Housing Accelerator Fund بهدف مساعدة مشاريع الإسكان المتعثرة في سان فرانسيسكو على بدء البناء.",
+   "ai": true
   },
   {
    "id": "8565ccf5e906",
@@ -446,7 +454,11 @@
    "found": "2026-12-10T14:36:01Z",
    "importance": 0,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "الذكاء الاصطناعي على أطراف الأصابع: الأوبرا والباليه الوطنيان الهولنديان يسعيان لتقريب «بحيرة البجع» من جمهور أوسع",
+   "ar_summary": "تقرير من Microsoft عن مساعي الأوبرا والباليه الوطنيين في هولندا لاستخدام الذكاء الاصطناعي لمساعدة المزيد من الناس على الاستمتاع بعرض «بحيرة البجع».",
+   "ai": true
   },
   {
    "id": "26704865ba4f",
