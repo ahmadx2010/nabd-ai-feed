@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T22:15:14Z",
+ "updated": "2026-12-10T22:16:12Z",
  "categories": [
   {
    "key": "big",
@@ -414,10 +414,14 @@
    "image": "https://blog.github.com/media/blog/update-on-the-may-2026-github-security-incident/header.png",
    "published": "2026-12-10T22:01:44Z",
    "found": "2026-12-10T22:15:14Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "تحديث GitHub حول حادثة الاختراق الأمني في مايو 2026",
+   "ar_summary": "نشرت GitHub مراجعتها الكاملة لحادثة مايو 2026، موضحة السبب الجذري وحجم الأثر والتغييرات الأمنية التي ستطبقها. تؤكد الشركة أن بيانات العملاء المستضافة لديها لم تتأثر.",
+   "ai": true
   },
   {
    "id": "502e80a538e4",
