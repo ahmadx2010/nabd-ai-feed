@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T09:24:49Z",
+ "updated": "2026-12-10T10:02:13Z",
  "categories": [
   {
    "key": "big",
@@ -452,10 +452,14 @@
    "image": "https://cdn-uploads.huggingface.co/production/uploads/6468b319b2321e47d3267049/UlkIoHF8utiV_2uPcieKD.gif",
    "published": "2026-12-10T09:18:08Z",
    "found": "2026-12-10T09:24:49Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "QVAC TranscribePsy2: تعرّف أدق على الكلام متعدد اللغات من الهاتف إلى وحدة GPU",
+   "ar_summary": "أطلق فريق Tether AI Research الجيل الثاني من نماذج التعرف على الكلام المفتوحة TranscribePsy2 بحجمين، ويتفوق النموذج الأكبر على Parakeet-TDT-0.6B-v3 من NVIDIA في جميع اختبارات لوحة Open ASR Leaderboard.",
+   "ai": true
   },
   {
    "id": "75ed641f9f7d",
