@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T05:27:52Z",
+ "updated": "2026-12-10T07:07:25Z",
  "categories": [
   {
    "key": "big",
@@ -441,6 +441,21 @@
    "ar_title": "Urban Company تضاعف دعم شركائها ست مرات بفضل وكلاء الصوت من ElevenLabs",
    "ar_summary": "تحل وكلاء الذكاء الاصطناعي الصوتيون المبنيون على ElevenLabs نحو 86% من استفسارات خدمة العملاء و55% من استفسارات تجربة الشركاء لدى Urban Company، منصة الخدمات المنزلية.",
    "ai": true
+  },
+  {
+   "id": "a6ddb3058b45",
+   "company": "copilot",
+   "kind": "blog",
+   "title": "Work with Word, Excel and PowerPoint files in the GitHub Copilot app",
+   "summary": "Not all your work happens in code, and now you can work with Word, Excel, and PowerPoint files without leaving the GitHub Copilot app. Draft a product plan, build a release presentation, or analyze p… The post Work with Word, Excel and PowerPoint files in the GitHub Copilot app appeared first on The GitHub Blog .",
+   "url": "https://blog.github.com/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app/",
+   "image": "https://blog.github.com/changelog-social/new-releases.jpg",
+   "published": "2026-12-10T06:51:01Z",
+   "found": "2026-12-10T07:07:25Z",
+   "importance": 1,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "b25cf17518b7",
@@ -15483,24 +15498,6 @@
    "ar_detail": true,
    "ar_title": "ElevenLabs تطلق Unity SDK لمنح شخصيات الألعاب أصواتاً عبر ElevenAgents",
    "ar_summary": "أطلقت ElevenLabs حزمة ElevenAgents Unity SDK التي تربط مشاهد Unity بوكيل صوتي، ما يتيح للاعبين التحدث مع الشخصيات بصوتهم مباشرة.",
-   "ai": true
-  },
-  {
-   "id": "832fb0e59f71",
-   "company": "langchain",
-   "kind": "blog",
-   "title": "Agents Are Going Async",
-   "summary": "",
-   "url": "https://blog.langchain.com/blog/agents-are-going-async",
-   "image": null,
-   "published": "2026-11-05T20:05:33Z",
-   "found": "2026-11-05T20:05:33Z",
-   "importance": 0,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "الوكلاء الذكيون يتجهون نحو العمل غير المتزامن",
-   "ar_summary": "مقال على مدونة LangChain يتناول توجه وكلاء الذكاء الاصطناعي نحو العمل بشكل غير متزامن.",
    "ai": true
   }
  ]
