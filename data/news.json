@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T10:02:13Z",
+ "updated": "2026-12-10T13:31:54Z",
  "categories": [
   {
    "key": "big",
@@ -517,6 +517,21 @@
    "ar_title": "تقرير توافر GitHub لشهر نوفمبر 2026: انتقال أغلب البنية إلى Azure",
    "ar_summary": "نشرت GitHub تقرير التوافر الشهري، وسجّل نوفمبر خمس حوادث أدت إلى تراجع الأداء. وأكدت الشركة تقدمها في نقل قواعد بياناتها إلى Azure.",
    "ai": true
+  },
+  {
+   "id": "3b535143f8aa",
+   "company": "huggingface",
+   "kind": "blog",
+   "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+   "summary": "",
+   "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+   "image": "https://huggingface.co/blog/assets/evaleval-eu-ai-office/thumbnail.png",
+   "published": "2026-12-10T00:00:00Z",
+   "found": "2026-12-10T13:31:54Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "8fa1fce62a4a",
@@ -15483,25 +15498,6 @@
    "ar_detail": true,
    "ar_title": "Cursor تتيح التحدث صوتيًا مع الوكلاء في مكالمة فورية",
    "ar_summary": "أضافت Cursor ميزة المحادثة الصوتية الفورية مع الوكلاء على سطح المكتب والويب وiOS، وتعمل بتقنية Grok Voice.",
-   "ai": true
-  },
-  {
-   "id": "fdce8dfb6db6",
-   "company": "characterai",
-   "kind": "blog",
-   "title": "Chapter 11 Update and Transaction Notice",
-   "summary": "We wanted to provide an update on the status of the Character’s Chapter 11 case. On November 4, 2026, the Bankruptcy Court entered an order approving bidding procedures to govern Character’s sale process (the “Bidding Procedures Order”). The Bidding Procedures Order also approved",
-   "url": "https://blog.character.ai/chapter-11-update-and-transaction-notice/",
-   "image": "https://storage.ghost.io/c/ad/34/ad34888f-5b63-4d5f-a358-18cf16489b83/content/images/2026/11/oct-blog-header.jpg",
-   "published": "2026-11-05T22:59:54Z",
-   "found": "2026-11-05T23:08:41Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "Character.AI تعلن تحديثاً بشأن إفلاسها (الفصل 11) وإجراءات بيع أصولها",
-   "ar_summary": "أعلنت Character.AI أن محكمة الإفلاس وافقت في 4 نوفمبر 2026 على إجراءات المزايدة لبيع أصولها، مع ترشيح شركة Disney كمشترٍ مبدئي (stalking horse) قابل للمنافسة بعروض أفضل.",
    "ai": true
   }
  ]
