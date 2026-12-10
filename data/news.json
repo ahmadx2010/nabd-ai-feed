@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T17:58:31Z",
+ "updated": "2026-12-10T18:07:39Z",
  "categories": [
   {
    "key": "big",
@@ -403,6 +403,21 @@
    "ar_title": "سامسونج وفيرايزون تطلقان مواقع شبكة vRAN من الجيل الجديد",
    "ar_summary": "أعلنت سامسونج وفيرايزون إطلاق مواقع تجارية تعمل بتقنية vRAN من سامسونج المبنية على معالج Intel Xeon 6 بما يصل إلى 72 نواة. توفر الشبكة سعة أكبر وكفاءة طاقة أعلى مع دعم الاستدلال والتدريب بالذكاء الاصطناعي.",
    "ai": true
+  },
+  {
+   "id": "e44053f237fe",
+   "company": "gemini",
+   "kind": "blog",
+   "title": "Get more done in Chrome with 3 updates to skills",
+   "summary": "With their team’s brand guide open in Chrome, a user asks Gemini in Chrome to create a skill that checks drafts against it. Later, on a colleague’s draft in Gmail, they ask “Is this ready to send?” and Gemini applies the skill and lists three fixes from t",
+   "url": "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Skills_Blog_Thumbnail.max-600x600.format-webp.webp",
+   "published": "2026-12-10T18:00:00Z",
+   "found": "2026-12-10T18:07:39Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "4cccde66b211",
@@ -15479,25 +15494,6 @@
    "ar_detail": true,
    "ar_title": "مجلس إدارة NVIDIA يفتح تحقيقًا مستقلًا بعد تقارير عن استهداف جنسن هوانغ من جهة استخباراتية أجنبية",
    "ar_summary": "أعلن مجلس إدارة NVIDIA بدء تحقيق مستقل على خلفية تقارير تفيد بأن مؤسس الشركة ورئيسها التنفيذي جنسن هوانغ كان هدفًا لجهد استخباراتي أجنبي. وتشرف على التحقيق لجنة من المديرين المستقلين.",
-   "ai": true
-  },
-  {
-   "id": "e7e0099ded0a",
-   "company": "microsoft",
-   "kind": "blog",
-   "title": "How catching AI agent mistakes can make them more reliable",
-   "summary": "The post How catching AI agent mistakes can make them more reliable appeared first on Source .",
-   "url": "https://commandline.microsoft.com/thinkingbox-part-two-expanded-model-evals-reinforcement-learning-rewards/",
-   "image": "https://commandline.microsoft.com/wp-content/uploads/2026/11/the-check-that-catches-agent-failures-can-also-train-them-card.png",
-   "published": "2026-11-07T00:35:00Z",
-   "found": "2026-11-09T17:56:53Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "مايكروسوفت: كيف يجعل اكتشاف أخطاء وكلاء الذكاء الاصطناعي منهم أكثر موثوقية",
-   "ar_summary": "نشرت مايكروسوفت الجزء الثاني عن ThinkingBox، وهو إطار لتقييم وكلاء الذكاء الاصطناعي عبر فحص السجلات التي يتركونها لا ما يقولونه. وتبيّن أن الفحص نفسه يمكن استخدامه لتدريب الوكيل بالتعلم المعزز فيصبح أكثر التزامًا بالسياسات.",
    "ai": true
   }
  ]
