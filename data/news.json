@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T18:53:46Z",
+ "updated": "2026-12-10T19:13:05Z",
  "categories": [
   {
    "key": "big",
@@ -414,10 +414,14 @@
    "image": "https://cdn-uploads.huggingface.co/production/uploads/68e99b690b6572f3d4bd6f92/ihum3Ppz-W7Xaw9zXqfTy.png",
    "published": "2026-12-10T18:37:56Z",
    "found": "2026-12-10T18:44:37Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "لماذا تهم النماذج المفتوحة، ومتى ينبغي للفرق تخصيصها؟",
+   "ar_summary": "مقال من NVIDIA على Hugging Face يشرح أهمية النماذج المفتوحة للمهام المتخصصة والمتكررة، ومتى يُنصح بضبطها وتخصيصها بدل الاعتماد على النماذج المغلقة.",
+   "ai": true
   },
   {
    "id": "6e0c6d0e95f8",
@@ -429,10 +433,14 @@
    "image": "https://blog.github.com/media/changelog/issue-artifacts-ga/hero.png",
    "published": "2026-12-10T18:37:50Z",
    "found": "2026-12-10T18:53:46Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "إتاحة «عناصر المشكلات» (Issue artifacts) رسمياً في GitHub",
+   "ar_summary": "أصبحت عناصر المشكلات متاحة للجميع، وتتيح إرفاق مخرجات الوكلاء كالخطط والأبحاث والتصورات مباشرة بالمشكلة لتوفير سياق أغنى للوكلاء وسجل دائم للفريق.",
+   "ai": true
   },
   {
    "id": "e44053f237fe",
@@ -791,6 +799,24 @@
    "ar_detail": true,
    "ar_title": "ElevenLabs تبني «El» مدير نجاح العملاء بالذكاء الاصطناعي وتخفض زمن الرد بنسبة 96%",
    "ar_summary": "استخدمت ElevenLabs منصة ElevenAgents لبناء «El»، مدير نجاح عملاء يعمل بالذكاء الاصطناعي. أصبح El نقطة الدخول الموحدة لطلبات العملاء ويحل 45% منها بمفرده.",
+   "ai": true
+  },
+  {
+   "id": "09d7cfbf636a",
+   "company": "perplexity",
+   "kind": "blog",
+   "title": "Introducing the browser in the Agent API",
+   "summary": "Agents in the Perplexity Agent API can now use a Chromium browser to reach pages that search and fetch tools can't, reading them as text.",
+   "url": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
+   "image": null,
+   "published": "2026-12-10T12:00:00Z",
+   "found": "2026-12-10T19:13:05Z",
+   "importance": 1,
+   "via": "claude",
+   "detail": true,
+   "ar_detail": true,
+   "ar_title": "Perplexity تضيف المتصفح إلى واجهة Agent API",
+   "ar_summary": "أصبح بإمكان الوكلاء في واجهة Agent API من Perplexity استخدام متصفح Chromium للوصول إلى صفحات لا تصلها أدوات البحث والجلب، وقراءتها كنص.",
    "ai": true
   },
   {
@@ -15476,25 +15502,6 @@
    "ar_detail": true,
    "ar_title": "منظومة الذكاء الاصطناعي الكورية تطور وتؤمّن الوكلاء الأذكياء مع NVIDIA",
    "ar_summary": "تستكشف Hyundai Motor Group أدوات NemoClaw وOpenShell من NVIDIA، وتدمج AIM Intelligence منصة Starfort مع OpenShell لتأمين الوكلاء. كما تتيح LG AI Research واجهة API لنموذج K-EXAONE-2.5.",
-   "ai": true
-  },
-  {
-   "id": "22dc4f77b8e2",
-   "company": "nvidia",
-   "kind": "blog",
-   "title": "From Chips to Skills, NVIDIA and Korea Expand Sovereign AI Collaboration",
-   "summary": "NVIDIA and Korea’s Ministry of Science and ICT (MSIT) are expanding their collaboration across the country’s sovereign AI ecosystem, from AI semiconductors and data center infrastructure to talent, startups, models, agents and security. The collaboration lays the groundwork for Korean NPU and XPU companies to explore participation in the NVIDIA NVLink Fusion ecosystem, and includes […]",
-   "url": "https://blogs.nvidia.com/blog/korea-sovereign-ai-collaboration/",
-   "image": "https://blogs.nvidia.com/wp-content/uploads/2026/11/korea-sovereign-ai-nvlink-fusion.jpg",
-   "published": "2026-11-09T05:00:04Z",
-   "found": "2026-11-09T05:07:48Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "من الرقائق إلى المهارات: NVIDIA وكوريا توسعان التعاون في الذكاء الاصطناعي السيادي",
-   "ar_summary": "توسع NVIDIA ووزارة العلوم الكورية تعاونهما ليشمل أشباه الموصلات ومراكز البيانات والمواهب والنماذج والأمان، مع تمهيد لانضمام شركات كورية إلى منظومة NVLink Fusion.",
    "ai": true
   }
  ]

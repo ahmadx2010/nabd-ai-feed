@@ -1,0 +1,4 @@
+{
+ "body": "Agents in the Agent API can now use a Chromium browser to access pages that search and fetch tools can't reach, reading them as text. In an example run on a GitHub trending-repositories task, the agent completed 16 steps and 106 browser actions in 341 seconds at a cost of $0.14, producing a CSV of the top 20 repositories and identifying the first README image of the top repo.",
+ "ar_body": "أعلنت Perplexity إضافة متصفح إلى واجهة Agent API، بحيث يستطيع الوكلاء استخدام متصفح Chromium للوصول إلى صفحات لا تستطيع أدوات البحث والجلب الوصول إليها.\n\n• يقرأ الوكيل الصفحات كنص.\n• في مثال تشغيل لمهمة المستودعات الرائجة على GitHub، أنجز الوكيل 16 خطوة و106 إجراءات في المتصفح خلال 341 ثانية بتكلفة 0.14 دولار.\n• كانت النتيجة ملف CSV لأفضل 20 مستودعاً، مع تحديد أول صورة في README للمستودع الأول.\n\nتوسع الميزة نطاق ما يمكن للوكلاء إنجازه على الويب بتكلفة منخفضة."
+}
