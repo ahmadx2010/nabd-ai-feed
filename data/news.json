@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T16:35:50Z",
+ "updated": "2026-12-10T16:55:08Z",
  "categories": [
   {
    "key": "big",
@@ -548,7 +548,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "ElevenLabs تبني «El» مدير نجاح العملاء بالذكاء الاصطناعي وتخفض زمن الرد بنسبة 96%",
+   "ar_summary": "استخدمت ElevenLabs منصة ElevenAgents لبناء «El»، مدير نجاح عملاء يعمل بالذكاء الاصطناعي. أصبح El نقطة الدخول الموحدة لطلبات العملاء ويحل 45% منها بمفرده.",
+   "ai": true
   },
   {
    "id": "9e582ed74f04",
@@ -715,7 +719,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "أبحاث Apple: إطار موحد لتقدير احتمال الأحداث المعتمدة على البيانات",
+   "ar_summary": "ورقة بحثية تدرس تقدير احتمال حدث تحدده عينة من البيانات دون الحصول على عينات إضافية. تقترح مقدّرًا هجينًا مبنيًا على مقدّر Good–Turing ضمن منطقة مختارة.",
+   "ai": true
   },
   {
    "id": "f213d469e569",
@@ -730,7 +738,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "Hugging Face: تسريع تطوير Color التجريبي باستخدام نماذج مفتوحة",
+   "ar_summary": "تشرح المقالة كيف بنت Color مساعدها الصوتي اعتمادًا على إطار الكلام-إلى-كلام من Hugging Face ونماذج مفتوحة. يتيح التصميم المرن ضبط توقيت رد المساعد وطريقة نطقه.",
+   "ai": true
   },
   {
    "id": "8fa1fce62a4a",
