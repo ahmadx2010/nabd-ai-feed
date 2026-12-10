@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T18:16:47Z",
+ "updated": "2026-12-10T18:27:18Z",
  "categories": [
   {
    "key": "big",
@@ -414,10 +414,14 @@
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Skills_Blog_Thumbnail.max-600x600.format-webp.webp",
    "published": "2026-12-10T18:00:00Z",
    "found": "2026-12-10T18:07:39Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "Gemini في Chrome: ثلاثة تحديثات لتطوير «المهارات»",
+   "ar_summary": "أعلنت Google ثلاثة تحديثات لمهارات Gemini في Chrome: إضافة ملفات مرجعية، وبناء المهارات عبر المحادثة، وتطبيق المهارة المناسبة تلقائيًا. وبحسب الشركة أنشأ المستخدمون ملايين المهارات منذ إطلاقها.",
+   "ai": true
   },
   {
    "id": "0cac06b68588",
@@ -432,7 +436,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "عرض وإزالة وصول المؤسسات إلى حزم npm الخاصة بك",
+   "ar_summary": "أضاف npm قسمًا جديدًا باسم «Organizations» في إعدادات الحزمة على npmjs.com يتيح لمشرفي الحزم عرض المؤسسات التي لديها وصول وإزالتها.",
+   "ai": true
   },
   {
    "id": "1e0058fde12f",
@@ -444,10 +452,14 @@
    "image": "https://blog.github.com/media/changelog/github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/header.png",
    "published": "2026-12-10T17:56:49Z",
    "found": "2026-12-10T18:16:47Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "GitHub Desktop 4.0: عمليات إيداع بمساعدة Copilot وهوية لكل حساب",
+   "ar_summary": "أطلقت GitHub النسخة 4.0 من GitHub Desktop مع هوية إيداع مستقلة لكل حساب، وميزة تتيح لـ Copilot تقسيم التغييرات إلى عمليات إيداع مركّزة وإنشائها مع رسائل مولّدة.",
+   "ai": true
   },
   {
    "id": "4cccde66b211",
@@ -459,10 +471,14 @@
    "image": "https://blog.github.com/changelog-social/new-releases.jpg",
    "published": "2026-12-10T17:42:01Z",
    "found": "2026-12-10T17:58:31Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "توليد الصور في GitHub Copilot أصبح متاحًا للجميع",
+   "ar_summary": "أعلنت GitHub التوفر العام لميزة توليد الصور في Copilot، إذ يصف المطوّر الصورة في المحادثة فيحصل على ملف يُحفظ في مشروعه، باستخدام GPT Image 2.5 Flare.",
+   "ai": true
   },
   {
    "id": "2b637d412433",
@@ -821,6 +837,24 @@
    "ar_detail": true,
    "ar_title": "Black Forest Labs تستحوذ على mimic robotics وتدخل مجال الروبوتات",
    "ar_summary": "أعلنت Black Forest Labs استحواذها على شركة mimic robotics السويسرية المتخصصة في تعلّم الروبوتات، لتوسّع عملها من المحتوى الرقمي إلى العالم المادي عبر قسم جديد باسم Black Forest Labs Robotics.",
+   "ai": true
+  },
+  {
+   "id": "4608dfded451",
+   "company": "perplexity",
+   "kind": "blog",
+   "title": "What Are MCP Resources? Core Components, Types, and Protocol Methods Explained",
+   "summary": "Perplexity explains MCP resources, one of the three core Model Context Protocol primitives alongside tools and prompts, and when to use them.",
+   "url": "https://www.perplexity.ai/hub/blog/mcp-resources",
+   "image": null,
+   "published": "2026-12-10T08:00:00Z",
+   "found": "2026-12-10T18:27:18Z",
+   "importance": 0,
+   "via": "claude",
+   "detail": true,
+   "ar_detail": true,
+   "ar_title": "ما هي موارد MCP؟ المكونات والأنواع وطرق البروتوكول",
+   "ar_summary": "تشرح Perplexity مفهوم «الموارد» في بروتوكول MCP، وهي أحد المكونات الأساسية الثلاثة إلى جانب الأدوات والمطالبات، ومتى يُفضَّل استخدامها.",
    "ai": true
   },
   {
@@ -15467,25 +15501,6 @@
    "ar_detail": true,
    "ar_title": "NVIDIA وRebellions وSK Telecom تتعاون لتطوير بنية الذكاء الاصطناعي السيادي في كوريا عبر NVLink Fusion",
    "ar_summary": "أعلنت NVIDIA وRebellions وSK Telecom تعاوناً لبناء بنية تحتية سيادية للذكاء الاصطناعي في كوريا الجنوبية، بربط معالجات Rebel R200 الكورية بمنصة NVIDIA المفتوحة عبر NVLink Fusion. وتخطط SK Telecom لنشر هذه الأنظمة في مركز بياناتها.",
-   "ai": true
-  },
-  {
-   "id": "715e33f7272a",
-   "company": "windsurf",
-   "kind": "blog",
-   "title": "Claude Fable 5.2 is now available in Devin | Devin",
-   "summary": "Claude Fable 5.2 is now live in Devin. It takes the top spot on FrontierCode 2.0 with a score of 49.1%, up from Fable 5.1's 32.4%.",
-   "url": "https://windsurf.com/blog/claude-fable-5-2",
-   "image": "https://devin.ai/images/blog/claude-fable-5-2/cover.png",
-   "published": "2026-11-09T00:00:00Z",
-   "found": "2026-11-09T19:09:57Z",
-   "importance": 2,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "Claude Fable 5.2 متاح الآن في Devin ويتصدر اختبار FrontierCode 2.0",
-   "ar_summary": "أصبح Claude Fable 5.2 متاحاً في Devin، وحقق المركز الأول في اختبار FrontierCode 2.0 بنسبة 49.1% مقابل 32.4% لـ Fable 5.1.",
    "ai": true
   }
  ]
