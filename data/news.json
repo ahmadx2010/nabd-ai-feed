@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T19:21:26Z",
+ "updated": "2026-12-10T19:57:43Z",
  "categories": [
   {
    "key": "big",
@@ -403,6 +403,36 @@
    "ar_title": "سامسونج وفيرايزون تطلقان مواقع شبكة vRAN من الجيل الجديد",
    "ar_summary": "أعلنت سامسونج وفيرايزون إطلاق مواقع تجارية تعمل بتقنية vRAN من سامسونج المبنية على معالج Intel Xeon 6 بما يصل إلى 72 نواة. توفر الشبكة سعة أكبر وكفاءة طاقة أعلى مع دعم الاستدلال والتدريب بالذكاء الاصطناعي.",
    "ai": true
+  },
+  {
+   "id": "502e80a538e4",
+   "company": "copilot",
+   "kind": "blog",
+   "title": "Issue statuses and repository boards preview improvements",
+   "summary": "Since launching the public preview of issue statuses and repository boards, we've made several improvements based on your feedback. The post Issue statuses and repository boards preview improvements appeared first on The GitHub Blog .",
+   "url": "https://blog.github.com/changelog/2026-12-10-issue-statuses-and-repository-boards-public-preview-improvements-public-preview/",
+   "image": "https://blog.github.com/changelog-social/improvements.jpg",
+   "published": "2026-12-10T19:43:04Z",
+   "found": "2026-12-10T19:57:43Z",
+   "importance": 1,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
+   "id": "a17f8b3538be",
+   "company": "copilot",
+   "kind": "blog",
+   "title": "Programmatic tool calling in GitHub Copilot",
+   "summary": "You can now opt in to programmatic tool calling in GitHub Copilot CLI, the GitHub Copilot app, and the Copilot SDK, available in public preview. The post Programmatic tool calling in GitHub Copilot appeared first on The GitHub Blog .",
+   "url": "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/",
+   "image": "https://blog.github.com/changelog-social/new-releases.jpg",
+   "published": "2026-12-10T19:34:24Z",
+   "found": "2026-12-10T19:57:43Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "d144f5d457de",
@@ -15459,42 +15489,6 @@
    "ar_detail": true,
    "ar_title": "NVIDIA تعلن استثمارات جديدة مخططة في شركات ناشئة كورية خلال منتدى الشراكة مع وزارة العلوم الكورية",
    "ar_summary": "استضافت وزارة العلوم وتكنولوجيا المعلومات الكورية وNVIDIA منتدى للشراكة مع الشركات الناشئة في مجال الذكاء الاصطناعي، وأعلنت NVIDIA استثمارها في شركة Point2 مع استثمارات مخططة في Motif Technologies وRLWRLD وUpstage.",
-   "ai": true
-  },
-  {
-   "id": "932fe34bad72",
-   "company": "openai",
-   "kind": "blog",
-   "title": "Kuken Industries searches 70 years of drawings in minutes",
-   "summary": "Kuken Industries uses the OpenAI API to search 70 years of cooling tower drawings. Engineers can find the drawing for a repair in 4.5 minutes, down from nearly an hour.",
-   "url": "https://openai.com/index/kuken",
-   "image": null,
-   "published": "2026-11-09T08:00:00Z",
-   "found": "2026-11-09T19:19:09Z",
-   "importance": 0,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "Kuken Industries تبحث في 70 عاماً من الرسومات الهندسية خلال دقائق",
-   "ar_summary": "تستخدم Kuken Industries واجهة OpenAI API للبحث في رسومات أبراج التبريد عبر 70 عاماً، ويجد المهندسون رسم الإصلاح في 4.5 دقيقة بدلاً من قرابة ساعة.",
-   "ai": true
-  },
-  {
-   "id": "23b94c697622",
-   "company": "openai",
-   "kind": "blog",
-   "title": "CodeRabbit scales agentic software development and ships 20x more",
-   "summary": "CodeRabbit uses OpenAI models to govern and trust AI-generated code and Codex to ship 20 times more software with the same engineering team.",
-   "url": "https://openai.com/index/coderabbit-codex-daybreak",
-   "image": null,
-   "published": "2026-11-09T08:00:00Z",
-   "found": "2026-11-09T21:54:44Z",
-   "importance": 0,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "CodeRabbit توسّع تطوير البرمجيات الوكيلي وتسلّم أكثر بـ20 ضعفاً",
-   "ar_summary": "تستخدم CodeRabbit نماذج OpenAI للتحكم في الشيفرة المولّدة بالذكاء الاصطناعي وبناء الثقة بها، وCodex لشحن برمجيات أكثر بـ20 ضعفاً بنفس فريق الهندسة.",
    "ai": true
   }
  ]
