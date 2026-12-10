@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T20:07:16Z",
+ "updated": "2026-12-10T20:44:36Z",
  "categories": [
   {
    "key": "big",
@@ -1119,7 +1119,11 @@
    "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "Knack من Apple: نموذج صغير يتعلم أثناء العمل ويتفوق على معلّمه الأكبر",
+   "ar_summary": "قدّم باحثو Apple نظام Knack المبني على نموذج Qwen3.5-0.8B، يتعلم أثناء تشغيله دون الحاجة إلى تسميات بشرية في مهام التصنيف وإعادة الترتيب. حقق متوسط 0.675 على 19 اختباراً متفوقاً على معلّمه ذي 27 مليار معامل وبسرعة أعلى بـ69 مرة.",
+   "ai": true
   },
   {
    "id": "240e02f54c17",
@@ -1131,10 +1135,14 @@
    "image": "https://mlr.cdn-apple.com/media/Home_1200x630_48225d82e9.png",
    "published": "2026-12-10T00:00:00Z",
    "found": "2026-12-10T20:07:16Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "ASTRA-bench من Apple: اختبار لقدرة وكلاء الذكاء الاصطناعي على استخدام الأدوات مع السياق الشخصي",
+   "ar_summary": "أطلقت Apple معيار ASTRA-bench لتقييم وكلاء الذكاء الاصطناعي في استخدام الأدوات والتخطيط ضمن سياق شخصي متطور زمنياً. أظهرت النتائج تراجعاً كبيراً في أداء أحدث النماذج عند التعقيد العالي.",
+   "ai": true
   },
   {
    "id": "8fa1fce62a4a",
