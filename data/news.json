@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T14:35:19Z",
+ "updated": "2026-12-10T14:36:01Z",
  "categories": [
   {
    "key": "big",
@@ -403,6 +403,20 @@
    "ar_title": "سامسونج وفيرايزون تطلقان مواقع شبكة vRAN من الجيل الجديد",
    "ar_summary": "أعلنت سامسونج وفيرايزون إطلاق مواقع تجارية تعمل بتقنية vRAN من سامسونج المبنية على معالج Intel Xeon 6 بما يصل إلى 72 نواة. توفر الشبكة سعة أكبر وكفاءة طاقة أعلى مع دعم الاستدلال والتدريب بالذكاء الاصطناعي.",
    "ai": true
+  },
+  {
+   "id": "8565ccf5e906",
+   "company": "microsoft",
+   "kind": "blog",
+   "title": "AI on pointe: How Dutch National Opera & Ballet is aiming to help more people experience the magic of Swan Lake",
+   "summary": "The post AI on pointe: How Dutch National Opera & Ballet is aiming to help more people experience the magic of Swan Lake appeared first on Source .",
+   "url": "https://news.microsoft.com/source/emea/features/ai-on-pointe-how-dutch-national-opera-ballet-is-aiming-to-help-more-people-experience-the-magic-of-swan-lake/",
+   "image": "https://news.microsoft.com/source/emea/wp-content/uploads/2026/12/export_v1.00_01_13_05.Still009-scaled.jpg",
+   "published": "2026-12-10T14:29:42Z",
+   "found": "2026-12-10T14:36:01Z",
+   "importance": 0,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "26704865ba4f",
@@ -15483,25 +15497,6 @@
    "ar_detail": true,
    "ar_title": "واجهة مقاييس Copilot تكشف فجوات القياس عن بُعد وإصدارات الأدوات",
    "ar_summary": "تُظهر واجهة مقاييس استخدام Copilot الآن المستخدمين الذين تغيب عنهم بيانات القياس عن بُعد أو يستخدمون إصدارات من المحررات أو الإضافات أقل من الحد الأدنى المطلوب.",
-   "ai": true
-  },
-  {
-   "id": "c16682570e63",
-   "company": "manus",
-   "kind": "blog",
-   "title": "Best AI Tools for Game Development in 2026: Our Top 10 Picks",
-   "summary": "Discover the 10 best AI tools for game development in 2026. Compare features, pricing, and use cases for coding, game art, animation, and more.",
-   "url": "https://manus.im/blog/best-ai-tools-for-game-development",
-   "image": "https://files.manuscdn.com/assets/dashboard/materials/2026/11/05/d179abc4c89794222e5c4dbe1d799451820825f7c8db0b96cbc7e7775a44451c.webp",
-   "published": "2026-11-06T00:00:00Z",
-   "found": "2026-11-06T07:50:09Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "أفضل أدوات الذكاء الاصطناعي لتطوير الألعاب في 2026: اختياراتنا العشرة",
-   "ar_summary": "مقال من Manus يستعرض 10 أدوات ذكاء اصطناعي لتطوير الألعاب تشمل البرمجة والرسوميات والرسوم المتحركة والصوت.",
    "ai": true
   }
  ]
