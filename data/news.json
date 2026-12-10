@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T19:58:51Z",
+ "updated": "2026-12-10T20:07:16Z",
  "categories": [
   {
    "key": "big",
@@ -1105,6 +1105,36 @@
    "ar_title": "Hugging Face: تسريع تطوير Color التجريبي باستخدام نماذج مفتوحة",
    "ar_summary": "تشرح المقالة كيف بنت Color مساعدها الصوتي اعتمادًا على إطار الكلام-إلى-كلام من Hugging Face ونماذج مفتوحة. يتيح التصميم المرن ضبط توقيت رد المساعد وطريقة نطقه.",
    "ai": true
+  },
+  {
+   "id": "59b10a31fb67",
+   "company": "apple",
+   "kind": "blog",
+   "title": "Knack: Sample-Efficient On-the-Job Learning for Fixed-Option and Ranking Tasks",
+   "summary": "Small language models rarely run production decisions because they trail large models without fine-tuning. Yet parameter count mainly limits knowledge and single-pass depth limits multi-step reasoning. For classification, tagging and reranking, a 0.8B model’s pretrained features already suffice and need only supervision. We present Knack (Qwen3.5-0.8B), which learns online while serving inputs…",
+   "url": "https://machinelearning.apple.com/research/knack-sample-efficient-learning",
+   "image": "https://mlr.cdn-apple.com/media/Home_1200x630_48225d82e9.png",
+   "published": "2026-12-10T00:00:00Z",
+   "found": "2026-12-10T20:07:16Z",
+   "importance": 1,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
+   "id": "240e02f54c17",
+   "company": "apple",
+   "kind": "blog",
+   "title": "ASTRA-bench: Evaluating Tool-Use Agent Reasoning and Action Planning with Personal User Context",
+   "summary": "Next-generation AI must manage vast personal data, diverse tools, and multi-step reasoning, yet most benchmarks remain context-free and single-turn. We present ASTRA-bench (Assistant Skills in Tool-use, Reasoning & Action-planning), a benchmark that uniquely unifies time-evolving personal context with an interactive toolbox and complex user intents. Our event-driven pipeline generates 2,413…",
+   "url": "https://machinelearning.apple.com/research/astra-bench",
+   "image": "https://mlr.cdn-apple.com/media/Home_1200x630_48225d82e9.png",
+   "published": "2026-12-10T00:00:00Z",
+   "found": "2026-12-10T20:07:16Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "8fa1fce62a4a",
@@ -15467,44 +15497,6 @@
    "ar_detail": true,
    "ar_title": "ما هي نقطة نهاية API؟ دليل للبرمجيات المتصلة",
    "ar_summary": "مقال تعليمي من ElevenLabs يشرح مفهوم نقطة نهاية API وكيفية عمل الطلبات والاستجابات وطرق HTTP الشائعة وكيفية اختبارها وتأمينها، مع أمثلة من ElevenAPI.",
-   "ai": true
-  },
-  {
-   "id": "44850ac5c455",
-   "company": "lovable",
-   "kind": "blog",
-   "title": "How we moved our frontend off Firestore and built Lovable Realtime | Lovable",
-   "summary": "How we replaced frontend Firestore listeners with a Go and NATS realtime service, with reactive authorization, server-shaped payloads, and 2.06 million live subscriptions.",
-   "url": "https://lovable.dev/blog/lovable-realtime-service",
-   "image": "https://assets.lovable.dev/content/news/covers/lovable-realtime-2026-v2.png",
-   "published": "2026-11-09T11:49:59Z",
-   "found": "2026-11-09T11:49:59Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "كيف نقلت Lovable واجهتها الأمامية من Firestore وبنت خدمة Lovable Realtime",
-   "ar_summary": "شرحت Lovable كيف استبدلت مستمعي Firestore في الواجهة الأمامية بخدمة زمن حقيقي مبنية بلغة Go وNATS، مع تفويض تفاعلي ودعم لأكثر من مليوني اشتراك مباشر.",
-   "ai": true
-  },
-  {
-   "id": "57a8ba0d5522",
-   "company": "nvidia",
-   "kind": "blog",
-   "title": "NVIDIA Announces New Planned Investments in Korean Startups at the MSIT-NVIDIA AI Startup Partnership Forum",
-   "summary": "Korea’s Ministry of Science and ICT and NVIDIA hosted the MSIT-NVIDIA AI Startup Partnership Forum at COEX. Ryu Je-myung, vice minister of science and ICT, joined NVIDIA leaders to meet with over 20 Korean startups across foundation models, physical AI, AI infrastructure and AI semiconductors. NVIDIA also announced an investment in Korean startup Point2, with […]",
-   "url": "https://blogs.nvidia.com/blog/korean-startup-investments-msit/",
-   "image": "https://blogs.nvidia.com/wp-content/uploads/2026/11/korea-startups-msit-1920x1080-1.jpg",
-   "published": "2026-11-09T08:00:53Z",
-   "found": "2026-11-09T08:10:28Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "NVIDIA تعلن استثمارات جديدة مخططة في شركات ناشئة كورية خلال منتدى الشراكة مع وزارة العلوم الكورية",
-   "ar_summary": "استضافت وزارة العلوم وتكنولوجيا المعلومات الكورية وNVIDIA منتدى للشراكة مع الشركات الناشئة في مجال الذكاء الاصطناعي، وأعلنت NVIDIA استثمارها في شركة Point2 مع استثمارات مخططة في Motif Technologies وRLWRLD وUpstage.",
    "ai": true
   }
  ]
