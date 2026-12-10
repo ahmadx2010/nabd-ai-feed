@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T21:02:11Z",
+ "updated": "2026-12-10T21:30:19Z",
  "categories": [
   {
    "key": "big",
@@ -909,7 +909,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "OpenAI تنشر معلومات خصوصية إضافية للمستخدمين في أستراليا",
+   "ar_summary": "نشرت OpenAI توضيحاً لمستخدميها الأستراليين حول كيفية استخدام برامجها الآلية لبياناتهم الشخصية لإدارة الحسابات وتخصيص الخدمات، تماشياً مع قانون الخصوصية الأسترالي.",
+   "ai": true
   },
   {
    "id": "9e582ed74f04",
@@ -1020,7 +1024,11 @@
    "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "OpenAI تطلق CryoAnalysisBench: GPT-6.2 Astra يعيد بناء البنى الجزيئية بمستوى يقارب الخبراء",
+   "ar_summary": "طوّرت OpenAI بالتعاون مع Ligo Biosciences اختبار CryoAnalysisBench المكوّن من 100 مهمة في المجهر الإلكتروني بالتبريد. وأظهر GPT-6.2 Astra نتائج تقارب أو تطابق أداء الخبراء في بعض البنى الأبسط.",
+   "ai": true
   },
   {
    "id": "a6ddb3058b45",
