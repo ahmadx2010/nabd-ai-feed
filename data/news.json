@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T02:25:05Z",
+ "updated": "2026-12-10T04:59:31Z",
  "categories": [
   {
    "key": "big",
@@ -385,6 +385,21 @@
   }
  },
  "items": [
+  {
+   "id": "328804be2c1e",
+   "company": "elevenlabs",
+   "kind": "blog",
+   "title": "How the San Francisco Giants use ElevenCreative to create custom sponsorship mockups",
+   "summary": "The San Francisco Giants partnerships team uses Flows in ElevenCreative to create signage mockups for about 200 brands.",
+   "url": "https://elevenlabs.io/blog/san-francisco-giants",
+   "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/42h8e0dkj0q-giants-blog-cover-16x9.webp",
+   "published": "2026-12-10T12:00:00Z",
+   "found": "2026-12-10T04:59:31Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
   {
    "id": "9e582ed74f04",
    "company": "elevenlabs",
@@ -15482,25 +15497,6 @@
    "ar_detail": true,
    "ar_title": "الوكلاء الذكيون يتجهون نحو العمل غير المتزامن",
    "ar_summary": "مقال على مدونة LangChain يتناول توجه وكلاء الذكاء الاصطناعي نحو العمل بشكل غير متزامن.",
-   "ai": true
-  },
-  {
-   "id": "e8438a23dbcf",
-   "company": "nvidia",
-   "kind": "blog",
-   "title": "Vera Delivers the Best of Both Worlds: Highest Throughput and Fastest Agents",
-   "summary": "AI agents do more than generate answers. They search for information, query databases, write and test code and take action. Each of those steps relies on a CPU, with agents moving between GPU reasoning and CPU execution throughout a task. As businesses put more agents to work, AI factories need CPUs that can execute those […]",
-   "url": "https://blogs.nvidia.com/blog/vera-cpu-highest-throughput-fastest-agents/",
-   "image": "https://blogs.nvidia.com/wp-content/uploads/2026/11/tech-blog-cpu-architecture-angled-vera-rack-5769445-1920x1080-1.png",
-   "published": "2026-11-05T20:00:41Z",
-   "found": "2026-11-05T20:05:33Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "معالج NVIDIA Vera يجمع أعلى إنتاجية وأسرع أداء للوكلاء الأذكياء",
-   "ar_summary": "تقول NVIDIA إن معالجها Vera يوفر سرعة عالية للوكلاء الأذكياء مع كفاءة أعلى في استهلاك الطاقة مقارنة بمعالجات x86. وتشير إلى بدء شركاء مثل Perplexity استخدامه.",
    "ai": true
   }
  ]
