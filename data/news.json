@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T07:44:30Z",
+ "updated": "2026-12-10T08:02:16Z",
  "categories": [
   {
    "key": "big",
@@ -441,6 +441,21 @@
    "ar_title": "Urban Company تضاعف دعم شركائها ست مرات بفضل وكلاء الصوت من ElevenLabs",
    "ar_summary": "تحل وكلاء الذكاء الاصطناعي الصوتيون المبنيون على ElevenLabs نحو 86% من استفسارات خدمة العملاء و55% من استفسارات تجربة الشركاء لدى Urban Company، منصة الخدمات المنزلية.",
    "ai": true
+  },
+  {
+   "id": "75ed641f9f7d",
+   "company": "bfl",
+   "kind": "blog",
+   "title": "A note from the team: Black Forest Labs acquires mimic robotics",
+   "summary": "Black Forest Labs has acquired mimic robotics, the Zurich-based full-stack robot learning company, and we couldn't be happier to welcome an exceptional team as we extend our work into the physical world.",
+   "url": "https://bfl.ai/blog/black-forest-labs-acquires-mimic-robotics",
+   "image": "https://bfl.ai/api/og/blog/black-forest-labs-acquires-mimic-robotics",
+   "published": "2026-12-10T08:00:00Z",
+   "found": "2026-12-10T08:02:16Z",
+   "importance": 2,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "a6ddb3058b45",
@@ -15483,25 +15498,6 @@
    "ar_detail": true,
    "ar_title": "الذكاء الاصطناعي يسرّع اكتشاف الثغرات الأمنية في Windows وإصلاحها",
    "ar_summary": "تعلن مايكروسوفت أنها توظف الذكاء الاصطناعي لاكتشاف ثغرات Windows وإصلاحها مبكرًا، مع نشر معلومات الإصلاحات بسرعة وتعزيز أنظمة نشر التحديثات.",
-   "ai": true
-  },
-  {
-   "id": "5d4f7dc67c88",
-   "company": "elevenlabs",
-   "kind": "blog",
-   "title": "Give your Unity NPCs a voice with ElevenAgents",
-   "summary": "The ElevenAgents Unity SDK connects your Unity scene to a voice agent. See what it does, where it runs, and how to start.",
-   "url": "https://elevenlabs.io/blog/unity-sdk-release",
-   "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/hmnalk0cbgt-unity-16-9.webp",
-   "published": "2026-11-05T20:44:00Z",
-   "found": "2026-11-06T15:36:09Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "ElevenLabs تطلق Unity SDK لمنح شخصيات الألعاب أصواتاً عبر ElevenAgents",
-   "ar_summary": "أطلقت ElevenLabs حزمة ElevenAgents Unity SDK التي تربط مشاهد Unity بوكيل صوتي، ما يتيح للاعبين التحدث مع الشخصيات بصوتهم مباشرة.",
    "ai": true
   }
  ]
