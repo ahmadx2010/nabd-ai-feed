@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T18:07:39Z",
+ "updated": "2026-12-10T18:16:47Z",
  "categories": [
   {
    "key": "big",
@@ -414,6 +414,36 @@
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Skills_Blog_Thumbnail.max-600x600.format-webp.webp",
    "published": "2026-12-10T18:00:00Z",
    "found": "2026-12-10T18:07:39Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
+   "id": "0cac06b68588",
+   "company": "copilot",
+   "kind": "blog",
+   "title": "View and remove organization access to your npm packages",
+   "summary": "You can now view and remove organization access from a new Organizations section in your package settings on npmjs.com. This section is available if you maintain an npm package and have access grante… The post View and remove organization access to your npm packages appeared first on The GitHub Blog .",
+   "url": "https://blog.github.com/changelog/2026-12-10-view-and-remove-organization-access-to-your-npm-packages/",
+   "image": "https://blog.github.com/changelog-social/improvements.jpg",
+   "published": "2026-12-10T17:57:14Z",
+   "found": "2026-12-10T18:16:47Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
+   "id": "1e0058fde12f",
+   "company": "copilot",
+   "kind": "blog",
+   "title": "GitHub Desktop 4.0: Copilot-assisted and per-account commits",
+   "summary": "GitHub Desktop 4.0 is here, with two big changes to how you commit: each account gets its own commit identity, and GitHub Copilot groups your changes into focused commits for you. The post GitHub Desktop 4.0: Copilot-assisted and per-account commits appeared first on The GitHub Blog .",
+   "url": "https://blog.github.com/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/",
+   "image": "https://blog.github.com/media/changelog/github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/header.png",
+   "published": "2026-12-10T17:56:49Z",
+   "found": "2026-12-10T18:16:47Z",
    "importance": 0,
    "detail": true,
    "fetched": true,
@@ -15456,44 +15486,6 @@
    "ar_detail": true,
    "ar_title": "Claude Fable 5.2 متاح الآن في Devin ويتصدر اختبار FrontierCode 2.0",
    "ar_summary": "أصبح Claude Fable 5.2 متاحاً في Devin، وحقق المركز الأول في اختبار FrontierCode 2.0 بنسبة 49.1% مقابل 32.4% لـ Fable 5.1.",
-   "ai": true
-  },
-  {
-   "id": "9709ee9b2939",
-   "company": "nvidia",
-   "kind": "blog",
-   "title": "A Message to Our Company",
-   "summary": "I owe my family and all of you an apology. I was unfaithful to my wife. My actions hurt her and our children. There is no excuse for what I did. I am deeply sorry. Throughout my life, my ...",
-   "url": "https://nvidianews.nvidia.com/news/a-message-to-our-company",
-   "image": "https://iprsoftwaremedia.com/219/files/202512/692f56983d6332f89cbbc58b_nvidia-logo-horiz-wht-16x9/nvidia-logo-horiz-wht-16x9_thmb.png?v=44a60e3f-c4e5-4d8a-879f-ec5121ad6f4b",
-   "published": "2026-11-08T21:02:00Z",
-   "found": "2026-11-08T21:12:35Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "رسالة اعتذار من الرئيس التنفيذي لشركة NVIDIA إلى الموظفين والعائلة",
-   "ar_summary": "نشرت NVIDIA رسالة يعتذر فيها رئيسها التنفيذي عن خيانة زوجية، ويؤكد التزامه بالشركة وتعاونه الكامل مع تحقيق مستقل أطلقه مجلس الإدارة بشأن مخاوف تتعلق بالأمن القومي أوردتها تقارير إخبارية.",
-   "ai": true
-  },
-  {
-   "id": "a24fdfddefa6",
-   "company": "nvidia",
-   "kind": "blog",
-   "title": "Statement from NVIDIA Board of Directors",
-   "summary": "The NVIDIA Board is initiating an independent investigation in light of recent reporting that founder and CEO Jensen Huang has been the target of a foreign intelligence effort. A committee of ...",
-   "url": "https://nvidianews.nvidia.com/news/statement-from-nvidia-board-of-directors",
-   "image": null,
-   "published": "2026-11-08T20:00:00Z",
-   "found": "2026-11-08T20:08:55Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "مجلس إدارة NVIDIA يفتح تحقيقًا مستقلًا بعد تقارير عن استهداف جنسن هوانغ من جهة استخباراتية أجنبية",
-   "ar_summary": "أعلن مجلس إدارة NVIDIA بدء تحقيق مستقل على خلفية تقارير تفيد بأن مؤسس الشركة ورئيسها التنفيذي جنسن هوانغ كان هدفًا لجهد استخباراتي أجنبي. وتشرف على التحقيق لجنة من المديرين المستقلين.",
    "ai": true
   }
  ]
