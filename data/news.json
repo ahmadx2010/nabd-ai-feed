@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T19:13:05Z",
+ "updated": "2026-12-10T19:21:26Z",
  "categories": [
   {
    "key": "big",
@@ -403,6 +403,35 @@
    "ar_title": "سامسونج وفيرايزون تطلقان مواقع شبكة vRAN من الجيل الجديد",
    "ar_summary": "أعلنت سامسونج وفيرايزون إطلاق مواقع تجارية تعمل بتقنية vRAN من سامسونج المبنية على معالج Intel Xeon 6 بما يصل إلى 72 نواة. توفر الشبكة سعة أكبر وكفاءة طاقة أعلى مع دعم الاستدلال والتدريب بالذكاء الاصطناعي.",
    "ai": true
+  },
+  {
+   "id": "d144f5d457de",
+   "company": "huggingface",
+   "kind": "blog",
+   "title": "The Open Data Behind Nemotron Models",
+   "summary": "",
+   "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+   "image": "https://cdn-uploads.huggingface.co/production/uploads/68d2fec8856b85d927e44d32/bYDLlZ7wNENkPPLdi-NfX.png",
+   "published": "2026-12-10T19:15:09Z",
+   "found": "2026-12-10T19:21:26Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
+   "id": "a1eaaa368f55",
+   "company": "openai",
+   "kind": "video",
+   "title": "You & dot.",
+   "summary": "Meet your dot in ChatGPT— it can help you with just about anything. Available now to Plus, Pro, Business, and Enterprise users in ChatGPT.",
+   "url": "https://www.youtube.com/watch?v=yMjaeaVdmm8",
+   "image": "https://i2.ytimg.com/vi/yMjaeaVdmm8/hqdefault.jpg",
+   "published": "2026-12-10T19:07:27Z",
+   "found": "2026-12-10T19:21:26Z",
+   "importance": 0,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "ce12b257dd3a",
@@ -817,7 +846,9 @@
    "ar_detail": true,
    "ar_title": "Perplexity تضيف المتصفح إلى واجهة Agent API",
    "ar_summary": "أصبح بإمكان الوكلاء في واجهة Agent API من Perplexity استخدام متصفح Chromium للوصول إلى صفحات لا تصلها أدوات البحث والجلب، وقراءتها كنص.",
-   "ai": true
+   "ai": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "9e582ed74f04",
@@ -15464,44 +15495,6 @@
    "ar_detail": true,
    "ar_title": "CodeRabbit توسّع تطوير البرمجيات الوكيلي وتسلّم أكثر بـ20 ضعفاً",
    "ar_summary": "تستخدم CodeRabbit نماذج OpenAI للتحكم في الشيفرة المولّدة بالذكاء الاصطناعي وبناء الثقة بها، وCodex لشحن برمجيات أكثر بـ20 ضعفاً بنفس فريق الهندسة.",
-   "ai": true
-  },
-  {
-   "id": "dc742b2cbd8f",
-   "company": "nvidia",
-   "kind": "blog",
-   "title": "Korea Advances Physical AI Across Industries With NVIDIA",
-   "summary": "Tapping into the country’s strengths in manufacturing and engineering, NVIDIA is helping advance Korea’s physical AI ecosystem. The country’s industry leaders are applying accelerated computing, AI and simulation to everything from semiconductor manufacturing to robotics and autonomous vehicles. These efforts are helping bring physical AI from development into real-world production. Samsung…",
-   "url": "https://blogs.nvidia.com/blog/korea-physical-ai-ecosystem/",
-   "image": "https://blogs.nvidia.com/wp-content/uploads/2026/11/omniverse-overall-ai-day-seoul-1920x1080-1.jpeg",
-   "published": "2026-11-09T05:00:40Z",
-   "found": "2026-11-09T05:07:48Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "كوريا تعزز الذكاء الاصطناعي المادي في مختلف الصناعات بالتعاون مع NVIDIA",
-   "ar_summary": "تساعد NVIDIA في دفع منظومة الذكاء الاصطناعي المادي في كوريا، من تصنيع أشباه الموصلات إلى الروبوتات والمركبات ذاتية القيادة، مع أمثلة من سامسونج وKakao Mobility.",
-   "ai": true
-  },
-  {
-   "id": "741e635ddb78",
-   "company": "nvidia",
-   "kind": "blog",
-   "title": "Korea’s AI Ecosystem Advances and Secures Agentic AI With NVIDIA",
-   "summary": "As AI agents take on more work, they need capable open models and security that advances alongside them. Hyundai Motor Group is exploring NVIDIA NemoClaw blueprints and the NVIDIA OpenShell runtime, while AIM Intelligence is integrating its Starfort platform with NVIDIA OpenShell to support secure AI agents for employee productivity and enterprise workflows. A key […]",
-   "url": "https://blogs.nvidia.com/blog/korea-secure-agentic-ai/",
-   "image": "https://blogs.nvidia.com/wp-content/uploads/2026/11/korea-agentic-ai-1920x1080-1.jpg",
-   "published": "2026-11-09T05:00:39Z",
-   "found": "2026-11-09T05:07:48Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "منظومة الذكاء الاصطناعي الكورية تطور وتؤمّن الوكلاء الأذكياء مع NVIDIA",
-   "ar_summary": "تستكشف Hyundai Motor Group أدوات NemoClaw وOpenShell من NVIDIA، وتدمج AIM Intelligence منصة Starfort مع OpenShell لتأمين الوكلاء. كما تتيح LG AI Research واجهة API لنموذج K-EXAONE-2.5.",
    "ai": true
   }
  ]
