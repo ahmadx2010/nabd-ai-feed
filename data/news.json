@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T13:59:32Z",
+ "updated": "2026-12-10T14:08:43Z",
  "categories": [
   {
    "key": "big",
@@ -385,6 +385,21 @@
   }
  },
  "items": [
+  {
+   "id": "89cbd19b0617",
+   "company": "samsung",
+   "kind": "blog",
+   "title": "Verizon and Samsung Launch Sites With Next-Generation vRAN",
+   "summary": "Samsung Electronics and Verizon today announced the successful launch of commercial sites using Samsung’s virtualized RAN (vRAN) powered by the Intel Xeon 6 SoC featuring up to 72 cores. The deployment underscores Verizon’s commitment to advancing its software-driven network through Samsung’s vRAN, delivering greater capacity and energy efficiency while enabling native AI inference and training…",
+   "url": "https://news.samsung.com/global/verizon-and-samsung-launch-sites-with-next-generation-vran",
+   "image": "https://img.global.news.samsung.com/global/wp-content/uploads/2026/12/08173706/Samsung-Network-Solutions-Verizon-Next-Generation-vRAN_Thumb932-728x410.jpg",
+   "published": "2026-12-10T23:00:00Z",
+   "found": "2026-12-10T14:08:43Z",
+   "importance": 2,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
   {
    "id": "59e896b56ef6",
    "company": "deepmind",
@@ -15479,24 +15494,6 @@
    "ar_detail": true,
    "ar_title": "اللهجتان المصرية والنيجيرية للإنجليزية تنضمان إلى لوحة Open ASR Leaderboard",
    "ar_summary": "أعلنت Hugging Face عن تعاون مع Liva AI لإضافة بيانات خاصة جديدة بلهجتين إنجليزيتين، المصرية والنيجيرية، إلى لوحة تقييم التعرف على الكلام Open ASR Leaderboard.",
-   "ai": true
-  },
-  {
-   "id": "cfd4354afa14",
-   "company": "openai",
-   "kind": "blog",
-   "title": "Measuring how AI agents handle everyday wet-lab science",
-   "summary": "OpenAI introduces BioBasicsBench, a 100-task benchmark measuring how well AI agents interpret raw experimental data and handle everyday wet-lab science.",
-   "url": "https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science",
-   "image": null,
-   "published": "2026-11-06T00:00:00Z",
-   "found": "2026-11-06T19:16:04Z",
-   "importance": 1,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "OpenAI تقيس أداء وكلاء الذكاء الاصطناعي في أعمال المختبرات البيولوجية اليومية",
-   "ar_summary": "قدمت OpenAI معيار BioBasicsBench، وهو اختبار من 100 مهمة يقيس قدرة وكلاء الذكاء الاصطناعي على تفسير البيانات التجريبية الخام والتعامل مع أعمال المختبرات البيولوجية اليومية.",
    "ai": true
   }
  ]
