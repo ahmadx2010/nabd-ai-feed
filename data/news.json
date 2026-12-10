@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T14:08:43Z",
+ "updated": "2026-12-10T14:26:54Z",
  "categories": [
   {
    "key": "big",
@@ -396,6 +396,21 @@
    "published": "2026-12-10T23:00:00Z",
    "found": "2026-12-10T14:08:43Z",
    "importance": 2,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
+   "id": "26704865ba4f",
+   "company": "openai",
+   "kind": "blog",
+   "title": "Honoring human rights defenders",
+   "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+   "url": "https://openai.com/index/honoring-human-rights-defenders",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/Xdmtv5tdXIocz3bPm5yfj/5edcd08c885e9947fdc6349dfeedd7a9/honoring-human-rights-defenders-social.png?w=1600&h=900&fit=fill",
+   "published": "2026-12-10T14:00:00Z",
+   "found": "2026-12-10T14:26:54Z",
+   "importance": 0,
    "detail": true,
    "fetched": true,
    "img_tried": true
@@ -15475,25 +15490,6 @@
    "ar_detail": true,
    "ar_title": "أفضل أدوات الذكاء الاصطناعي لتطوير الألعاب في 2026: اختياراتنا العشرة",
    "ar_summary": "مقال من Manus يستعرض 10 أدوات ذكاء اصطناعي لتطوير الألعاب تشمل البرمجة والرسوميات والرسوم المتحركة والصوت.",
-   "ai": true
-  },
-  {
-   "id": "82196d4ece0a",
-   "company": "huggingface",
-   "kind": "blog",
-   "title": "Egyptian and Nigerian English join the Open ASR Leaderboard",
-   "summary": "",
-   "url": "https://huggingface.co/blog/open-asr-leaderboard-liva",
-   "image": "https://huggingface.co/blog/assets/open-asr-leaderboard-liva/thumbnail.png",
-   "published": "2026-11-06T00:00:00Z",
-   "found": "2026-11-06T09:58:19Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "اللهجتان المصرية والنيجيرية للإنجليزية تنضمان إلى لوحة Open ASR Leaderboard",
-   "ar_summary": "أعلنت Hugging Face عن تعاون مع Liva AI لإضافة بيانات خاصة جديدة بلهجتين إنجليزيتين، المصرية والنيجيرية، إلى لوحة تقييم التعرف على الكلام Open ASR Leaderboard.",
    "ai": true
   }
  ]
