@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T17:21:46Z",
+ "updated": "2026-12-10T17:41:19Z",
  "categories": [
   {
    "key": "big",
@@ -414,10 +414,14 @@
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_transcribe_bundle__blog-header.width-1300.jpg",
    "published": "2026-12-10T17:06:40Z",
    "found": "2026-12-10T17:12:37Z",
-   "importance": 0,
+   "importance": 2,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "Gemini Transcribe: نموذجان جديدان لتحويل الكلام إلى نص بدقة أعلى",
+   "ar_summary": "أعلنت Google DeepMind نموذجي Gemini Transcribe Live 1 وGemini Transcribe 1 لتفريغ الكلام فوريًا وللتسجيلات الطويلة بدقة أعلى، ومتاحان للمطورين عبر Google AI Studio وGemini API.",
+   "ai": true
   },
   {
    "id": "baf7193e75c1",
@@ -429,10 +433,14 @@
    "image": "https://blogs.nvidia.com/wp-content/uploads/2026/10/Copy-of-nvidia-ov-x-astra-4up-KV-r1-press-4k-r2-scaled.png",
    "published": "2026-12-10T17:00:35Z",
    "found": "2026-12-10T17:21:46Z",
-   "importance": 2,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "كيف يحوّل المطورون أفكارهم إلى محاكاة باستخدام وكلاء الذكاء الاصطناعي المتقدمة مع Omniverse",
+   "ar_summary": "يدمج المطورون نماذج ذكاء اصطناعي متقدمة مثل GPT-6 Astra مع مكتبات NVIDIA Omniverse لبناء تطبيقات محاكاة واستكشاف السيناريوهات وتحسين التصاميم عبر تعليمات بلغة طبيعية.",
+   "ai": true
   },
   {
    "id": "9d186be7421b",
@@ -447,7 +455,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "البدء مع ChatGPT Space",
+   "ar_summary": "فيديو تعليمي من OpenAI يشرح إنشاء صفحات وعروض تفاعلية في ChatGPT Space ومشاركتها والتعاون عليها وربطها بتطبيقات لتحديثها تلقائيًا.",
+   "ai": true
   },
   {
    "id": "e734ce7f6997",
@@ -462,7 +474,11 @@
    "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "تطبيقات متصلة جديدة في Gemini لتفويض مزيد من المهام",
+   "ar_summary": "أطلقت Google أكثر من 70 تطبيقًا متصلًا في Gemini، وتضيف اليوم تطبيقات جديدة في الإنتاجية والأعمال والمنزل والصحة لإنجاز المهام دون التنقل بين التطبيقات.",
+   "ai": true
   },
   {
    "id": "5c32d3a91dda",
@@ -474,10 +490,14 @@
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_transcribe_bundle__blog-.max-600x600.format-webp.webp",
    "published": "2026-12-10T17:00:00Z",
    "found": "2026-12-10T17:12:37Z",
-   "importance": 1,
+   "importance": 2,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "Gemini Transcribe: نموذجان جديدان لتحويل الكلام إلى نص بدقة أعلى",
+   "ar_summary": "أطلقت Google نموذجي Gemini Transcribe Live 1 وGemini Transcribe 1 لتحويل الكلام إلى نص في الوقت الفعلي وللتسجيلات الطويلة، بدقة أعلى ودعم مصطلحات مخصصة، وهما متاحان للمطورين عبر Google AI Studio وGemini API.",
+   "ai": true
   },
   {
    "id": "d6611e3edd57",
@@ -492,7 +512,11 @@
    "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "تحديثات جديدة لأداة SynthID Detector",
+   "ar_summary": "صارت أداة SynthID Detector تفحص بيانات C2PA Content Credentials إلى جانب العلامات المائية SynthID، وأتاحت Google Cloud واجهة Verify AI API للصور بشكل عام.",
+   "ai": true
   },
   {
    "id": "6f49eb95de11",
@@ -504,10 +528,14 @@
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/playgroundbanner.max-600x600.format-webp.webp",
    "published": "2026-12-10T17:00:00Z",
    "found": "2026-12-10T17:12:37Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "توسيع Playground إلى دول ولغات أكثر حول العالم",
+   "ar_summary": "تتوسع منصة Google Playground لبناء ألعاب المتصفح بلا برمجة إلى أكثر من 30 دولة جديدة ودعم أكثر من 40 لغة.",
+   "ai": true
   },
   {
    "id": "3f30a6934e72",
@@ -1105,10 +1133,14 @@
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SearchLive_socialshare.max-600x600.format-webp.webp",
    "published": "2026-12-09T17:00:00Z",
    "found": "2026-12-10T17:12:37Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "Search Live يضيف ردودًا مرئية لمحادثاتك الصوتية",
+   "ar_summary": "بفضل نموذج Gemini 4 Live، يعرض Search Live الآن ردودًا مرئية على الشاشة تكمّل المحادثة الصوتية، وهي متاحة عالميًا على Android وiOS.",
+   "ai": true
   },
   {
    "id": "5a09dc82b646",
