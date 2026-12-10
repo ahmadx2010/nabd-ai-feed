@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T18:44:37Z",
+ "updated": "2026-12-10T18:53:46Z",
  "categories": [
   {
    "key": "big",
@@ -414,6 +414,21 @@
    "image": "https://cdn-uploads.huggingface.co/production/uploads/68e99b690b6572f3d4bd6f92/ihum3Ppz-W7Xaw9zXqfTy.png",
    "published": "2026-12-10T18:37:56Z",
    "found": "2026-12-10T18:44:37Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
+   "id": "6e0c6d0e95f8",
+   "company": "copilot",
+   "kind": "blog",
+   "title": "Issue artifacts are now generally available",
+   "summary": "Issue artifacts are now generally available, giving you a place to attach agent-generated outputs and other important context directly to an issue. By keeping plans, research, links, and visualizatio… The post Issue artifacts are now generally available appeared first on The GitHub Blog .",
+   "url": "https://blog.github.com/changelog/2026-12-10-issue-artifacts-ga/",
+   "image": "https://blog.github.com/media/changelog/issue-artifacts-ga/hero.png",
+   "published": "2026-12-10T18:37:50Z",
+   "found": "2026-12-10T18:53:46Z",
    "importance": 0,
    "detail": true,
    "fetched": true,
@@ -15480,25 +15495,6 @@
    "ar_detail": true,
    "ar_title": "من الرقائق إلى المهارات: NVIDIA وكوريا توسعان التعاون في الذكاء الاصطناعي السيادي",
    "ar_summary": "توسع NVIDIA ووزارة العلوم الكورية تعاونهما ليشمل أشباه الموصلات ومراكز البيانات والمواهب والنماذج والأمان، مع تمهيد لانضمام شركات كورية إلى منظومة NVLink Fusion.",
-   "ai": true
-  },
-  {
-   "id": "e18a5f64b586",
-   "company": "nvidia",
-   "kind": "blog",
-   "title": "NVIDIA Dynamo Recipes Bring Korea’s Leading Open Models to Production",
-   "summary": "NVIDIA is releasing Dynamo-optimized deployment recipes for Korea’s leading open models: A.X K2 from SK Telecom, K-EXAONE 2.0 from LG AI Research, Solar Open 2 from Upstage and Motif-3 from Motif Technologies. As models grow beyond the capacity of a single GPU, they must be split across multiple GPUs, requiring careful coordination of request routing […]",
-   "url": "https://blogs.nvidia.com/blog/nvidia-dynamo-korea-open-models/",
-   "image": "https://blogs.nvidia.com/wp-content/uploads/2026/11/dynamo-korea-ai-day.jpg",
-   "published": "2026-11-09T05:00:00Z",
-   "found": "2026-11-09T05:07:48Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "وصفات NVIDIA Dynamo تجلب النماذج الكورية المفتوحة الرائدة إلى مرحلة الإنتاج",
-   "ar_summary": "أطلقت NVIDIA وصفات نشر محسّنة عبر Dynamo لنماذج كورية مفتوحة هي A.X K2 وK-EXAONE 2.0 وSolar Open 2 وMotif-3. وتعد بأداء يصل إلى ضعف الأداء الافتراضي على وحدات B200.",
    "ai": true
   }
  ]
