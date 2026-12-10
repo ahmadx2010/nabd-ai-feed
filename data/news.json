@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T21:30:19Z",
+ "updated": "2026-12-10T22:15:14Z",
  "categories": [
   {
    "key": "big",
@@ -403,6 +403,21 @@
    "ar_title": "سامسونج وفيرايزون تطلقان مواقع شبكة vRAN من الجيل الجديد",
    "ar_summary": "أعلنت سامسونج وفيرايزون إطلاق مواقع تجارية تعمل بتقنية vRAN من سامسونج المبنية على معالج Intel Xeon 6 بما يصل إلى 72 نواة. توفر الشبكة سعة أكبر وكفاءة طاقة أعلى مع دعم الاستدلال والتدريب بالذكاء الاصطناعي.",
    "ai": true
+  },
+  {
+   "id": "55d125d93b23",
+   "company": "copilot",
+   "kind": "blog",
+   "title": "Update on the May 2026 GitHub security incident",
+   "summary": "We have completed our review of this incident. In this post, we’re sharing the root cause, impact, and what we’re changing. The post Update on the May 2026 GitHub security incident appeared first on The GitHub Blog .",
+   "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
+   "image": "https://blog.github.com/media/blog/update-on-the-may-2026-github-security-incident/header.png",
+   "published": "2026-12-10T22:01:44Z",
+   "found": "2026-12-10T22:15:14Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "502e80a538e4",
@@ -15485,26 +15500,6 @@
    "ar_title": "ElevenLabs تطلق Campaign Manager لإدارة حملات الاتصال الصادر بوكلاء صوتيين",
    "ar_summary": "قدمت ElevenLabs أداة ElevenAgents Campaign Manager التي تدير حملات اتصال صادرة على نطاق واسع، فترفع جهات الاتصال وتحدد النتيجة المطلوبة ويتابع الوكيل كل جهة حتى تحقيقها.",
    "ai": true
-  },
-  {
-   "id": "02a7f5b336ef",
-   "company": "perplexity",
-   "kind": "blog",
-   "title": "Introducing Perplexity Frontier Research",
-   "summary": "Perplexity announced Perplexity Frontier Research, an initiative to openly advance algorithms, models and evaluations with the goal of building an automated research scientist.",
-   "url": "https://www.perplexity.ai/hub/blog/introducing-perplexity-frontier-research",
-   "image": null,
-   "published": "2026-11-09T12:00:00Z",
-   "found": "2026-11-09T16:16:57Z",
-   "importance": 1,
-   "via": "claude",
-   "detail": true,
-   "ar_detail": true,
-   "ar_title": "Perplexity تطلق «Frontier Research» لبناء عالِم أبحاث آلي",
-   "ar_summary": "أعلنت Perplexity عن مبادرة Perplexity Frontier Research لتطوير الخوارزميات والنماذج والتقييمات بشكل مفتوح، بهدف بناء «عالِم أبحاث آلي» قادر على إجراء البحث بنفسه.",
-   "ai": true,
-   "fetched": true,
-   "img_tried": true
   }
  ]
 }
