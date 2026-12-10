@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T20:44:36Z",
+ "updated": "2026-12-10T21:02:11Z",
  "categories": [
   {
    "key": "big",
@@ -897,6 +897,21 @@
    "img_tried": true
   },
   {
+   "id": "869e6acd58c4",
+   "company": "openai",
+   "kind": "blog",
+   "title": "Additional privacy information for Australian users",
+   "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
+   "url": "https://openai.com/policies/au-privacy-information",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/1t85Yg4rJ9rVTzbqKfwkbw/9f15e6f25f6d43706fd5f488d952889b/au-privacy-information-social.png?w=1600&h=900&fit=fill",
+   "published": "2026-12-10T12:00:00Z",
+   "found": "2026-12-10T21:02:11Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
    "id": "9e582ed74f04",
    "company": "elevenlabs",
    "kind": "blog",
@@ -989,6 +1004,21 @@
    "ar_title": "ما هي موارد MCP؟ المكونات والأنواع وطرق البروتوكول",
    "ar_summary": "تشرح Perplexity مفهوم «الموارد» في بروتوكول MCP، وهي أحد المكونات الأساسية الثلاثة إلى جانب الأدوات والمطالبات، ومتى يُفضَّل استخدامها.",
    "ai": true,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
+   "id": "f21ee4ef23ad",
+   "company": "openai",
+   "kind": "blog",
+   "title": "Reconstructing molecular structures with AI",
+   "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
+   "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/5cpdDuGFAF9RnbxGAmqKTr/daaa9e353a4e501bd6f036d2f6834bab/reconstructing-molecular-structures-with-ai-social.png?w=1600&h=900&fit=fill",
+   "published": "2026-12-10T08:00:00Z",
+   "found": "2026-12-10T21:02:11Z",
+   "importance": 1,
+   "detail": true,
    "fetched": true,
    "img_tried": true
   },
@@ -15467,45 +15497,6 @@
    "ai": true,
    "fetched": true,
    "img_tried": true
-  },
-  {
-   "id": "d4c4c889c11b",
-   "company": "perplexity",
-   "kind": "blog",
-   "title": "AI memory: what it is, how it works, and what it stores",
-   "summary": "Perplexity explains how AI assistants save and reuse information from past conversations, the types of memory, the risks, and how to control it.",
-   "url": "https://www.perplexity.ai/hub/blog/ai-memory",
-   "image": null,
-   "published": "2026-11-09T12:00:00Z",
-   "found": "2026-11-09T17:03:02Z",
-   "importance": 0,
-   "via": "claude",
-   "detail": true,
-   "ar_detail": true,
-   "ar_title": "Perplexity تشرح ذاكرة الذكاء الاصطناعي: ما هي وكيف تعمل وماذا تخزّن",
-   "ar_summary": "دليل من Perplexity يشرح كيف تحفظ المساعدات الذكية معلومات من المحادثات السابقة وتعيد استخدامها، وأنواع الذاكرة ومخاطرها وكيفية التحكم بها.",
-   "ai": true,
-   "fetched": true,
-   "img_tried": true
-  },
-  {
-   "id": "c0887ea342e8",
-   "company": "elevenlabs",
-   "kind": "blog",
-   "title": "What is an API endpoint? A guide to connected software",
-   "summary": "Learn what an API endpoint is, how requests and responses work, common HTTP methods, and how to test and secure endpoints, with ElevenAPI examples.",
-   "url": "https://elevenlabs.io/blog/what-is-an-api-endpoint",
-   "image": null,
-   "published": "2026-11-09T12:00:00Z",
-   "found": "2026-11-09T22:40:51Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "ما هي نقطة نهاية API؟ دليل للبرمجيات المتصلة",
-   "ar_summary": "مقال تعليمي من ElevenLabs يشرح مفهوم نقطة نهاية API وكيفية عمل الطلبات والاستجابات وطرق HTTP الشائعة وكيفية اختبارها وتأمينها، مع أمثلة من ElevenAPI.",
-   "ai": true
   }
  ]
 }
