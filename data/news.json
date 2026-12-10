@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T07:07:25Z",
+ "updated": "2026-12-10T07:44:30Z",
  "categories": [
   {
    "key": "big",
@@ -455,7 +455,11 @@
    "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "العمل مع ملفات Word وExcel وPowerPoint داخل تطبيق GitHub Copilot",
+   "ar_summary": "أتاح GitHub لمستخدمي تطبيق Copilot إنشاء وتعديل ملفات Office مباشرة داخل التطبيق، بمعاينة عامة. تفتح الملفات في لوحة بجانب المحادثة ويمكن التعاون عليها لحظيًا.",
+   "ai": true
   },
   {
    "id": "b25cf17518b7",
