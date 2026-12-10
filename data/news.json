@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T00:07:59Z",
+ "updated": "2026-12-10T01:02:17Z",
  "categories": [
   {
    "key": "big",
@@ -916,6 +916,21 @@
    "ar_title": "Hugging Face تطلق recall-eval: مقياس لقدرة ذاكرة وكلاء البرمجة على إيجاد الإجابات",
    "ar_summary": "قدّمت Hugging Face مجموعة بيانات recall-eval لقياس مدى قدرة أدوات الذاكرة على العثور على الإجابات داخل سجلات جلسات وكلاء البرمجة الحقيقية. تضم المجموعة 676 سؤالاً بثلاث لغات مع مُقيِّم جاهز وأداة أساس للمقارنة.",
    "ai": true
+  },
+  {
+   "id": "9f79e153e139",
+   "company": "apple",
+   "kind": "blog",
+   "title": "AI Agents Need Persistent Awareness, Not Just External Memory",
+   "summary": "Agentic AI systems are increasingly expected to operate over long horizons, yet current architectures lack a scalable mechanism for maintaining awareness of past interactions. We formalize awareness of the past as an agent’s ability to condition its behavior on a structured, selective representation of its prior trajectory. This position paper argues that existing approaches based on context…",
+   "url": "https://machinelearning.apple.com/research/persistent-awareness-external-memory",
+   "image": "https://mlr.cdn-apple.com/media/Home_1200x630_48225d82e9.png",
+   "published": "2026-12-09T00:00:00Z",
+   "found": "2026-12-10T01:02:17Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "ed45b1a91146",
@@ -15481,25 +15496,6 @@
    "ar_detail": true,
    "ar_title": "Cult.fit تعزز كفاءتها التشغيلية باستخدام Codex",
    "ar_summary": "تستخدم شركة Cult.fit أداة Codex لمساعدة فرقها في مختلف الوظائف على بناء الأدوات وإنجاز العمل بسرعة أكبر وتغيير طريقة العمل.",
-   "ai": true
-  },
-  {
-   "id": "e8690f74b67f",
-   "company": "huggingface",
-   "kind": "blog",
-   "title": "New NVIDIA Cosmos 3 Open Models for Interactive World Simulation",
-   "summary": "",
-   "url": "https://huggingface.co/blog/nvidia/cosmos-interactive-world-simulation",
-   "image": "https://cdn-uploads.huggingface.co/production/uploads/677c471f8b4c4e271e57eaa5/rtmGVvFdD6JqkjBc26vsp.png",
-   "published": "2026-11-05T19:35:16Z",
-   "found": "2026-11-05T19:38:16Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "نماذج NVIDIA Cosmos 3 المفتوحة الجديدة لمحاكاة العالم التفاعلية",
-   "ar_summary": "أضافت NVIDIA أربع نقاط تحقق مفتوحة الأوزان إلى عائلة Cosmos 3 لتوليد محاكاة تفاعلية ومشاهد قيادة متعددة الحساسات. تخدم النماذج أبحاث الروبوتات والسيارات ذاتية القيادة.",
    "ai": true
   }
  ]
