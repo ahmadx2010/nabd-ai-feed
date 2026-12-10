@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T08:30:30Z",
+ "updated": "2026-12-10T09:24:49Z",
  "categories": [
   {
    "key": "big",
@@ -441,6 +441,21 @@
    "ar_title": "Urban Company تضاعف دعم شركائها ست مرات بفضل وكلاء الصوت من ElevenLabs",
    "ar_summary": "تحل وكلاء الذكاء الاصطناعي الصوتيون المبنيون على ElevenLabs نحو 86% من استفسارات خدمة العملاء و55% من استفسارات تجربة الشركاء لدى Urban Company، منصة الخدمات المنزلية.",
    "ai": true
+  },
+  {
+   "id": "2a964702e794",
+   "company": "huggingface",
+   "kind": "blog",
+   "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+   "summary": "",
+   "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+   "image": "https://cdn-uploads.huggingface.co/production/uploads/6468b319b2321e47d3267049/UlkIoHF8utiV_2uPcieKD.gif",
+   "published": "2026-12-10T09:18:08Z",
+   "found": "2026-12-10T09:24:49Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "75ed641f9f7d",
@@ -15483,25 +15498,6 @@
    "ar_detail": true,
    "ar_title": "Character.AI تعلن تحديثاً بشأن إفلاسها (الفصل 11) وإجراءات بيع أصولها",
    "ar_summary": "أعلنت Character.AI أن محكمة الإفلاس وافقت في 4 نوفمبر 2026 على إجراءات المزايدة لبيع أصولها، مع ترشيح شركة Disney كمشترٍ مبدئي (stalking horse) قابل للمنافسة بعروض أفضل.",
-   "ai": true
-  },
-  {
-   "id": "cc8a3b50b532",
-   "company": "microsoft",
-   "kind": "blog",
-   "title": "AI is speeding up how Windows security flaws are found and fixed",
-   "summary": "The post AI is speeding up how Windows security flaws are found and fixed appeared first on Source .",
-   "url": "https://blogs.windows.com/windowsexperience/2026/11/05/a-new-standard-for-vulnerability-management-in-the-ai-era/",
-   "image": "https://blogs.windows.com/wp-content/uploads/sites/2/2026/11/tn_a-new-standard.png",
-   "published": "2026-11-05T21:09:30Z",
-   "found": "2026-11-05T21:18:50Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "الذكاء الاصطناعي يسرّع اكتشاف الثغرات الأمنية في Windows وإصلاحها",
-   "ar_summary": "تعلن مايكروسوفت أنها توظف الذكاء الاصطناعي لاكتشاف ثغرات Windows وإصلاحها مبكرًا، مع نشر معلومات الإصلاحات بسرعة وتعزيز أنظمة نشر التحديثات.",
    "ai": true
   }
  ]
