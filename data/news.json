@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T15:40:47Z",
+ "updated": "2026-12-10T16:08:03Z",
  "categories": [
   {
    "key": "big",
@@ -403,6 +403,21 @@
    "ar_title": "سامسونج وفيرايزون تطلقان مواقع شبكة vRAN من الجيل الجديد",
    "ar_summary": "أعلنت سامسونج وفيرايزون إطلاق مواقع تجارية تعمل بتقنية vRAN من سامسونج المبنية على معالج Intel Xeon 6 بما يصل إلى 72 نواة. توفر الشبكة سعة أكبر وكفاءة طاقة أعلى مع دعم الاستدلال والتدريب بالذكاء الاصطناعي.",
    "ai": true
+  },
+  {
+   "id": "3f30a6934e72",
+   "company": "google",
+   "kind": "blog",
+   "title": "Our work with the Farm Bureau to support U.S. farmers",
+   "summary": "A barn in a grass field",
+   "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Indiana_Geo.max-600x600.format-webp.webp",
+   "published": "2026-12-10T16:00:00Z",
+   "found": "2026-12-10T16:08:03Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "cf110853a2fa",
@@ -15478,25 +15493,6 @@
    "ar_detail": true,
    "ar_title": "OpenAI تتعاون مع Hacktron لاكتشاف الثغرات في أنظمتها",
    "ar_summary": "أعلنت OpenAI شراكة مع Hacktron لاكتشاف الثغرات الأمنية واختبار الاتصالات مع الخدمات الخارجية وتعزيز الدفاعات باستخدام الذكاء الاصطناعي المتقدم.",
-   "ai": true
-  },
-  {
-   "id": "7c2d10fba037",
-   "company": "manus",
-   "kind": "blog",
-   "title": "10 Best AI Game Makers for Beginners in 2026 (No Coding Needed)",
-   "summary": "Discover the 10 best AI game makers for beginners in 2026. Compare tools and find the right one to build your first game without coding.",
-   "url": "https://manus.im/blog/best-ai-game-makers-for-beginners",
-   "image": "https://files.manuscdn.com/assets/dashboard/materials/2026/11/05/3e7b8d8795dd7d5e2e09a023c25fb804ad373edfd6403ad0d38af8e5697ab1ef.webp",
-   "published": "2026-11-06T07:50:09Z",
-   "found": "2026-11-06T07:50:09Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "أفضل 10 أدوات ذكاء اصطناعي لصناعة الألعاب للمبتدئين في 2026",
-   "ar_summary": "مقال من Manus يقارن بين 10 أدوات لصناعة الألعاب بالذكاء الاصطناعي دون الحاجة إلى برمجة، لمساعدة المبتدئين على بناء لعبتهم الأولى.",
    "ai": true
   }
  ]
