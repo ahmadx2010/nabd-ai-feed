@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T08:02:16Z",
+ "updated": "2026-12-10T08:30:30Z",
  "categories": [
   {
    "key": "big",
@@ -455,7 +455,11 @@
    "importance": 2,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "Black Forest Labs تستحوذ على mimic robotics وتدخل مجال الروبوتات",
+   "ar_summary": "أعلنت Black Forest Labs استحواذها على شركة mimic robotics السويسرية المتخصصة في تعلّم الروبوتات، لتوسّع عملها من المحتوى الرقمي إلى العالم المادي عبر قسم جديد باسم Black Forest Labs Robotics.",
+   "ai": true
   },
   {
    "id": "a6ddb3058b45",
