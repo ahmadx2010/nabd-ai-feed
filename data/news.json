@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T23:39:53Z",
+ "updated": "2026-12-10T00:07:59Z",
  "categories": [
   {
    "key": "big",
@@ -1534,7 +1534,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "Facile.it تفحص 100% من حالات المكتب الخلفي عبر ElevenAgents بدلاً من 10% تقريباً",
+   "ar_summary": "تستخدم منصة Facile.it الإيطالية وكلاء ElevenAgents لإجراء مكالمات تأكيد لكل حالات المكتب الخلفي بعد أن كانت نحو 10% فقط، وتوصل المتصلين في قطاع التأمين بالدعم فوراً.",
+   "ai": true
   },
   {
    "id": "1cf4cebc6bf6",
