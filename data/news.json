@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T19:57:43Z",
+ "updated": "2026-12-10T19:58:51Z",
  "categories": [
   {
    "key": "big",
@@ -414,10 +414,14 @@
    "image": "https://blog.github.com/changelog-social/improvements.jpg",
    "published": "2026-12-10T19:43:04Z",
    "found": "2026-12-10T19:57:43Z",
-   "importance": 1,
+   "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "GitHub تحسّن حالات المشكلات ولوحات المستودعات في المعاينة العامة",
+   "ar_summary": "أطلقت GitHub عدة تحسينات على ميزتي حالات المشكلات (Issue statuses) ولوحات المستودعات بناءً على ملاحظات المستخدمين، منها مزامنة اختيارية مع حقل الحالة في المشروع.",
+   "ai": true
   },
   {
    "id": "a17f8b3538be",
@@ -429,10 +433,14 @@
    "image": "https://blog.github.com/changelog-social/new-releases.jpg",
    "published": "2026-12-10T19:34:24Z",
    "found": "2026-12-10T19:57:43Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "GitHub Copilot يتيح استدعاء الأدوات برمجيًا في معاينة عامة",
+   "ar_summary": "يمكن الآن تفعيل استدعاء الأدوات برمجيًا في Copilot CLI وتطبيق Copilot وCopilot SDK، بحيث يكتب النموذج برنامج JavaScript قصيرًا يربط عدة استدعاءات بدل العودة للنموذج بعد كل أداة.",
+   "ai": true
   },
   {
    "id": "d144f5d457de",
@@ -444,10 +452,14 @@
    "image": "https://cdn-uploads.huggingface.co/production/uploads/68d2fec8856b85d927e44d32/bYDLlZ7wNENkPPLdi-NfX.png",
    "published": "2026-12-10T19:15:09Z",
    "found": "2026-12-10T19:21:26Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "NVIDIA تستعرض البيانات المفتوحة وراء نماذج Nemotron",
+   "ar_summary": "تشرح NVIDIA بيانات التدريب المفتوحة لنماذج Nemotron 3 و3.5 على Hugging Face وكيفية بنائها، مشيرة إلى أن عائلة Nemotron حصلت على 83 من 100 في مؤشر الانفتاح لدى Artificial Analysis.",
+   "ai": true
   },
   {
    "id": "a1eaaa368f55",
@@ -461,7 +473,11 @@
    "found": "2026-12-10T19:21:26Z",
    "importance": 0,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "أنت وdot: مساعدك الشخصي في ChatGPT",
+   "ar_summary": "تقدّم OpenAI ميزة dot في ChatGPT، وهي مساعد يمكنه مساعدتك في أمور كثيرة، ومتاحة الآن لمشتركي Plus وPro وBusiness وEnterprise.",
+   "ai": true
   },
   {
    "id": "ce12b257dd3a",
