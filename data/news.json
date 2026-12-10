@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T22:16:12Z",
+ "updated": "2026-12-10T22:43:07Z",
  "categories": [
   {
    "key": "big",
@@ -1600,6 +1600,21 @@
    "ar_title": "دليل المشترين لحلول الذكاء الاصطناعي الحواري للمؤسسات ووكلاء الصوت",
    "ar_summary": "نشرت ElevenLabs دليلاً يساعد المؤسسات على مقارنة منصات وكلاء الصوت من حيث الدقة والتسعير والتكامل والأمان وقابلية التوسع والعقود.",
    "ai": true
+  },
+  {
+   "id": "03154da48c95",
+   "company": "elevenlabs",
+   "kind": "blog",
+   "title": "ElevenAgents for financial services: build a card dispute agent with Architect",
+   "summary": "Build a banking voice agent to verify cardholders, open disputes, freeze cards, with guardrails, tests and compliance, using ElevenAgents Architect.",
+   "url": "https://elevenlabs.io/blog/build-card-dispute-agent-architect",
+   "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/1a8opvd0ra1-Architect-for-FS.webp",
+   "published": "2026-12-09T12:00:00Z",
+   "found": "2026-12-10T22:43:07Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "b25a9fa28842",
@@ -15484,25 +15499,6 @@
    "ar_detail": true,
    "ar_title": "Meta توسّع حماية حسابات المراهقين عالميًا بتقنية تقدير العمر بالذكاء الاصطناعي",
    "ar_summary": "توسّع Meta تقنية تقدير العمر بالذكاء الاصطناعي عالميًا لوضع ملايين المراهقين الإضافيين على إنستغرام ضمن حماية حسابات المراهقين، حتى لو أدخلوا تاريخ ميلاد لشخص بالغ.",
-   "ai": true
-  },
-  {
-   "id": "278448d5d206",
-   "company": "elevenlabs",
-   "kind": "blog",
-   "title": "ElevenAgents Campaign Manager works every contact to an outcome",
-   "summary": "Run outbound voice campaigns at scale with ElevenAgents. Upload contacts, set policies, and track every call, callback, and outcome in one view.",
-   "url": "https://elevenlabs.io/blog/elevenagents-campaign-manager",
-   "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/8pcszoncytr-YT-Campaign-Manager.webp",
-   "published": "2026-11-09T12:00:00Z",
-   "found": "2026-11-09T15:11:23Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "ElevenLabs تطلق Campaign Manager لإدارة حملات الاتصال الصادر بوكلاء صوتيين",
-   "ar_summary": "قدمت ElevenLabs أداة ElevenAgents Campaign Manager التي تدير حملات اتصال صادرة على نطاق واسع، فترفع جهات الاتصال وتحدد النتيجة المطلوبة ويتابع الوكيل كل جهة حتى تحقيقها.",
    "ai": true
   }
  ]
