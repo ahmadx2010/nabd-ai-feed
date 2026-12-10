@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T15:23:13Z",
+ "updated": "2026-12-10T15:40:47Z",
  "categories": [
   {
    "key": "big",
@@ -648,6 +648,21 @@
    "ar_title": "تقارير مفتوحة وموحّدة لتقييمات «التلاعب الضار» التي أجراها مكتب الذكاء الاصطناعي الأوروبي",
    "ar_summary": "نشرت المفوضية الأوروبية في 9 ديسمبر تقريراً عن تقييم نماذج الذكاء الاصطناعي من حيث التلاعب الضار، وتتاح الآن نتائج ست عشرة من تقييماته بصيغة Every Eval Ever على منصة Evaluation Cards لمراجعتها وإعادة استخدامها.",
    "ai": true
+  },
+  {
+   "id": "349bca1a08cc",
+   "company": "huggingface",
+   "kind": "blog",
+   "title": "Phonon TTS now speaks 15 languages",
+   "summary": "",
+   "url": "https://huggingface.co/blog/phonon-15-languages",
+   "image": "https://huggingface.co/blog/assets/phonon-15-languages/thumbnail.png",
+   "published": "2026-12-10T00:00:00Z",
+   "found": "2026-12-10T15:40:47Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "8fa1fce62a4a",
@@ -15482,25 +15497,6 @@
    "ar_detail": true,
    "ar_title": "أفضل 10 أدوات ذكاء اصطناعي لصناعة الألعاب للمبتدئين في 2026",
    "ar_summary": "مقال من Manus يقارن بين 10 أدوات لصناعة الألعاب بالذكاء الاصطناعي دون الحاجة إلى برمجة، لمساعدة المبتدئين على بناء لعبتهم الأولى.",
-   "ai": true
-  },
-  {
-   "id": "c82cf33cc10c",
-   "company": "manus",
-   "kind": "blog",
-   "title": "How to Build Your First Game with AI: A Step-by-Step Guide",
-   "summary": "Learn how to make your first game without coding. Compare tools, copy starter prompts, and follow a Manus guide to build, test, and publish your game.",
-   "url": "https://manus.im/blog/how-to-build-your-first-game-with-ai",
-   "image": "https://files.manuscdn.com/assets/dashboard/materials/2026/11/06/8aaf268da60fd654ff88b472bf150f1447d410c6a8158ad0616076d28556052b.webp",
-   "published": "2026-11-06T04:00:00Z",
-   "found": "2026-11-06T07:50:09Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "كيف تبني لعبتك الأولى بالذكاء الاصطناعي: دليل خطوة بخطوة",
-   "ar_summary": "دليل من Manus يشرح كيفية صناعة لعبة دون برمجة، مع مقارنة الأدوات وأوامر جاهزة وخطوات البناء والاختبار والنشر.",
    "ai": true
   }
  ]
