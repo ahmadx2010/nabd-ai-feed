@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T14:26:54Z",
+ "updated": "2026-12-10T14:35:19Z",
  "categories": [
   {
    "key": "big",
@@ -395,10 +395,14 @@
    "image": "https://img.global.news.samsung.com/global/wp-content/uploads/2026/12/08173706/Samsung-Network-Solutions-Verizon-Next-Generation-vRAN_Thumb932-728x410.jpg",
    "published": "2026-12-10T23:00:00Z",
    "found": "2026-12-10T14:08:43Z",
-   "importance": 2,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "سامسونج وفيرايزون تطلقان مواقع شبكة vRAN من الجيل الجديد",
+   "ar_summary": "أعلنت سامسونج وفيرايزون إطلاق مواقع تجارية تعمل بتقنية vRAN من سامسونج المبنية على معالج Intel Xeon 6 بما يصل إلى 72 نواة. توفر الشبكة سعة أكبر وكفاءة طاقة أعلى مع دعم الاستدلال والتدريب بالذكاء الاصطناعي.",
+   "ai": true
   },
   {
    "id": "26704865ba4f",
@@ -413,7 +417,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "OpenAI تكرّم المدافعين عن حقوق الإنسان وتشاركهم موارد لاستخدام الذكاء الاصطناعي",
+   "ar_summary": "بمناسبة يوم حقوق الإنسان، شاركت OpenAI موارد للمدافعين عن حقوق الإنسان الذين يستخدمون الذكاء الاصطناعي، تشمل تأمين الحسابات وإدارة البيانات والإبلاغ عن المخاوف.",
+   "ai": true
   },
   {
    "id": "59e896b56ef6",
@@ -425,9 +433,13 @@
    "image": "https://lh3.googleusercontent.com/LRLxiEEuPLUDi2M9RN3Q4FlHLiiT5Fkopb62MESMICuaWPtGDEUdUjohML21wO36hzHdNdfTA8vxArYGFdCyhapMLVnrc-hiOB4Eu9Xzs0WsHeIdOaE=w528-h297-n-nu-rw-lo",
    "published": "2026-12-10T13:59:25Z",
    "found": "2026-12-10T13:59:32Z",
-   "importance": 0,
+   "importance": 1,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "AlphaFold Kinome: رسم خريطة الأسلاك الداخلية للخلية",
+   "ar_summary": "يستخدم AlphaFold Kinome البنية ثلاثية الأبعاد للبروتينات لرسم خريطة توضح كيف ترسل الخلايا الإشارات عبر ست كائنات حية.",
+   "ai": true
   },
   {
    "id": "328804be2c1e",
