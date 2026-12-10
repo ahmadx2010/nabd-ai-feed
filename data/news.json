@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T01:47:57Z",
+ "updated": "2026-12-10T02:25:05Z",
  "categories": [
   {
    "key": "big",
@@ -436,7 +436,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "تقرير توافر GitHub لشهر نوفمبر 2026: انتقال أغلب البنية إلى Azure",
+   "ar_summary": "نشرت GitHub تقرير التوافر الشهري، وسجّل نوفمبر خمس حوادث أدت إلى تراجع الأداء. وأكدت الشركة تقدمها في نقل قواعد بياناتها إلى Azure.",
+   "ai": true
   },
   {
    "id": "8fa1fce62a4a",
