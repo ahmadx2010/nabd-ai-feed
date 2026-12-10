@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T14:36:01Z",
+ "updated": "2026-12-10T15:12:51Z",
  "categories": [
   {
    "key": "big",
@@ -403,6 +403,21 @@
    "ar_title": "سامسونج وفيرايزون تطلقان مواقع شبكة vRAN من الجيل الجديد",
    "ar_summary": "أعلنت سامسونج وفيرايزون إطلاق مواقع تجارية تعمل بتقنية vRAN من سامسونج المبنية على معالج Intel Xeon 6 بما يصل إلى 72 نواة. توفر الشبكة سعة أكبر وكفاءة طاقة أعلى مع دعم الاستدلال والتدريب بالذكاء الاصطناعي.",
    "ai": true
+  },
+  {
+   "id": "cf110853a2fa",
+   "company": "huggingface",
+   "kind": "blog",
+   "title": "Training the next Olmo with Google Cloud TPUs",
+   "summary": "",
+   "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+   "image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/Wk_3rI123oP2lzt2RJjVt.png",
+   "published": "2026-12-10T15:05:52Z",
+   "found": "2026-12-10T15:12:51Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "8565ccf5e906",
@@ -15478,25 +15493,6 @@
    "ar_detail": true,
    "ar_title": "واجهة مقاييس استخدام Copilot تضيف تفاصيل مراجعة الكود ومعدل المعالجة",
    "ar_summary": "أصبحت تقارير مقاييس استخدام Copilot على مستوى المستودعات تُظهر ما يحدث لتعليقات مراجعة الكود من Copilot، ومنها معدل التعليقات التي تعامل معها المطورون.",
-   "ai": true
-  },
-  {
-   "id": "b6de41f0f45e",
-   "company": "copilot",
-   "kind": "blog",
-   "title": "Usage metrics API flags telemetry and version gaps",
-   "summary": "The Copilot usage metrics API now shows which users are missing client telemetry or are running IDE or extension versions below the usage metrics minimums. New per-user fields appear in… The post Usage metrics API flags telemetry and version gaps appeared first on The GitHub Blog .",
-   "url": "https://github.blog/changelog/2026-11-05-usage-metrics-api-flags-telemetry-and-version-gaps",
-   "image": "https://github.blog/wp-content/uploads/2026/11/696868472-6c036efb-44d8-4ca7-babf-92362eeca4f2.jpeg",
-   "published": "2026-11-06T00:08:31Z",
-   "found": "2026-11-06T00:13:09Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "واجهة مقاييس Copilot تكشف فجوات القياس عن بُعد وإصدارات الأدوات",
-   "ar_summary": "تُظهر واجهة مقاييس استخدام Copilot الآن المستخدمين الذين تغيب عنهم بيانات القياس عن بُعد أو يستخدمون إصدارات من المحررات أو الإضافات أقل من الحد الأدنى المطلوب.",
    "ai": true
   }
  ]
