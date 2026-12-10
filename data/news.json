@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T16:26:42Z",
+ "updated": "2026-12-10T16:35:50Z",
  "categories": [
   {
    "key": "big",
@@ -712,6 +712,21 @@
    "image": "https://mlr.cdn-apple.com/media/Home_1200x630_48225d82e9.png",
    "published": "2026-12-10T00:00:00Z",
    "found": "2026-12-10T16:26:42Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
+   "id": "f213d469e569",
+   "company": "huggingface",
+   "kind": "blog",
+   "title": "Accelerating Color’s beta development with open models",
+   "summary": "",
+   "url": "https://huggingface.co/blog/color-speech",
+   "image": "https://huggingface.co/blog/assets/color-speech/thumbnail.png",
+   "published": "2026-12-10T00:00:00Z",
+   "found": "2026-12-10T16:35:50Z",
    "importance": 0,
    "detail": true,
    "fetched": true,
@@ -15475,25 +15490,6 @@
    "ar_detail": true,
    "ar_title": "ElevenLabs تضيف مراجعة بشرية من خبراء التوطين إلى Ads Engine",
    "ar_summary": "أضافت ElevenLabs إلى أداة Ads Engine مراجعة بشرية يجريها خبراء توطين ومختصون في الإبداع، لمساعدة الفرق على إطلاق إعلانات موطّنة ومتوافقة مع هوية العلامة في كل سوق.",
-   "ai": true
-  },
-  {
-   "id": "12839cc6c88c",
-   "company": "elevenlabs",
-   "kind": "blog",
-   "title": "Share your ElevenMusic creations directly to SoundCloud",
-   "summary": "Create a track in ElevenMusic and publish it to SoundCloud in a few clicks. SoundCloud Artist Pro members get 3 months of ElevenMusic free.",
-   "url": "https://elevenlabs.io/blog/soundcloud",
-   "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/7755y4l487u-ElevenMusic_SoundCloud_Integration_Blog_Cover_1600x900--3-.webp",
-   "published": "2026-11-06T12:00:00Z",
-   "found": "2026-11-06T19:43:20Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "شارك أعمالك من ElevenMusic مباشرة على SoundCloud",
-   "ar_summary": "أطلقت ElevenLabs تكاملًا مع SoundCloud يتيح نشر المقاطع المنشأة في ElevenMusic بخطوات قليلة. ويحصل مشتركو SoundCloud Artist Pro على ثلاثة أشهر مجانية من ElevenMusic.",
    "ai": true
   }
  ]
