@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T23:02:09Z",
+ "updated": "2026-12-10T23:38:01Z",
  "categories": [
   {
    "key": "big",
@@ -385,6 +385,36 @@
   }
  },
  "items": [
+  {
+   "id": "4b07cf2a67b7",
+   "company": "elevenlabs",
+   "kind": "blog",
+   "title": "ElevenAgents helps Spring Financial give customers a path to building credit, at 58% lower cost per funded account",
+   "summary": "Spring Financial uses ElevenAgents to guide customers toward qualifying for loans, cutting cost per funded account by 58% and going live in 45 days.",
+   "url": "https://elevenlabs.io/blog/spring-financial",
+   "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/4s3j7abn3ih-elevenlabs-x-spring-financial-cover.webp",
+   "published": "2026-12-15T12:00:00Z",
+   "found": "2026-12-10T23:38:01Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
+   "id": "102aacfefda4",
+   "company": "elevenlabs",
+   "kind": "blog",
+   "title": "UniCredit clients accept offers tailored by ElevenLabs AI agents more than three times the bank's target",
+   "summary": "UniCredit's AI agents on ElevenAgents answer client questions in its mobile app, and clients accept their offers over three times as often as planned.",
+   "url": "https://elevenlabs.io/blog/unicredit",
+   "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/kw1ln684dc-elevenlabs-x-unicredit-cover.webp",
+   "published": "2026-12-11T12:00:00Z",
+   "found": "2026-12-10T23:38:01Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
   {
    "id": "89cbd19b0617",
    "company": "samsung",
@@ -933,6 +963,21 @@
    "ar_title": "OpenAI تنشر معلومات خصوصية إضافية للمستخدمين في أستراليا",
    "ar_summary": "نشرت OpenAI توضيحاً لمستخدميها الأستراليين حول كيفية استخدام برامجها الآلية لبياناتهم الشخصية لإدارة الحسابات وتخصيص الخدمات، تماشياً مع قانون الخصوصية الأسترالي.",
    "ai": true
+  },
+  {
+   "id": "b640cf4694f9",
+   "company": "elevenlabs",
+   "kind": "blog",
+   "title": "How Acorn Insurance put an AI agent on the overnight shift in eight weeks",
+   "summary": "Acorn Insurance built Alex, an out-of-hours AI agent, in eight weeks. On its first night, it answered 573 calls and resolved 209 without an advisor.",
+   "url": "https://elevenlabs.io/blog/acorn-insurance",
+   "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/e561h01exa-acorn-insurance-elevenlabs-cover.webp",
+   "published": "2026-12-10T12:00:00Z",
+   "found": "2026-12-10T23:38:01Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "9e582ed74f04",
@@ -15446,63 +15491,6 @@
    "ar_detail": true,
    "ar_title": "Control Room: نظام مركزي لتتبع وإيقاف أحمال عمل النماذج في بنية OpenAI البحثية",
    "ar_summary": "تشرح OpenAI كيف يتتبع نظام Control Room أحمال عمل النماذج عبر بنيتها البحثية ويمكنه إيقافها سريعاً عند وجود مخاوف تتعلق بالسلامة أو الأمن.",
-   "ai": true
-  },
-  {
-   "id": "7b1451fc786c",
-   "company": "huggingface",
-   "kind": "blog",
-   "title": "Your Experts Have Partners. There's HOPE for Keeping Them Together",
-   "summary": "",
-   "url": "https://huggingface.co/blog/amazon/higher-order-pruning-experts",
-   "image": "https://cdn-uploads.huggingface.co/production/uploads/6ab2f79bd8000a811c648a32/xZT8tg4be3bgZIx2EQS_m.png",
-   "published": "2026-11-09T12:34:29Z",
-   "found": "2026-11-09T12:35:46Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "HOPE: طريقة جديدة من أمازون لتقليص نماذج مزيج الخبراء بتقليم الخبراء المترابطين معًا",
-   "ar_summary": "قدّم باحثو أمازون طريقة HOPE لتقليم الخبراء في نماذج مزيج الخبراء (MoE) تراعي التفاعل بين أزواج الخبراء بدل تقييم كل خبير على حدة. تحقق الطريقة عند تقليم 50% من الخبراء أفضل متوسط ترتيب بين الطرق المقارنة، مع تفوق يصل إلى 6.1% في مهام البرمجة الوكيلية.",
-   "ai": true
-  },
-  {
-   "id": "cf388cc693fb",
-   "company": "lovable",
-   "kind": "blog",
-   "title": "The Radish AI team joins Lovable to scale agentic capabilities for businesses | Lovable",
-   "summary": "Lovable has acquired the team behind Radish AI, an agentic infrastructure platform. Its co-founders join our engineering team in London and Stockholm to build the agent capabilities and infrastructure behind Lovable.",
-   "url": "https://lovable.dev/blog/radish-ai-team-joins-lovable",
-   "image": "https://assets.lovable.dev/content/news/covers/radish-ai-team-joins-lovable.jpg",
-   "published": "2026-11-09T12:26:20Z",
-   "found": "2026-11-09T12:26:20Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "Lovable تستحوذ على فريق Radish AI لتوسيع قدرات الوكلاء للشركات",
-   "ar_summary": "استحوذت Lovable على الفريق المؤسس لمنصة Radish AI المتخصصة في البنية التحتية للوكلاء الذكيين. سينضم المؤسسون إلى فريق الهندسة في لندن وستوكهولم لبناء قدرات الوكلاء في المنصة.",
-   "ai": true
-  },
-  {
-   "id": "f149efa902b7",
-   "company": "meta",
-   "kind": "blog",
-   "title": "Expanding Teen Account Protections to Teens Around the World",
-   "summary": "We’re expanding our AI age-estimation technology globally to place millions more teens in Teen Account protections on Instagram. The post Expanding Teen Account Protections to Teens Around the World appeared first on Meta Newsroom .",
-   "url": "https://about.fb.com/news/2026/11/expanding-teen-account-protections-to-teens-around-the-world/",
-   "image": "https://about.fb.com/wp-content/uploads/2026/11/01_Teen-Account-Protections.jpg",
-   "published": "2026-11-09T12:00:45Z",
-   "found": "2026-11-09T12:08:09Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "Meta توسّع حماية حسابات المراهقين عالميًا بتقنية تقدير العمر بالذكاء الاصطناعي",
-   "ar_summary": "توسّع Meta تقنية تقدير العمر بالذكاء الاصطناعي عالميًا لوضع ملايين المراهقين الإضافيين على إنستغرام ضمن حماية حسابات المراهقين، حتى لو أدخلوا تاريخ ميلاد لشخص بالغ.",
    "ai": true
   }
  ]
