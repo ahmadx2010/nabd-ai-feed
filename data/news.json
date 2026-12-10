@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T13:31:54Z",
+ "updated": "2026-12-10T13:50:55Z",
  "categories": [
   {
    "key": "big",
@@ -528,10 +528,14 @@
    "image": "https://huggingface.co/blog/assets/evaleval-eu-ai-office/thumbnail.png",
    "published": "2026-12-10T00:00:00Z",
    "found": "2026-12-10T13:31:54Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "تقارير مفتوحة وموحّدة لتقييمات «التلاعب الضار» التي أجراها مكتب الذكاء الاصطناعي الأوروبي",
+   "ar_summary": "نشرت المفوضية الأوروبية في 9 ديسمبر تقريراً عن تقييم نماذج الذكاء الاصطناعي من حيث التلاعب الضار، وتتاح الآن نتائج ست عشرة من تقييماته بصيغة Every Eval Ever على منصة Evaluation Cards لمراجعتها وإعادة استخدامها.",
+   "ai": true
   },
   {
    "id": "8fa1fce62a4a",
