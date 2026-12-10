@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T04:59:31Z",
+ "updated": "2026-12-10T05:27:52Z",
  "categories": [
   {
    "key": "big",
@@ -398,7 +398,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "كيف يستخدم فريق سان فرانسيسكو جاينتس ElevenCreative لصنع نماذج لافتات رعاية مخصصة",
+   "ar_summary": "يستخدم فريق الشراكات في سان فرانسيسكو جاينتس أداة Flows في ElevenCreative لإنشاء نماذج بصرية للافتات الرعاية لنحو 200 علامة تجارية.",
+   "ai": true
   },
   {
    "id": "9e582ed74f04",
