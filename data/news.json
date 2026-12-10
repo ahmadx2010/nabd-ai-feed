@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T23:38:01Z",
+ "updated": "2026-12-10T23:48:11Z",
  "categories": [
   {
    "key": "big",
@@ -398,7 +398,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "Spring Financial تخفض تكلفة الحساب الممول 58% بفضل ElevenAgents من ElevenLabs",
+   "ar_summary": "تستخدم شركة Spring Financial الكندية وكلاء ElevenAgents لإرشاد العملاء نحو التأهل للقروض، مما خفّض تكلفة كل حساب ممول بنسبة 58% وأطلق المشروع خلال 45 يوماً.",
+   "ai": true
   },
   {
    "id": "102aacfefda4",
@@ -410,10 +414,14 @@
    "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/kw1ln684dc-elevenlabs-x-unicredit-cover.webp",
    "published": "2026-12-11T12:00:00Z",
    "found": "2026-12-10T23:38:01Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "عملاء UniCredit يقبلون عروض وكلاء ElevenLabs بأكثر من ثلاثة أضعاف هدف البنك",
+   "ar_summary": "وكلاء الذكاء الاصطناعي المبنيون على ElevenAgents في تطبيق UniCredit في بولندا أجابوا عن أكثر من 120 ألف سؤال، وقبل العملاء عروضهم بأكثر من ثلاثة أضعاف المتوقع.",
+   "ai": true
   },
   {
    "id": "89cbd19b0617",
@@ -977,7 +985,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "Acorn Insurance تضع وكيل ذكاء اصطناعي في المناوبة الليلية خلال ثمانية أسابيع",
+   "ar_summary": "بنت Acorn Insurance وكيلاً صوتياً اسمه Alex على ElevenAgents للرد خارج ساعات العمل، وفي ليلته الأولى أجاب عن 573 مكالمة وحلّ 209 منها دون موظف.",
+   "ai": true
   },
   {
    "id": "9e582ed74f04",
