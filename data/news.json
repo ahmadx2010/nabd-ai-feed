@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T22:43:07Z",
+ "updated": "2026-12-10T23:02:09Z",
  "categories": [
   {
    "key": "big",
@@ -1614,7 +1614,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "ElevenAgents للخدمات المالية: بناء وكيل صوتي لنزاعات البطاقات باستخدام Architect",
+   "ar_summary": "دليل خطوة بخطوة من ElevenLabs لبناء وكيل صوتي مصرفي يتحقق من هوية حامل البطاقة ويفتح النزاعات ويجمّد البطاقات، مع ضوابط حماية واختبارات والتزام بالامتثال، باستخدام أداة Architect.",
+   "ai": true
   },
   {
    "id": "b25a9fa28842",
