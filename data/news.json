@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T21:18:24Z",
+ "updated": "2026-12-11T21:27:31Z",
  "categories": [
   {
    "key": "big",
@@ -403,6 +403,21 @@
    "ar_title": "Spring Financial تخفض تكلفة الحساب الممول 58% بفضل ElevenAgents من ElevenLabs",
    "ar_summary": "تستخدم شركة Spring Financial الكندية وكلاء ElevenAgents لإرشاد العملاء نحو التأهل للقروض، مما خفّض تكلفة كل حساب ممول بنسبة 58% وأطلق المشروع خلال 45 يوماً.",
    "ai": true
+  },
+  {
+   "id": "2ec07fa7e26f",
+   "company": "openai",
+   "kind": "video",
+   "title": "Audio and Video Understanding in GPT-6.3 Astra",
+   "summary": "What will you build now that your projects can see and hear? GPT-6.3 Astra brings audio and video understanding to Codex, the Responses API, and the Agents API. Astra can understand how speech, sound, and motion fit together over time. https://openai.com/index/introducing-gpt-6-3-astra/",
+   "url": "https://www.youtube.com/watch?v=DGDYHz6j2-8",
+   "image": "https://i1.ytimg.com/vi/DGDYHz6j2-8/hqdefault.jpg",
+   "published": "2026-12-11T21:07:55Z",
+   "found": "2026-12-11T21:27:31Z",
+   "importance": 2,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "8afb0bb8c485",
@@ -15488,26 +15503,6 @@
    "ar_title": "سدّ فجوة الإرشاد في الذكاء الاصطناعي بالتعليم",
    "ar_summary": "تعرض OpenAI دروسًا مستخلصة من شراكاتها التعليمية في أوروبا والشرق الأوسط وأفريقيا، إلى جانب بحث جديد من ThinkYoung. تركّز النتائج على دعم المعلمين وتعزيز الثقافة الرقمية في الذكاء الاصطناعي وتشجيع التعلم المستقل.",
    "ai": true
-  },
-  {
-   "id": "2d1d2dfcafd9",
-   "company": "perplexity",
-   "kind": "blog",
-   "title": "MCP Architecture: Full Technical Breakdown With Diagrams",
-   "summary": "A technical guide to the Model Context Protocol architecture: hosts, clients, servers, data and transport layers, and security risks.",
-   "url": "https://www.perplexity.ai/hub/blog/mcp-architecture",
-   "image": null,
-   "published": "2026-11-10T09:00:00Z",
-   "found": "2026-11-10T15:55:37Z",
-   "importance": 0,
-   "via": "claude",
-   "detail": true,
-   "ar_detail": true,
-   "ar_title": "Perplexity تشرح بنية MCP بالتفصيل التقني",
-   "ar_summary": "دليل تقني من Perplexity يشرح بنية بروتوكول سياق النموذج MCP، من المضيف والعملاء والخوادم إلى طبقتي البيانات والنقل والمخاطر الأمنية.",
-   "ai": true,
-   "fetched": true,
-   "img_tried": true
   }
  ]
 }
