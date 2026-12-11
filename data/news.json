@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T15:02:10Z",
+ "updated": "2026-12-11T15:03:08Z",
  "categories": [
   {
    "key": "big",
@@ -414,10 +414,14 @@
    "image": "https://lh3.googleusercontent.com/l4xAyNdFqTvf7Gq0-vFFb9rOxZsT83EKtwMwrEHPJZ6lWW6tN64FrGiY75EouIScIGGzc34TLs6oUc65zE5BBb4uKSbocqsRCK16hE8mypUIeQlK2w=w528-h297-n-nu-rw-lo",
    "published": "2026-12-11T14:59:34Z",
    "found": "2026-12-11T15:02:10Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "DeepMind تقدّم نموذجي CANOS-PST وCANOS-Switch لتخفيف ازدحام شبكات الكهرباء",
+   "ar_summary": "كشفت DeepMind عن نموذجين للتعلم الآلي يساعدان مشغّلي الشبكات الكهربائية على تخفيف الازدحام في أجزاء من الثانية. يعتمد النموذجان على إعادة توجيه الكهرباء بدل تعديل إنتاج المحطات المكلف.",
+   "ai": true
   },
   {
    "id": "f769d315430a",
@@ -432,7 +436,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "ماذا يمكن أن يساعدنا الذكاء الاصطناعي في اكتشافه؟",
+   "ar_summary": "حلقة من بودكاست Anthropic تستضيف علماء يحاولون ضغط قرن من التقدم العلمي في عقد واحد بمساعدة الذكاء الاصطناعي، وتروي قصة أحد أوائل اكتشافاتهم.",
+   "ai": true
   },
   {
    "id": "a36a9395b1a0",
@@ -447,7 +455,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "مرحباً بكم في Anthropic",
+   "ar_summary": "حلقة بودكاست تضم حديث التعريف بالشركة الذي يلقيه المؤسس المشارك Jack Clark على الموظفين الجدد، ويؤكد فيه أن Anthropic ليست شركة عادية.",
+   "ai": true
   },
   {
    "id": "370056f87e28",
@@ -462,7 +474,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "داخل Anthropic: بودكاستنا الجديد",
+   "ar_summary": "أطلقت Anthropic بودكاستاً جديداً بعنوان Inside Anthropic يعرّف بالباحثين والمطورين في الشركة ويناقش اكتشافاتهم والنقاشات الدائرة حول بناء الذكاء الاصطناعي بأمان.",
+   "ai": true
   },
   {
    "id": "c57e7530f0df",
