@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T11:04:12Z",
+ "updated": "2026-12-11T11:14:26Z",
  "categories": [
   {
    "key": "big",
@@ -436,7 +436,11 @@
    "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "ElevenLabs تطلق ألبومها الأول بأصوات استعادها الذكاء الاصطناعي",
+   "ar_summary": "أصدرت ElevenLabs «Impact Album, Volume 1» على منصة ElevenMusic، وهو ألبوم لسبعة فنانين يغنّون بأصوات استُعيدت أو أُنشئت بالذكاء الاصطناعي بعد فقدانهم أصواتهم.",
+   "ai": true
   },
   {
    "id": "89cbd19b0617",
