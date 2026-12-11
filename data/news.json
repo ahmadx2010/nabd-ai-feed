@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T00:14:50Z",
+ "updated": "2026-12-11T00:33:03Z",
  "categories": [
   {
    "key": "big",
@@ -1272,6 +1272,21 @@
    "ar_title": "ASTRA-bench من Apple: اختبار لقدرة وكلاء الذكاء الاصطناعي على استخدام الأدوات مع السياق الشخصي",
    "ar_summary": "أطلقت Apple معيار ASTRA-bench لتقييم وكلاء الذكاء الاصطناعي في استخدام الأدوات والتخطيط ضمن سياق شخصي متطور زمنياً. أظهرت النتائج تراجعاً كبيراً في أداء أحدث النماذج عند التعقيد العالي.",
    "ai": true
+  },
+  {
+   "id": "27d1cb96a513",
+   "company": "anthropic",
+   "kind": "blog",
+   "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+   "summary": "We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.",
+   "url": "https://www.anthropic.com/news/risk-report-updates",
+   "image": "https://assets.claude.com/b045a1480ff2256200b6f35aa7ed5cf75a3fda97.jpg",
+   "published": "2026-12-10T00:00:00Z",
+   "found": "2026-12-11T00:33:03Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "8fa1fce62a4a",
@@ -15482,24 +15497,6 @@
    "ar_detail": true,
    "ar_title": "إنفيديا وشركاؤها يكشفون في CoRL كيف تتدرب الروبوتات على المهام الدقيقة داخل المحاكاة",
    "ar_summary": "تقدّم إنفيديا في مؤتمر تعلّم الروبوتات CoRL تقنيات روبوتات مفتوحة جديدة، منها نموذج GR00T 2 للعمل والعالم وأدوات محاكاة ومقاييس أداء. تساعد هذه التقنيات الروبوتات على تعلّم مهام تتطلب لمسة دقيقة مثل محاذاة التروس وتوصيل الكابلات.",
-   "ai": true
-  },
-  {
-   "id": "5d57e1aa0817",
-   "company": "openai",
-   "kind": "blog",
-   "title": "Introducing Control Room: Human control over AI workloads",
-   "summary": "Learn how OpenAI’s Control Room tracks model workloads across our research infrastructure and can rapidly stop them when safety or security concerns arise.",
-   "url": "https://openai.com/index/introducing-control-room",
-   "image": null,
-   "published": "2026-11-09T13:00:00Z",
-   "found": "2026-11-09T21:54:44Z",
-   "importance": 1,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "OpenAI تقدم Control Room: تحكم بشري في أحمال عمل الذكاء الاصطناعي",
-   "ar_summary": "تعرض OpenAI نظام Control Room الذي يتتبع أحمال عمل النماذج عبر بنيتها البحثية التحتية ويستطيع إيقافها بسرعة عند ظهور مخاوف تتعلق بالسلامة أو الأمن.",
    "ai": true
   }
  ]
