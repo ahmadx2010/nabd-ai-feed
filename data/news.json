@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T12:46:03Z",
+ "updated": "2026-12-11T13:21:45Z",
  "categories": [
   {
    "key": "big",
@@ -497,6 +497,21 @@
    "ar_title": "Hugging Face تطلق hf-s3ream لنسخ بيانات بحجم بيتابايت من Amazon S3 إلى Hugging Face Buckets",
    "ar_summary": "أعلنت Hugging Face عن أداة مفتوحة المصدر باسم hf-s3ream تنسخ البيانات الضخمة من حاويات Amazon S3 إلى Hugging Face Storage Buckets مباشرة من سحابة إلى سحابة، دون المرور عبر جهاز المستخدم.",
    "ai": true
+  },
+  {
+   "id": "51f2b3cffcab",
+   "company": "huggingface",
+   "kind": "blog",
+   "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+   "summary": "",
+   "url": "https://huggingface.co/blog/training-swarms-part-2",
+   "image": "https://huggingface.co/blog/assets/training-swarms-part-2/thumbnail.png",
+   "published": "2026-12-11T00:00:00Z",
+   "found": "2026-12-11T13:21:45Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "89cbd19b0617",
@@ -15487,25 +15502,6 @@
    "ai": true,
    "fetched": true,
    "img_tried": true
-  },
-  {
-   "id": "8f7afdd6839d",
-   "company": "copilot",
-   "kind": "blog",
-   "title": "Claude Fable 5.2 in GitHub Copilot",
-   "summary": "Claude Fable 5.2, Anthropic’s newest Fable model, is now generally available in GitHub Copilot. You can use it for complex, multistep coding tasks across large codebases. In early testing, Fable… The post Claude Fable 5.2 in GitHub Copilot appeared first on The GitHub Blog .",
-   "url": "https://github.blog/changelog/2026-11-09-claude-fable-5-5-in-github-copilot",
-   "image": "https://github.blog/wp-content/uploads/2026/11/671582513-5399f19c-5bb5-46bf-b2f5-1c22f1f0741d.png",
-   "published": "2026-11-09T16:46:43Z",
-   "found": "2026-11-09T22:40:51Z",
-   "importance": 2,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "Claude Fable 5.2 متاح الآن في GitHub Copilot",
-   "ar_summary": "أعلنت GitHub إتاحة نموذج Claude Fable 5.2 من Anthropic بشكل عام في Copilot للمهام البرمجية المعقدة متعددة الخطوات عبر قواعد الشيفرة الكبيرة. يتطلب النموذج الاحتفاظ بالبيانات افتراضيًا لتشغيل مصنّفات الأمان.",
-   "ai": true
   }
  ]
 }
