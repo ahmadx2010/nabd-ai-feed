@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T12:00:06Z",
+ "updated": "2026-12-11T12:36:01Z",
  "categories": [
   {
    "key": "big",
@@ -405,6 +405,20 @@
    "ai": true
   },
   {
+   "id": "c57e7530f0df",
+   "company": "deepmind",
+   "kind": "video",
+   "title": "Why a messy table is harder for a robot than a backflip",
+   "summary": "",
+   "url": "https://www.youtube.com/shorts/660frlJUsBM",
+   "image": "https://i3.ytimg.com/vi/660frlJUsBM/hqdefault.jpg",
+   "published": "2026-12-11T12:24:09Z",
+   "found": "2026-12-11T12:36:01Z",
+   "importance": 0,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
    "id": "102aacfefda4",
    "company": "elevenlabs",
    "kind": "blog",
@@ -441,6 +455,21 @@
    "ar_title": "ElevenLabs تطلق ألبومها الأول بأصوات استعادها الذكاء الاصطناعي",
    "ar_summary": "أصدرت ElevenLabs «Impact Album, Volume 1» على منصة ElevenMusic، وهو ألبوم لسبعة فنانين يغنّون بأصوات استُعيدت أو أُنشئت بالذكاء الاصطناعي بعد فقدانهم أصواتهم.",
    "ai": true
+  },
+  {
+   "id": "6e4402e17c8c",
+   "company": "lovable",
+   "kind": "blog",
+   "title": "The app is the benchmark | Lovable",
+   "summary": "How Lovable uses LovaBench to build apps, test them in a browser, and compare model scores with real user feedback.",
+   "url": "https://lovable.dev/blog/the-app-is-the-benchmark",
+   "image": "https://assets.lovable.dev/content/news/covers/the-app-is-the-benchmark.png?v=1",
+   "published": "2026-12-11T12:00:00Z",
+   "found": "2026-12-11T12:36:01Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "347d71f1c41d",
@@ -15468,43 +15497,6 @@
    "ar_detail": true,
    "ar_title": "Claude Fable 5.2 متاح الآن في GitHub Copilot",
    "ar_summary": "أعلنت GitHub إتاحة نموذج Claude Fable 5.2 من Anthropic بشكل عام في Copilot للمهام البرمجية المعقدة متعددة الخطوات عبر قواعد الشيفرة الكبيرة. يتطلب النموذج الاحتفاظ بالبيانات افتراضيًا لتشغيل مصنّفات الأمان.",
-   "ai": true
-  },
-  {
-   "id": "9a287df1be89",
-   "company": "langchain",
-   "kind": "blog",
-   "title": "What Is Eval Driven Development",
-   "summary": "",
-   "url": "https://blog.langchain.com/blog/what-is-eval-driven-development",
-   "image": null,
-   "published": "2026-11-09T16:25:09Z",
-   "found": "2026-11-09T16:25:09Z",
-   "importance": 0,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "ما هو التطوير القائم على التقييم (Eval Driven Development)؟",
-   "ar_summary": "مقال من LangChain يتناول مفهوم التطوير القائم على التقييم لبناء وكلاء الذكاء الاصطناعي. لم يتوفر نص المقال كاملاً، والعنوان يشير إلى شرح المفهوم وأهميته.",
-   "ai": true
-  },
-  {
-   "id": "e5ed1ce8cdd2",
-   "company": "microsoft",
-   "kind": "blog",
-   "title": "Northern Trust and Microsoft Frontier Company collaborate to transform client onboarding through AI",
-   "summary": "The post Northern Trust and Microsoft Frontier Company collaborate to transform client onboarding through AI appeared first on Source .",
-   "url": "https://news.microsoft.com/source/2026/11/09/northern-trust-and-microsoft-frontier-company-collaborate-to-transform-client-onboarding-through-ai/",
-   "image": null,
-   "published": "2026-11-09T15:58:45Z",
-   "found": "2026-11-09T16:06:22Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "Northern Trust وMicrosoft تتعاونان لتحويل إعداد العملاء عبر الذكاء الاصطناعي",
-   "ar_summary": "أعلنت Northern Trust وMicrosoft تعاونًا موسعًا يبدأ بوكيل ذكاء اصطناعي لإعداد العملاء على منصة Front Office Solutions، ويقلّص وقت تحضير البيانات بنسبة 83%.",
    "ai": true
   }
  ]
