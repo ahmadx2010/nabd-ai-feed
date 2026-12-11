@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T18:06:20Z",
+ "updated": "2026-12-11T18:14:58Z",
  "categories": [
   {
    "key": "big",
@@ -611,6 +611,21 @@
    "ar_title": "ElevenLabs تعزز حماية اتصالاتها ضد هجمات الحوسبة الكمّية",
    "ar_summary": "أعلنت ElevenLabs أن تبادل المفاتيح الهجين المقاوم للحوسبة الكمّية يحمي الآن الاتصالات مع ElevenAPI وElevenCreative وخطوط هاتف ElevenAgents، مع خطط لتوسيع الحماية لاحقاً.",
    "ai": true
+  },
+  {
+   "id": "968ec02ec5e8",
+   "company": "elevenlabs",
+   "kind": "blog",
+   "title": "LLM-as-a-judge: How to evaluate AI agents reliably at scale",
+   "summary": "Learn how LLM-as-a-judge scores AI agent conversations at scale, from writing rubrics to validating against human reviewers and improving QA iteratively.",
+   "url": "https://elevenlabs.io/blog/llm-as-a-judge",
+   "image": null,
+   "published": "2026-12-11T12:00:00Z",
+   "found": "2026-12-11T18:14:58Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "347d71f1c41d",
@@ -15487,25 +15502,6 @@
    "ar_detail": true,
    "ar_title": "تقييم المقيِّمين: مدى كفاءة نماذج اللغة كحكّام لأسلوب الكتابة المخصص",
    "ar_summary": "ورقة بحثية من Apple تقيس مدى قدرة نماذج اللغة على الحكم على التزام النصوص بأسلوب كتابة يفضله المستخدم، وتجد أن أقوى النماذج ليست الأكثر توافقاً مع تقييم البشر.",
-   "ai": true
-  },
-  {
-   "id": "2e8bb88bbb7c",
-   "company": "apple",
-   "kind": "blog",
-   "title": "On the Importance of Gating: Memorization vs. In-Context Learning in State Space Models",
-   "summary": "State Space Models (SSMs) have emerged as a compelling alternative to Transformers, enabling sequence modeling with constant memory and linear compute. Although SSMs exhibit reasonable performance and favorable computational characteristics, they continue to lag behind Transformers on tasks that require in-context learning and precise retrieval, slowing their adoption for large-scale language…",
-   "url": "https://machinelearning.apple.com/research/gating-memorization-in-context",
-   "image": "https://mlr.cdn-apple.com/media/Home_1200x630_48225d82e9.png",
-   "published": "2026-11-10T00:00:00Z",
-   "found": "2026-11-11T18:17:03Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "أهمية البوابات: الحفظ مقابل التعلم السياقي في نماذج فضاء الحالة",
-   "ar_summary": "بحث من Apple يفسر سبب تأخر نماذج فضاء الحالة (SSMs) عن Transformers في التعلم السياقي، ويربط ذلك بآلية البوابات.",
    "ai": true
   }
  ]
