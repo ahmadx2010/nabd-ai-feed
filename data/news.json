@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T15:11:45Z",
+ "updated": "2026-12-11T15:38:58Z",
  "categories": [
   {
    "key": "big",
@@ -403,6 +403,21 @@
    "ar_title": "Spring Financial تخفض تكلفة الحساب الممول 58% بفضل ElevenAgents من ElevenLabs",
    "ar_summary": "تستخدم شركة Spring Financial الكندية وكلاء ElevenAgents لإرشاد العملاء نحو التأهل للقروض، مما خفّض تكلفة كل حساب ممول بنسبة 58% وأطلق المشروع خلال 45 يوماً.",
    "ai": true
+  },
+  {
+   "id": "fce75094d39a",
+   "company": "openai",
+   "kind": "video",
+   "title": "Breaking world records with ChatGPT",
+   "summary": "When Joshua Iyalla first heard about the speed-punching world record, he thought it was for superhumans. Then he decided to give it a go. His first attempt didn’t work out, so he turned to ChatGPT to help rethink his training plan. It recommended the metronome method: practicing to a beat and gradually picking up the pace. Joshua kept at it. And what once seemed impossible became 453 punches in…",
+   "url": "https://www.youtube.com/watch?v=bh7FcWQdr7A",
+   "image": "https://i3.ytimg.com/vi/bh7FcWQdr7A/hqdefault.jpg",
+   "published": "2026-12-11T15:14:45Z",
+   "found": "2026-12-11T15:38:58Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "34019ad79910",
@@ -15483,25 +15498,6 @@
    "ar_detail": true,
    "ar_title": "فهم خوارزمية Private Evolution بوصفها تجميعًا معززًا بالتعلم",
    "ar_summary": "ورقة بحثية من Apple تعيد تفسير خوارزمية Private Evolution لتوليد بيانات اصطناعية خاصة تفاضليًا، وتقترح نسخة جديدة مع ضمانات تقارب.",
-   "ai": true
-  },
-  {
-   "id": "f59968fc4546",
-   "company": "apple",
-   "kind": "blog",
-   "title": "Toward a Theory of Evaluability",
-   "summary": "Machine learning models, particularly large foundation models, are increasingly evaluated along multiple axes that are relevant for their usage. In addition to accuracy measures appropriate for the specific task of interest, measures capturing safety, calibration and fairness properties are often of interest. The classical approach to these problems assumes that the test set has been held out…",
-   "url": "https://machinelearning.apple.com/research/theory-evaluability",
-   "image": "https://mlr.cdn-apple.com/media/Home_1200x630_48225d82e9.png",
-   "published": "2026-11-10T00:00:00Z",
-   "found": "2026-11-16T18:44:02Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "نحو نظرية لقابلية التقييم",
-   "ar_summary": "ورقة بحثية من Apple تدرس إمكانية تقييم النماذج الصندوق الأسود عندما قد تكون عينات الاختبار استُخدمت في التدريب.",
    "ai": true
   }
  ]
