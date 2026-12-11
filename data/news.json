@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T20:59:48Z",
+ "updated": "2026-12-11T21:10:12Z",
  "categories": [
   {
    "key": "big",
@@ -747,6 +747,24 @@
    "ai": true
   },
   {
+   "id": "3273bdb9b136",
+   "company": "perplexity",
+   "kind": "blog",
+   "title": "What Is Tokenmaxxing, and Does It Have Any Real Business Value?",
+   "summary": "Perplexity explains the short-lived corporate trend of maximizing AI token consumption and argues for 'valuemaxxing' instead.",
+   "url": "https://www.perplexity.ai/hub/blog/tokenmaxxing",
+   "image": null,
+   "published": "2026-12-11T08:00:00Z",
+   "found": "2026-12-11T21:10:12Z",
+   "importance": 0,
+   "via": "claude",
+   "detail": true,
+   "ar_detail": true,
+   "ar_title": "ما هو «Tokenmaxxing» وهل له قيمة حقيقية للأعمال؟",
+   "ar_summary": "تشرح Perplexity ظاهرة سعي الشركات إلى تعظيم استهلاك رموز الذكاء الاصطناعي، وتدعو بدلاً منها إلى «valuemaxxing» الذي يركز على العائد الفعلي.",
+   "ai": true
+  },
+  {
    "id": "347d71f1c41d",
    "company": "huggingface",
    "kind": "blog",
@@ -813,10 +831,14 @@
    "image": "https://devin.ai/images/blog/gpt-6-3-astra/cover.png",
    "published": "2026-12-11T00:00:00Z",
    "found": "2026-12-11T20:59:48Z",
-   "importance": 2,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "GPT-6.3 Astra متاح الآن في Devin",
+   "ar_summary": "أصبح نموذج GPT-6.3 Astra متاحاً في Devin Desktop وDevin CLI. يحقق 44.1% في اختبار FrontierCode 2.0، أي مستوى GPT-6.2 Astra تقريباً، بنحو ثلاثة أرباع التكلفة.",
+   "ai": true
   },
   {
    "id": "89cbd19b0617",
@@ -15486,24 +15508,6 @@
    "ar_detail": true,
    "ar_title": "الخطوط الجوية السنغافورية ترتقي بالسفر والعمل بتقنيات OpenAI",
    "ar_summary": "تستخدم الخطوط الجوية السنغافورية نماذج OpenAI وواجهتها البرمجية لتحسين دعم العملاء واكتشاف الوجهات ورفع إنتاجية الموظفين، وقد تضاعف رضا العملاء (CSAT) في روبوت الدردشة Kris.",
-   "ai": true
-  },
-  {
-   "id": "3588ceed4155",
-   "company": "openai",
-   "kind": "blog",
-   "title": "Work at the Frontier: AI’s effect on freelance work",
-   "summary": "New research from OpenAI and Upwork finds shifting demand for freelance work, new skill combinations, and larger budgets and more hours for AI-related projects.",
-   "url": "https://openai.com/index/ai-effect-on-freelance-work",
-   "image": null,
-   "published": "2026-11-10T07:00:00Z",
-   "found": "2026-11-10T15:08:17Z",
-   "importance": 1,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "العمل على الحدود: تأثير الذكاء الاصطناعي على العمل الحر",
-   "ar_summary": "بحث جديد من OpenAI وUpwork يكشف عن تحوّل في الطلب على الأعمال الحرة، وظهور تركيبات مهارات جديدة، وميزانيات وساعات عمل أكبر للمشاريع المرتبطة بالذكاء الاصطناعي.",
    "ai": true
   }
  ]
