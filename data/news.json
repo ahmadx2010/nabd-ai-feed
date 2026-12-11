@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T18:52:23Z",
+ "updated": "2026-12-11T19:18:57Z",
  "categories": [
   {
    "key": "big",
@@ -403,6 +403,21 @@
    "ar_title": "Spring Financial تخفض تكلفة الحساب الممول 58% بفضل ElevenAgents من ElevenLabs",
    "ar_summary": "تستخدم شركة Spring Financial الكندية وكلاء ElevenAgents لإرشاد العملاء نحو التأهل للقروض، مما خفّض تكلفة كل حساب ممول بنسبة 58% وأطلق المشروع خلال 45 يوماً.",
    "ai": true
+  },
+  {
+   "id": "ae17217419e6",
+   "company": "openai",
+   "kind": "video",
+   "title": "Introducing GPT-6.3 Astra",
+   "summary": "GPT-6.3 Astra is building things end to end no model could complete before. Including this video. It advances the frontier across coding, visual design, and professional work—and is a better collaborator along the way. Rolling out today, with 3x more usage for Plus, Pro, and Business vs GPT-6.2 Astra on the same plan. https://openai.com/index/introducing-gpt-6-3-astra/",
+   "url": "https://www.youtube.com/watch?v=DqJv5m-Tr6s",
+   "image": "https://i1.ytimg.com/vi/DqJv5m-Tr6s/hqdefault.jpg",
+   "published": "2026-12-11T18:59:32Z",
+   "found": "2026-12-11T19:18:57Z",
+   "importance": 2,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "9142f0950fbe",
@@ -15488,24 +15503,6 @@
    "ar_detail": true,
    "ar_title": "ادفع مقابل Hugging Face Hub عبر حسابك في Google Cloud",
    "ar_summary": "يمكن الآن ربط مؤسستك على Hugging Face بحساب Google Cloud ليظهر استهلاكك ضمن فاتورة Google Cloud بدلًا من بطاقة ائتمان، عبر Google Cloud Marketplace.",
-   "ai": true
-  },
-  {
-   "id": "1ff74ee2cb10",
-   "company": "openai",
-   "kind": "blog",
-   "title": "Cogent and OpenAI build cyber defense factories for enterprises",
-   "summary": "Cogent combines OpenAI models with enterprise context to help automatically remediate vulnerabilities with agents.",
-   "url": "https://openai.com/index/cogent-security",
-   "image": null,
-   "published": "2026-11-10T00:00:00Z",
-   "found": "2026-11-11T05:47:37Z",
-   "importance": 1,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "Cogent وOpenAI تبنيان «مصانع دفاع سيبراني» للمؤسسات",
-   "ar_summary": "تجمع Cogent بين نماذج OpenAI وسياق المؤسسة لمعالجة الثغرات الأمنية تلقائياً باستخدام وكلاء الذكاء الاصطناعي.",
    "ai": true
   }
  ]
