@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T15:49:10Z",
+ "updated": "2026-12-11T17:01:18Z",
  "categories": [
   {
    "key": "big",
@@ -403,6 +403,21 @@
    "ar_title": "Spring Financial تخفض تكلفة الحساب الممول 58% بفضل ElevenAgents من ElevenLabs",
    "ar_summary": "تستخدم شركة Spring Financial الكندية وكلاء ElevenAgents لإرشاد العملاء نحو التأهل للقروض، مما خفّض تكلفة كل حساب ممول بنسبة 58% وأطلق المشروع خلال 45 يوماً.",
    "ai": true
+  },
+  {
+   "id": "9142f0950fbe",
+   "company": "google",
+   "kind": "blog",
+   "title": "10 years: From a landmark paper to one million AI eye screenings",
+   "summary": "Health & Bioscience",
+   "url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/",
+   "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/AIEyeScreeningsFigure1-RetinalFundusScreening.png",
+   "published": "2026-12-11T17:00:02Z",
+   "found": "2026-12-11T17:01:18Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "fce75094d39a",
@@ -15487,25 +15502,6 @@
    "ar_detail": true,
    "ar_title": "Weighted State Souping: استرجاع أكفأ للسياقات الطويلة",
    "ar_summary": "ورقة من Apple تقترح طريقة تتعلم أوزاناً تعتمد على الاستعلام لدمج حالات مخزنة في نماذج فضاء الحالة، فتحسّن الأداء في السياقات الطويلة.",
-   "ai": true
-  },
-  {
-   "id": "547dfd38cf27",
-   "company": "apple",
-   "kind": "blog",
-   "title": "Understanding Private Evolution as Learning-Augmented Clustering",
-   "summary": "Private Evolution (PE) is a differentially private algorithm for synthetic data generation. While it can be viewed as a Wasserstein learning algorithm, it performs much better in practice than worst-case Wasserstein analyses would predict. We recast PE as generative model-augmented Wasserstein learning. We show theoretically that when we take into account the use of a generative model that is…",
-   "url": "https://machinelearning.apple.com/research/private-evolution-clustering",
-   "image": "https://mlr.cdn-apple.com/media/Home_1200x630_48225d82e9.png",
-   "published": "2026-11-10T00:00:00Z",
-   "found": "2026-11-16T18:44:02Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "فهم خوارزمية Private Evolution بوصفها تجميعًا معززًا بالتعلم",
-   "ar_summary": "ورقة بحثية من Apple تعيد تفسير خوارزمية Private Evolution لتوليد بيانات اصطناعية خاصة تفاضليًا، وتقترح نسخة جديدة مع ضمانات تقارب.",
    "ai": true
   }
  ]
