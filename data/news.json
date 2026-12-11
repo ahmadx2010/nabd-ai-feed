@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T17:01:18Z",
+ "updated": "2026-12-11T17:20:37Z",
  "categories": [
   {
    "key": "big",
@@ -414,10 +414,14 @@
    "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/AIEyeScreeningsFigure1-RetinalFundusScreening.png",
    "published": "2026-12-11T17:00:02Z",
    "found": "2026-12-11T17:01:18Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "بعد 10 سنوات: من ورقة بحثية رائدة إلى مليون فحص للعين بالذكاء الاصطناعي",
+   "ar_summary": "تستعرض غوغل للأبحاث مرور عشر سنوات على دراستها الرائدة حول كشف اعتلال الشبكية السكري بالتعلّم العميق، وكيف تحوّل النموذج إلى أداة مرخّصة أجرى شركاؤها أكثر من مليون فحص في الهند وتايلاند وأستراليا.",
+   "ai": true
   },
   {
    "id": "fce75094d39a",
