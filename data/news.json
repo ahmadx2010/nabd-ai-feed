@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T20:04:56Z",
+ "updated": "2026-12-11T20:24:04Z",
  "categories": [
   {
    "key": "big",
@@ -455,7 +455,11 @@
    "importance": 2,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "OpenAI تطلق GPT-6.3 Astra: نموذجها الرائد الجديد للأعمال الأصعب",
+   "ar_summary": "أعلنت OpenAI عن GPT-6.3 Astra، نموذجها الرائد الجديد الذي يتفوق في البرمجة والتصميم المرئي والأعمال المهنية، وهو أذكى وأسرع وأفضل في التعاون مع المستخدم.",
+   "ai": true
   },
   {
    "id": "ae17217419e6",
