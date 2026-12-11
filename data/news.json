@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T17:38:12Z",
+ "updated": "2026-12-11T18:06:20Z",
  "categories": [
   {
    "key": "big",
@@ -660,10 +660,14 @@
    "image": "https://images.ctfassets.net/kftzwdyauwt9/5OH75rfTFeORS6gHNTNelA/4082d4baf7c39f79525de0e9857f0970/Mozilla_SEO.png?w=1600&h=900&fit=fill",
    "published": "2026-12-11T00:00:00Z",
    "found": "2026-12-11T17:38:12Z",
-   "importance": 2,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "كيف استخدمت Mozilla نموذج GPT-6 Cyber لاكتشاف 146 ثغرة في Firefox",
+   "ar_summary": "أعلنت Mozilla أنها اكتشفت 146 خطأً في متصفح Firefox خلال نحو ثلاثة أسابيع من الاختبار باستخدام GPT-6 Cyber، بينها 17 ثغرة عالية الخطورة. يراجع مهندسو المتصفح النتائج والإصلاحات قبل وصولها إلى المستخدمين.",
+   "ai": true
   },
   {
    "id": "89cbd19b0617",
