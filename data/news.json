@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T00:34:09Z",
+ "updated": "2026-12-11T11:04:12Z",
  "categories": [
   {
    "key": "big",
@@ -422,6 +422,21 @@
    "ar_title": "عملاء UniCredit يقبلون عروض وكلاء ElevenLabs بأكثر من ثلاثة أضعاف هدف البنك",
    "ar_summary": "وكلاء الذكاء الاصطناعي المبنيون على ElevenAgents في تطبيق UniCredit في بولندا أجابوا عن أكثر من 120 ألف سؤال، وقبل العملاء عروضهم بأكثر من ثلاثة أضعاف المتوقع.",
    "ai": true
+  },
+  {
+   "id": "12dd4783f7f8",
+   "company": "elevenlabs",
+   "kind": "blog",
+   "title": "ElevenLabs debuts its first compilation album composed entirely of voices restored by AI",
+   "summary": "ElevenLabs releases Impact Album, Volume 1 on ElevenMusic, with seven artists singing in voices restored or created by AI after voice loss.",
+   "url": "https://elevenlabs.io/blog/impact-album",
+   "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/c1r275f9u3e-impact-album-square.webp",
+   "published": "2026-12-11T12:00:00Z",
+   "found": "2026-12-11T11:04:12Z",
+   "importance": 1,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "89cbd19b0617",
@@ -15486,25 +15501,6 @@
    "ar_detail": true,
    "ar_title": "Nemotron-Personas-Finance-Japan: مجموعة بيانات اصطناعية تحاكي التركيبة السكانية والسياق المالي في اليابان",
    "ar_summary": "أطلقت Elith وNVIDIA مجموعة بيانات مفتوحة من الشخصيات الاصطناعية تعكس التركيبة السكانية اليابانية والسياق المالي للأسر، لمساعدة تطوير الذكاء الاصطناعي في القطاع المالي دون استخدام بيانات عملاء حقيقية.",
-   "ai": true
-  },
-  {
-   "id": "97be7dad625b",
-   "company": "nvidia",
-   "kind": "blog",
-   "title": "Practice Makes Precise: At CoRL, NVIDIA and Partners Reveal How Robots Rehearse Delicate Work in Simulation",
-   "summary": "Simulation, which has long been the proving ground for robots learning to walk, roll and hop, is now helping researchers teach robots tasks that require a finer touch: aligning gears, connecting cables and assembling small components. The shift from locomotion to manipulation is taking center stage at this week’s Conference on Robot Learning (CoRL) in […]",
-   "url": "https://blogs.nvidia.com/blog/robotics-simulation-advancements-corl/",
-   "image": "https://iprsoftwaremedia.com/219/files/202611/1c44cc6b9c3f0190ced9c4c0fee6383d/6af1d1ef3d633225fdf5cf8e_corl-corp-blog-promo-pack-1920x1080-1-842x450/corl-corp-blog-promo-pack-1920x1080-1-842x450_thmb.jpg?v=f267f0d7-026b-453a-a9f9-a4f6f280e2d6",
-   "published": "2026-11-09T14:00:01Z",
-   "found": "2026-11-09T14:07:23Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "إنفيديا وشركاؤها يكشفون في CoRL كيف تتدرب الروبوتات على المهام الدقيقة داخل المحاكاة",
-   "ar_summary": "تقدّم إنفيديا في مؤتمر تعلّم الروبوتات CoRL تقنيات روبوتات مفتوحة جديدة، منها نموذج GR00T 2 للعمل والعالم وأدوات محاكاة ومقاييس أداء. تساعد هذه التقنيات الروبوتات على تعلّم مهام تتطلب لمسة دقيقة مثل محاذاة التروس وتوصيل الكابلات.",
    "ai": true
   }
  ]
