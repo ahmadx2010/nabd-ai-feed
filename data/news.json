@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T11:22:51Z",
+ "updated": "2026-12-11T12:00:06Z",
  "categories": [
   {
    "key": "big",
@@ -452,10 +452,14 @@
    "image": "https://huggingface.co/blog/assets/hf-s3ream/thumbnail.png",
    "published": "2026-12-11T00:00:00Z",
    "found": "2026-12-11T11:22:51Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "Hugging Face تطلق hf-s3ream لنسخ بيانات بحجم بيتابايت من Amazon S3 إلى Hugging Face Buckets",
+   "ar_summary": "أعلنت Hugging Face عن أداة مفتوحة المصدر باسم hf-s3ream تنسخ البيانات الضخمة من حاويات Amazon S3 إلى Hugging Face Storage Buckets مباشرة من سحابة إلى سحابة، دون المرور عبر جهاز المستخدم.",
+   "ai": true
   },
   {
    "id": "89cbd19b0617",
