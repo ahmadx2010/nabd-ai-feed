@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T18:33:09Z",
+ "updated": "2026-12-11T18:52:23Z",
  "categories": [
   {
    "key": "big",
@@ -625,7 +625,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "LLM-as-a-judge: كيف تقيّم وكلاء الذكاء الاصطناعي بموثوقية وعلى نطاق واسع",
+   "ar_summary": "دليل من ElevenLabs يشرح كيف يمكن لنموذج لغوي كبير تقييم محادثات وكلاء الذكاء الاصطناعي وفق معايير مكتوبة، مع التحقق من النتائج مقابل مراجعين بشريين وتحسين الجودة بشكل متكرر.",
+   "ai": true
   },
   {
    "id": "9ee452b10c9d",
@@ -637,10 +641,14 @@
    "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/4enqjjc9pwi-new-sdks-16-9.webp",
    "published": "2026-12-11T12:00:00Z",
    "found": "2026-12-11T18:33:09Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "ElevenLabs تطلق حزم SDK رسمية للغات Rust وGo وJava وC# وRuby وPHP",
+   "ar_summary": "أعلنت ElevenLabs عن حزم تطوير رسمية لست لغات جديدة، مولّدة من مواصفة OpenAPI نفسها المستخدمة لحزمتي Python وTypeScript، وهي متاحة للجميع.",
+   "ai": true
   },
   {
    "id": "347d71f1c41d",
