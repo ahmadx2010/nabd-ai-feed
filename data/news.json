@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T15:38:58Z",
+ "updated": "2026-12-11T15:49:10Z",
  "categories": [
   {
    "key": "big",
@@ -417,7 +417,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "كيف ساعد ChatGPT جوشوا على تحطيم أرقام قياسية عالمية في اللكم السريع",
+   "ar_summary": "يروي فيديو من OpenAI قصة جوشوا إيالا الذي استعان بـ ChatGPT لإعادة بناء خطة تدريبه، فحقق 453 لكمة في دقيقة واحدة وثلاثة أرقام قياسية عالمية.",
+   "ai": true
   },
   {
    "id": "34019ad79910",
@@ -580,10 +584,14 @@
    "image": null,
    "published": "2026-12-11T12:00:00Z",
    "found": "2026-12-11T15:11:45Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "ElevenLabs تعزز حماية اتصالاتها ضد هجمات الحوسبة الكمّية",
+   "ar_summary": "أعلنت ElevenLabs أن تبادل المفاتيح الهجين المقاوم للحوسبة الكمّية يحمي الآن الاتصالات مع ElevenAPI وElevenCreative وخطوط هاتف ElevenAgents، مع خطط لتوسيع الحماية لاحقاً.",
+   "ai": true
   },
   {
    "id": "347d71f1c41d",
