@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T00:33:03Z",
+ "updated": "2026-12-11T00:34:09Z",
  "categories": [
   {
    "key": "big",
@@ -1004,7 +1004,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "دليل ElevenLabs لنقل وكيل صوتي أو مزوّد تحويل الكلام إلى نص بأقل انقطاع",
+   "ar_summary": "تشرح ElevenLabs كيفية الانتقال إلى مزوّد جديد للوكلاء الصوتيين أو تحويل الكلام إلى نص بأقل تعطّل، من الاختبار وتقسيم الحركة إلى SIP trunking وخطة التراجع.",
+   "ai": true
   },
   {
    "id": "9e582ed74f04",
@@ -1283,10 +1287,14 @@
    "image": "https://assets.claude.com/b045a1480ff2256200b6f35aa7ed5cf75a3fda97.jpg",
    "published": "2026-12-10T00:00:00Z",
    "found": "2026-12-11T00:33:03Z",
-   "importance": 0,
+   "importance": 2,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "Anthropic تحدّث تقييمها لمخاطر عدم المواءمة وأتمتة أبحاث الذكاء الاصطناعي",
+   "ar_summary": "نشرت Anthropic تحديثين لتقرير المخاطر الصادر في أغسطس 2026، رفعت فيهما تقدير خطر عدم المواءمة إلى «منخفض» بعد أن كان «منخفض جداً»، وغيّرت تقدير خطر أتمتة البحث والتطوير إلى «غير مؤكد».",
+   "ai": true
   },
   {
    "id": "8fa1fce62a4a",
