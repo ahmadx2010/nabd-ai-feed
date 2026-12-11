@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T19:37:09Z",
+ "updated": "2026-12-11T19:38:24Z",
  "categories": [
   {
    "key": "big",
@@ -414,10 +414,14 @@
    "image": "https://i2.ytimg.com/vi/i-dwTuumiPA/hqdefault.jpg",
    "published": "2026-12-11T19:26:15Z",
    "found": "2026-12-11T19:37:09Z",
-   "importance": 2,
+   "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "هذا الفيديو صُنع بالكامل بواسطة GPT-6.3 Astra",
+   "ar_summary": "تعرض OpenAI فيديو أنتجه GPT-6.3 Astra بالكامل، وتقول إنه متعاون أسرع وأفضل في البرمجة والتصميم والعمل المهني. يُطرح اليوم في ChatGPT Work وCodex مع استخدام أكبر 3 أضعاف لمشتركي Plus وPro وBusiness.",
+   "ai": true
   },
   {
    "id": "cb646cd62a66",
@@ -429,10 +433,14 @@
    "image": "https://i1.ytimg.com/vi/0WppbTW8nb4/hqdefault.jpg",
    "published": "2026-12-11T19:22:27Z",
    "found": "2026-12-11T19:37:09Z",
-   "importance": 2,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "GPT-6.3 Astra يدرك الحركة والصوت مباشرة",
+   "ar_summary": "للمرة الأولى يستطيع Astra إدراك الحركة والصوت مباشرة، فيفهم الترابط بين الكلام والصوت والفعل ويلتقط تفاصيل تفوتها النصوص المفرّغة أو الصور الثابتة.",
+   "ai": true
   },
   {
    "id": "ae17217419e6",
@@ -447,7 +455,29 @@
    "importance": 2,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "تقديم GPT-6.3 Astra",
+   "ar_summary": "تقدم OpenAI نموذج GPT-6.3 Astra الذي ينجز مهام متكاملة لم يكن بوسع نموذج إنجازها سابقاً، بما فيها هذا الفيديو. يتقدم في البرمجة والتصميم والعمل المهني، ويُطرح اليوم باستخدام أكبر 3 أضعاف لمشتركي Plus وPro وBusiness.",
+   "ai": true
+  },
+  {
+   "id": "622c21d527f9",
+   "company": "openai",
+   "kind": "news",
+   "title": "Introducing GPT-6.3 Astra",
+   "summary": "OpenAI introduces GPT-6.3 Astra, a faster flagship model advancing coding, visual design and professional work, and the first OpenAI model to perceive sound and motion directly. Rolling out today in ChatGPT, Codex and the API.",
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+   "image": null,
+   "published": "2026-12-11T18:59:00Z",
+   "found": "2026-12-11T19:38:24Z",
+   "importance": 2,
+   "via": "claude",
+   "detail": true,
+   "ar_detail": true,
+   "ar_title": "OpenAI تطلق GPT-6.3 Astra: نموذج أسرع يفهم الصوت والحركة مباشرة",
+   "ar_summary": "أعلنت OpenAI عن GPT-6.3 Astra، نموذجها الرائد الأسرع الذي يتقدم في البرمجة والتصميم المرئي والعمل المهني، وهو أول نموذج لها يدرك الصوت والحركة مباشرة. يبدأ طرحه اليوم في ChatGPT وCodex وواجهة API.",
+   "ai": true
   },
   {
    "id": "9142f0950fbe",
@@ -15476,25 +15506,6 @@
    "ar_detail": true,
    "ar_title": "Anthropic تطلق جولة الترويج للطرح العام الأولي لأسهمها",
    "ar_summary": "أطلقت Anthropic جولة الترويج لطرحها العام الأولي لأسهم الفئة A، بسعر متوقع بين 70 و78 دولارًا للسهم. تعتزم إدراج أسهمها في ناسداك تحت الرمز ANT.",
-   "ai": true
-  },
-  {
-   "id": "3229de0d9192",
-   "company": "huggingface",
-   "kind": "blog",
-   "title": "Decision Models in Hugging Face",
-   "summary": "",
-   "url": "https://huggingface.co/blog/decision",
-   "image": "https://huggingface.co/blog/assets/decision/thumbnail.png",
-   "published": "2026-11-10T00:00:00Z",
-   "found": "2026-11-10T15:08:17Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "نماذج القرار في Hugging Face",
-   "ar_summary": "يشرح Hugging Face فكرة «نماذج القرار»، وهي نماذج لا تولّد نصاً بل تقيّم خيارات محددة مسبقاً وتعيد توزيعاً احتمالياً عليها، وهو مناسب لمهام التصنيف والتوجيه.",
    "ai": true
   }
  ]
