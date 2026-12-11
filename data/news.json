@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T18:14:58Z",
+ "updated": "2026-12-11T18:33:09Z",
  "categories": [
   {
    "key": "big",
@@ -622,6 +622,21 @@
    "image": null,
    "published": "2026-12-11T12:00:00Z",
    "found": "2026-12-11T18:14:58Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
+   "id": "9ee452b10c9d",
+   "company": "elevenlabs",
+   "kind": "blog",
+   "title": "Build with ElevenLabs in Rust, Go, Java, C#, Ruby, and PHP",
+   "summary": "The ElevenLabs API's new official SDKs for Rust, Go, Java, C#, Ruby, and PHP, generated from the same OpenAPI spec as the Python and TypeScript SDKs.",
+   "url": "https://elevenlabs.io/blog/sdks-rust-go-java-csharp-ruby-php",
+   "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/4enqjjc9pwi-new-sdks-16-9.webp",
+   "published": "2026-12-11T12:00:00Z",
+   "found": "2026-12-11T18:33:09Z",
    "importance": 0,
    "detail": true,
    "fetched": true,
@@ -15483,25 +15498,6 @@
    "ar_detail": true,
    "ar_title": "Cogent وOpenAI تبنيان «مصانع دفاع سيبراني» للمؤسسات",
    "ar_summary": "تجمع Cogent بين نماذج OpenAI وسياق المؤسسة لمعالجة الثغرات الأمنية تلقائياً باستخدام وكلاء الذكاء الاصطناعي.",
-   "ai": true
-  },
-  {
-   "id": "0df0bcd411cf",
-   "company": "apple",
-   "kind": "blog",
-   "title": "Evaluating the Evaluators: Investigating LLM Judges for Personalized Writing Style Assessment",
-   "summary": "This paper was accepted at the Can We Trust AI Evaluation? Workshop at NeurIPS 2026. We evaluate how good large language model (LLM) judges are for personalized writing tasks. This is important when a user’s preferred writing style is known (e.g., “upbeat”) and an LLM judge is used to evaluate whether generated text adheres to this preference. We examine how the writing task, the combination of…",
-   "url": "https://machinelearning.apple.com/research/evaluating-evaluators-llm-judges",
-   "image": "https://mlr.cdn-apple.com/media/Home_1200x630_48225d82e9.png",
-   "published": "2026-11-10T00:00:00Z",
-   "found": "2026-11-11T18:17:03Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "تقييم المقيِّمين: مدى كفاءة نماذج اللغة كحكّام لأسلوب الكتابة المخصص",
-   "ar_summary": "ورقة بحثية من Apple تقيس مدى قدرة نماذج اللغة على الحكم على التزام النصوص بأسلوب كتابة يفضله المستخدم، وتجد أن أقوى النماذج ليست الأكثر توافقاً مع تقييم البشر.",
    "ai": true
   }
  ]
