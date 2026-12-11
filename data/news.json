@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T17:20:37Z",
+ "updated": "2026-12-11T17:38:12Z",
  "categories": [
   {
    "key": "big",
@@ -649,6 +649,21 @@
    "ar_title": "أسراب الوكلاء: متى يفيد أن تتحدث الوكلاء فيما بينها؟",
    "ar_summary": "الجزء الثاني من سلسلة Hugging Face حول بناء أسراب وكلاء الذكاء الاصطناعي من الصفر، ويقارن بين فريق من الوكلاء يتواصل عبر لوحة رسائل ووكلاء مستقلين بنفس ميزانية التوليد لمعرفة متى يستحق التواصل كلفته.",
    "ai": true
+  },
+  {
+   "id": "e9e709dd7903",
+   "company": "openai",
+   "kind": "blog",
+   "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+   "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+   "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/5OH75rfTFeORS6gHNTNelA/4082d4baf7c39f79525de0e9857f0970/Mozilla_SEO.png?w=1600&h=900&fit=fill",
+   "published": "2026-12-11T00:00:00Z",
+   "found": "2026-12-11T17:38:12Z",
+   "importance": 2,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "89cbd19b0617",
@@ -15487,25 +15502,6 @@
    "ar_detail": true,
    "ar_title": "أهمية البوابات: الحفظ مقابل التعلم السياقي في نماذج فضاء الحالة",
    "ar_summary": "بحث من Apple يفسر سبب تأخر نماذج فضاء الحالة (SSMs) عن Transformers في التعلم السياقي، ويربط ذلك بآلية البوابات.",
-   "ai": true
-  },
-  {
-   "id": "c90609be6e5b",
-   "company": "apple",
-   "kind": "blog",
-   "title": "Weighted State Souping for Efficient Long-Context Retrieval",
-   "summary": "This paper was accepted at the Workshop on Personalized, Aligned, Long-term Memory for AI Systems (PALM) at NeurIPS 2026. State space models (SSMs) combine fast inference and fixed state size with competitive language-modeling performance. Recently, state souping has been proposed as a procedure whereby an SSM independently encodes chunks of tokens like documents, tool definitions, or memory…",
-   "url": "https://machinelearning.apple.com/research/weighted-state-souping",
-   "image": "https://mlr.cdn-apple.com/media/Home_1200x630_48225d82e9.png",
-   "published": "2026-11-10T00:00:00Z",
-   "found": "2026-11-11T18:17:03Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "Weighted State Souping: استرجاع أكفأ للسياقات الطويلة",
-   "ar_summary": "ورقة من Apple تقترح طريقة تتعلم أوزاناً تعتمد على الاستعلام لدمج حالات مخزنة في نماذج فضاء الحالة، فتحسّن الأداء في السياقات الطويلة.",
    "ai": true
   }
  ]
