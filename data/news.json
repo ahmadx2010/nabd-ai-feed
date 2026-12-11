@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T19:46:42Z",
+ "updated": "2026-12-11T20:04:56Z",
  "categories": [
   {
    "key": "big",
@@ -441,6 +441,21 @@
    "ar_title": "GPT-6.3 Astra يدرك الحركة والصوت مباشرة",
    "ar_summary": "للمرة الأولى يستطيع Astra إدراك الحركة والصوت مباشرة، فيفهم الترابط بين الكلام والصوت والفعل ويلتقط تفاصيل تفوتها النصوص المفرّغة أو الصور الثابتة.",
    "ai": true
+  },
+  {
+   "id": "a0beaac744c1",
+   "company": "openai",
+   "kind": "blog",
+   "title": "Introducing GPT‑6.3 Astra",
+   "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+   "image": "https://cdn.openai.com/mdx-assets/53ee3208-92f2-4220-bf6a-045fcc4ed950/2766c59a-c71a-435d-959a-b8255c4e31a1.6ec9b1fa.jpg",
+   "published": "2026-12-11T19:00:00Z",
+   "found": "2026-12-11T20:04:56Z",
+   "importance": 2,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "ae17217419e6",
@@ -15489,25 +15504,6 @@
    "ar_detail": true,
    "ar_title": "Gemini 4 Carbon متاح الآن لعموم المستخدمين في GitHub Copilot",
    "ar_summary": "أعلنت GitHub إتاحة Gemini 4 Carbon، أحدث نماذج غوغل، في Copilot. يركز النموذج على البرمجة المعقدة والمهام الوكيلية والاستدلال مع تركيز على توليد الشيفرة الآمنة.",
-   "ai": true
-  },
-  {
-   "id": "85a32fe1244f",
-   "company": "anthropic",
-   "kind": "blog",
-   "title": "Anthropic launches roadshow for proposed initial public offering",
-   "summary": "Today Anthropic, PBC launched the roadshow for its proposed initial public offering of its Class A common stock.",
-   "url": "https://www.anthropic.com/news/roadshow-launch",
-   "image": "https://www-cdn.anthropic.com/images/4zrzovbb/website/6d4a0d28992ade92d6fa63646fd9c9d318245c6c-2400x1260.jpg",
-   "published": "2026-11-10T00:00:00Z",
-   "found": "2026-11-10T11:37:41Z",
-   "importance": 2,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "Anthropic تطلق جولة الترويج للطرح العام الأولي لأسهمها",
-   "ar_summary": "أطلقت Anthropic جولة الترويج لطرحها العام الأولي لأسهم الفئة A، بسعر متوقع بين 70 و78 دولارًا للسهم. تعتزم إدراج أسهمها في ناسداك تحت الرمز ANT.",
    "ai": true
   }
  ]
