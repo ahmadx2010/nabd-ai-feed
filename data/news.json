@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T21:27:31Z",
+ "updated": "2026-12-11T21:45:42Z",
  "categories": [
   {
    "key": "big",
@@ -403,6 +403,21 @@
    "ar_title": "Spring Financial تخفض تكلفة الحساب الممول 58% بفضل ElevenAgents من ElevenLabs",
    "ar_summary": "تستخدم شركة Spring Financial الكندية وكلاء ElevenAgents لإرشاد العملاء نحو التأهل للقروض، مما خفّض تكلفة كل حساب ممول بنسبة 58% وأطلق المشروع خلال 45 يوماً.",
    "ai": true
+  },
+  {
+   "id": "a0a51b8ee884",
+   "company": "openai",
+   "kind": "video",
+   "title": "GPT-6.3 Astra: First Impressions with Anton Biryukov at Ramp",
+   "summary": "“I have not seen a model do that before.” Anton Biryukov at Ramp used GPT-6.3 Astra to build a physics puzzle game for testing how AI models solve problems and learn from mistakes. When he asked Astra to explain part of the game, he expected a text answer. Astra created a detailed video walkthrough instead. Watch Anton share his “holy moly” moment and his first impressions of GPT-6.3 Astra.…",
+   "url": "https://www.youtube.com/watch?v=w8gtRpm40QA",
+   "image": "https://i4.ytimg.com/vi/w8gtRpm40QA/hqdefault.jpg",
+   "published": "2026-12-11T21:26:27Z",
+   "found": "2026-12-11T21:45:42Z",
+   "importance": 2,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "2ec07fa7e26f",
@@ -15484,24 +15499,6 @@
    "ar_detail": true,
    "ar_title": "OpenAI تقدّم «الأنشطة التجارية» في ChatGPT",
    "ar_summary": "تتيح الميزة الجديدة للشركات إدارة معلومات نشاطها التجاري ومعرفة كيف يظهر في ChatGPT، وتحويل اهتمام المستخدمين إلى إجراءات فعلية.",
-   "ai": true
-  },
-  {
-   "id": "01a8528fa117",
-   "company": "openai",
-   "kind": "blog",
-   "title": "Closing the AI guidance gap in education",
-   "summary": "Lessons from OpenAI’s EMEA education partnerships and new ThinkYoung research. Supporting teachers, AI literacy and independent learning.",
-   "url": "https://openai.com/index/closing-ai-guidance-gap-education",
-   "image": null,
-   "published": "2026-11-10T09:00:00Z",
-   "found": "2026-11-10T08:34:47Z",
-   "importance": 0,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "سدّ فجوة الإرشاد في الذكاء الاصطناعي بالتعليم",
-   "ar_summary": "تعرض OpenAI دروسًا مستخلصة من شراكاتها التعليمية في أوروبا والشرق الأوسط وأفريقيا، إلى جانب بحث جديد من ThinkYoung. تركّز النتائج على دعم المعلمين وتعزيز الثقافة الرقمية في الذكاء الاصطناعي وتشجيع التعلم المستقل.",
    "ai": true
   }
  ]
