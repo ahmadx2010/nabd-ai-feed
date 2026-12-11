@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T19:38:24Z",
+ "updated": "2026-12-11T19:46:42Z",
  "categories": [
   {
    "key": "big",
@@ -468,7 +468,7 @@
    "title": "Introducing GPT-6.3 Astra",
    "summary": "OpenAI introduces GPT-6.3 Astra, a faster flagship model advancing coding, visual design and professional work, and the first OpenAI model to perceive sound and motion directly. Rolling out today in ChatGPT, Codex and the API.",
    "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
-   "image": null,
+   "image": "https://cdn.openai.com/mdx-assets/53ee3208-92f2-4220-bf6a-045fcc4ed950/2766c59a-c71a-435d-959a-b8255c4e31a1.6ec9b1fa.jpg",
    "published": "2026-12-11T18:59:00Z",
    "found": "2026-12-11T19:38:24Z",
    "importance": 2,
@@ -477,7 +477,9 @@
    "ar_detail": true,
    "ar_title": "OpenAI تطلق GPT-6.3 Astra: نموذج أسرع يفهم الصوت والحركة مباشرة",
    "ar_summary": "أعلنت OpenAI عن GPT-6.3 Astra، نموذجها الرائد الأسرع الذي يتقدم في البرمجة والتصميم المرئي والعمل المهني، وهو أول نموذج لها يدرك الصوت والحركة مباشرة. يبدأ طرحه اليوم في ChatGPT وCodex وواجهة API.",
-   "ai": true
+   "ai": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "9142f0950fbe",
