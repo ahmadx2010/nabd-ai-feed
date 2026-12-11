@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T15:03:08Z",
+ "updated": "2026-12-11T15:11:45Z",
  "categories": [
   {
    "key": "big",
@@ -554,6 +554,21 @@
    "ar_title": "التطبيق هو المعيار: كيف تقيّم Lovable النماذج عبر LovaBench",
    "ar_summary": "تشارك Lovable لأول مرة طريقة عمل LovaBench، المعيار الداخلي الذي تستخدمه لتقييم النماذج والتعليمات، ويبني التطبيقات ويختبرها في متصفح ويقارن النتائج بآراء المستخدمين الفعلية.",
    "ai": true
+  },
+  {
+   "id": "a0870c2ab5b2",
+   "company": "elevenlabs",
+   "kind": "blog",
+   "title": "Accelerating protection against post-quantum attacks",
+   "summary": "Hybrid post-quantum key exchange now protects connections to ElevenAPI, ElevenCreative, and ElevenAgents phone lines that carry customers' voice data",
+   "url": "https://elevenlabs.io/blog/post-quantum",
+   "image": null,
+   "published": "2026-12-11T12:00:00Z",
+   "found": "2026-12-11T15:11:45Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "347d71f1c41d",
@@ -15487,25 +15502,6 @@
    "ar_detail": true,
    "ar_title": "نحو نظرية لقابلية التقييم",
    "ar_summary": "ورقة بحثية من Apple تدرس إمكانية تقييم النماذج الصندوق الأسود عندما قد تكون عينات الاختبار استُخدمت في التدريب.",
-   "ai": true
-  },
-  {
-   "id": "74a0027dd658",
-   "company": "apple",
-   "kind": "blog",
-   "title": "Complexity of Differentially Private Selection via Federated APIs",
-   "summary": "Differential privacy (DP) has become the standard for privacy-preserving data analysis, yet its practical implementation in federated or distributed settings often faces a significant utility gap compared to the central model. While existing frameworks, including local, shuffle, and secure aggregation models, offer vetted primitives, they can incur high error for important tasks such as…",
-   "url": "https://machinelearning.apple.com/research/differentially-private-selection",
-   "image": "https://mlr.cdn-apple.com/media/Home_1200x630_48225d82e9.png",
-   "published": "2026-11-10T00:00:00Z",
-   "found": "2026-11-19T18:48:05Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "أبحاث أبل: تعقيد الاختيار الخاص تفاضلياً عبر واجهات التعلم الموزع",
-   "ar_summary": "ورقة بحثية من أبل تبيّن أن خوارزميات الاختيار الخاصة المعتمدة على التجميع الضوضائي القياسي تتطلب عدد عينات كبيراً، وتقترح عنصراً جديداً مبنياً على تقنية المتجه المتناثر (SVT) يحقق خطأً مماثلاً للنموذج المركزي.",
    "ai": true
   }
  ]
