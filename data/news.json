@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T20:24:04Z",
+ "updated": "2026-12-11T20:59:48Z",
  "categories": [
   {
    "key": "big",
@@ -802,6 +802,21 @@
    "ar_title": "كيف استخدمت Mozilla نموذج GPT-6 Cyber لاكتشاف 146 ثغرة في Firefox",
    "ar_summary": "أعلنت Mozilla أنها اكتشفت 146 خطأً في متصفح Firefox خلال نحو ثلاثة أسابيع من الاختبار باستخدام GPT-6 Cyber، بينها 17 ثغرة عالية الخطورة. يراجع مهندسو المتصفح النتائج والإصلاحات قبل وصولها إلى المستخدمين.",
    "ai": true
+  },
+  {
+   "id": "c6e9ac4ce0fa",
+   "company": "windsurf",
+   "kind": "blog",
+   "title": "GPT-6.3 Astra is now available in Devin | Devin",
+   "summary": "GPT-6.3 Astra is now live in Devin Desktop and Devin CLI. On FrontierCode 2.0 it scores 44.1%, level with GPT-6.2 Astra at about three-quarters of the cost.",
+   "url": "https://windsurf.com/blog/gpt-6-3-astra",
+   "image": "https://devin.ai/images/blog/gpt-6-3-astra/cover.png",
+   "published": "2026-12-11T00:00:00Z",
+   "found": "2026-12-11T20:59:48Z",
+   "importance": 2,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "89cbd19b0617",
@@ -15489,25 +15504,6 @@
    "ar_detail": true,
    "ar_title": "العمل على الحدود: تأثير الذكاء الاصطناعي على العمل الحر",
    "ar_summary": "بحث جديد من OpenAI وUpwork يكشف عن تحوّل في الطلب على الأعمال الحرة، وظهور تركيبات مهارات جديدة، وميزانيات وساعات عمل أكبر للمشاريع المرتبطة بالذكاء الاصطناعي.",
-   "ai": true
-  },
-  {
-   "id": "00bb77087106",
-   "company": "copilot",
-   "kind": "blog",
-   "title": "Gemini 4 Carbon in GitHub Copilot",
-   "summary": "Gemini 4 Carbon, Google’s latest model, is now generally available in GitHub Copilot. It is designed for complex coding, agentic, and reasoning tasks, with a focus on secure code generation… The post Gemini 4 Carbon in GitHub Copilot appeared first on The GitHub Blog .",
-   "url": "https://github.blog/changelog/2026-11-09-gemini-4-carbon-in-github-copilot",
-   "image": "https://github.blog/wp-content/uploads/2026/11/700374691-69ca0c74-ac8e-4638-82f6-46417790e655.png",
-   "published": "2026-11-10T02:26:51Z",
-   "found": "2026-11-10T20:02:13Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "Gemini 4 Carbon متاح الآن لعموم المستخدمين في GitHub Copilot",
-   "ar_summary": "أعلنت GitHub إتاحة Gemini 4 Carbon، أحدث نماذج غوغل، في Copilot. يركز النموذج على البرمجة المعقدة والمهام الوكيلية والاستدلال مع تركيز على توليد الشيفرة الآمنة.",
    "ai": true
   }
  ]
