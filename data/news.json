@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T12:36:01Z",
+ "updated": "2026-12-11T12:46:03Z",
  "categories": [
   {
    "key": "big",
@@ -416,7 +416,11 @@
    "found": "2026-12-11T12:36:01Z",
    "importance": 0,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "لماذا تُعد الطاولة الفوضوية أصعب على الروبوت من الشقلبة الخلفية؟",
+   "ar_summary": "مقطع قصير من Google DeepMind يشرح لماذا تمثل المهام اليومية البسيطة، مثل ترتيب طاولة مبعثرة، تحديًا أكبر للروبوتات من الحركات الاستعراضية.",
+   "ai": true
   },
   {
    "id": "102aacfefda4",
@@ -466,10 +470,14 @@
    "image": "https://assets.lovable.dev/content/news/covers/the-app-is-the-benchmark.png?v=1",
    "published": "2026-12-11T12:00:00Z",
    "found": "2026-12-11T12:36:01Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "التطبيق هو المعيار: كيف تقيّم Lovable النماذج عبر LovaBench",
+   "ar_summary": "تشارك Lovable لأول مرة طريقة عمل LovaBench، المعيار الداخلي الذي تستخدمه لتقييم النماذج والتعليمات، ويبني التطبيقات ويختبرها في متصفح ويقارن النتائج بآراء المستخدمين الفعلية.",
+   "ai": true
   },
   {
    "id": "347d71f1c41d",
