@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T21:10:12Z",
+ "updated": "2026-12-11T21:18:24Z",
  "categories": [
   {
    "key": "big",
@@ -520,6 +520,21 @@
    "ai": true
   },
   {
+   "id": "4c58a71e46ea",
+   "company": "gemini",
+   "kind": "blog",
+   "title": "14 of the top Nano Banana trends of 2026",
+   "summary": "A bunch of three bananas rendered in multiple styles, including stained glass, embroidery, and chocolate",
+   "url": "https://blog.google/products-and-platforms/products/gemini/nano-banana-trends-2026/",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/unnamed_2_ssSgq1S.max-600x600.format-webp.webp",
+   "published": "2026-12-11T17:00:00Z",
+   "found": "2026-12-11T21:18:24Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
    "id": "fce75094d39a",
    "company": "openai",
    "kind": "video",
@@ -762,7 +777,9 @@
    "ar_detail": true,
    "ar_title": "ما هو «Tokenmaxxing» وهل له قيمة حقيقية للأعمال؟",
    "ar_summary": "تشرح Perplexity ظاهرة سعي الشركات إلى تعظيم استهلاك رموز الذكاء الاصطناعي، وتدعو بدلاً منها إلى «valuemaxxing» الذي يركز على العائد الفعلي.",
-   "ai": true
+   "ai": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "347d71f1c41d",
@@ -15491,24 +15508,6 @@
    "ai": true,
    "fetched": true,
    "img_tried": true
-  },
-  {
-   "id": "4e3e5904c85a",
-   "company": "openai",
-   "kind": "blog",
-   "title": "Singapore Airlines elevates travel & work with OpenAI technology",
-   "summary": "Discover how Singapore Airlines uses OpenAI models and API to enhance customer support, travel discovery, and employee productivity, doubling CSAT for its Kris chatbot.",
-   "url": "https://openai.com/index/singapore-airlines-travel-work",
-   "image": null,
-   "published": "2026-11-10T08:00:00Z",
-   "found": "2026-11-11T06:51:40Z",
-   "importance": 0,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "الخطوط الجوية السنغافورية ترتقي بالسفر والعمل بتقنيات OpenAI",
-   "ar_summary": "تستخدم الخطوط الجوية السنغافورية نماذج OpenAI وواجهتها البرمجية لتحسين دعم العملاء واكتشاف الوجهات ورفع إنتاجية الموظفين، وقد تضاعف رضا العملاء (CSAT) في روبوت الدردشة Kris.",
-   "ai": true
   }
  ]
 }
