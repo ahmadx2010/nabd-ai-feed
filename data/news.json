@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T18:45:21Z",
+ "updated": "2026-12-12T19:13:28Z",
  "categories": [
   {
    "key": "big",
@@ -414,9 +414,13 @@
    "image": null,
    "published": "2026-12-12T18:45:21Z",
    "found": "2026-12-12T18:45:21Z",
-   "importance": 2,
+   "importance": 0,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "LangChain: «الجبهة الثانية للذكاء»",
+   "ar_summary": "نشرت LangChain مقالاً على مدونتها بعنوان «الجبهة الثانية للذكاء». لم يتوفر نص المقال لتفصيل محتواه.",
+   "ai": true
   },
   {
    "id": "6de4a1064134",
