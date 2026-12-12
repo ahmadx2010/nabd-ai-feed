@@ -1,3 +1,4 @@
 {
- "body": "What will you build now that your projects can see and hear? GPT-6.3 Astra brings audio and video understanding to Codex, the Responses API, and the Agents API. Astra can understand how speech, sound, and motion fit together over time. https://openai.com/index/introducing-gpt-6-3-astra/"
+ "body": "What will you build now that your projects can see and hear? GPT-6.3 Astra brings audio and video understanding to Codex, the Responses API, and the Agents API. Astra can understand how speech, sound, and motion fit together over time. https://openai.com/index/introducing-gpt-6-3-astra/",
+ "ar_body": "قدمت OpenAI مقطعًا يشرح قدرات الصوت والفيديو في نموذج GPT-6.3 Astra.\n\n• يتوفر فهم الصوت والفيديو في Codex وResponses API وAgents API.\n• يستطيع Astra فهم كيف يتكامل الكلام والصوت والحركة عبر الزمن.\n\nتتيح هذه القدرة للمطورين بناء تطبيقات ترى وتسمع المحتوى بدل الاكتفاء بالنص والصور."
 }

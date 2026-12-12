@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T21:45:42Z",
+ "updated": "2026-12-12T02:36:21Z",
  "categories": [
   {
    "key": "big",
@@ -414,10 +414,14 @@
    "image": "https://i4.ytimg.com/vi/w8gtRpm40QA/hqdefault.jpg",
    "published": "2026-12-11T21:26:27Z",
    "found": "2026-12-11T21:45:42Z",
-   "importance": 2,
+   "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "انطباعات أولى عن GPT-6.3 Astra من أنطون بيريوكوف في Ramp",
+   "ar_summary": "استخدم أنطون بيريوكوف من شركة Ramp نموذج GPT-6.3 Astra لبناء لعبة ألغاز فيزيائية لاختبار كيفية حل النماذج للمشكلات. وعندما طلب شرح جزء من اللعبة، أنتج Astra فيديو توضيحيًا مفصلًا بدل الإجابة النصية.",
+   "ai": true
   },
   {
    "id": "2ec07fa7e26f",
@@ -429,10 +433,14 @@
    "image": "https://i1.ytimg.com/vi/DGDYHz6j2-8/hqdefault.jpg",
    "published": "2026-12-11T21:07:55Z",
    "found": "2026-12-11T21:27:31Z",
-   "importance": 2,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "فهم الصوت والفيديو في GPT-6.3 Astra",
+   "ar_summary": "يجلب GPT-6.3 Astra فهم الصوت والفيديو إلى Codex وواجهتي Responses API وAgents API. ويستطيع النموذج فهم كيف يترابط الكلام والصوت والحركة عبر الزمن.",
+   "ai": true
   },
   {
    "id": "8afb0bb8c485",
@@ -562,7 +570,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "أبرز 14 اتجاهًا لـ Nano Banana في 2026",
+   "ar_summary": "تستعرض Google أشهر اتجاهات Nano Banana خلال 2026 بعد إطلاق Nano Banana 3، مثل تدريج الألوان السينمائي والعوالم المصغرة وطباعة الحروف بالبالونات.",
+   "ai": true
   },
   {
    "id": "fce75094d39a",
