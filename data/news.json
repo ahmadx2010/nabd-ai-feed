@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T20:34:51Z",
+ "updated": "2026-12-12T20:45:02Z",
  "categories": [
   {
    "key": "big",
@@ -414,10 +414,14 @@
    "image": "https://blog.github.com/changelog-social/new-releases.jpg",
    "published": "2026-12-12T20:14:56Z",
    "found": "2026-12-12T20:34:51Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "نماذج القرار في GitHub Copilot متاحة الآن برمجياً",
+   "ar_summary": "أتاحت GitHub نماذج القرار (Decision models) بنسخة معاينة عامة عبر Copilot SDK وجميع العملاء. تجيب هذه النماذج عن أسئلة التصنيف والتوجيه المنظمة بسرعة وباحتمالات لكل إجابة.",
+   "ai": true
   },
   {
    "id": "6e58cf09bc21",
