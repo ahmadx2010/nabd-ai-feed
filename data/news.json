@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T19:13:28Z",
+ "updated": "2026-12-12T20:34:51Z",
  "categories": [
   {
    "key": "big",
@@ -403,6 +403,21 @@
    "ar_title": "Spring Financial تخفض تكلفة الحساب الممول 58% بفضل ElevenAgents من ElevenLabs",
    "ar_summary": "تستخدم شركة Spring Financial الكندية وكلاء ElevenAgents لإرشاد العملاء نحو التأهل للقروض، مما خفّض تكلفة كل حساب ممول بنسبة 58% وأطلق المشروع خلال 45 يوماً.",
    "ai": true
+  },
+  {
+   "id": "8cdd2b0beb50",
+   "company": "copilot",
+   "kind": "blog",
+   "title": "Decision models in GitHub Copilot",
+   "summary": "You can now programmatically use decision models in public preview across the Copilot SDK and all clients. The post Decision models in GitHub Copilot appeared first on The GitHub Blog .",
+   "url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
+   "image": "https://blog.github.com/changelog-social/new-releases.jpg",
+   "published": "2026-12-12T20:14:56Z",
+   "found": "2026-12-12T20:34:51Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "6e58cf09bc21",
@@ -15494,24 +15509,6 @@
    "ar_detail": true,
    "ar_title": "Google Cloud تطلق Gemini for healthcare لقطاع الرعاية الصحية",
    "ar_summary": "أطلقت Google Cloud حل Gemini for healthcare الذي يوحّد الأنظمة السريرية والإدارية المتفرقة ويؤتمت مهام مثل مراجعة الموافقات المسبقة. يتوفر حالياً بنسخة معاينة مع شركاء مثل HCA Healthcare وHighmark Health وNorthwell Health.",
-   "ai": true
-  },
-  {
-   "id": "428ac4b42c0b",
-   "company": "deepmind",
-   "kind": "blog",
-   "title": "Introducing AlphaProof Code: a breakthrough in verifying complex software at depth",
-   "summary": "AlphaProof Code agents wrote three million lines of proofs in Lean to verify Signal’s core encryption.",
-   "url": "https://deepmind.google/blog/introducing-alphaproof-code/",
-   "image": "https://lh3.googleusercontent.com/hn6AiI6lYFo6chi1mL6uJ9nOW9UXfsAKnSyOApiie2urHNU2tmSPUmGn0hNfWyYLRcsWCGjCIrBZSCt1ihZmvW-LDJPfyolsr5w-yvzlknZVzmaH=w528-h297-n-nu-rw-lo",
-   "published": "2026-11-10T12:02:28Z",
-   "found": "2026-11-10T12:04:57Z",
-   "importance": 2,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "ديب مايند تكشف AlphaProof Code: اختراق في التحقق من البرمجيات المعقدة",
-   "ar_summary": "كتبت وكلاء AlphaProof Code ثلاثة ملايين سطر من البراهين بلغة Lean للتحقق من التشفير الأساسي في تطبيق Signal. يمثل ذلك خطوة كبيرة نحو التحقق الرياضي من أمان البرمجيات الحساسة.",
    "ai": true
   }
  ]
