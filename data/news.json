@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T20:45:02Z",
+ "updated": "2026-12-12T21:57:14Z",
  "categories": [
   {
    "key": "big",
@@ -403,6 +403,20 @@
    "ar_title": "Spring Financial تخفض تكلفة الحساب الممول 58% بفضل ElevenAgents من ElevenLabs",
    "ar_summary": "تستخدم شركة Spring Financial الكندية وكلاء ElevenAgents لإرشاد العملاء نحو التأهل للقروض، مما خفّض تكلفة كل حساب ممول بنسبة 58% وأطلق المشروع خلال 45 يوماً.",
    "ai": true
+  },
+  {
+   "id": "8e1d4bfb92be",
+   "company": "langchain",
+   "kind": "blog",
+   "title": "Evaluation Of Agentic Products Powered By Langsmith At Expedia Group",
+   "summary": "",
+   "url": "https://blog.langchain.com/blog/evaluation-of-agentic-products-powered-by-langsmith-at-expedia-group",
+   "image": null,
+   "published": "2026-12-12T21:57:14Z",
+   "found": "2026-12-12T21:57:14Z",
+   "importance": 0,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "8cdd2b0beb50",
@@ -15494,25 +15508,6 @@
    "ar_detail": true,
    "ar_title": "IBM وMicrosoft تعلنان منصة وكلاء ذكاء اصطناعي جديدة للتحول الصناعي المتخصص",
    "ar_summary": "أعلنت IBM وMicrosoft عن Imagine Enterprise، منصة وكلاء ذكاء اصطناعي تساعد الشركات على بناء الوكلاء وتشغيلهم وحوكمتهم لتنفيذ عمليات خاصة بكل قطاع. تجمع المنصة أكثر من 6,000 وكيل جاهز مع دعم هندسي مباشر من الشركتين.",
-   "ai": true
-  },
-  {
-   "id": "155d33cae726",
-   "company": "gemini",
-   "kind": "blog",
-   "title": "Google Cloud launches Gemini for healthcare.",
-   "summary": "Google Cloud launches Gemini for healthcare to unify clinical data and automate workflows. Reduce administrative burnout. See how it works.",
-   "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gemini-for-healthcare/",
-   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/social_share_NWQpgus.max-600x600.format-webp.webp",
-   "published": "2026-11-10T13:00:00Z",
-   "found": "2026-11-10T13:09:21Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "Google Cloud تطلق Gemini for healthcare لقطاع الرعاية الصحية",
-   "ar_summary": "أطلقت Google Cloud حل Gemini for healthcare الذي يوحّد الأنظمة السريرية والإدارية المتفرقة ويؤتمت مهام مثل مراجعة الموافقات المسبقة. يتوفر حالياً بنسخة معاينة مع شركاء مثل HCA Healthcare وHighmark Health وNorthwell Health.",
    "ai": true
   }
  ]
