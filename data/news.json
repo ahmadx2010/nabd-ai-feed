@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T04:44:10Z",
+ "updated": "2026-12-12T18:45:21Z",
  "categories": [
   {
    "key": "big",
@@ -403,6 +403,20 @@
    "ar_title": "Spring Financial تخفض تكلفة الحساب الممول 58% بفضل ElevenAgents من ElevenLabs",
    "ar_summary": "تستخدم شركة Spring Financial الكندية وكلاء ElevenAgents لإرشاد العملاء نحو التأهل للقروض، مما خفّض تكلفة كل حساب ممول بنسبة 58% وأطلق المشروع خلال 45 يوماً.",
    "ai": true
+  },
+  {
+   "id": "6e58cf09bc21",
+   "company": "langchain",
+   "kind": "blog",
+   "title": "Second Frontier Of Intelligence",
+   "summary": "",
+   "url": "https://blog.langchain.com/blog/second-frontier-of-intelligence",
+   "image": null,
+   "published": "2026-12-12T18:45:21Z",
+   "found": "2026-12-12T18:45:21Z",
+   "importance": 2,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "6de4a1064134",
@@ -15494,24 +15508,6 @@
    "ar_detail": true,
    "ar_title": "ديب مايند تكشف AlphaProof Code: اختراق في التحقق من البرمجيات المعقدة",
    "ar_summary": "كتبت وكلاء AlphaProof Code ثلاثة ملايين سطر من البراهين بلغة Lean للتحقق من التشفير الأساسي في تطبيق Signal. يمثل ذلك خطوة كبيرة نحو التحقق الرياضي من أمان البرمجيات الحساسة.",
-   "ai": true
-  },
-  {
-   "id": "46ecb159c153",
-   "company": "openai",
-   "kind": "blog",
-   "title": "Helping caregivers use AI in everyday life",
-   "summary": "OpenAI Academy is bringing free, hands-on ChatGPT workshops to caregivers in five U.S. cities, helping them build practical AI skills for everyday life.",
-   "url": "https://openai.com/index/helping-caregivers-use-ai-in-everyday-life",
-   "image": null,
-   "published": "2026-11-10T12:00:00Z",
-   "found": "2026-11-10T12:41:43Z",
-   "importance": 0,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "OpenAI تساعد مقدّمي الرعاية على استخدام الذكاء الاصطناعي في حياتهم اليومية",
-   "ar_summary": "تقدّم أكاديمية OpenAI ورش عمل عملية ومجانية حول ChatGPT لمقدّمي الرعاية في خمس مدن أمريكية، بهدف مساعدتهم على اكتساب مهارات الذكاء الاصطناعي لاستخدامها في حياتهم اليومية.",
    "ai": true
   }
  ]
