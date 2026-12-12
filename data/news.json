@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T03:57:41Z",
+ "updated": "2026-12-12T04:44:10Z",
  "categories": [
   {
    "key": "big",
@@ -416,7 +416,11 @@
    "found": "2026-12-12T03:57:41Z",
    "importance": 0,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "نشرة LangChain البريدية لشهر ديسمبر 2026",
+   "ar_summary": "نشرت LangChain نشرتها الشهرية لديسمبر 2026 التي تلخص أبرز تحديثاتها.",
+   "ai": true
   },
   {
    "id": "6aa717d3a13a",
@@ -428,10 +432,14 @@
    "image": "https://blog.github.com/media/changelog/gpt-6-3-astra-in-github-copilot/header.png",
    "published": "2026-12-12T00:36:06Z",
    "found": "2026-12-12T03:57:41Z",
-   "importance": 2,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "نموذج GPT-6.3 Astra متاح الآن في GitHub Copilot",
+   "ar_summary": "أعلنت GitHub إتاحة نموذج GPT-6.3 Astra من OpenAI بشكل عام في Copilot، وهو مصمم للبرمجة الوكيلية والمهام الطويلة وأعمال الطرفية. يتفوق على الإصدارات السابقة باستخدام عدد أقل من الرموز والخطوات.",
+   "ai": true
   },
   {
    "id": "5f0550952013",
@@ -446,7 +454,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "تحسينات في تقارير استخدام GitHub Copilot",
+   "ar_summary": "أصلحت GitHub خطأ كان يحتسب مراجعة الشيفرة ضمن نشاط وكيل Copilot السحابي، وغيّرت طريقة العدّ بحيث تُحتسب كل مراجعة جلسة واحدة. قد تلاحظ أرقامًا أقل ابتداءً من تقارير 10 ديسمبر 2026.",
+   "ai": true
   },
   {
    "id": "f928ddbfd427",
@@ -458,10 +470,14 @@
    "image": "https://i3.ytimg.com/vi/jgPRijtENYI/hqdefault.jpg",
    "published": "2026-12-11T22:21:53Z",
    "found": "2026-12-12T03:57:41Z",
-   "importance": 2,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "GPT-6.3 Astra أثناء العمل",
+   "ar_summary": "فيديو من OpenAI يعرض نموذج GPT-6.3 Astra، أقوى نماذجها حتى الآن، في مهام مثل تحويل النماذج ثلاثية الأبعاد إلى رسومات فنية وبناء لوحات متابعة تفاعلية. تقول الشركة إنه يتفوق على المنافسين في Terminal-Bench 4.1 بتكلفة أقل حتى 91% للمهمة.",
+   "ai": true
   },
   {
    "id": "a0a51b8ee884",
