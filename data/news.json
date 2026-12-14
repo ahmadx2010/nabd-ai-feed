@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T18:27:46Z",
+ "updated": "2026-12-14T18:29:34Z",
  "categories": [
   {
    "key": "big",
@@ -433,10 +433,14 @@
    "image": "https://www.apple.com/newsroom/images/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/tile/Apple-Siri-AI-hero-lp.jpg.og.jpg?202612141819",
    "published": "2026-12-14T18:17:32Z",
    "found": "2026-12-14T18:27:46Z",
-   "importance": 0,
+   "importance": 2,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "Apple توسّع Siri AI مع تحديثات 27.3 وتعيد تصميم تطبيق الصحة",
+   "ar_summary": "أطلقت Apple تحديثات 27.3 التي توسع قدرات Siri AI ودعمها للأجهزة واللغات، وتعيد تصميم تطبيق الصحة بتحليلات ذكية، وتضيف ميزات جديدة لـ Safari.",
+   "ai": true
   },
   {
    "id": "5395a3ab63e0",
@@ -448,10 +452,14 @@
    "image": "https://www.apple.com/newsroom/images/2026/12/things-to-try-with-siri-ai/tile/Apple-Siri-prompts-hero-lp.jpg.og.jpg?202612141816",
    "published": "2026-12-14T18:16:52Z",
    "found": "2026-12-14T18:18:37Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "10 أشياء يمكنك تجربتها مع Siri AI",
+   "ar_summary": "تعرض Apple عشر طرق عملية لاستخدام Siri AI، مثل ترتيب البريد وتنظيم الصور وإدارة التقويم وتبويبات Safari والاستفسار عن البيانات الصحية.",
+   "ai": true
   },
   {
    "id": "2a1271dd5db2",
@@ -463,10 +471,14 @@
    "image": "https://cdn.amazon.science/dims4/default/542aba3/2147483647/strip/true/crop/1885x990+0+36/resize/1200x630!/quality/90/?url=https%3A%2F%2Famzn-science-production-science.s3.us-east-1.amazonaws.com%2Fscience%2Fd5%2F4d%2Ff761d00447579e5cf30faa080e10%2Fdistributed-protocol-redundancy-16x9.png",
    "published": "2026-12-14T18:11:39Z",
    "found": "2026-12-14T18:27:46Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "إثبات متانة بروتوكول توزيع البيانات في AWS Aurora باستخدام Lean 4",
+   "ar_summary": "أثبتت مجموعة الاستدلال الآلي في Amazon رياضياً متانة نظام Grover لتخزين Aurora باستخدام نماذج لغوية تكتب المواصفات والبراهين ويتحقق منها Lean 4.",
+   "ai": true
   },
   {
    "id": "4d2cb8b53a01",
@@ -481,7 +493,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "GitHub: webhook جديد لإشعار اكتمال معالجة رفع SARIF",
+   "ar_summary": "أضاف GitHub حدث webhook باسم code_scanning_analysis يُرسل عند انتهاء معالجة رفع SARIF، ما يغني عن استطلاع الـ API.",
+   "ai": true
   },
   {
    "id": "e2cdacf06635",
@@ -495,7 +511,11 @@
    "found": "2026-12-14T18:00:24Z",
    "importance": 0,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "كيف أعادت LangChain بناء LangSmith Chat كوكيل دائم",
+   "ar_summary": "مقال من LangChain يشرح إعادة بناء دردشة LangSmith لتصبح وكيلاً دائماً.",
+   "ai": true
   },
   {
    "id": "ef287b396fa4",
@@ -670,6 +690,24 @@
    "img_tried": true
   },
   {
+   "id": "cd23b0844d37",
+   "company": "perplexity",
+   "kind": "blog",
+   "title": "MCP Elicitation: Definition, Technical Explanation, and Examples",
+   "summary": "MCP elicitation lets a server pause a task and ask the user for more input, via form mode or URL mode.",
+   "url": "https://www.perplexity.ai/hub/blog/mcp-elicitation",
+   "image": null,
+   "published": "2026-12-14T12:00:00Z",
+   "found": "2026-12-14T18:29:34Z",
+   "importance": 0,
+   "via": "claude",
+   "detail": true,
+   "ar_detail": true,
+   "ar_title": "شرح MCP Elicitation: كيف تطلب الخوادم مدخلات إضافية من المستخدم",
+   "ar_summary": "تشرح Perplexity ميزة Elicitation في بروتوكول MCP التي تتيح للخادم إيقاف المهمة مؤقتاً وطلب معلومات إضافية من المستخدم عبر نموذج منظم أو صفحة ويب خارجية.",
+   "ai": true
+  },
+  {
    "id": "ae4b54dc9abb",
    "company": "manus",
    "kind": "blog",
@@ -720,7 +758,11 @@
    "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "Devin يقدم «النتائج والميزانيات» للبوتات لتتولى أهدافاً قابلة للقياس",
+   "ar_summary": "أعلنت Cognition ميزتي Outcomes وBudgets لبوتات Devin، إذ يمكن إسناد هدف قابل للقياس وميزانية للبوت ليتولى تنفيذه ذاتياً عبر جلسات Devin متعددة.",
+   "ai": true
   },
   {
    "id": "9c6dcac455d4",
@@ -735,7 +777,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "في CodeRabbit: مصممة تحوّل أفكارها إلى برمجيات بفضل Codex",
+   "ar_summary": "تستخدم المصممة إيزابيلا وانغ في CodeRabbit أداة Codex لنقل تصاميمها حتى الإنتاج، من أول طلب دمج إلى رسوم متحركة يحبها العملاء.",
+   "ai": true
   },
   {
    "id": "69907553ca5a",
@@ -747,9 +793,13 @@
    "image": "https://i4.ytimg.com/vi/suIHOhNhgao/hqdefault.jpg",
    "published": "2026-12-13T17:35:44Z",
    "found": "2026-12-14T18:18:37Z",
-   "importance": 0,
+   "importance": 1,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "استخدم حاسوبك بسرعة التفكير",
+   "ar_summary": "فيديو من OpenAI يقدّم فيه سام ألتمان وفريقه عرضاً لمستقبل التفاعل بين الإنسان والحاسوب.",
+   "ai": true
   },
   {
    "id": "8e1d4bfb92be",
@@ -2923,10 +2973,14 @@
    "image": "https://media.licdn.com/dms/image/sync/v2/D4E27AQH8QQGfu082gg/articleshare-shrink_1280_800/B4EaJWhCQ5HgAg-/0/1796747830812?e=2147483647&v=beta&t=D00uiFGHQTvjTCjOq7q6-uopT-ez3BUM2Vpe4IRFZC0",
    "published": "2026-12-08T21:53:00Z",
    "found": "2026-12-14T18:00:24Z",
-   "importance": 2,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "ساتيا ناديلا: حدّان للذكاء الاصطناعي، حدّ سيادي وحدّ تجاري",
+   "ar_summary": "يرى ساتيا ناديلا أن النماذج المتقدمة تشكل حدّين: سيادياً بقدرات مزدوجة الاستخدام وتجارياً واسع الانتشار، ويدعو إلى تقنين القواعد لضمان السلامة مع إبقاء الابتكار والمنافسة مفتوحين.",
+   "ai": true
   },
   {
    "id": "5390ccb451a0",
@@ -3126,10 +3180,14 @@
    "image": "https://media.licdn.com/dms/image/sync/v2/D4E27AQH8QQGfu082gg/articleshare-shrink_1280_800/B4EaJWhCQ5HgAg-/0/1796747830812?e=2147483647&v=beta&t=D00uiFGHQTvjTCjOq7q6-uopT-ez3BUM2Vpe4IRFZC0",
    "published": "2026-12-08T17:43:06Z",
    "found": "2026-12-14T18:00:24Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "ناديلا: سلامة الذكاء الاصطناعي لا تحتمل الانتظار، وخمس جبهات للعمل",
+   "ar_summary": "دعا ساتيا ناديلا إلى العمل على خمس جبهات لسلامة الذكاء الاصطناعي، منها حدود قانونية للقدرات الخطرة وتنظيم النماذج المتقدمة.",
+   "ai": true
   },
   {
    "id": "b871f11bef2c",
@@ -4264,10 +4322,14 @@
    "image": "https://media.licdn.com/dms/image/v2/D5622AQFe7XgUbRkK-g/feedshare-shrink_800/B56aJCAOcyJoAg-/0/1796403685663?e=2147483647&v=beta&t=aI6tpkNWvUzLm7c8aiimMI_Fgr20yY3U2N8bXVvAtVo",
    "published": "2026-12-04T21:35:00Z",
    "found": "2026-12-14T18:00:24Z",
-   "importance": 0,
+   "importance": 2,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "Copilot Fusion يتصدر مؤشر Artificial Analysis لوكلاء البرمجة بتكلفة أقل",
+   "ar_summary": "أعلن ناديلا أن Copilot Fusion بات الأول في مؤشر Artificial Analysis لوكلاء البرمجة بجودة أعلى وتكلفة أقل حتى 67% لكل مهمة.",
+   "ai": true
   },
   {
    "id": "171e9c3c3280",
@@ -15448,25 +15510,6 @@
    "ar_detail": true,
    "ar_title": "Claude Mythos 5.2 متاح الآن في Devin Security لعملاء المؤسسات المؤهلين",
    "ar_summary": "أعلنت Devin إتاحة نموذج Claude Mythos 5.2 ضمن خدمة Devin Security للعملاء الذين لديهم وصول إلى نماذج الأمن السيبراني المتقدمة. وسجّل النموذج 73.5 في اختبار داخلي للثغرات مقابل 56.9 للإصدار 5.1.",
-   "ai": true
-  },
-  {
-   "id": "d2296a64c0dc",
-   "company": "huggingface",
-   "kind": "blog",
-   "title": "Token Pooling-Aware Training for Multi-Vector Embedding Models",
-   "summary": "",
-   "url": "https://huggingface.co/blog/token-pooling",
-   "image": "https://huggingface.co/blog/assets/train-sentence-transformers/st-hf-thumbnail.png",
-   "published": "2026-11-11T00:00:00Z",
-   "found": "2026-11-11T14:55:54Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "تدريب واعٍ بتجميع الرموز لنماذج التضمين متعددة المتجهات",
-   "ar_summary": "يشرح منشور Hugging Face كيف يقلل تجميع الرموز (token pooling) حجم متجهات المستندات في نماذج التضمين متعددة المتجهات، وكيف يحافظ التدريب الواعي بالتجميع على جودة الاسترجاع.",
    "ai": true
   }
  ]
