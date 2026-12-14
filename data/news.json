@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T19:32:16Z",
+ "updated": "2026-12-14T19:50:28Z",
  "categories": [
   {
    "key": "big",
@@ -851,6 +851,21 @@
    "ar_title": "استخدم حاسوبك بسرعة التفكير",
    "ar_summary": "فيديو من OpenAI يقدّم فيه سام ألتمان وفريقه عرضاً لمستقبل التفاعل بين الإنسان والحاسوب.",
    "ai": true
+  },
+  {
+   "id": "e85df29457e5",
+   "company": "elevenlabs",
+   "kind": "blog",
+   "title": "How Qida's agents run 60% of its caregiver selection interviews",
+   "summary": "Qida uses ElevenAgents on voice and WhatsApp to run 60% of caregiver interviews and complete 77% of paperwork, gaining 24% more capacity.",
+   "url": "https://elevenlabs.io/blog/qida",
+   "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/2j7u0lfjcgu-Qida.webp",
+   "published": "2026-12-13T12:00:00Z",
+   "found": "2026-12-14T19:50:28Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "8e1d4bfb92be",
@@ -15487,24 +15502,6 @@
    "ar_detail": true,
    "ar_title": "ماذا ستبني مع وكلاء برمجة لا يستسلمون؟ | DevDay 2026",
    "ar_summary": "جلسة تستعرض تشغيل Codex لأكثر من 1000 ساعة للحفاظ على نجاح عمليات البناء والاختبارات، وكيفية اختيار المهام المتكررة وإدارة ميزانية الرموز.",
-   "ai": true
-  },
-  {
-   "id": "31c78b9f6ead",
-   "company": "openai",
-   "kind": "video",
-   "title": "Harness-as-a-Service: Building with the Agents API | DevDay 2026",
-   "summary": "Build with the Codex harness through the Agents API. Learn how to run agents in your environment, keep long-running tasks going, and understand which infrastructure OpenAI manages.",
-   "url": "https://www.youtube.com/watch?v=b7l_Dhe1h8M",
-   "image": "https://i3.ytimg.com/vi/b7l_Dhe1h8M/hqdefault.jpg",
-   "published": "2026-11-11T01:24:07Z",
-   "found": "2026-11-11T01:49:49Z",
-   "importance": 1,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "Harness-as-a-Service: البناء باستخدام Agents API | DevDay 2026",
-   "ar_summary": "جلسة تشرح البناء على إطار Codex عبر Agents API، وتشغيل الوكلاء في بيئتك واستمرار المهام الطويلة، وما تديره OpenAI من بنية تحتية.",
    "ai": true
   }
  ]
