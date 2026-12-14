@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T09:19:16Z",
+ "updated": "2026-12-14T15:24:09Z",
  "categories": [
   {
    "key": "big",
@@ -403,6 +403,21 @@
    "ar_title": "Spring Financial تخفض تكلفة الحساب الممول 58% بفضل ElevenAgents من ElevenLabs",
    "ar_summary": "تستخدم شركة Spring Financial الكندية وكلاء ElevenAgents لإرشاد العملاء نحو التأهل للقروض، مما خفّض تكلفة كل حساب ممول بنسبة 58% وأطلق المشروع خلال 45 يوماً.",
    "ai": true
+  },
+  {
+   "id": "de8eb896eab6",
+   "company": "suno",
+   "kind": "blog",
+   "title": "v6.1 and v6.1-wild: crisper vocals, more control and bigger exploration",
+   "summary": "v6.1 is rolling out to subscribers today with specific improvements stemming from community feedback we’ve gathered over the past few months.",
+   "url": "https://suno.com/blog/v6-1-and-v6-1-wild-crisper-vocals-more-control-and-bigger-exploration",
+   "image": "https://cdn.sanity.io/images/cl7b1q1i/production/3f4bbd4cb44eb8c4299ba791643c7ff783466ff1-1966x1106.jpg?rect=0,37,1966,1032&w=1200&h=630&fit=crop&auto=format",
+   "published": "2026-12-14T16:53:00Z",
+   "found": "2026-12-14T15:24:09Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "80f73ce53dec",
@@ -15493,25 +15508,6 @@
    "ar_detail": true,
    "ar_title": "كيف تستخدم CodeRabbit نماذج OpenAI لمراجعة الكود المولَّد بالذكاء الاصطناعي",
    "ar_summary": "يشرح هارجوت جيل، الشريك المؤسس والرئيس التنفيذي لـCodeRabbit، كيف يستخدم فريقه نماذج OpenAI لمراجعة وتأمين الكود الذي تنتجه وكلاء الذكاء الاصطناعي. ويذكر أن الفريق شحن برمجيات أكثر بـ20 ضعفاً خلال 6 أشهر باستخدام Codex.",
-   "ai": true
-  },
-  {
-   "id": "27668d0dd263",
-   "company": "lovable",
-   "kind": "blog",
-   "title": "Find it, fix it, ship it: building secure apps on Lovable | Lovable",
-   "summary": "What Lovable handles, flags, and fixes to keep your app secure, and the one thing we still need you to do.",
-   "url": "https://lovable.dev/blog/find-it-fix-it-ship-it",
-   "image": "https://assets.lovable.dev/content/news/covers/find-it-fix-it-ship-it.jpg",
-   "published": "2026-11-10T14:04:14Z",
-   "found": "2026-11-10T14:04:14Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "Lovable تشرح كيف تحمي تطبيقاتك: اكتشف المشكلة وأصلحها وانشر",
-   "ar_summary": "تستعرض Lovable ما تتولاه تلقائيًا من أمان للتطبيقات وما تنبّه إليه وما تصلحه، مع التأكيد على أن مراجعة نتائج الفحص تبقى مسؤولية المستخدم.",
    "ai": true
   }
  ]
