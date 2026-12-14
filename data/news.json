@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T17:05:17Z",
+ "updated": "2026-12-14T17:14:26Z",
  "categories": [
   {
    "key": "big",
@@ -403,6 +403,21 @@
    "ar_title": "Spring Financial تخفض تكلفة الحساب الممول 58% بفضل ElevenAgents من ElevenLabs",
    "ar_summary": "تستخدم شركة Spring Financial الكندية وكلاء ElevenAgents لإرشاد العملاء نحو التأهل للقروض، مما خفّض تكلفة كل حساب ممول بنسبة 58% وأطلق المشروع خلال 45 يوماً.",
    "ai": true
+  },
+  {
+   "id": "596894ac2d3e",
+   "company": "openai",
+   "kind": "blog",
+   "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+   "summary": "Explore three holiday activities from OpenAI and NORAD in ChatGPT. Design an elf outfit, turn a toy idea into a coloring page, or create a holiday story.",
+   "url": "https://openai.com/index/norad-tracks-santa-2026",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/3qAK7ydYzWLqLz2V7SA735/25c75cfd76c2c2ea4ace4556296e4e97/norad-tracks-santa-2026-social.jpg?w=1600&h=900&fit=fill",
+   "published": "2026-12-14T20:00:00Z",
+   "found": "2026-12-14T17:14:26Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "ef287b396fa4",
@@ -15478,24 +15493,6 @@
    "ar_detail": true,
    "ar_title": "Gemini 4 Carbon متاح الآن للمطورين والمؤسسات والمستخدمين",
    "ar_summary": "تطلق Google نموذج Gemini 4 Carbon، أقوى نماذجها، بأداء متقدم في الأمن السيبراني والمهام الوكيلة الطويلة كالبرمجة والاستدلال العلمي. يتوفر عبر واجهة API وتطبيق Gemini وبحث Google.",
-   "ai": true
-  },
-  {
-   "id": "c6e7f88a9f5d",
-   "company": "langchain",
-   "kind": "blog",
-   "title": "How Workday Built An Enterprise Scale Ai Agent Platform With Langgraph And Langsmith",
-   "summary": "",
-   "url": "https://blog.langchain.com/blog/how-workday-built-an-enterprise-scale-ai-agent-platform-with-langgraph-and-langsmith",
-   "image": null,
-   "published": "2026-11-10T16:03:46Z",
-   "found": "2026-11-10T16:03:46Z",
-   "importance": 0,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "كيف بنت Workday منصة وكلاء ذكاء اصطناعي على مستوى المؤسسات باستخدام LangGraph وLangSmith",
-   "ar_summary": "قصة عميل من LangChain توضح كيف بنت Workday منصة وكلاء ذكاء اصطناعي للمؤسسات باستخدام LangGraph وLangSmith.",
    "ai": true
   }
  ]
