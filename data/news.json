@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T09:18:28Z",
+ "updated": "2026-12-14T09:19:16Z",
  "categories": [
   {
    "key": "big",
@@ -436,7 +436,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "بنى شركة باستخدام Manus وباعها وعمره 16 عامًا",
+   "ar_summary": "استخدم يوفراج أغاروالا، وعمره 16 عامًا، منصة Manus لبناء شركة للتوأم الرقمي مع مهندسين في بلدة صغيرة في الهند، ثم باعها لشركة Clancy لتقنيات البناء مقابل 60 ألف دولار.",
+   "ai": true
   },
   {
    "id": "efdea606a002",
