@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T18:37:16Z",
+ "updated": "2026-12-14T18:46:23Z",
  "categories": [
   {
    "key": "big",
@@ -890,6 +890,21 @@
    "ar_title": "نشرة LangChain البريدية لشهر ديسمبر 2026",
    "ar_summary": "نشرت LangChain نشرتها الشهرية لديسمبر 2026 التي تلخص أبرز تحديثاتها.",
    "ai": true
+  },
+  {
+   "id": "319d340587cf",
+   "company": "microsoft",
+   "kind": "blog",
+   "title": "Making AI smarter, more efficient and more reliable: New research from Microsoft",
+   "summary": "The post Making AI smarter, more efficient and more reliable: New research from Microsoft appeared first on Source .",
+   "url": "https://www.microsoft.com/en-us/research/event/neurips-2026/",
+   "image": "https://www.microsoft.com/en-us/research/wp-content/uploads/2026/11/NeurIPS_Banner_1920x720.png",
+   "published": "2026-12-12T01:31:00Z",
+   "found": "2026-12-14T18:46:23Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "6aa717d3a13a",
@@ -15489,25 +15504,6 @@
    "ar_detail": true,
    "ar_title": "ماذا بعد الحلقات؟ نظرة معمقة على بنية الوكلاء | DevDay 2026",
    "ar_summary": "جلسة تتتبع تطور الوكلاء من الحلقات البسيطة إلى وكلاء متعاونين، وتستعرض خيارات التصميم وتطورات النماذج وما هو قادم.",
-   "ai": true
-  },
-  {
-   "id": "871ae47d300c",
-   "company": "copilot",
-   "kind": "blog",
-   "title": "GitHub App support for Enterprise Copilot seat management",
-   "summary": "Enterprise GitHub Apps can now call the enterprise-level Copilot seat management APIs to control which users and enterprise teams are assigned Copilot seats. The Copilot seat management APIs are accessible… The post GitHub App support for Enterprise Copilot seat management appeared first on The GitHub Blog .",
-   "url": "https://github.blog/changelog/2026-11-10-github-app-support-for-enterprise-copilot-seat-management",
-   "image": "https://github.blog/wp-content/themes/github-2021-child/dist/img/social-v3-improvements.jpg",
-   "published": "2026-11-11T00:10:31Z",
-   "found": "2026-11-11T00:18:36Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "دعم تطبيقات GitHub لإدارة مقاعد Copilot على مستوى المؤسسة",
-   "ar_summary": "أصبح بإمكان تطبيقات GitHub الخاصة بالمؤسسات استدعاء واجهات إدارة مقاعد Copilot للتحكم في المستخدمين والفرق الذين يُمنحون المقاعد.",
    "ai": true
   }
  ]
