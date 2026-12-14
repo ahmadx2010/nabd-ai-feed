@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T15:25:01Z",
+ "updated": "2026-12-14T16:10:00Z",
  "categories": [
   {
    "key": "big",
@@ -422,6 +422,36 @@
    "ar_title": "Suno تطلق v6.1 وv6.1-wild بأصوات أوضح وتحكم أكبر",
    "ar_summary": "بدأت Suno طرح الإصدار v6.1 للمشتركين بتحسينات مستمدة من ملاحظات المجتمع، تشمل وضوح الأصوات وثبات الجودة وتحكماً أفضل بالمخرجات. ويقدّم v6.1-wild مساحة أوسع للتنوع والاستكشاف.",
    "ai": true
+  },
+  {
+   "id": "d4eade8f7676",
+   "company": "openai",
+   "kind": "video",
+   "title": "How Mozilla uses GPT‑6 Cyber to strengthen Firefox’s defenses",
+   "summary": "Decades of security engineering meet OpenAI’s GPT‑6 Cyber. Mozilla Distinguished Engineer Brian Grinstead shares how his team is building on its existing security tools to help keep Firefox secure. Read Mozilla’s story: https://openai.com/business/customer-stories/mozilla-firefox-security/",
+   "url": "https://www.youtube.com/shorts/Z7DGtitGhp4",
+   "image": "https://i3.ytimg.com/vi/Z7DGtitGhp4/hqdefault.jpg",
+   "published": "2026-12-14T16:04:39Z",
+   "found": "2026-12-14T16:10:00Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
+   "id": "e02a99a7f17a",
+   "company": "openai",
+   "kind": "video",
+   "title": "LVMH and OpenAI | Bringing AI to every Maison",
+   "summary": "How do you put AI in the hands of every employee while keeping human expertise at the heart of luxury? At Adopt AI in Paris, Franck Le Moal, Group IT & Technology Director at LVMH, and Emmanuel Marill, Managing Director EMEA at OpenAI, announce our partnership and explore what we can achieve together. With direct access to OpenAI’s latest models and engineers, LVMH is exploring how AI can support…",
+   "url": "https://www.youtube.com/watch?v=dl9dNV0OlAs",
+   "image": "https://i1.ytimg.com/vi/dl9dNV0OlAs/hqdefault.jpg",
+   "published": "2026-12-14T16:01:46Z",
+   "found": "2026-12-14T16:10:00Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "80f73ce53dec",
@@ -15474,44 +15504,6 @@
    "ar_detail": true,
    "ar_title": "Gemini 4 Carbon متاح الآن للمطورين والمؤسسات والمستخدمين",
    "ar_summary": "تطلق Google نموذج Gemini 4 Carbon، أقوى نماذجها، بأداء متقدم في الأمن السيبراني والمهام الوكيلة الطويلة كالبرمجة والاستدلال العلمي. يتوفر عبر واجهة API وتطبيق Gemini وبحث Google.",
-   "ai": true
-  },
-  {
-   "id": "fd4a6604dd1f",
-   "company": "amazon",
-   "kind": "blog",
-   "title": "Mitra-v2: Scaling synthetic pretraining for tabular foundation models",
-   "summary": "Expanding the mix of synthetic data used to train a tabular foundation model enables it to adapt to new tables without new models and lead the single-model field on the TabArena benchmark.",
-   "url": "https://www.amazon.science/blog/mitra-v2-scaling-synthetic-pretraining-for-tabular-foundation-models",
-   "image": "https://cdn.amazon.science/dims4/default/5598ffa/2147483647/strip/true/crop/1643x863+0+31/resize/1200x630!/quality/90/?url=https%3A%2F%2Famzn-science-production-science.s3.us-east-1.amazonaws.com%2Fscience%2Fdc%2F2d%2Fcdcf03d94ef08edbb58870a7d782%2Fmitra-v2-16x9.png",
-   "published": "2026-11-10T15:37:39Z",
-   "found": "2026-11-10T15:54:10Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "Mitra-v2: توسيع التدريب الاصطناعي لنماذج الأساس للبيانات الجدولية",
-   "ar_summary": "أطلقت أمازون Mitra-v2، الجيل الثاني من نموذج أساس للبيانات الجدولية مدرَّب على بيانات اصطناعية، ويتصدر فئة النموذج الواحد في اختبار TabArena. النموذج متاح بترخيص Apache-2.0.",
-   "ai": true
-  },
-  {
-   "id": "851b22c31c14",
-   "company": "openai",
-   "kind": "video",
-   "title": "How CodeRabbit uses OpenAI to review AI-generated code",
-   "summary": "CodeRabbit co-founder and CEO Harjot Gill explains how the team uses OpenAI models to help teams understand, review, and secure code produced by AI agents and decide what’s ready to ship. He also shares how CodeRabbit used Codex to ship 20x more software over 6 months with the same engineering team. Read the story: https://openai.com/index/coderabbit-codex-daybreak/",
-   "url": "https://www.youtube.com/watch?v=ZTxzWJeGFAA",
-   "image": "https://i3.ytimg.com/vi/ZTxzWJeGFAA/hqdefault.jpg",
-   "published": "2026-11-10T15:05:40Z",
-   "found": "2026-11-10T15:35:57Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "كيف تستخدم CodeRabbit نماذج OpenAI لمراجعة الكود المولَّد بالذكاء الاصطناعي",
-   "ar_summary": "يشرح هارجوت جيل، الشريك المؤسس والرئيس التنفيذي لـCodeRabbit، كيف يستخدم فريقه نماذج OpenAI لمراجعة وتأمين الكود الذي تنتجه وكلاء الذكاء الاصطناعي. ويذكر أن الفريق شحن برمجيات أكثر بـ20 ضعفاً خلال 6 أشهر باستخدام Codex.",
    "ai": true
   }
  ]
