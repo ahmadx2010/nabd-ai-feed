@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T15:24:09Z",
+ "updated": "2026-12-14T15:25:01Z",
  "categories": [
   {
    "key": "big",
@@ -414,10 +414,14 @@
    "image": "https://cdn.sanity.io/images/cl7b1q1i/production/3f4bbd4cb44eb8c4299ba791643c7ff783466ff1-1966x1106.jpg?rect=0,37,1966,1032&w=1200&h=630&fit=crop&auto=format",
    "published": "2026-12-14T16:53:00Z",
    "found": "2026-12-14T15:24:09Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "Suno تطلق v6.1 وv6.1-wild بأصوات أوضح وتحكم أكبر",
+   "ar_summary": "بدأت Suno طرح الإصدار v6.1 للمشتركين بتحسينات مستمدة من ملاحظات المجتمع، تشمل وضوح الأصوات وثبات الجودة وتحكماً أفضل بالمخرجات. ويقدّم v6.1-wild مساحة أوسع للتنوع والاستكشاف.",
+   "ai": true
   },
   {
    "id": "80f73ce53dec",
