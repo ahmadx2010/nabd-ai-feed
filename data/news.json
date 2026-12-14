@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T19:14:22Z",
+ "updated": "2026-12-14T19:23:08Z",
  "categories": [
   {
    "key": "big",
@@ -535,6 +535,21 @@
    "ar_title": "كيف أعادت LangChain بناء LangSmith Chat كوكيل دائم",
    "ar_summary": "مقال من LangChain يشرح إعادة بناء دردشة LangSmith لتصبح وكيلاً دائماً.",
    "ai": true
+  },
+  {
+   "id": "250fe17bbcbb",
+   "company": "openai",
+   "kind": "blog",
+   "title": "Meet Skydive",
+   "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+   "url": "https://openai.com/index/meet-skydive",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/6y5aYY5EyCijGgcWMLBTyH/741474c664d176a852c575a1244b08ef/meet-skydive-open-graph.png?w=1600&h=900&fit=fill",
+   "published": "2026-12-14T18:00:00Z",
+   "found": "2026-12-14T19:23:08Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "ef287b396fa4",
@@ -15494,24 +15509,6 @@
    "ar_detail": true,
    "ar_title": "Codex Security: من اكتشاف الثغرة إلى إصلاح موثّق | DevDay 2026",
    "ar_summary": "جلسة عن اكتشاف الثغرات وإصلاحها بنماذج OpenAI السيبرانية وأداة CLI وSDK مفتوحة المصدر، مع فحص قواعد الكود الكبيرة والتحقق من الإصلاحات.",
-   "ai": true
-  },
-  {
-   "id": "154a75fdbc0d",
-   "company": "openai",
-   "kind": "video",
-   "title": "What Comes After Loops?: Deep Dive Into Agentic Architecture | DevDay 2026",
-   "summary": "Trace the evolution from simple agent loops to collaborating agents. Explore the design choices and model advances behind that shift, and take a closer look at what comes next.",
-   "url": "https://www.youtube.com/watch?v=nAubbmlhPfI",
-   "image": "https://i3.ytimg.com/vi/nAubbmlhPfI/hqdefault.jpg",
-   "published": "2026-11-11T01:24:07Z",
-   "found": "2026-11-11T01:49:49Z",
-   "importance": 1,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "ماذا بعد الحلقات؟ نظرة معمقة على بنية الوكلاء | DevDay 2026",
-   "ar_summary": "جلسة تتتبع تطور الوكلاء من الحلقات البسيطة إلى وكلاء متعاونين، وتستعرض خيارات التصميم وتطورات النماذج وما هو قادم.",
    "ai": true
   }
  ]
