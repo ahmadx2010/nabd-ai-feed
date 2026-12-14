@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T08:23:32Z",
+ "updated": "2026-12-14T08:33:29Z",
  "categories": [
   {
    "key": "big",
@@ -433,10 +433,14 @@
    "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/mavmbn7xc8p-first-office-in-india-now-open-portrait.webp",
    "published": "2026-12-14T08:30:00Z",
    "found": "2026-12-14T08:23:32Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "ElevenLabs تفتتح مكتبها في بنغالورو وتوقّع مذكرة تفاهم ثانية مع حكومة ولاية كارناتاكا",
+   "ar_summary": "افتتحت ElevenLabs أول مكتب لها في الهند بمدينة بنغالورو، ووقّعت مذكرة تفاهم ثانية مع حكومة كارناتاكا لدعم منظومة الابتكار والشركات الناشئة في الولاية.",
+   "ai": true
   },
   {
    "id": "8e1d4bfb92be",
