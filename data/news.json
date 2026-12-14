@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T20:36:28Z",
+ "updated": "2026-12-14T20:46:41Z",
  "categories": [
   {
    "key": "big",
@@ -414,10 +414,14 @@
    "image": "https://commandline.microsoft.com/wp-content/uploads/2026/12/small-models-real-time-frames-bringing-streaming-super-resolution-to-windows-11-pcs-card-2.png",
    "published": "2026-12-14T20:35:04Z",
    "found": "2026-12-14T20:36:28Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "مايكروسوفت تطلق نماذج صغيرة لتحسين دقة الفيديو المباشر على أجهزة ويندوز 11",
+   "ar_summary": "قدمت مايكروسوفت عائلة من نماذج الدقة الفائقة الصغيرة التي تعمل على الجهاز نفسه وتحسّن جودة الفيديو المباشر والألعاب بسرعة تواكب الإطارات، حتى مع ضعف الاتصال.",
+   "ai": true
   },
   {
    "id": "2693b236a285",
@@ -429,10 +433,14 @@
    "image": "https://blog.github.com/changelog-social/deprecations.jpg",
    "published": "2026-12-14T20:10:38Z",
    "found": "2026-12-14T20:27:20Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "npm ستنهي النشر المباشر باستخدام رموز تتجاوز المصادقة الثنائية",
+   "ar_summary": "تستهدف npm يوم 28 فبراير 2027 إنهاء النشر المباشر بالرموز التي تتجاوز المصادقة الثنائية، وسيُلغى صلاحية هذه الرموز تلقائيًا. على المطورين الانتقال إلى النشر الموثوق.",
+   "ai": true
   },
   {
    "id": "596894ac2d3e",
@@ -463,10 +471,14 @@
    "image": "https://i1.ytimg.com/vi/PTuBIC_1tmc/hqdefault.jpg",
    "published": "2026-12-14T19:52:50Z",
    "found": "2026-12-14T20:09:09Z",
-   "importance": 0,
+   "importance": 2,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "OpenAI تقدم Skydive في ChatGPT: تشغيل الحاسوب بالصوت أو الكتابة",
+   "ar_summary": "أعلنت OpenAI ميزة Skydive في ChatGPT التي تشغّل الحاسوب بسرعة عالية بالصوت أو الكتابة، بفضل تحسينات عائلة GPT-6 في سرعة ودقة استخدام الحاسوب. تُطرح اليوم لمستخدمي Pro على macOS.",
+   "ai": true
   },
   {
    "id": "d0687ad5772f",
