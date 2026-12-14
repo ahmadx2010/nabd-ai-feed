@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T20:27:20Z",
+ "updated": "2026-12-14T20:36:28Z",
  "categories": [
   {
    "key": "big",
@@ -403,6 +403,21 @@
    "ar_title": "Spring Financial تخفض تكلفة الحساب الممول 58% بفضل ElevenAgents من ElevenLabs",
    "ar_summary": "تستخدم شركة Spring Financial الكندية وكلاء ElevenAgents لإرشاد العملاء نحو التأهل للقروض، مما خفّض تكلفة كل حساب ممول بنسبة 58% وأطلق المشروع خلال 45 يوماً.",
    "ai": true
+  },
+  {
+   "id": "f7bdf2bb32b1",
+   "company": "microsoft",
+   "kind": "blog",
+   "title": "Small AI models sharpen video on Windows PCs, even with limited bandwidth",
+   "summary": "The post Small AI models sharpen video on Windows PCs, even with limited bandwidth appeared first on Source .",
+   "url": "https://commandline.microsoft.com/small-models-real-time-frames-bringing-streaming-super-resolution-to-windows-11-pcs/",
+   "image": "https://commandline.microsoft.com/wp-content/uploads/2026/12/small-models-real-time-frames-bringing-streaming-super-resolution-to-windows-11-pcs-card-2.png",
+   "published": "2026-12-14T20:35:04Z",
+   "found": "2026-12-14T20:36:28Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "2693b236a285",
@@ -15489,24 +15504,6 @@
    "ar_detail": true,
    "ar_title": "البناء باستخدام GPT-Live وتوليد الصور | DevDay 2026",
    "ar_summary": "جلسة من DevDay 2026 تستعرض GPT-Live وهو يتبادل الأفكار ويلعب ويصنع الصور أثناء تنسيق المهام في الخلفية، مع شرح كيفية إضافة الصوت إلى الوكلاء.",
-   "ai": true
-  },
-  {
-   "id": "ea50404243b7",
-   "company": "openai",
-   "kind": "video",
-   "title": "Build What’s Next on the ChatGPT Platform with Plugins | DevDay 2026",
-   "summary": "Bring your tools, knowledge, and interfaces into ChatGPT and Codex with plugin extensions. Through live demos, learn how to turn an idea into a useful experience, share it, and reach new users.",
-   "url": "https://www.youtube.com/watch?v=pIW_8VyvCuQ",
-   "image": "https://i1.ytimg.com/vi/pIW_8VyvCuQ/hqdefault.jpg",
-   "published": "2026-11-11T01:24:08Z",
-   "found": "2026-11-11T01:49:49Z",
-   "importance": 1,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "ابنِ المستقبل على منصة ChatGPT باستخدام الإضافات | DevDay 2026",
-   "ar_summary": "جلسة تشرح كيف تُدخل أدواتك ومعرفتك وواجهاتك إلى ChatGPT وCodex عبر إضافات Plugins، مع عروض مباشرة للنشر والوصول إلى مستخدمين جدد.",
    "ai": true
   }
  ]
