@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T18:29:34Z",
+ "updated": "2026-12-14T18:37:16Z",
  "categories": [
   {
    "key": "big",
@@ -424,6 +424,21 @@
    "ai": true
   },
   {
+   "id": "d0687ad5772f",
+   "company": "copilot",
+   "kind": "blog",
+   "title": "Package firewall now supports Python packages",
+   "summary": "GitHub package firewall now checks Python packages pulled from PyPI against your enterprise's policy, extending the protection that previously covered only npm packages. The post Package firewall now supports Python packages appeared first on The GitHub Blog .",
+   "url": "https://blog.github.com/changelog/2026-12-14-package-firewall-now-supports-pypi-packages/",
+   "image": "https://blog.github.com/changelog-social/improvements.jpg",
+   "published": "2026-12-14T18:23:16Z",
+   "found": "2026-12-14T18:37:16Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
    "id": "074b6d314244",
    "company": "apple",
    "kind": "blog",
@@ -705,7 +720,9 @@
    "ar_detail": true,
    "ar_title": "شرح MCP Elicitation: كيف تطلب الخوادم مدخلات إضافية من المستخدم",
    "ar_summary": "تشرح Perplexity ميزة Elicitation في بروتوكول MCP التي تتيح للخادم إيقاف المهمة مؤقتاً وطلب معلومات إضافية من المستخدم عبر نموذج منظم أو صفحة ويب خارجية.",
-   "ai": true
+   "ai": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "ae4b54dc9abb",
@@ -15491,25 +15508,6 @@
    "ar_detail": true,
    "ar_title": "دعم تطبيقات GitHub لإدارة مقاعد Copilot على مستوى المؤسسة",
    "ar_summary": "أصبح بإمكان تطبيقات GitHub الخاصة بالمؤسسات استدعاء واجهات إدارة مقاعد Copilot للتحكم في المستخدمين والفرق الذين يُمنحون المقاعد.",
-   "ai": true
-  },
-  {
-   "id": "9c69d029a1ab",
-   "company": "windsurf",
-   "kind": "blog",
-   "title": "Claude Mythos 5.2 is now available in Devin Security | Devin",
-   "summary": "Claude Mythos 5.2 is now available in Devin Security for customers with frontier cyber model access through Devin.",
-   "url": "https://windsurf.com/blog/claude-mythos-5-2-security",
-   "image": "https://devin.ai/images/blog/claude-mythos-5-2-security/cover.png",
-   "published": "2026-11-11T00:00:00Z",
-   "found": "2026-11-10T18:30:37Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "Claude Mythos 5.2 متاح الآن في Devin Security لعملاء المؤسسات المؤهلين",
-   "ar_summary": "أعلنت Devin إتاحة نموذج Claude Mythos 5.2 ضمن خدمة Devin Security للعملاء الذين لديهم وصول إلى نماذج الأمن السيبراني المتقدمة. وسجّل النموذج 73.5 في اختبار داخلي للثغرات مقابل 56.9 للإصدار 5.1.",
    "ai": true
   }
  ]
