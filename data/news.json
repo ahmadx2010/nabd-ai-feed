@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T17:14:26Z",
+ "updated": "2026-12-14T17:32:38Z",
  "categories": [
   {
    "key": "big",
@@ -703,6 +703,20 @@
    "ar_title": "تحسينات في تقارير استخدام GitHub Copilot",
    "ar_summary": "أصلحت GitHub خطأ كان يحتسب مراجعة الشيفرة ضمن نشاط وكيل Copilot السحابي، وغيّرت طريقة العدّ بحيث تُحتسب كل مراجعة جلسة واحدة. قد تلاحظ أرقامًا أقل ابتداءً من تقارير 10 ديسمبر 2026.",
    "ai": true
+  },
+  {
+   "id": "327c9fb4acb9",
+   "company": "microsoft",
+   "kind": "blog",
+   "title": "How the workday changed in a year of AI",
+   "summary": "The post How the workday changed in a year of AI appeared first on Source .",
+   "url": "https://microsoft.github.io/nfw-reader/infinite-workday",
+   "image": "https://microsoft.github.io/nfw-reader/og/infinite-workday.png",
+   "published": "2026-12-11T23:24:00Z",
+   "found": "2026-12-14T17:32:38Z",
+   "importance": 0,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "f928ddbfd427",
@@ -15474,25 +15488,6 @@
    "ar_detail": true,
    "ar_title": "غريغ بروكمان: كيف تستخدم OpenAI نماذج الحدود في الدفاع السيبراني",
    "ar_summary": "يشرح رئيس OpenAI وأحد مؤسسيها غريغ بروكمان كيف استُخدم نموذج متقدم لاكتشاف وإصلاح ثغرات مهمة في شيفرة الشركة وبنيتها التحتية، وكيف تتحول هذه التجربة إلى أدوات لفرق الأمن لدى العملاء.",
-   "ai": true
-  },
-  {
-   "id": "0b2e1c02de47",
-   "company": "gemini",
-   "kind": "blog",
-   "title": "Gemini 4 Carbon is now available",
-   "summary": "",
-   "url": "https://deepmind.google/blog/gemini-4-carbon-is-now-available/",
-   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_4_carbon_key_art_16-9_lockup.width-1300.jpg",
-   "published": "2026-11-10T16:03:47Z",
-   "found": "2026-11-10T16:12:56Z",
-   "importance": 2,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "Gemini 4 Carbon متاح الآن للمطورين والمؤسسات والمستخدمين",
-   "ar_summary": "تطلق Google نموذج Gemini 4 Carbon، أقوى نماذجها، بأداء متقدم في الأمن السيبراني والمهام الوكيلة الطويلة كالبرمجة والاستدلال العلمي. يتوفر عبر واجهة API وتطبيق Gemini وبحث Google.",
    "ai": true
   }
  ]
