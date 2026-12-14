@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T16:10:00Z",
+ "updated": "2026-12-14T16:10:58Z",
  "categories": [
   {
    "key": "big",
@@ -436,7 +436,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "كيف تستخدم Mozilla نموذج GPT-6 Cyber لتعزيز أمان Firefox",
+   "ar_summary": "يشرح المهندس البارز في Mozilla براين غرينستد كيف يبني فريقه على أدوات الأمان الحالية باستخدام GPT-6 Cyber من OpenAI للمساعدة في حماية متصفح Firefox.",
+   "ai": true
   },
   {
    "id": "e02a99a7f17a",
@@ -448,10 +452,14 @@
    "image": "https://i1.ytimg.com/vi/dl9dNV0OlAs/hqdefault.jpg",
    "published": "2026-12-14T16:01:46Z",
    "found": "2026-12-14T16:10:00Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "LVMH وOpenAI: إدخال الذكاء الاصطناعي إلى كل دار من دور الأزياء",
+   "ar_summary": "أعلنت LVMH وOpenAI شراكة خلال فعالية Adopt AI في باريس، تتيح لـLVMH الوصول المباشر إلى أحدث نماذج OpenAI ومهندسيها لدعم خبرة كل دار.",
+   "ai": true
   },
   {
    "id": "80f73ce53dec",
