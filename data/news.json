@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T23:21:25Z",
+ "updated": "2026-12-14T23:49:33Z",
  "categories": [
   {
    "key": "big",
@@ -417,7 +417,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "ستيف واي ودانّي كورتزمان يجربان Skydive في ChatGPT",
+   "ar_summary": "فيديو من OpenAI يعرض ردة فعل ستيف واي عند تجربته ميزة Skydive في ChatGPT لأول مرة، وكيف منحته شيئًا كان يظن أنه فقده إلى الأبد.",
+   "ai": true
   },
   {
    "id": "91f25bb73689",
@@ -924,10 +928,14 @@
    "image": "https://images.ctfassets.net/kftzwdyauwt9/5hNEV9qo2B6yt59RS3AYGq/1d0ce408f0ac9c8bab9de60362c1344b/preserving-human-understanding-social.png?w=1600&h=900&fit=fill",
    "published": "2026-12-14T12:00:00Z",
    "found": "2026-12-14T23:21:25Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "الحفاظ على الفهم البشري في عصر الذكاء الفائق",
+   "ar_summary": "تشرح OpenAI كيف تخطط لإبقاء أبحاث الذكاء الاصطناعي تحت توجيه البشر، ولماذا لن تسعى إلى التحسين الذاتي التكراري الكامل.",
+   "ai": true
   },
   {
    "id": "ae4b54dc9abb",
