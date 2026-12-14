@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T20:46:41Z",
+ "updated": "2026-12-14T21:13:10Z",
  "categories": [
   {
    "key": "big",
@@ -403,6 +403,36 @@
    "ar_title": "Spring Financial تخفض تكلفة الحساب الممول 58% بفضل ElevenAgents من ElevenLabs",
    "ar_summary": "تستخدم شركة Spring Financial الكندية وكلاء ElevenAgents لإرشاد العملاء نحو التأهل للقروض، مما خفّض تكلفة كل حساب ممول بنسبة 58% وأطلق المشروع خلال 45 يوماً.",
    "ai": true
+  },
+  {
+   "id": "bec84e6e9fc1",
+   "company": "deepmind",
+   "kind": "video",
+   "title": "Behind the scenes of Dear Upstairs Neighbors",
+   "summary": "Explore the creative process behind an animated film created by Pixar and DreamWorks alums, an Academy award-winner and AI researchers at Google DeepMind. ___ Keep an eye on socials for more information on Dear Upstairs Neighbor. Subscribe to our channel https://www.youtube.com/@googledeepmind Find us on X https://twitter.com/GoogleDeepMind Follow us on Instagram…",
+   "url": "https://www.youtube.com/watch?v=PG61RxSb-Sk",
+   "image": "https://i1.ytimg.com/vi/PG61RxSb-Sk/hqdefault.jpg",
+   "published": "2026-12-14T21:03:59Z",
+   "found": "2026-12-14T21:13:10Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
+   "id": "ff4c7873c4a1",
+   "company": "amazon",
+   "kind": "blog",
+   "title": "Personalizing Seller Forum discussions for over a million sellers across five stores",
+   "summary": "Gradient-boosted trees handle missing values and mixed feature types natively, while using large language models for content selection ensures that each model has clarity of purpose.",
+   "url": "https://www.amazon.science/blog/personalizing-seller-forum-discussions-for-over-a-million-sellers-across-five-stores",
+   "image": "https://cdn.amazon.science/dims4/default/e950529/2147483647/strip/true/crop/4200x2205+0+79/resize/1200x630!/quality/90/?url=https%3A%2F%2Famzn-science-production-science.s3.us-east-1.amazonaws.com%2Fscience%2F1f%2Fdd%2F11b0b1f54a9d85c9c0f7938bfc50%2Fseller-forum-overview-16x9.png",
+   "published": "2026-12-14T21:03:38Z",
+   "found": "2026-12-14T21:13:10Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "f7bdf2bb32b1",
@@ -15479,43 +15509,6 @@
    "ar_detail": true,
    "ar_title": "الأمن السيبراني على حدود التقنية: كلمة OpenAI المباشرة",
    "ar_summary": "بث مباشر لكلمة رئيسية تعرض فيها OpenAI أحدث إعلاناتها في مجال الأمن السيبراني.",
-   "ai": true
-  },
-  {
-   "id": "34dcc0e759ee",
-   "company": "nvidia",
-   "kind": "blog",
-   "title": "How AI Helps Recyclers Turn Mixed Waste Into Reusable Material",
-   "summary": "Vision AI and robotics pick what’s worth recovering out of conveyor belts of used clothing, bottles and mixed recyclables, diverting thousands of tons of materials from landfills.",
-   "url": "https://blogs.nvidia.com/blog/ai-recycling-startups/",
-   "image": "https://blogs.nvidia.com/wp-content/uploads/2026/11/recycling-company-grid-1920x1080-1.png",
-   "published": "2026-11-11T03:00:20Z",
-   "found": "2026-11-11T03:03:05Z",
-   "importance": 0,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "كيف يساعد الذكاء الاصطناعي شركات إعادة التدوير على تحويل النفايات المختلطة إلى مواد قابلة للاستخدام",
-   "ar_summary": "تستخدم شركات ناشئة الرؤية الحاسوبية والروبوتات لفرز الملابس المستعملة والزجاجات والنفايات المختلطة على سيور النقل واستعادة المواد القيّمة، مما يحوّل آلاف الأطنان بعيدًا عن المكبات.",
-   "ai": true
-  },
-  {
-   "id": "758b324dcdce",
-   "company": "openai",
-   "kind": "video",
-   "title": "Building with GPT-Live and Image Generation | DevDay 2026",
-   "summary": "See GPT-Live brainstorm, play games, and create images while coordinating work in the background. Learn to add voice to agents and design for delegation, latency, interruptions, and changing requests.",
-   "url": "https://www.youtube.com/watch?v=jDxKzlGLCas",
-   "image": "https://i3.ytimg.com/vi/jDxKzlGLCas/hqdefault.jpg",
-   "published": "2026-11-11T01:24:08Z",
-   "found": "2026-11-11T01:49:49Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "البناء باستخدام GPT-Live وتوليد الصور | DevDay 2026",
-   "ar_summary": "جلسة من DevDay 2026 تستعرض GPT-Live وهو يتبادل الأفكار ويلعب ويصنع الصور أثناء تنسيق المهام في الخلفية، مع شرح كيفية إضافة الصوت إلى الوكلاء.",
    "ai": true
   }
  ]
