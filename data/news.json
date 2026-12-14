@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T20:09:09Z",
+ "updated": "2026-12-14T20:27:20Z",
  "categories": [
   {
    "key": "big",
@@ -403,6 +403,21 @@
    "ar_title": "Spring Financial تخفض تكلفة الحساب الممول 58% بفضل ElevenAgents من ElevenLabs",
    "ar_summary": "تستخدم شركة Spring Financial الكندية وكلاء ElevenAgents لإرشاد العملاء نحو التأهل للقروض، مما خفّض تكلفة كل حساب ممول بنسبة 58% وأطلق المشروع خلال 45 يوماً.",
    "ai": true
+  },
+  {
+   "id": "2693b236a285",
+   "company": "copilot",
+   "kind": "blog",
+   "title": "npm to end direct publishing with bypass-2FA tokens",
+   "summary": "npm is targeting February 28, 2027, to end direct publishing with granular access tokens (GATs) that bypass two-factor authentication (2FA). When the change takes effect, npm will automatically expir… The post npm to end direct publishing with bypass-2FA tokens appeared first on The GitHub Blog .",
+   "url": "https://blog.github.com/changelog/2026-12-14-npm-ending-bypass-2fa-direct-publishing-feb-28-2027-whats-next-ga/",
+   "image": "https://blog.github.com/changelog-social/deprecations.jpg",
+   "published": "2026-12-14T20:10:38Z",
+   "found": "2026-12-14T20:27:20Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "596894ac2d3e",
@@ -15492,24 +15507,6 @@
    "ar_detail": true,
    "ar_title": "ابنِ المستقبل على منصة ChatGPT باستخدام الإضافات | DevDay 2026",
    "ar_summary": "جلسة تشرح كيف تُدخل أدواتك ومعرفتك وواجهاتك إلى ChatGPT وCodex عبر إضافات Plugins، مع عروض مباشرة للنشر والوصول إلى مستخدمين جدد.",
-   "ai": true
-  },
-  {
-   "id": "ae89cd4186a6",
-   "company": "openai",
-   "kind": "video",
-   "title": "Sites and the Next Generation of Web Apps | DevDay 2026",
-   "summary": "Turn an idea into an interactive web experience with Astra, ChatGPT Sites, and WebMCP. Learn how to build new kinds of interfaces alongside your colleagues and agents.",
-   "url": "https://www.youtube.com/watch?v=QRm7VNMnurA",
-   "image": "https://i2.ytimg.com/vi/QRm7VNMnurA/hqdefault.jpg",
-   "published": "2026-11-11T01:24:07Z",
-   "found": "2026-11-11T01:49:49Z",
-   "importance": 1,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "Sites والجيل التالي من تطبيقات الويب | DevDay 2026",
-   "ar_summary": "جلسة تُظهر كيفية تحويل فكرة إلى تجربة ويب تفاعلية باستخدام Astra وChatGPT Sites وWebMCP، وبناء واجهات جديدة مع الزملاء والوكلاء.",
    "ai": true
   }
  ]
