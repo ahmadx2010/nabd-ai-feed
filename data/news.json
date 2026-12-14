@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T22:16:16Z",
+ "updated": "2026-12-14T00:00:58Z",
  "categories": [
   {
    "key": "big",
@@ -403,6 +403,21 @@
    "ar_title": "Spring Financial تخفض تكلفة الحساب الممول 58% بفضل ElevenAgents من ElevenLabs",
    "ar_summary": "تستخدم شركة Spring Financial الكندية وكلاء ElevenAgents لإرشاد العملاء نحو التأهل للقروض، مما خفّض تكلفة كل حساب ممول بنسبة 58% وأطلق المشروع خلال 45 يوماً.",
    "ai": true
+  },
+  {
+   "id": "80f73ce53dec",
+   "company": "elevenlabs",
+   "kind": "blog",
+   "title": "Motorway handles 30% of seller conversations autonomously with ElevenAgents",
+   "summary": "How Motorway built Hattie, a conversational agent on ElevenAgents that routes seller conversations and hands over to specialists, resolving up to 30% autonomously.",
+   "url": "https://elevenlabs.io/blog/motorway",
+   "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/vx4a41nbz-motorway-agents-cover-16x9.webp",
+   "published": "2026-12-14T12:00:00Z",
+   "found": "2026-12-14T00:00:58Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "8e1d4bfb92be",
@@ -15493,25 +15508,6 @@
    "ar_detail": true,
    "ar_title": "كيف بنى فريق Manus وكيل بيانات يستخدمه أكثر من 40 شخصًا أسبوعيًا",
    "ar_summary": "يروي فريق البيانات في Manus المكوّن من أربعة أشخاص كيف بنى وكيل بيانات يساعد الفرق على اتخاذ قرارات أفضل، ويقدّم نصائح لبناء وكيل مشابه.",
-   "ai": true
-  },
-  {
-   "id": "3420a499e770",
-   "company": "microsoft",
-   "kind": "blog",
-   "title": "IBM and Microsoft announce a new AI agent platform designed for industry-specific transformation",
-   "summary": "The post IBM and Microsoft announce a new AI agent platform designed for industry-specific transformation appeared first on Source .",
-   "url": "https://news.microsoft.com/source/2026/11/10/ibm-and-microsoft-announce-a-new-ai-agent-platform-designed-for-industry-specific-transformation/",
-   "image": "https://news.microsoft.com/source/wp-content/uploads/2026/11/IBM_Microsoft_lockup_v2.png",
-   "published": "2026-11-10T13:00:08Z",
-   "found": "2026-11-10T13:09:21Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "IBM وMicrosoft تعلنان منصة وكلاء ذكاء اصطناعي جديدة للتحول الصناعي المتخصص",
-   "ar_summary": "أعلنت IBM وMicrosoft عن Imagine Enterprise، منصة وكلاء ذكاء اصطناعي تساعد الشركات على بناء الوكلاء وتشغيلهم وحوكمتهم لتنفيذ عمليات خاصة بكل قطاع. تجمع المنصة أكثر من 6,000 وكيل جاهز مع دعم هندسي مباشر من الشركتين.",
    "ai": true
   }
  ]
