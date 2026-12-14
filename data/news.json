@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T23:12:18Z",
+ "updated": "2026-12-14T23:21:25Z",
  "categories": [
   {
    "key": "big",
@@ -913,6 +913,21 @@
    "ar_title": "مقاييس مراكز الاتصال التي تحسّن تجربة العملاء",
    "ar_summary": "دليل من ElevenLabs حول أهم مقاييس مراكز الاتصال للفرق المختلطة من وكلاء بشريين وذكاء اصطناعي، مثل مستوى الخدمة والرضا والحل الآلي والتصعيد.",
    "ai": true
+  },
+  {
+   "id": "763f7b94f118",
+   "company": "openai",
+   "kind": "blog",
+   "title": "Preserving human understanding in the age of superintelligence",
+   "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+   "url": "https://openai.com/index/preserving-human-understanding",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/5hNEV9qo2B6yt59RS3AYGq/1d0ce408f0ac9c8bab9de60362c1344b/preserving-human-understanding-social.png?w=1600&h=900&fit=fill",
+   "published": "2026-12-14T12:00:00Z",
+   "found": "2026-12-14T23:21:25Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "ae4b54dc9abb",
@@ -15496,25 +15511,6 @@
    "ar_detail": true,
    "ar_title": "استنساخ الصوت لصنّاع المحتوى: وسّع سير عملك بالذكاء الاصطناعي الصوتي",
    "ar_summary": "دليل من ElevenLabs يشرح كيف يساعد استنساخ الصوت صنّاع المحتوى على تسريع إنتاج البودكاست ومقاطع يوتيوب والدورات الرقمية عبر ElevenCreative.",
-   "ai": true
-  },
-  {
-   "id": "7e65614cc89a",
-   "company": "google",
-   "kind": "blog",
-   "title": "Experience the art and legacy of Dr. Esther Mahlangu",
-   "summary": "A portrait of Dr Nontobeko Ntombela, Senior Lecturer, Department of Curatorial, Public and Visual Cultures, Wits School of Arts, University of the Witwatersrand",
-   "url": "https://blog.google/company-news/outreach-and-initiatives/arts-culture/esther-mahlangu/",
-   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/esther_video_still.max-600x600.format-webp.webp",
-   "published": "2026-11-11T09:00:00Z",
-   "found": "2026-11-11T09:08:49Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "غوغل تطلق أول معرض إلكتروني استعادي للفنانة إستر ماهلانغو على Google Arts & Culture",
-   "ar_summary": "أطلقت غوغل على منصة Google Arts & Culture أول معرض إلكتروني استعادي للفنانة الجنوب أفريقية الدكتورة إستر ماهلانغو بمناسبة عيد ميلادها الحادي والتسعين، ويضم أكثر من 45 قصة ومواد أرشيفية، مع استخدام الذكاء الاصطناعي لإعادة تصوير ذكريات طفولتها.",
    "ai": true
   }
  ]
