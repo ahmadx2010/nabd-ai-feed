@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T21:32:21Z",
+ "updated": "2026-12-14T21:49:59Z",
  "categories": [
   {
    "key": "big",
@@ -405,6 +405,21 @@
    "ai": true
   },
   {
+   "id": "91f25bb73689",
+   "company": "huggingface",
+   "kind": "blog",
+   "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+   "summary": "",
+   "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+   "image": "https://cdn-uploads.huggingface.co/production/uploads/607a8623921db717010c7cae/e-Fg8AtOzE899JCL8V6EK.gif",
+   "published": "2026-12-14T21:49:44Z",
+   "found": "2026-12-14T21:49:59Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
    "id": "bec84e6e9fc1",
    "company": "deepmind",
    "kind": "video",
@@ -649,6 +664,21 @@
    "ar_title": "OpenAI تطلق Skydive: ChatGPT يرى شاشة Mac ويتحكم بها لحظيًا",
    "ar_summary": "تقدّم OpenAI ميزة Skydive في تطبيق ChatGPT لنظام macOS، وتتيح لـ ChatGPT رؤية شاشتك والتنقل بين التطبيقات وتنفيذ المهام بأوامر صوتية أو نصية، وبسرعة تفوق 10 أضعاف إمكانات استخدام الحاسوب الحالية.",
    "ai": true
+  },
+  {
+   "id": "6b47347d51fb",
+   "company": "openai",
+   "kind": "blog",
+   "title": "Is insurance the answer?",
+   "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+   "url": "https://openai.com/index/is-insurance-the-answer",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/2Mgkb9Q7cC8HCLQEnRuBu4/65a5d38010ff739865088900e33b24dc/is-insurance-the-answer-social.png?w=1600&h=900&fit=fill",
+   "published": "2026-12-14T18:00:00Z",
+   "found": "2026-12-14T21:49:59Z",
+   "importance": 1,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "ef287b396fa4",
@@ -15480,43 +15510,6 @@
    "ar_detail": true,
    "ar_title": "ChatGPT Plus للمحاربين القدامى وأفراد الخدمة العسكرية",
    "ar_summary": "حصل أكثر من 20 ألف من المحاربين القدامى والمنتقلين من الخدمة العسكرية على سنة مجانية من ChatGPT Plus. تستعرض OpenAI كيف يستخدمونه للاستعداد لمسيرتهم المهنية المدنية.",
-   "ai": true
-  },
-  {
-   "id": "b22522d14a17",
-   "company": "huggingface",
-   "kind": "blog",
-   "title": "BotPsy: On-Device Personal Assistant with a Sub-Billion-Parameter Agentic Language Model",
-   "summary": "",
-   "url": "https://huggingface.co/blog/qvac/botpsy",
-   "image": "https://cdn-uploads.huggingface.co/production/uploads/6468b319b2321e47d3267049/Emr86qw6NAueYLdIEiTTD.png",
-   "published": "2026-11-11T05:01:16Z",
-   "found": "2026-11-11T05:01:53Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "BotPsy: مساعد شخصي يعمل على الجهاز بنموذج لغوي وكيلي أقل من مليار معامل",
-   "ar_summary": "قدّم فريق Tether AI Research نموذج BotPsy بحجم 0.8 مليار معامل، مصمم لاستدعاء الدوال وسير العمل الوكيلي، ويعمل مباشرة على الأجهزة مع الحفاظ على خصوصية المستخدم.",
-   "ai": true
-  },
-  {
-   "id": "756daf93378d",
-   "company": "openai",
-   "kind": "video",
-   "title": "Cyber at the Frontier",
-   "summary": "A live keynote featuring OpenAI's latest cyber announcements.",
-   "url": "https://www.youtube.com/watch?v=YsnS2PpTr1w",
-   "image": "https://i2.ytimg.com/vi/YsnS2PpTr1w/hqdefault.jpg",
-   "published": "2026-11-11T04:51:51Z",
-   "found": "2026-11-12T17:14:30Z",
-   "importance": 0,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "الأمن السيبراني على حدود التقنية: كلمة OpenAI المباشرة",
-   "ar_summary": "بث مباشر لكلمة رئيسية تعرض فيها OpenAI أحدث إعلاناتها في مجال الأمن السيبراني.",
    "ai": true
   }
  ]
