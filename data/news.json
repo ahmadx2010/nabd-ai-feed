@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T21:49:59Z",
+ "updated": "2026-12-14T22:18:21Z",
  "categories": [
   {
    "key": "big",
@@ -417,7 +417,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "الاستدلال البرمجي: تحويل الطلبات إلى برامج تتحقق من نفسها",
+   "ar_summary": "طوّرت IBM Research أسلوب ProgInf الذي يكتب برنامج Python خاصاً بكل طلب ويتحقق من متطلباته ويعيد المحاولة عند الفشل، مع نماذج Granite 4.1.",
+   "ai": true
   },
   {
    "id": "bec84e6e9fc1",
@@ -678,7 +682,11 @@
    "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "هل التأمين هو الحل؟ رؤية لتسعير مخاطر فقدان السيطرة على وكلاء الذكاء الاصطناعي",
+   "ar_summary": "يستعرض دين بول كيف يمكن لشركات التأمين الاعتماد على تقييمات مستقلة لتسعير مخاطر فقدان السيطرة على وكلاء الذكاء الاصطناعي المتقدمين داخل المختبرات البحثية.",
+   "ai": true
   },
   {
    "id": "ef287b396fa4",
