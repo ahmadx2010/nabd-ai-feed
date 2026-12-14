@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T21:13:10Z",
+ "updated": "2026-12-14T21:32:21Z",
  "categories": [
   {
    "key": "big",
@@ -417,7 +417,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "كواليس فيلم «Dear Upstairs Neighbors» من Google DeepMind",
+   "ar_summary": "فيديو يستعرض العملية الإبداعية وراء فيلم رسوم متحركة صنعه خريجو Pixar وDreamWorks وفائز بجائزة الأوسكار بالتعاون مع باحثي الذكاء الاصطناعي في Google DeepMind.",
+   "ai": true
   },
   {
    "id": "ff4c7873c4a1",
@@ -429,10 +433,14 @@
    "image": "https://cdn.amazon.science/dims4/default/e950529/2147483647/strip/true/crop/4200x2205+0+79/resize/1200x630!/quality/90/?url=https%3A%2F%2Famzn-science-production-science.s3.us-east-1.amazonaws.com%2Fscience%2F1f%2Fdd%2F11b0b1f54a9d85c9c0f7938bfc50%2Fseller-forum-overview-16x9.png",
    "published": "2026-12-14T21:03:38Z",
    "found": "2026-12-14T21:13:10Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "أمازون تخصص نقاشات منتدى البائعين لأكثر من مليون بائع في خمسة متاجر",
+   "ar_summary": "بنت أمازون نظام توصية يومياً يقيّم 600 مليون زوج بائع-نقاش بدمج أشجار التعزيز التدرجي مع نموذج لغوي لاختيار المحتوى، فرفع النقرات 36% والتصويت 57% في اختبار A/B.",
+   "ai": true
   },
   {
    "id": "f7bdf2bb32b1",
