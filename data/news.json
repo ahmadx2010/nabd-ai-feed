@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T18:46:23Z",
+ "updated": "2026-12-14T19:14:22Z",
  "categories": [
   {
    "key": "big",
@@ -433,10 +433,14 @@
    "image": "https://blog.github.com/changelog-social/improvements.jpg",
    "published": "2026-12-14T18:23:16Z",
    "found": "2026-12-14T18:37:16Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "جدار حماية الحزم من GitHub يدعم الآن حزم Python",
+   "ar_summary": "وسّعت GitHub خاصية جدار حماية الحزم لتفحص حزم Python القادمة من PyPI وفق سياسة المؤسسة، بعد أن كانت تقتصر على حزم npm.",
+   "ai": true
   },
   {
    "id": "074b6d314244",
@@ -904,7 +908,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "مايكروسوفت تعرض أكثر من 150 ورقة بحثية في NeurIPS 2026",
+   "ar_summary": "تشارك مايكروسوفت في مؤتمر NeurIPS 2026 بأكثر من 150 ورقة مقبولة، مع عروض شفهية في سيدني وباريس وأتلانتا.",
+   "ai": true
   },
   {
    "id": "6aa717d3a13a",
