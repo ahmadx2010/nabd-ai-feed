@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T00:00:58Z",
+ "updated": "2026-12-14T00:10:57Z",
  "categories": [
   {
    "key": "big",
@@ -417,7 +417,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "Motorway تحل 30% من محادثات البائعين تلقائياً عبر ElevenAgents",
+   "ar_summary": "بنت Motorway وكيلاً محادثياً باسم Hattie على منصة ElevenAgents يوجّه محادثات البائعين ويحوّلها إلى المختصين عند الحاجة، وحقق حتى 30% من الحل الذاتي.",
+   "ai": true
   },
   {
    "id": "8e1d4bfb92be",
