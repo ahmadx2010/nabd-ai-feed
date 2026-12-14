@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T17:32:38Z",
+ "updated": "2026-12-14T17:43:10Z",
  "categories": [
   {
    "key": "big",
@@ -417,7 +417,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "OpenAI وNORAD تقدمان أنشطة ميلادية جديدة في ChatGPT ضمن «NORAD Tracks Santa»",
+   "ar_summary": "تواصل OpenAI تعاونها مع NORAD بثلاثة أنشطة عائلية داخل ChatGPT: تصميم زي قزم، وتحويل فكرة لعبة إلى صفحة تلوين، وإنشاء قصة ميلادية.",
+   "ai": true
   },
   {
    "id": "ef287b396fa4",
@@ -429,10 +433,14 @@
    "image": "https://blogs.nvidia.com/wp-content/uploads/2026/03/nvidia-kv-2026-ari.jpg",
    "published": "2026-12-14T17:00:57Z",
    "found": "2026-12-14T17:05:17Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "في ماذا يجب أن تستثمر الشركات مع استمرار تحسّن نماذج الذكاء الاصطناعي؟",
+   "ar_summary": "تقول NVIDIA ضمن سلسلة Nemotron Labs إن معارف الشركة وتقييماتها وسير عملها هي أثمن أصولها لتدريب نماذج مفتوحة وتخصيصها لرفع الدقة وخفض التكلفة.",
+   "ai": true
   },
   {
    "id": "ce206dacd6e8",
@@ -444,10 +452,14 @@
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/thumbnail_2784x1566_gemini-4-ac.max-600x600.format-webp.webp",
    "published": "2026-12-14T17:00:00Z",
    "found": "2026-12-14T17:05:17Z",
-   "importance": 0,
+   "importance": 2,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "تعرّفوا على وكيل Gemini الجديد المصمم ليبقى خطوات للأمام",
+   "ar_summary": "تطلق Google وكيل Gemini الجديد الذي ينجز المهام اليومية عبر التطبيقات والويب في محادثة واحدة متواصلة، بدءًا من الولايات المتحدة وكندا وأستراليا وكوريا الجنوبية.",
+   "ai": true
   },
   {
    "id": "e1b0f97351f1",
@@ -459,10 +471,14 @@
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/thumbnail_gel-4_copy.max-600x600.format-webp.webp",
    "published": "2026-12-14T17:00:00Z",
    "found": "2026-12-14T17:05:17Z",
-   "importance": 0,
+   "importance": 2,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "أكبر ترقية لـ Gemini Live حتى الآن",
+   "ar_summary": "يستطيع Gemini Live الآن تنفيذ عدة مهام متوازية أثناء حديثك، والتصرف بناءً على ما تعرضه له، وإكمال العمل بعد إنهاء المكالمة. تُطرح الترقية عالميًا على Android وiOS.",
+   "ai": true
   },
   {
    "id": "de8eb896eab6",
@@ -550,10 +566,32 @@
    "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/o5gyfqx27mq-architect-launch-blog-cover.webp",
    "published": "2026-12-14T12:00:00Z",
    "found": "2026-12-14T17:05:17Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "جديد ElevenAgents Architect: وكلاء يحسّنون أنفسهم وتقارير وحملات وروتينات",
+   "ar_summary": "تضيف ElevenLabs إلى Architect إمكانية تحديد هدف ليحلل المحادثات ويقترح تغييرات على الوكلاء وحملات وروتينات لتحقيقه.",
+   "ai": true
+  },
+  {
+   "id": "97f8f5268b12",
+   "company": "perplexity",
+   "kind": "blog",
+   "title": "Collaboration beats routing",
+   "summary": "Perplexity Frontier Research reports that a strong model delegating subtasks to a cheaper model beats routing each task to a single model, matching the strong model's score at about half the cost.",
+   "url": "https://www.perplexity.ai/hub/blog/collaboration-beats-routing",
+   "image": null,
+   "published": "2026-12-14T12:00:00Z",
+   "found": "2026-12-14T17:43:10Z",
+   "importance": 1,
+   "via": "claude",
+   "detail": true,
+   "ar_detail": true,
+   "ar_title": "بيربليكسيتي: التعاون بين النماذج يتفوق على التوجيه إلى نموذج واحد",
+   "ar_summary": "تقول أبحاث بيربليكسيتي إن نموذجًا قويًا يفوّض المهام الفرعية إلى نموذج أرخص يتفوق على توجيه كل مهمة إلى نموذج واحد، إذ يحقق نتيجة النموذج القوي نفسها تقريبًا بنصف التكلفة.",
+   "ai": true
   },
   {
    "id": "ae4b54dc9abb",
@@ -716,7 +754,11 @@
    "found": "2026-12-14T17:32:38Z",
    "importance": 0,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "كيف تغيّر يوم العمل خلال عام من الذكاء الاصطناعي",
+   "ar_summary": "مقال من Microsoft يستعرض كيف تغيّر يوم العمل خلال عام من استخدام الذكاء الاصطناعي.",
+   "ai": true
   },
   {
    "id": "f928ddbfd427",
@@ -15469,25 +15511,6 @@
    "ar_detail": true,
    "ar_title": "MiniMax تطلق H3-Image: توليد صور بدقة 4K في أقل من 10 ثوانٍ",
    "ar_summary": "أطلقت MiniMax نموذج H3-Image مفتوح الأوزان لتوليد الصور وتحريرها، ويستطيع إنتاج صورة بدقة 4K في أقل من 10 ثوانٍ مع دعم حتى 16 صورة مرجعية.",
-   "ai": true
-  },
-  {
-   "id": "14b8faf6dd2f",
-   "company": "openai",
-   "kind": "video",
-   "title": "Greg Brockman on how OpenAI uses frontier models for cyber defense",
-   "summary": "We’re turning lessons from defending OpenAI into practical tools for our customers. OpenAI President and Co-Founder Greg Brockman shares how we used a frontier model to identify and resolve important vulnerabilities in our own code and infrastructure. That experience is informing the tools and playbooks we’re building to help other security teams strengthen their defenses as model capabilities…",
-   "url": "https://www.youtube.com/shorts/sSyzj08Cy2U",
-   "image": "https://i4.ytimg.com/vi/sSyzj08Cy2U/hqdefault.jpg",
-   "published": "2026-11-10T16:07:53Z",
-   "found": "2026-11-10T16:12:56Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "غريغ بروكمان: كيف تستخدم OpenAI نماذج الحدود في الدفاع السيبراني",
-   "ar_summary": "يشرح رئيس OpenAI وأحد مؤسسيها غريغ بروكمان كيف استُخدم نموذج متقدم لاكتشاف وإصلاح ثغرات مهمة في شيفرة الشركة وبنيتها التحتية، وكيف تتحول هذه التجربة إلى أدوات لفرق الأمن لدى العملاء.",
    "ai": true
   }
  ]
