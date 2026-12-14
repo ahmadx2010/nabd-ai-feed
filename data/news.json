@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T19:50:28Z",
+ "updated": "2026-12-14T20:00:41Z",
  "categories": [
   {
    "key": "big",
@@ -546,10 +546,14 @@
    "image": "https://images.ctfassets.net/kftzwdyauwt9/6y5aYY5EyCijGgcWMLBTyH/741474c664d176a852c575a1244b08ef/meet-skydive-open-graph.png?w=1600&h=900&fit=fill",
    "published": "2026-12-14T18:00:00Z",
    "found": "2026-12-14T19:23:08Z",
-   "importance": 0,
+   "importance": 2,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "OpenAI تطلق Skydive: ChatGPT يرى شاشة Mac ويتحكم بها لحظيًا",
+   "ar_summary": "تقدّم OpenAI ميزة Skydive في تطبيق ChatGPT لنظام macOS، وتتيح لـ ChatGPT رؤية شاشتك والتنقل بين التطبيقات وتنفيذ المهام بأوامر صوتية أو نصية، وبسرعة تفوق 10 أضعاف إمكانات استخدام الحاسوب الحالية.",
+   "ai": true
   },
   {
    "id": "ef287b396fa4",
@@ -756,7 +760,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "مقاييس مراكز الاتصال التي تحسّن تجربة العملاء",
+   "ar_summary": "دليل من ElevenLabs حول أهم مقاييس مراكز الاتصال للفرق المختلطة من وكلاء بشريين وذكاء اصطناعي، مثل مستوى الخدمة والرضا والحل الآلي والتصعيد.",
+   "ai": true
   },
   {
    "id": "ae4b54dc9abb",
@@ -865,7 +873,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "كيف تُجري وكلاء Qida 60% من مقابلات اختيار مقدّمي الرعاية",
+   "ar_summary": "تستخدم Qida الإسبانية وكلاء ElevenAgents عبر الصوت وواتساب لإجراء 60% من مقابلات المرشحين وإنجاز 77% من الأوراق، ما منحها 24% سعة إضافية.",
+   "ai": true
   },
   {
    "id": "8e1d4bfb92be",
