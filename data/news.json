@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T22:18:21Z",
+ "updated": "2026-12-14T23:12:18Z",
  "categories": [
   {
    "key": "big",
@@ -403,6 +403,21 @@
    "ar_title": "Spring Financial تخفض تكلفة الحساب الممول 58% بفضل ElevenAgents من ElevenLabs",
    "ar_summary": "تستخدم شركة Spring Financial الكندية وكلاء ElevenAgents لإرشاد العملاء نحو التأهل للقروض، مما خفّض تكلفة كل حساب ممول بنسبة 58% وأطلق المشروع خلال 45 يوماً.",
    "ai": true
+  },
+  {
+   "id": "7bdf2308ef13",
+   "company": "openai",
+   "kind": "video",
+   "title": "Steve Way + Danny Kurtzman React to Skydive in ChatGPT",
+   "summary": "“If I had this when my body started to decline, I would not have had all the mental anguish and self-deprecation that I had. But I’m so grateful that at 35, I now have something I lost forever.” - Steve Way to Danny Kurtzman of THEGOODBADTHINGS when he tried Skydive in ChatGPT for the first time. https://openai.com/index/meet-skydive/",
+   "url": "https://www.youtube.com/watch?v=HyCI00V-rDA",
+   "image": "https://i1.ytimg.com/vi/HyCI00V-rDA/hqdefault.jpg",
+   "published": "2026-12-14T22:52:47Z",
+   "found": "2026-12-14T23:12:18Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "91f25bb73689",
@@ -15500,24 +15515,6 @@
    "ar_detail": true,
    "ar_title": "غوغل تطلق أول معرض إلكتروني استعادي للفنانة إستر ماهلانغو على Google Arts & Culture",
    "ar_summary": "أطلقت غوغل على منصة Google Arts & Culture أول معرض إلكتروني استعادي للفنانة الجنوب أفريقية الدكتورة إستر ماهلانغو بمناسبة عيد ميلادها الحادي والتسعين، ويضم أكثر من 45 قصة ومواد أرشيفية، مع استخدام الذكاء الاصطناعي لإعادة تصوير ذكريات طفولتها.",
-   "ai": true
-  },
-  {
-   "id": "80b38ea7da37",
-   "company": "openai",
-   "kind": "blog",
-   "title": "ChatGPT Plus for veterans and servicemembers",
-   "summary": "More than 20,000 veterans and transitioning service members have claimed a free year of ChatGPT Plus. See how they use it to prepare for civilian careers.",
-   "url": "https://openai.com/index/chatgpt-plus-for-veterans",
-   "image": null,
-   "published": "2026-11-11T08:00:00Z",
-   "found": "2026-11-11T05:47:37Z",
-   "importance": 0,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "ChatGPT Plus للمحاربين القدامى وأفراد الخدمة العسكرية",
-   "ar_summary": "حصل أكثر من 20 ألف من المحاربين القدامى والمنتقلين من الخدمة العسكرية على سنة مجانية من ChatGPT Plus. تستعرض OpenAI كيف يستخدمونه للاستعداد لمسيرتهم المهنية المدنية.",
    "ai": true
   }
  ]
