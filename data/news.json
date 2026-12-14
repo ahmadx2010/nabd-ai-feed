@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T17:51:16Z",
+ "updated": "2026-12-14T18:00:24Z",
  "categories": [
   {
    "key": "big",
@@ -422,6 +422,20 @@
    "ar_title": "OpenAI وNORAD تقدمان أنشطة ميلادية جديدة في ChatGPT ضمن «NORAD Tracks Santa»",
    "ar_summary": "تواصل OpenAI تعاونها مع NORAD بثلاثة أنشطة عائلية داخل ChatGPT: تصميم زي قزم، وتحويل فكرة لعبة إلى صفحة تلوين، وإنشاء قصة ميلادية.",
    "ai": true
+  },
+  {
+   "id": "e2cdacf06635",
+   "company": "langchain",
+   "kind": "blog",
+   "title": "How We Rebuilt Langsmith Chat Into A Persistent Agent",
+   "summary": "",
+   "url": "https://blog.langchain.com/blog/how-we-rebuilt-langsmith-chat-into-a-persistent-agent",
+   "image": null,
+   "published": "2026-12-14T18:00:24Z",
+   "found": "2026-12-14T18:00:24Z",
+   "importance": 0,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "ef287b396fa4",
@@ -2796,6 +2810,21 @@
    "ai": true
   },
   {
+   "id": "e4f7d9b984ed",
+   "company": "microsoft",
+   "kind": "blog",
+   "title": "Given scaling laws we continue to see the frontier models advance, and new capabilities “emerge” (e.g. cryptography & cyber). [Read more]",
+   "summary": "The post Given scaling laws we continue to see the frontier models advance, and new capabilities “emerge” (e.g. cryptography & cyber). [Read more] appeared first on Source .",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7536133453965185026/",
+   "image": "https://media.licdn.com/dms/image/sync/v2/D4E27AQH8QQGfu082gg/articleshare-shrink_1280_800/B4EaJWhCQ5HgAg-/0/1796747830812?e=2147483647&v=beta&t=D00uiFGHQTvjTCjOq7q6-uopT-ez3BUM2Vpe4IRFZC0",
+   "published": "2026-12-08T21:53:00Z",
+   "found": "2026-12-14T18:00:24Z",
+   "importance": 2,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
    "id": "5390ccb451a0",
    "company": "copilot",
    "kind": "blog",
@@ -2982,6 +3011,21 @@
    "ar_title": "توسيع نطاق الاستجابة المنسقة للثغرات الحرجة باستخدام Codex",
    "ar_summary": "تشرح OpenAI كيف تستخدم Codex ونماذجها المتقدمة لتنسيق الاستجابة للثغرات، وتقييم المخاطر عبر المنتجات المختلفة، واختبار وسائل الحماية قبل توفر الإصلاحات.",
    "ai": true
+  },
+  {
+   "id": "2b2f3333c450",
+   "company": "microsoft",
+   "kind": "blog",
+   "title": "AI safety can’t wait. That’s why today we’re calling for action on five fronts to help address it [Read more]",
+   "summary": "The post AI safety can’t wait. That’s why today we’re calling for action on five fronts to help address it [Read more] appeared first on Source .",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7536073894462656512/",
+   "image": "https://media.licdn.com/dms/image/sync/v2/D4E27AQH8QQGfu082gg/articleshare-shrink_1280_800/B4EaJWhCQ5HgAg-/0/1796747830812?e=2147483647&v=beta&t=D00uiFGHQTvjTCjOq7q6-uopT-ez3BUM2Vpe4IRFZC0",
+   "published": "2026-12-08T17:43:06Z",
+   "found": "2026-12-14T18:00:24Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "b871f11bef2c",
@@ -4105,6 +4149,21 @@
    "ar_title": "أمازون تطلق Chronos-3: توجيه التنبؤات باللغة الطبيعية",
    "ar_summary": "أطلقت أمازون Chronos-3، نموذجاً أساسياً للسلاسل الزمنية يمكن توجيهه بالنصوص الطبيعية لتحسين دقة التنبؤات. يحتل النسخة الكبيرة المرتبة الأولى في ثلاثة مقاييس رئيسية.",
    "ai": true
+  },
+  {
+   "id": "f4dbeb36effd",
+   "company": "microsoft",
+   "kind": "blog",
+   "title": "Copilot Fusion is now #1 on the Artificial Analysis Agent Index, delivering the highest quality of any coding agent tested, at up to 67% lower cost per task.",
+   "summary": "The post Copilot Fusion is now #1 on the Artificial Analysis Agent Index, delivering the highest quality of any coding agent tested, at up to 67% lower cost per task. appeared first on Source .",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7534681371081027584/",
+   "image": "https://media.licdn.com/dms/image/v2/D5622AQFe7XgUbRkK-g/feedshare-shrink_800/B56aJCAOcyJoAg-/0/1796403685663?e=2147483647&v=beta&t=aI6tpkNWvUzLm7c8aiimMI_Fgr20yY3U2N8bXVvAtVo",
+   "published": "2026-12-04T21:35:00Z",
+   "found": "2026-12-14T18:00:24Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "171e9c3c3280",
@@ -15437,82 +15496,6 @@
    "ar_detail": true,
    "ar_title": "أعضاء مجلس إدارة NVIDIA المستقلون يكلّفون جون كيم وشركة Wachtell بإجراء تحقيق مستقل",
    "ar_summary": "أعلن الأعضاء المستقلون في مجلس إدارة NVIDIA أنهم كلّفوا المدعي العام الأمريكي السابق بالإنابة لمنطقة نيويورك الجنوبية جون كيم وشركته Wachtell, Lipton, Rosen & Katz بإجراء تحقيق شامل ومستقل.",
-   "ai": true
-  },
-  {
-   "id": "ac5a661efbfd",
-   "company": "gemini",
-   "kind": "blog",
-   "title": "Gemini Intelligence: New features, on more devices",
-   "summary": "A man speaks into a phone. Text on the screen reads 'Gemini Intelligence'",
-   "url": "https://blog.google/products-and-platforms/platforms/android/gemini-intelligence-november-features-devices/",
-   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_Intelligence_Signature27.max-600x600.format-webp.webp",
-   "published": "2026-11-10T19:00:00Z",
-   "found": "2026-11-10T19:07:17Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "Gemini Intelligence: ميزات جديدة على مزيد من الأجهزة",
-   "ar_summary": "وسّعت Google نطاق Gemini Intelligence ليصل إلى أجهزة مثل motorola signature 27 وسلسلة Pixel 10، مع ميزات جديدة منها إنشاء ويدجت مخصص بوصف نصي ومساعدة الجهاز.",
-   "ai": true
-  },
-  {
-   "id": "02d71ec8c692",
-   "company": "openai",
-   "kind": "video",
-   "title": "Introducing Businesses in ChatGPT in beta",
-   "summary": "Now in beta: Businesses in ChatGPT. Claim your business, manage your information, and get insights on how people engage with you. With Business Hub, verified businesses can update their details and add product feeds with current pricing and availability. They can also see aggregated insights on mentions, website clicks, and common topics in conversations where their business is cited. Eligible…",
-   "url": "https://www.youtube.com/watch?v=Z9k5oI3Paoc",
-   "image": "https://i3.ytimg.com/vi/Z9k5oI3Paoc/hqdefault.jpg",
-   "published": "2026-11-10T18:07:12Z",
-   "found": "2026-11-10T18:12:04Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "OpenAI تطلق «الأعمال في ChatGPT» بنسخة تجريبية",
-   "ar_summary": "أطلقت OpenAI بنسخة تجريبية ميزة «الأعمال في ChatGPT» التي تتيح للشركات المعتمدة إدارة معلوماتها وإضافة تغذيات المنتجات والاطلاع على إحصاءات التفاعل معها. كما يمكن لشركات التجارة الإلكترونية والخدمات المؤهلة في الولايات المتحدة بناء «وكيل أعمال» للإجابة عن أسئلة العملاء.",
-   "ai": true
-  },
-  {
-   "id": "685df558780e",
-   "company": "copilot",
-   "kind": "blog",
-   "title": "C++ language server now auto-configures MSBuild builds",
-   "summary": "The Microsoft C++ Language Server for GitHub Copilot CLI now bundles its MSBuild compile commands extractor and invokes it automatically. An agent no longer needs to discover and run a… The post C++ language server now auto-configures MSBuild builds appeared first on The GitHub Blog .",
-   "url": "https://github.blog/changelog/2026-11-10-c-language-server-now-auto-configures-msbuild-builds",
-   "image": "https://github.blog/wp-content/themes/github-2021-child/dist/img/social-v3-improvements.jpg",
-   "published": "2026-11-10T17:04:10Z",
-   "found": "2026-11-10T17:07:57Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "خادم لغة C++ يضبط بناءات MSBuild تلقائيًا في GitHub Copilot",
-   "ar_summary": "خادم لغة C++ من مايكروسوفت لـ GitHub Copilot CLI يضم الآن أداة استخراج أوامر الترجمة لـ MSBuild ويشغّلها تلقائيًا، دون حاجة لأن يبحث الوكيل عن مهارة إعداد منفصلة.",
-   "ai": true
-  },
-  {
-   "id": "b430dc6274af",
-   "company": "minimax",
-   "kind": "blog",
-   "title": "MiniMax H3-Image: Bringing 4K Image Generation into the 10-Second Era - MiniMax Research",
-   "summary": "Today, we're releasing MiniMax H3-Image, an open-weight image generation model built on H3. It supports text-to-image generation, reference-based generation, and image editing.",
-   "url": "https://www.minimax.io/blog/minimax-h3-image",
-   "image": "https://file.cdn.minimax.io/public/h3-image-cover-1794323228475.jpg?x-oss-process=image/format,webp",
-   "published": "2026-11-10T16:23:20Z",
-   "found": "2026-11-23T15:12:44Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "MiniMax تطلق H3-Image: توليد صور بدقة 4K في أقل من 10 ثوانٍ",
-   "ar_summary": "أطلقت MiniMax نموذج H3-Image مفتوح الأوزان لتوليد الصور وتحريرها، ويستطيع إنتاج صورة بدقة 4K في أقل من 10 ثوانٍ مع دعم حتى 16 صورة مرجعية.",
    "ai": true
   }
  ]
