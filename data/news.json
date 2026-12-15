@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T22:16:56Z",
+ "updated": "2026-12-15T22:45:10Z",
  "categories": [
   {
    "key": "big",
@@ -417,7 +417,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "غيت هب توقف عددًا من نماذج Copilot اعتبارًا من 14 ديسمبر 2026",
+   "ar_summary": "أعلنت غيت هب إيقاف عدد من النماذج في معظم تجارب Copilot، ومنها المحادثة والتعديل المضمّن ووضعا السؤال والوكيل وإكمال الشيفرة. ويبقى Claude Haiku 4.5 متاحًا للمشتركين الأفراد على الخطط السنوية.",
+   "ai": true
   },
   {
    "id": "21a455ad16ce",
