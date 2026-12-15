@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T01:21:33Z",
+ "updated": "2026-12-15T05:45:31Z",
  "categories": [
   {
    "key": "big",
@@ -574,6 +574,21 @@
    "ar_title": "OpenAI وNORAD تقدمان أنشطة ميلادية جديدة في ChatGPT ضمن «NORAD Tracks Santa»",
    "ar_summary": "تواصل OpenAI تعاونها مع NORAD بثلاثة أنشطة عائلية داخل ChatGPT: تصميم زي قزم، وتحويل فكرة لعبة إلى صفحة تلوين، وإنشاء قصة ميلادية.",
    "ai": true
+  },
+  {
+   "id": "fd69828bb11b",
+   "company": "lovable",
+   "kind": "blog",
+   "title": "Lovable + Databricks: Build Apps on Governed Data | Lovable",
+   "summary": "Lovable now works with Databricks so the apps your team builds run inside your Databricks workspace, under your Unity Catalog permissions.",
+   "url": "https://lovable.dev/blog/databricks-partnership",
+   "image": "https://assets.lovable.dev/content/news/covers/databricks-partnership.png",
+   "published": "2026-12-14T20:00:00Z",
+   "found": "2026-12-15T05:45:31Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "4828e2aab0ae",
@@ -15499,25 +15514,6 @@
    "ar_detail": true,
    "ar_title": "ElevenLabs تطلق Marketplace لتطبيقات الذكاء الاصطناعي الجاهزة للمؤسسات",
    "ar_summary": "أطلقت ElevenLabs سوقاً (Marketplace) لعرض وكلاء ذكاء اصطناعي متخصصين بقطاعات محددة من شركاء مثل Salesforce وIBM وZendesk وTwilio. يتيح للمؤسسات اكتشاف حلول جاهزة والتواصل مع مطوريها مباشرة.",
-   "ai": true
-  },
-  {
-   "id": "342e94320731",
-   "company": "elevenlabs",
-   "kind": "blog",
-   "title": "How enterprise clients are putting ElevenLabs AI to work",
-   "summary": "See how Yahoo, Westgate, KPN, Doppel, Pocket, and Twilio put ElevenLabs voice AI to work, from front-desk agents to Dutch fine-tuning.",
-   "url": "https://elevenlabs.io/blog/enterprise-nyc-summit",
-   "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/jd8xet1p04m-Horizontal.webp",
-   "published": "2026-11-11T12:00:00Z",
-   "found": "2026-11-11T16:09:02Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "كيف تستخدم كبرى الشركات ذكاء ElevenLabs الصوتي في أعمالها",
-   "ar_summary": "تستعرض ElevenLabs قصص عملاء مثل Yahoo وWestgate وKPN وDoppel وPocket وTwilio الذين يوظفون الذكاء الاصطناعي الصوتي، من وكلاء الاستقبال إلى تخصيص النماذج للهولندية. وتشير الشركة إلى أن المؤسسات تشكّل أكثر من 55% من إيراداتها.",
    "ai": true
   }
  ]
