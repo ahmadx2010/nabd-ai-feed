@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T18:18:37Z",
+ "updated": "2026-12-15T18:56:22Z",
  "categories": [
   {
    "key": "big",
@@ -455,7 +455,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "اجعل ChatGPT يكتب بأسلوبك",
+   "ar_summary": "فيديو تعليمي يوضح كيفية تخصيص ChatGPT ليصيغ الرسائل والمستندات بأسلوب كتابتك بعد اختيار التطبيقات التي يتعلم منها.",
+   "ai": true
   },
   {
    "id": "a426673043e0",
@@ -470,7 +474,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "من الملاحظات إلى عمل متقن مع ChatGPT",
+   "ar_summary": "فيديو تعليمي يوضح تحويل ملاحظات الاجتماعات إلى خطة مشروع وشرائح بقوالب الفريق وموقع تفاعلي ضمن مساحة تعاونية واحدة.",
+   "ai": true
   },
   {
    "id": "a58d02381050",
@@ -485,7 +493,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "دع ChatGPT ينجز الأعمال التي تكررها",
+   "ar_summary": "فيديو تعليمي عن أتمتة المهام المتكررة مثل قائمة المهام اليومية وتحديث عرض أسبوعي وجدولة المسودات للمراجعة.",
+   "ai": true
   },
   {
    "id": "0ae2a4cba835",
@@ -500,7 +512,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "اربط ChatGPT بعملك",
+   "ar_summary": "فيديو تعليمي يوضح إعداد ملخص اجتماع من البريد والرسائل والتقويم، وتحويل محادثة Slack إلى خطة عمل، واستخدام الحاسوب لإنجاز المهام عبر التطبيقات.",
+   "ai": true
   },
   {
    "id": "74ad30396fb4",
@@ -515,7 +531,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "تعاون مع فريقك و ChatGPT",
+   "ar_summary": "فيديو تعليمي يشرح تحرير المستندات والشرائح جماعياً في ChatGPT عبر Space يمكن للفريق التعليق فيه وطلب تحديثات.",
+   "ai": true
   },
   {
    "id": "56a12825838d",
@@ -530,7 +550,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "استفد أكثر من ChatGPT في العمل",
+   "ar_summary": "لمحة سريعة عما يستطيع ChatGPT فعله في العمل، من تحويل الأوامر إلى شرائح ومواقع تفاعلية إلى أتمتة التحديثات الأسبوعية والتعاون مع الفريق.",
+   "ai": true
   },
   {
    "id": "72acf6de757c",
@@ -564,7 +588,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "«فقاعة الحكم»: ما لا يستطيع الذكاء الاصطناعي الفائق فعله عنا",
+   "ar_summary": "مقال رأي من باحثين في OpenAI يرى أن كلفة تلقي النصيحة تترك مساحة للحكم البشري حتى مع وجود ذكاء اصطناعي فائق.",
+   "ai": true
   },
   {
    "id": "4474ad40f155",
@@ -576,10 +604,14 @@
    "image": "https://images.ctfassets.net/kftzwdyauwt9/6d9tdxmDBdbL2DutOYBSfU/3283c238f891d74f56a0124f12097157/dynamic-weird-machine-programming-social.png?w=1600&h=900&fit=fill",
    "published": "2026-12-15T18:00:00Z",
    "found": "2026-12-15T18:18:37Z",
-   "importance": 1,
+   "importance": 2,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "OpenAI تكشف تقنية «البرمجة الديناميكية للآلات الغريبة» لاستغلال الثغرات بمساعدة GPT-6 Cyber",
+   "ar_summary": "استخدمت OpenAI نموذج GPT-6 Cyber وتقنية جديدة تُسمى البرمجة الديناميكية للآلات الغريبة لتقييم ثغرة في HTTP/2 ضمن NGINX. تشير النتائج إلى أن بعض الثغرات قد تكون أسهل استغلالاً مما كان يُعتقد.",
+   "ai": true
   },
   {
    "id": "cfa097ca476c",
@@ -594,7 +626,11 @@
    "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "وكيل جديد أكثر فائدة في Google Flow لإنتاج فيديوهات متعددة اللقطات",
+   "ar_summary": "قدمت Google وكيلاً مُعاد تصميمه في Flow يخطط وينتج ويضيف الصوت والموسيقى ويحرر فيديوهات تصل إلى 60 ثانية داخل محادثة واحدة. يتوفر الوصول المبكر لمشتركي Google AI Ultra المؤهلين على الويب.",
+   "ai": true
   },
   {
    "id": "4c69712ca765",
