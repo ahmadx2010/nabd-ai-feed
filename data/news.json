@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T21:49:19Z",
+ "updated": "2026-12-15T21:59:23Z",
  "categories": [
   {
    "key": "big",
@@ -414,10 +414,14 @@
    "image": "https://blog.github.com/media/changelog/kimi-k3-1-pro-is-now-available-in-github-copilot/header-kimi-k3-1-pro.png",
    "published": "2026-12-15T21:31:11Z",
    "found": "2026-12-15T21:40:11Z",
-   "importance": 2,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "نموذج Kimi K3.1 Pro متاح الآن في GitHub Copilot",
+   "ar_summary": "أعلنت GitHub إتاحة Kimi K3.1 Pro، النموذج مفتوح الأوزان من Moonshot AI للمهام البرمجية متعددة الخطوات، بشكل عام في Copilot.",
+   "ai": true
   },
   {
    "id": "8750ec653d9b",
@@ -450,7 +454,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "GitHub Enterprise Cloud مع إقامة البيانات في الهند والبرازيل متاح بشكل عام",
+   "ar_summary": "أصبحت إقامة البيانات في البرازيل والهند متاحة بشكل عام لعملاء GitHub Enterprise Cloud، لمنحهم مرونة أكبر في اختيار مكان تخزين الشيفرة والمستودعات.",
+   "ai": true
   },
   {
    "id": "c47799078b66",
@@ -1226,7 +1234,11 @@
    "importance": 2,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "Gemini Decision 2: نموذج قرار متقدم من Google DeepMind",
+   "ar_summary": "أطلقت Google DeepMind نموذج Gemini Decision 2 الذي يعيد درجات احتمالية مباشرة لأسئلة حول نصوص وصور وصوت وفيديو، بسرعة أعلى وبالسعر نفسه 0.10 دولار لكل مليون رمز إدخال.",
+   "ai": true
   },
   {
    "id": "b998739adf02",
@@ -1355,7 +1367,11 @@
    "importance": 2,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "Anthropic تطرح مبادئ سياسات لإدراج مقيّمين مستقلين داخل شركات الذكاء الاصطناعي المتقدمة",
+   "ar_summary": "نشرت Anthropic سبعة مبادئ لقوانين تُلزم الشركات الرائدة بإتاحة مقيّمين مستقلين داخلها، تشمل الوصول والاستقلالية والتقارير العامة وتدخل الحكومات.",
+   "ai": true
   },
   {
    "id": "7bdf2308ef13",
