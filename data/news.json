@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T21:59:23Z",
+ "updated": "2026-12-15T22:16:56Z",
  "categories": [
   {
    "key": "big",
@@ -403,6 +403,21 @@
    "ar_title": "الذكاء الاصطناعي المعزول عن الشبكات: متى يكون ضروريًا؟",
    "ar_summary": "تشرح Cohere مفهوم الذكاء الاصطناعي المعزول (air-gapped)، وفوائده الأمنية وحدوده، ومتطلبات تشغيله للأعباء الحساسة.",
    "ai": true
+  },
+  {
+   "id": "8c4677a18131",
+   "company": "copilot",
+   "kind": "blog",
+   "title": "GitHub Copilot models deprecated on December 14, 2026",
+   "summary": "As of December 14, 2026, we have deprecated the following models across most GitHub Copilot experiences, including Copilot Chat, inline edits, ask and agent modes, and code completions. Claude Haiku… The post GitHub Copilot models deprecated on December 14, 2026 appeared first on The GitHub Blog .",
+   "url": "https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026/",
+   "image": "https://blog.github.com/media/changelog/github-copilot-models-deprecated-on-december-14-2026/social.jpg",
+   "published": "2026-12-15T21:59:30Z",
+   "found": "2026-12-15T22:16:56Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "21a455ad16ce",
@@ -15504,25 +15519,6 @@
    "ar_detail": true,
    "ar_title": "المرحلة الأولى من التقييمات المدمجة في OpenAI",
    "ar_summary": "تبدأ OpenAI تقييمات مدمجة مع Apollo Research وMETR وTransluce وGoodfire لتقييم توافق النماذج وإجراءات الحماية وأنظمة المراقبة بشكل مستقل.",
-   "ai": true
-  },
-  {
-   "id": "e96f94a7e0c8",
-   "company": "copilot",
-   "kind": "blog",
-   "title": "GitHub availability report: October 2026",
-   "summary": "In October, we experienced eight incidents that resulted in degraded performance across GitHub services. The post GitHub availability report: October 2026 appeared first on The GitHub Blog .",
-   "url": "https://blog.github.com/news-insights/company-news/github-availability-report-october-2026/",
-   "image": "https://blog.github.com/wp-content/uploads/2025/08/wallpaper-generic-.png",
-   "published": "2026-11-13T00:20:16Z",
-   "found": "2026-12-01T17:40:35Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "تقرير توفر GitHub لشهر أكتوبر 2026",
-   "ar_summary": "شهد أكتوبر ثمانية حوادث أدت إلى تراجع الأداء، مع استمرار نقل الخدمات إلى Azure وتوسيع السعة.",
    "ai": true
   }
  ]
