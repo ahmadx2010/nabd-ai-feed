@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T05:55:35Z",
+ "updated": "2026-12-15T08:11:58Z",
  "categories": [
   {
    "key": "big",
@@ -385,6 +385,21 @@
   }
  },
  "items": [
+  {
+   "id": "e490eb3706e3",
+   "company": "samsung",
+   "kind": "blog",
+   "title": "[CES Innovation Awards® 2027 Honoree] UFS 5.0: The Industry’s First Next-Generation Storage Solution Optimized for On-Device AI",
+   "summary": "As AI moves beyond massive data centers and into the smartphones and PCs we use every day, the demands placed on memory are becoming more specialized. In Edge AI environments — where physical space and battery capacity are tightly constrained — memory must deliver on three fronts at once: ultra-high performance, low power consumption, and […]",
+   "url": "https://news.samsung.com/global/ces-innovation-awards-2027-honoree-ufs-5-0-the-industrys-first-next-generation-storage-solution-optimized-for-on-device-ai",
+   "image": "https://img.global.news.samsung.com/global/wp-content/uploads/2026/12/15152242/Samsung-Semiconductors-UFS-5.0-CES-2027-CES-Innovation-Awards_Thumb932_F-728x410.jpg",
+   "published": "2026-12-15T15:25:00Z",
+   "found": "2026-12-15T08:11:58Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
   {
    "id": "4b07cf2a67b7",
    "company": "elevenlabs",
@@ -15499,25 +15514,6 @@
    "ar_detail": true,
    "ar_title": "McKinsey وElevenLabs تتعاونان لنقل المحادثات الذكية الطبيعية إلى مستوى المؤسسات",
    "ar_summary": "أعلنت McKinsey وElevenLabs تحالفاً لمساعدة المؤسسات على إثبات قيمة وكلاء المحادثة ثم توسيعهم، بدءاً بقطاعي الاتصالات والتأمين. يجمع التحالف خبرة McKinsey وQuantumBlack مع منصة ElevenAgents.",
-   "ai": true
-  },
-  {
-   "id": "98f6e90499a3",
-   "company": "elevenlabs",
-   "kind": "blog",
-   "title": "Introducing the ElevenLabs Marketplace for enterprise-ready AI applications",
-   "summary": "Introducing the ElevenLabs Marketplace: discover industry-specific AI agents from partners like Salesforce, IBM, Zendesk, and Twilio.",
-   "url": "https://elevenlabs.io/blog/marketplace",
-   "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/qtgvlrjv5u-blog-marketplace-launch-partners-16x9.webp",
-   "published": "2026-11-11T12:00:00Z",
-   "found": "2026-11-11T16:09:02Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "ElevenLabs تطلق Marketplace لتطبيقات الذكاء الاصطناعي الجاهزة للمؤسسات",
-   "ar_summary": "أطلقت ElevenLabs سوقاً (Marketplace) لعرض وكلاء ذكاء اصطناعي متخصصين بقطاعات محددة من شركاء مثل Salesforce وIBM وZendesk وTwilio. يتيح للمؤسسات اكتشاف حلول جاهزة والتواصل مع مطوريها مباشرة.",
    "ai": true
   }
  ]
