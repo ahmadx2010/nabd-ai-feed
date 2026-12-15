@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T14:37:02Z",
+ "updated": "2026-12-15T14:46:11Z",
  "categories": [
   {
    "key": "big",
@@ -403,6 +403,21 @@
    "ar_title": "سامسونج UFS 5.0 ضمن الفائزين بجوائز CES 2027 للابتكار كأول وحدة تخزين من الجيل الجديد مخصصة للذكاء الاصطناعي على الجهاز",
    "ar_summary": "حصلت وحدة التخزين UFS 5.0 من سامسونج على تكريم ضمن جوائز CES Innovation Awards لعام 2027 في فئة الأجهزة المحمولة. صُممت لتوفر أداءً عاليًا واستهلاكًا منخفضًا للطاقة وحجمًا صغيرًا لتشغيل الذكاء الاصطناعي مباشرة على الهواتف والأجهزة.",
    "ai": true
+  },
+  {
+   "id": "c1c3550a5101",
+   "company": "copilot",
+   "kind": "blog",
+   "title": "Trigger Dependabot version updates with the REST API",
+   "summary": "You can now trigger Dependabot version updates using the REST API, including: The post Trigger Dependabot version updates with the REST API appeared first on The GitHub Blog .",
+   "url": "https://blog.github.com/changelog/2026-12-15-trigger-version-updates-from-the-dependabot-api-ga/",
+   "image": "https://blog.github.com/media/changelog/trigger-version-updates-from-the-dependabot-api-ga/social.jpg",
+   "published": "2026-12-15T14:31:48Z",
+   "found": "2026-12-15T14:46:11Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "77ed80f7ef22",
@@ -15495,25 +15510,6 @@
    "ar_detail": true,
    "ar_title": "جرّب Tabletop: مساحات تعاونية قابلة للتخصيص للتخطيط واللعب معاً",
    "ar_summary": "Tabletop تجربة جديدة من Google Labs للتعاون الفوري بين المجموعات، تنشئ برامج رحلات وتصويتات وأدوات تقسيم نفقات وجداول بطولات تفاعلية. تُطرح في الولايات المتحدة لمن تجاوزوا 18 عاماً عبر قائمة انتظار.",
-   "ai": true
-  },
-  {
-   "id": "5b916f1bea87",
-   "company": "deepmind",
-   "kind": "blog",
-   "title": "AlphaGenome 2: Deciphering how cells read DNA to better understand disease",
-   "summary": "Predicting how DNA sequences and their variations impact specific human cell types and disease.",
-   "url": "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/",
-   "image": "https://lh3.googleusercontent.com/VPOhADdGu1T7kK_gWBiGzyVawQbKCjpL3-B0L0wxpYCyr8cHxviYmo9Hghy4f1laeIo2YKwuz8E07TR9HWWk2b0EONi0uvju-8TDLHX6YWHG4dXe3w=w528-h297-n-nu-rw-lo",
-   "published": "2026-11-11T15:00:15Z",
-   "found": "2026-11-11T15:05:04Z",
-   "importance": 2,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "AlphaGenome 2 من DeepMind: فهم كيف تقرأ الخلايا الحمض النووي لدراسة الأمراض",
-   "ar_summary": "أعلنت Google DeepMind عن AlphaGenome 2، نموذج الجيل التالي الذي يتنبأ بتأثير تسلسلات الحمض النووي وتغيراتها على أنواع الخلايا البشرية. يساعد العلماء على كشف المحركات الخلوية للأمراض.",
    "ai": true
   }
  ]
