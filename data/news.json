@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T21:21:58Z",
+ "updated": "2026-12-15T21:40:11Z",
  "categories": [
   {
    "key": "big",
@@ -403,6 +403,21 @@
    "ar_title": "الذكاء الاصطناعي المعزول عن الشبكات: متى يكون ضروريًا؟",
    "ar_summary": "تشرح Cohere مفهوم الذكاء الاصطناعي المعزول (air-gapped)، وفوائده الأمنية وحدوده، ومتطلبات تشغيله للأعباء الحساسة.",
    "ai": true
+  },
+  {
+   "id": "21a455ad16ce",
+   "company": "copilot",
+   "kind": "blog",
+   "title": "Kimi K3.1 Pro is now available in GitHub Copilot",
+   "summary": "Kimi K3.1 Pro, Moonshot AI's open-weight model for multi-step coding tasks, is now generally available in GitHub Copilot. The post Kimi K3.1 Pro is now available in GitHub Copilot appeared first on The GitHub Blog .",
+   "url": "https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/",
+   "image": "https://blog.github.com/media/changelog/kimi-k3-1-pro-is-now-available-in-github-copilot/header-kimi-k3-1-pro.png",
+   "published": "2026-12-15T21:31:11Z",
+   "found": "2026-12-15T21:40:11Z",
+   "importance": 2,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "8750ec653d9b",
@@ -1311,6 +1326,21 @@
    "ar_title": "Diffusers.js: توليد الصور والفيديو والموسيقى محليًا داخل المتصفح",
    "ar_summary": "أطلقت Hugging Face مكتبة Diffusers.js بلغة JavaScript لتشغيل نماذج الانتشار محليًا في المتصفح عبر WebGPU دون خادم أو مفتاح API، وتدعم ثماني عائلات نماذج للصور والفيديو والموسيقى.",
    "ai": true
+  },
+  {
+   "id": "497001d711c5",
+   "company": "anthropic",
+   "kind": "blog",
+   "title": "Policy principles for embedding independent evaluators in frontier AI companies",
+   "summary": "Seven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and government action.",
+   "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+   "image": "https://assets.claude.com/8b97bc734afd803d127c621680d270f04e9a56f6.jpg",
+   "published": "2026-12-15T00:00:00Z",
+   "found": "2026-12-15T21:40:11Z",
+   "importance": 2,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "7bdf2308ef13",
@@ -15481,44 +15511,6 @@
    "ar_detail": true,
    "ar_title": "إطلاق Devin Apps: تطبيقات ويب خاصة تُبنى وتُستضاف مباشرة على سحابة Devin",
    "ar_summary": "أطلقت Devin ميزة Apps التي تتيح بناء تطبيقات ويب خاصة تعمل على حاسوب Devin السحابي ومشاركتها مع الفريق عبر رابط ثابت. تتصل التطبيقات بأدوات MCP والمستودعات الحالية، وتناسب الأدوات الداخلية ولوحات المتابعة.",
-   "ai": true
-  },
-  {
-   "id": "86a8847fe78f",
-   "company": "samsung",
-   "kind": "blog",
-   "title": "Samsung Announces December Release for Intelligent Eyewear, Bringing a Smarter Way To See the World",
-   "summary": "Samsung Electronics today announced the upcoming launch of the full lineup of intelligent eyewear, delivering a smarter way to see the world through intuitive, hands-free AI assistance. Set for release in the U.S. and South Korea on Dec. 10 with pre-orders beginning today, the collection combines Samsung’s mobile engineering expertise with 30 distinctive designs from […]",
-   "url": "https://news.samsung.com/global/samsung-announces-december-release-for-intelligent-eyewear-bringing-a-smarter-way-to-see-the-world",
-   "image": "https://img.global.news.samsung.com/global/wp-content/uploads/2026/11/12154033/Samsung-Mobile-Intelligent-Eyewear-Launch-Gentle-Monster-Warby-Parker_Thumb932-728x410.jpg",
-   "published": "2026-11-12T23:00:00Z",
-   "found": "2026-11-12T16:01:21Z",
-   "importance": 2,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "سامسونج تعلن إطلاق نظاراتها الذكية في ديسمبر مع Gemini المدمج",
-   "ar_summary": "أعلنت سامسونج عن إطلاق تشكيلة كاملة من النظارات الذكية في الولايات المتحدة وكوريا الجنوبية يوم 10 ديسمبر، مع بدء الطلبات المسبقة اليوم. تعمل النظارات بمساعد Gemini المدمج وبتصاميم من Gentle Monster وWarby Parker.",
-   "ai": true
-  },
-  {
-   "id": "657af3312af0",
-   "company": "copilot",
-   "kind": "blog",
-   "title": "Build once, run on any agent: A practical guide to agent skills",
-   "summary": "Agent skills capture repeatable engineering work in files teams can review and reuse, while tools, project context, and permissions remain specific to the host that runs them. The post Build once, run on any agent: A practical guide to agent skills appeared first on The GitHub Blog .",
-   "url": "https://github.blog/ai-and-ml/github-copilot/build-once-run-on-any-agent-a-practical-guide-to-agent-skills/",
-   "image": "https://github.blog/wp-content/uploads/2026/11/5b5fed0ce69f241f469053d4f178383688adb2fb7ef44dff82c1a2dd6a626fa1-1920x1080-1.png",
-   "published": "2026-11-12T22:54:52Z",
-   "found": "2026-11-12T23:03:34Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "ابنِ مرة واحدة وشغّل على أي وكيل: دليل عملي لمهارات الوكلاء",
-   "ar_summary": "تشرح GitHub كيف تتيح مهارات الوكلاء (Agent Skills) تدوين المهام الهندسية المتكررة في ملفات يمكن مراجعتها وإعادة استخدامها، بينما تبقى الأدوات والصلاحيات خاصة بالبيئة التي تشغّلها.",
    "ai": true
   }
  ]
