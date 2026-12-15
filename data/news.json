@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T21:13:47Z",
+ "updated": "2026-12-15T21:21:58Z",
  "categories": [
   {
    "key": "big",
@@ -421,6 +421,21 @@
    "ar_title": "وكلاء Deep Agents للاكتشاف العلمي مع LangSmith ونماذج مفتوحة الأوزان",
    "ar_summary": "تدوينة من LangChain تتناول استخدام Deep Agents وLangSmith مع نماذج مفتوحة الأوزان في الاكتشاف العلمي.",
    "ai": true
+  },
+  {
+   "id": "48bb0f525d19",
+   "company": "copilot",
+   "kind": "blog",
+   "title": "GitHub Enterprise Cloud with data residency in India and Brazil is generally available",
+   "summary": "GitHub Enterprise Cloud with data residency in Brazil and India is now generally available, allowing GitHub Enterprise Cloud customers greater flexibility in choosing where their code and repository… The post GitHub Enterprise Cloud with data residency in India and Brazil is generally available appeared first on The GitHub Blog .",
+   "url": "https://blog.github.com/changelog/2026-12-15-github-enterprise-cloud-with-data-residency-in-brazil-is-generally-available/",
+   "image": "https://blog.github.com/changelog-social/new-releases.jpg",
+   "published": "2026-12-15T21:10:27Z",
+   "found": "2026-12-15T21:21:58Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "c47799078b66",
@@ -15504,25 +15519,6 @@
    "ar_detail": true,
    "ar_title": "ابنِ مرة واحدة وشغّل على أي وكيل: دليل عملي لمهارات الوكلاء",
    "ar_summary": "تشرح GitHub كيف تتيح مهارات الوكلاء (Agent Skills) تدوين المهام الهندسية المتكررة في ملفات يمكن مراجعتها وإعادة استخدامها، بينما تبقى الأدوات والصلاحيات خاصة بالبيئة التي تشغّلها.",
-   "ai": true
-  },
-  {
-   "id": "b193c7000d21",
-   "company": "openai",
-   "kind": "video",
-   "title": "Cyber at the Frontier: Introducing Daybreak Red Team & Daybreak Defense Factory",
-   "summary": "Greg Brockman, Nancy Wang, Fouad Matin, Clint Gibler, Alexander Thiemann, and Matt Boyle took the stage at Cyber at the Frontier, where OpenAI introduced two cybersecurity products under one unified Codex plugin called Daybreak: Daybreak Defense Factory: builds on Codex Security Cloud to help teams automate the defensive loop to find, validate, and fix vulnerabilities at scale. It gives engineers…",
-   "url": "https://www.youtube.com/watch?v=YmxpxJZvm4M",
-   "image": "https://i2.ytimg.com/vi/YmxpxJZvm4M/hqdefault.jpg",
-   "published": "2026-11-12T22:37:14Z",
-   "found": "2026-11-13T23:11:29Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "OpenAI تطلق Daybreak للأمن السيبراني: فريق أحمر ومصنع دفاعي ضمن إضافة Codex",
-   "ar_summary": "كشفت OpenAI خلال فعالية «Cyber at the Frontier» عن منتجين للأمن السيبراني ضمن إضافة Codex موحدة باسم Daybreak: «Daybreak Defense Factory» لأتمتة اكتشاف الثغرات والتحقق منها وإصلاحها، و«Daybreak Red Team» لاختبار التطبيقات العاملة بوكلاء متعددين.",
    "ai": true
   }
  ]
