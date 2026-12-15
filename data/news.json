@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T01:02:21Z",
+ "updated": "2026-12-15T01:21:33Z",
  "categories": [
   {
    "key": "big",
@@ -1083,7 +1083,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "Ollive AI تضبط وكلاء الذكاء الاصطناعي باستخدام Decisions API وCodex",
+   "ar_summary": "تبني شركة Ollive AI طبقة تأمين لمسؤولية الذكاء الاصطناعي، مستخدمة Decisions API من OpenAI لرصد المخالفات المحتملة وCodex لاختبار الإصلاحات.",
+   "ai": true
   },
   {
    "id": "69907553ca5a",
