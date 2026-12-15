@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T23:49:33Z",
+ "updated": "2026-12-15T00:07:20Z",
  "categories": [
   {
    "key": "big",
@@ -403,6 +403,21 @@
    "ar_title": "Spring Financial تخفض تكلفة الحساب الممول 58% بفضل ElevenAgents من ElevenLabs",
    "ar_summary": "تستخدم شركة Spring Financial الكندية وكلاء ElevenAgents لإرشاد العملاء نحو التأهل للقروض، مما خفّض تكلفة كل حساب ممول بنسبة 58% وأطلق المشروع خلال 45 يوماً.",
    "ai": true
+  },
+  {
+   "id": "a3e56ad4ab5f",
+   "company": "elevenlabs",
+   "kind": "blog",
+   "title": "The world's first dubbing model that can sing",
+   "summary": "Eleven Dubbing v2.5 is the first dubbing model that can sing. It dubs songs and video in 90+ languages, keeping the original voice and performance.",
+   "url": "https://elevenlabs.io/blog/eleven-dubbing-v2-5",
+   "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/z7j25syff0s-Blog-cover.webp",
+   "published": "2026-12-15T12:00:00Z",
+   "found": "2026-12-15T00:07:20Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "7bdf2308ef13",
@@ -15501,25 +15516,6 @@
    "ai": true,
    "fetched": true,
    "img_tried": true
-  },
-  {
-   "id": "bbcbea15fb37",
-   "company": "elevenlabs",
-   "kind": "blog",
-   "title": "Voice cloning for content creators: Scale your content workflows with voice AI",
-   "summary": "Learn how voice cloning for content creators helps improve existing workflows across podcasts, YouTube, digital classes, and more with ElevenCreative",
-   "url": "https://elevenlabs.io/blog/voice-cloning-for-content-creators",
-   "image": null,
-   "published": "2026-11-11T12:00:00Z",
-   "found": "2026-11-11T22:19:19Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "استنساخ الصوت لصنّاع المحتوى: وسّع سير عملك بالذكاء الاصطناعي الصوتي",
-   "ar_summary": "دليل من ElevenLabs يشرح كيف يساعد استنساخ الصوت صنّاع المحتوى على تسريع إنتاج البودكاست ومقاطع يوتيوب والدورات الرقمية عبر ElevenCreative.",
-   "ai": true
   }
  ]
 }
