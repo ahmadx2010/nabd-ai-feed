@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T17:22:29Z",
+ "updated": "2026-12-15T17:23:38Z",
  "categories": [
   {
    "key": "big",
@@ -398,7 +398,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "كيف وُلد أرنب ASCII في CodeRabbit بمساعدة Codex",
+   "ar_summary": "الأرنب المتحرك في مراجعات CodeRabbit مصنوع بالكامل من أحرف نصية. صممت إيزابيلا وانغ الرسم المتحرك النهائي خلال نحو 20 دقيقة باستخدام Codex ونشرته في الليلة نفسها.",
+   "ai": true
   },
   {
    "id": "3c8cd77d192f",
@@ -413,7 +417,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "كيف استخدمت مصممة في CodeRabbit أداة Codex للنشر من اليوم الأول",
+   "ar_summary": "في يومها الأول سألت المصممة إيزابيلا وانغ أداة Codex كيف تنشئ PR، وبنهاية اليوم كان أول تغيير لها منشورًا. تستخدم Codex الآن لتحويل التصاميم إلى معاينات تعمل.",
+   "ai": true
   },
   {
    "id": "f6fa911d7f73",
@@ -425,10 +433,14 @@
    "image": "https://i1.ytimg.com/vi/lmYbIq5JTno/hqdefault.jpg",
    "published": "2026-12-15T16:43:37Z",
    "found": "2026-12-15T16:55:08Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "تصميم طائرة درون من الصفر باستخدام Codex",
+   "ar_summary": "يستخدم توني لوهر أداة Codex وإضافة Physical Engineering لتصميم الدرون Lantern 65، من نمذجة الهيكل في CAD إلى تصميم لوحة التحكم في KiCad واكتشاف مشكلة تركيب قبل طلب القطع.",
+   "ai": true
   },
   {
    "id": "1f0500997857",
@@ -801,10 +813,14 @@
    "image": "https://assets.claude.com/0e4f1f705b3d2e48f42be98bdf6e572af63647a0.webp",
    "published": "2026-12-15T00:00:00Z",
    "found": "2026-12-15T17:22:29Z",
-   "importance": 0,
+   "importance": 2,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "Anthropic تكشف عملية تجنيد خادعة من روسيا وتعطّلها",
+   "ar_summary": "رصدت Anthropic وOpenAI وMeta عملية مرتبطة بروسيا استخدمت Claude لإدارة حملة تجنيد خادعة لأجانب للقتال في أوكرانيا. حُظرت الحسابات وشاركت الشركات التفاصيل لمساعدة المنصات الأخرى.",
+   "ai": true
   },
   {
    "id": "7bdf2308ef13",
