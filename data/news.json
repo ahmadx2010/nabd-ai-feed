@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T14:19:20Z",
+ "updated": "2026-12-15T14:37:02Z",
  "categories": [
   {
    "key": "big",
@@ -460,6 +460,21 @@
    "ar_title": "ElevenLabs تطلق Eleven Dubbing v2.5: أول نموذج دبلجة قادر على الغناء",
    "ar_summary": "أطلقت ElevenLabs نموذج Eleven Dubbing v2.5 الذي يدبلج الأغاني والفيديو بأكثر من 90 لغة مع الحفاظ على صوت المتحدث الأصلي وأدائه. ويُعد أول نموذج دبلجة يستطيع الغناء بحسب الشركة.",
    "ai": true
+  },
+  {
+   "id": "6276ecf02783",
+   "company": "openai",
+   "kind": "blog",
+   "title": "AI use is accelerating. So is the gap between companies.",
+   "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+   "url": "https://openai.com/index/enterprise-ai-in-2027",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/6fxNSk4ecVDGBNzgE87Q96/c93ce5d7c13c3070617e7dd4626da8c6/ai-use-is-accelerating-social-violet.png?w=1600&h=900&fit=fill",
+   "published": "2026-12-15T06:00:00Z",
+   "found": "2026-12-15T14:37:02Z",
+   "importance": 1,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "a814d064536f",
@@ -15499,25 +15514,6 @@
    "ar_detail": true,
    "ar_title": "AlphaGenome 2 من DeepMind: فهم كيف تقرأ الخلايا الحمض النووي لدراسة الأمراض",
    "ar_summary": "أعلنت Google DeepMind عن AlphaGenome 2، نموذج الجيل التالي الذي يتنبأ بتأثير تسلسلات الحمض النووي وتغيراتها على أنواع الخلايا البشرية. يساعد العلماء على كشف المحركات الخلوية للأمراض.",
-   "ai": true
-  },
-  {
-   "id": "8b73b7b93013",
-   "company": "elevenlabs",
-   "kind": "blog",
-   "title": "ElevenLabs expands partner program to help enterprises adopt AI agents faster",
-   "summary": "ElevenLabs launches its Partner Program: more than 550 partners in 44 countries, new certifications, and co-selling to speed enterprise AI adoption.",
-   "url": "https://elevenlabs.io/blog/partner-program",
-   "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/ttcswsp2jxa-blog-partner-program-16x9.webp",
-   "published": "2026-11-11T12:00:00Z",
-   "found": "2026-11-11T15:59:54Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "ElevenLabs توسع برنامج الشركاء لتسريع تبني وكلاء الذكاء الاصطناعي في المؤسسات",
-   "ar_summary": "أطلقت ElevenLabs برنامج الشركاء بحوافز تجارية وشهادات جديدة ودعم تقني، ويضم أكثر من 550 شريكاً في 44 دولة. يهدف إلى مساعدة الشركات على نشر وكلاء الذكاء الاصطناعي على نطاق واسع.",
    "ai": true
   }
  ]
