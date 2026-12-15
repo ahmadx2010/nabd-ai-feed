@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T21:03:14Z",
+ "updated": "2026-12-15T21:12:24Z",
  "categories": [
   {
    "key": "big",
@@ -405,6 +405,20 @@
    "ai": true
   },
   {
+   "id": "8750ec653d9b",
+   "company": "langchain",
+   "kind": "blog",
+   "title": "Scientific Discovery Deep Agents Langsmith Open Weight Models",
+   "summary": "",
+   "url": "https://blog.langchain.com/blog/scientific-discovery-deep-agents-langsmith-open-weight-models",
+   "image": null,
+   "published": "2026-12-15T21:12:24Z",
+   "found": "2026-12-15T21:12:24Z",
+   "importance": 0,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
    "id": "c47799078b66",
    "company": "google",
    "kind": "blog",
@@ -415,6 +429,21 @@
    "published": "2026-12-15T20:59:02Z",
    "found": "2026-12-15T21:03:14Z",
    "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
+   "id": "025f8b29dc50",
+   "company": "copilot",
+   "kind": "blog",
+   "title": "GitHub Enterprise Server 3.23 is now generally available",
+   "summary": "GitHub Enterprise Server (GHES) 3.23 is now available and introduces new capabilities across the platform. Here are a few highlights in the 3.23 release: The post GitHub Enterprise Server 3.23 is now generally available appeared first on The GitHub Blog .",
+   "url": "https://blog.github.com/changelog/2026-12-15-github-enterprise-server-3-23-ga/",
+   "image": "https://blog.github.com/changelog-social/new-releases.jpg",
+   "published": "2026-12-15T20:55:08Z",
+   "found": "2026-12-15T21:12:24Z",
+   "importance": 1,
    "detail": true,
    "fetched": true,
    "img_tried": true
@@ -12470,6 +12499,21 @@
    "ai": true
   },
   {
+   "id": "6850eb9ed704",
+   "company": "replit",
+   "kind": "blog",
+   "title": "Build where your business works: Replit at Microsoft Ignite",
+   "summary": "The people closest to a business problem often know what needs to change, but haven’t always had the tools to change it themselves. AI is giving more of them the ability to turn that knowledge into working software, shortening the distance between identifying a problem and solving it. Making that possible across a company means connecting AI to the data, tools, and systems people already use. In…",
+   "url": "https://replit.com/blog/build-where-your-business-works-replit-at-microsoft-ignite",
+   "image": "https://replit.com/cdn-cgi/imagedelivery/3caXs657xcWBvFz04GwEnw/marketing-astro-blog-f515fb3085bd/width=3840,quality=80,fit=scale-down,format=jpeg",
+   "published": "2026-11-18T17:00:00Z",
+   "found": "2026-12-15T21:12:24Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
    "id": "2fb1a32b0a32",
    "company": "langchain",
    "kind": "blog",
@@ -15463,62 +15507,6 @@
    "ar_detail": true,
    "ar_title": "OpenAI تطلق Daybreak للأمن السيبراني: فريق أحمر ومصنع دفاعي ضمن إضافة Codex",
    "ar_summary": "كشفت OpenAI خلال فعالية «Cyber at the Frontier» عن منتجين للأمن السيبراني ضمن إضافة Codex موحدة باسم Daybreak: «Daybreak Defense Factory» لأتمتة اكتشاف الثغرات والتحقق منها وإصلاحها، و«Daybreak Red Team» لاختبار التطبيقات العاملة بوكلاء متعددين.",
-   "ai": true
-  },
-  {
-   "id": "d8a09585fbb8",
-   "company": "googlelabs",
-   "kind": "blog",
-   "title": "5 new Google Flow Tools designed by visual artists",
-   "summary": "Several squares with different icons related to filmmaking",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/new-google-flow-tools/",
-   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Nov_Cohort_Hero_4.max-600x600.format-webp.webp",
-   "published": "2026-11-12T20:30:00Z",
-   "found": "2026-11-12T20:45:36Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "جوجل تطلق 5 أدوات جديدة في Google Flow صممها فنانون بصريون",
-   "ar_summary": "أعلنت جوجل عن خمس أدوات إبداعية جديدة في استوديو Google Flow للذكاء الاصطناعي، صممها فنانون وصنّاع محتوى. تساعد الأدوات على الحفاظ على اتساق الشخصيات، وإضافة أنماط بصرية وتأثيرات إضاءة، وتحسين مقاطع الهاتف.",
-   "ai": true
-  },
-  {
-   "id": "372847c94994",
-   "company": "openai",
-   "kind": "blog",
-   "title": "How Amplitude ships product improvements in 1–2 days with OpenAI",
-   "summary": "Built primarily on OpenAI models, Amplitude’s proactive product agent, Wave, identifies what to build, helps teams ship changes with coding agents, and measures the impact.",
-   "url": "https://openai.com/index/amplitude",
-   "image": null,
-   "published": "2026-11-12T20:00:00Z",
-   "found": "2026-11-12T20:36:05Z",
-   "importance": 0,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "كيف تطلق Amplitude تحسينات منتجها خلال يوم إلى يومين باستخدام OpenAI",
-   "ar_summary": "تعتمد Amplitude في وكيل المنتج الاستباقي Wave على نماذج OpenAI لتحديد ما يجب بناؤه، والمساعدة في شحن التغييرات عبر وكلاء البرمجة، ثم قياس أثرها.",
-   "ai": true
-  },
-  {
-   "id": "a88bddb17214",
-   "company": "huggingface",
-   "kind": "blog",
-   "title": "LLMON: An LLM-Native Markup Language, now in Granite 4.1 3B and 8B",
-   "summary": "",
-   "url": "https://huggingface.co/blog/ibm-granite/llmon-an-llm-native-markup-language-now-in-granite",
-   "image": "https://cdn-uploads.huggingface.co/production/uploads/6484ca4d5ff9a3d2ee52a83b/6KFZDHIJkxpICiErHLqAw.gif",
-   "published": "2026-11-12T19:07:35Z",
-   "found": "2026-11-12T19:14:08Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "IBM تطلق LLMON: لغة ترميز مخصّصة للنماذج اللغوية في Granite 4.1",
-   "ar_summary": "كشفت IBM عن LLMON، لغة ترميز مصممة للنماذج اللغوية توضّح بنية السياق بين التعليمات والبيانات، وأتاحت نسختين تجريبيتين من Granite 4.1 بحجم 3B و8B تدعمانها. تهدف اللغة إلى تقليل هشاشة النماذج الصغيرة ومقاومة هجمات حقن الأوامر.",
    "ai": true
   }
  ]
