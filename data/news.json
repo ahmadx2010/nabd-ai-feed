@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T19:50:12Z",
+ "updated": "2026-12-15T20:27:53Z",
  "categories": [
   {
    "key": "big",
@@ -417,7 +417,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "إعلان ChatGPT: «يوم الإغلاق» – اجعل يومك يفعل أي شيء",
+   "ar_summary": "فيديو إعلاني رسمي من OpenAI يحكي قصة موظفين يقررون شراء المتجر الذي يعملون فيه، مستعينين بـ ChatGPT لفهم المفاهيم الجديدة وإنجاز الأوراق وتحديد الخطوات التالية.",
+   "ai": true
   },
   {
    "id": "c89a305ded37",
@@ -1101,6 +1105,24 @@
    "ar_detail": true,
    "ar_title": "وحدة التحكم بحدود الجلسات: كيف تؤمّن شبكات الصوت",
    "ar_summary": "دليل من ElevenLabs يشرح وظيفة SBC في تأمين VoIP بالتشفير وعبور NAT وكيفية ربطها بمنصة ElevenLabs.",
+   "ai": true
+  },
+  {
+   "id": "54d7010fd920",
+   "company": "perplexity",
+   "kind": "blog",
+   "title": "9 Best No-Code AI Agent Builders and How to Pick One",
+   "summary": "Perplexity reviews nine no-code AI agent builders and offers a checklist for choosing one.",
+   "url": "https://www.perplexity.ai/hub/blog/no-code-ai-agent-builder",
+   "image": null,
+   "published": "2026-12-15T12:00:00Z",
+   "found": "2026-12-15T20:27:53Z",
+   "importance": 0,
+   "via": "claude",
+   "detail": true,
+   "ar_detail": true,
+   "ar_title": "Perplexity: أفضل 9 أدوات لبناء وكلاء الذكاء الاصطناعي بلا برمجة",
+   "ar_summary": "تستعرض Perplexity تسع أدوات لبناء وكلاء الذكاء الاصطناعي دون كتابة كود، وتقدم قائمة معايير لاختيار الأنسب.",
    "ai": true
   },
   {
@@ -15498,25 +15520,6 @@
    "ar_detail": true,
    "ar_title": "Replit في Microsoft Ignite: بناء البرمجيات حيث تعمل شركتك",
    "ar_summary": "تعرض Replit كيف يمنح الذكاء الاصطناعي الموظفين القدرة على تحويل معرفتهم بمشكلات العمل إلى برمجيات عاملة، عبر ربطه بالبيانات والأدوات والأنظمة التي يستخدمونها.",
-   "ai": true
-  },
-  {
-   "id": "4bad5afe01a1",
-   "company": "gemini",
-   "kind": "blog",
-   "title": "Introducing Gemini 4 Hydrogen",
-   "summary": "",
-   "url": "https://deepmind.google/blog/introducing-gemini-4-hydrogen/",
-   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-4-hydrogen__key-art__lockup__16-9.width-1300.jpg",
-   "published": "2026-11-12T18:00:50Z",
-   "found": "2026-11-12T18:09:43Z",
-   "importance": 2,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "جوجل تقدّم Gemini 4 Hydrogen: ذكاء متقدم للجميع",
-   "ar_summary": "أعلنت جوجل عن Gemini 4 Hydrogen، نموذج سريع وفعّال للبرمجة اليومية وسير العمل الوكيلي، ويتوفر لجميع المستخدمين عبر Google AI Studio وتطبيق Gemini وبحث جوجل.",
    "ai": true
   }
  ]
