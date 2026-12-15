@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T05:45:31Z",
+ "updated": "2026-12-15T05:55:35Z",
  "categories": [
   {
    "key": "big",
@@ -585,10 +585,14 @@
    "image": "https://assets.lovable.dev/content/news/covers/databricks-partnership.png",
    "published": "2026-12-14T20:00:00Z",
    "found": "2026-12-15T05:45:31Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "Lovable وDatabricks: بناء تطبيقات على بيانات محكومة",
+   "ar_summary": "أعلنت Lovable شراكة مع Databricks تتيح تشغيل التطبيقات التي يبنيها الفريق داخل مساحة عمل Databricks نفسها وتحت صلاحيات Unity Catalog.",
+   "ai": true
   },
   {
    "id": "4828e2aab0ae",
