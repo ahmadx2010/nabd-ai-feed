@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T00:16:30Z",
+ "updated": "2026-12-15T00:25:37Z",
  "categories": [
   {
    "key": "big",
@@ -414,6 +414,21 @@
    "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/z7j25syff0s-Blog-cover.webp",
    "published": "2026-12-15T12:00:00Z",
    "found": "2026-12-15T00:07:20Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
+   "id": "a814d064536f",
+   "company": "openai",
+   "kind": "video",
+   "title": "Rachmaninoff – Andante from the Cello Sonata, Op. 19 | Jonah Kim & Christine McLeavey",
+   "summary": "You asked for the full performance from our GPT-6.3 Astra demo. Here it is! Jonah Kim and Christine McLeavey perform the Andante, the third movement of Sergei Rachmaninoff’s Sonata for Cello and Piano in G minor, Op. 19. The piano introduces the melody, and the cello picks it up a few bars later. We asked GPT-6.3 Astra in Codex to follow that melody as it passes between the two musicians,…",
+   "url": "https://www.youtube.com/watch?v=kqCv05HrLrU",
+   "image": "https://i4.ytimg.com/vi/kqCv05HrLrU/hqdefault.jpg",
+   "published": "2026-12-15T00:13:44Z",
+   "found": "2026-12-15T00:25:37Z",
    "importance": 0,
    "detail": true,
    "fetched": true,
@@ -15491,25 +15506,6 @@
    "ar_detail": true,
    "ar_title": "كل ما أعلنته ElevenLabs في قمة نيويورك: طبقة التفاعل للذكاء الاصطناعي",
    "ar_summary": "كشفت ElevenLabs في قمتها بنيويورك عن نماذج ووكلاء وخيارات نشر جديدة، منها ضبط النماذج لقطاعات محددة وبرنامج الشركاء وسوق التطبيقات. تهدف الشركة لبناء طبقة تفاعل طبيعية بين البشر والذكاء الاصطناعي.",
-   "ai": true
-  },
-  {
-   "id": "cfb2bce945d5",
-   "company": "elevenlabs",
-   "kind": "blog",
-   "title": "ElevenLabs and NVIDIA expand collaboration to bring voice agents to enterprises and governments globally",
-   "summary": "ElevenLabs and NVIDIA expand their partnership with Nemotron in ElevenAgents, 15MW of compute, and a sovereign voice agent for Poland’s e-Health.",
-   "url": "https://elevenlabs.io/blog/nvidia",
-   "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/dzrt2l99qq7-Blog-Template1920--9-.webp",
-   "published": "2026-11-11T12:00:00Z",
-   "found": "2026-11-11T16:09:02Z",
-   "importance": 2,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "ElevenLabs وNVIDIA توسعان تعاونهما لنشر وكلاء صوتيين للمؤسسات والحكومات",
-   "ar_summary": "توسع ElevenLabs وNVIDIA شراكتهما: نموذج Nemotron 3.5 Super VL متاح في ElevenAgents، وإضافة 15 ميغاواط من قدرة الحوسبة، ونشر سيادي لوكيل صوتي لمنصة الصحة الإلكترونية في بولندا.",
    "ai": true
   }
  ]
