@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T18:56:22Z",
+ "updated": "2026-12-15T19:50:12Z",
  "categories": [
   {
    "key": "big",
@@ -403,6 +403,21 @@
    "ar_title": "الذكاء الاصطناعي المعزول عن الشبكات: متى يكون ضروريًا؟",
    "ar_summary": "تشرح Cohere مفهوم الذكاء الاصطناعي المعزول (air-gapped)، وفوائده الأمنية وحدوده، ومتطلبات تشغيله للأعباء الحساسة.",
    "ai": true
+  },
+  {
+   "id": "dcf03f0b70e1",
+   "company": "openai",
+   "kind": "video",
+   "title": "Closing Day | Make a Day Do Anything with ChatGPT (Official)",
+   "summary": "When the corner store where they work goes up for sale, Trey and his co-workers have a wild idea: what if they buy it themselves? With ChatGPT, you can take on things you’ve never done before and use your dot to break down new concepts, handle the paperwork, and guide your next steps. Make a Day Do Anything with ChatGPT. Music: “Gimme Some Lovin” by The Spencer Davis Group “Can you get to that”…",
+   "url": "https://www.youtube.com/watch?v=v7i4x1S1PqQ",
+   "image": "https://i3.ytimg.com/vi/v7i4x1S1PqQ/hqdefault.jpg",
+   "published": "2026-12-15T19:30:15Z",
+   "found": "2026-12-15T19:50:12Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "c89a305ded37",
@@ -15502,25 +15517,6 @@
    "ar_detail": true,
    "ar_title": "جوجل تقدّم Gemini 4 Hydrogen: ذكاء متقدم للجميع",
    "ar_summary": "أعلنت جوجل عن Gemini 4 Hydrogen، نموذج سريع وفعّال للبرمجة اليومية وسير العمل الوكيلي، ويتوفر لجميع المستخدمين عبر Google AI Studio وتطبيق Gemini وبحث جوجل.",
-   "ai": true
-  },
-  {
-   "id": "459a57b4750a",
-   "company": "gemini",
-   "kind": "blog",
-   "title": "Google Search gets a major upgrade with Gemini 4 Hydrogen",
-   "summary": "Rotating carousel of cards with text \"Gemini 4 Hydrogen\" \"Now in Google Search\" and examples from the Google Search UI",
-   "url": "https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/",
-   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/HydrogenUI_socialshare.max-600x600.format-webp.webp",
-   "published": "2026-11-12T18:00:00Z",
-   "found": "2026-11-12T18:09:43Z",
-   "importance": 2,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "بحث جوجل يحصل على ترقية كبرى مع Gemini 4 Hydrogen",
-   "ar_summary": "تدمج جوجل نموذج Gemini 4 Hydrogen في بحثها عالمياً لإجابات أكثر بديهية وبصرية ودقة، وتصفها بأكبر ترقية نموذج لبحث جوجل حتى الآن.",
    "ai": true
   }
  ]
