@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T17:32:05Z",
+ "updated": "2026-12-15T17:41:15Z",
  "categories": [
   {
    "key": "big",
@@ -385,6 +385,21 @@
   }
  },
  "items": [
+  {
+   "id": "7e836c26e525",
+   "company": "cohere",
+   "kind": "blog",
+   "title": "Air-Gapped AI | Cohere",
+   "summary": "Air-gapped AI runs on systems physically isolated from external networks. See which workloads justify that isolation and what it takes to run them.",
+   "url": "https://cohere.com/blog/air-gapped-ai",
+   "image": "https://cdn.sanity.io/images/rjtqmwfu/web3-prod/00e74a8ca6acadb51ba3f5327cf9e92a5766c636-3840x2160.png?rect=0,72,3840,2016&w=1200&h=630&q=80&fit=crop&auto=format",
+   "published": "2026-12-16T18:04:00Z",
+   "found": "2026-12-15T17:41:15Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
   {
    "id": "4655025a1918",
    "company": "gemini",
@@ -15486,26 +15501,6 @@
    "ar_title": "Holiday Extras تعيد التفكير فيما يمكنها بناؤه باستخدام Codex",
    "ar_summary": "تستخدم Holiday Extras أداة Codex من OpenAI لتحويل خبرة عملائها إلى تطبيقات أفضل ورفع معدل تحويل الحجوزات وفتح فرص نمو جديدة.",
    "ai": true
-  },
-  {
-   "id": "def24f1f6d3c",
-   "company": "perplexity",
-   "kind": "blog",
-   "title": "Context window: what it is and how it affects everyday AI use",
-   "summary": "A Perplexity guide explaining what an AI context window is, what fills it, and habits for using it well.",
-   "url": "https://www.perplexity.ai/hub/blog/context-window",
-   "image": null,
-   "published": "2026-11-12T09:00:00Z",
-   "found": "2026-11-12T17:34:19Z",
-   "importance": 0,
-   "via": "claude",
-   "detail": true,
-   "ar_detail": true,
-   "ar_title": "Perplexity تشرح نافذة السياق وتأثيرها على استخدام الذكاء الاصطناعي",
-   "ar_summary": "دليل من Perplexity يشرح معنى نافذة السياق في نماذج الذكاء الاصطناعي، وما الذي يملؤها، وعادات عملية للاستفادة منها.",
-   "ai": true,
-   "fetched": true,
-   "img_tried": true
   }
  ]
 }
