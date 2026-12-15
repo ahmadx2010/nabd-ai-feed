@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T21:40:11Z",
+ "updated": "2026-12-15T21:49:19Z",
  "categories": [
   {
    "key": "big",
@@ -1210,6 +1210,21 @@
    "ar_title": "Perplexity: أفضل 9 أدوات لبناء وكلاء الذكاء الاصطناعي بلا برمجة",
    "ar_summary": "تستعرض Perplexity تسع أدوات لبناء وكلاء الذكاء الاصطناعي دون كتابة كود، وتقدم قائمة معايير لاختيار الأنسب.",
    "ai": true,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
+   "id": "ff2380d1c077",
+   "company": "gemini",
+   "kind": "blog",
+   "title": "Gemini Decision 2: A frontier decision model",
+   "summary": "",
+   "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-decision-2__key-artlockup__light.width-1300.png",
+   "published": "2026-12-15T09:55:26Z",
+   "found": "2026-12-15T21:49:19Z",
+   "importance": 2,
+   "detail": true,
    "fetched": true,
    "img_tried": true
   },
@@ -15492,25 +15507,6 @@
    "ar_detail": true,
    "ar_title": "تقرير توفر GitHub لشهر أكتوبر 2026",
    "ar_summary": "شهد أكتوبر ثمانية حوادث أدت إلى تراجع الأداء، مع استمرار نقل الخدمات إلى Azure وتوسيع السعة.",
-   "ai": true
-  },
-  {
-   "id": "119795759f81",
-   "company": "windsurf",
-   "kind": "blog",
-   "title": "Introducing Devin Apps | Devin",
-   "summary": "Devin Apps are live, private web applications hosted directly on Devin's cloud computer. Here is how to create, share, and update one.",
-   "url": "https://windsurf.com/blog/devin-apps",
-   "image": "https://devin.ai/images/blog/devin-apps/cover.png",
-   "published": "2026-11-13T00:00:00Z",
-   "found": "2026-11-13T14:54:44Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "إطلاق Devin Apps: تطبيقات ويب خاصة تُبنى وتُستضاف مباشرة على سحابة Devin",
-   "ar_summary": "أطلقت Devin ميزة Apps التي تتيح بناء تطبيقات ويب خاصة تعمل على حاسوب Devin السحابي ومشاركتها مع الفريق عبر رابط ثابت. تتصل التطبيقات بأدوات MCP والمستودعات الحالية، وتناسب الأدوات الداخلية ولوحات المتابعة.",
    "ai": true
   }
  ]
