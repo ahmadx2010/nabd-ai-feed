@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T08:11:58Z",
+ "updated": "2026-12-15T08:13:14Z",
  "categories": [
   {
    "key": "big",
@@ -395,10 +395,14 @@
    "image": "https://img.global.news.samsung.com/global/wp-content/uploads/2026/12/15152242/Samsung-Semiconductors-UFS-5.0-CES-2027-CES-Innovation-Awards_Thumb932_F-728x410.jpg",
    "published": "2026-12-15T15:25:00Z",
    "found": "2026-12-15T08:11:58Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "سامسونج UFS 5.0 ضمن الفائزين بجوائز CES 2027 للابتكار كأول وحدة تخزين من الجيل الجديد مخصصة للذكاء الاصطناعي على الجهاز",
+   "ar_summary": "حصلت وحدة التخزين UFS 5.0 من سامسونج على تكريم ضمن جوائز CES Innovation Awards لعام 2027 في فئة الأجهزة المحمولة. صُممت لتوفر أداءً عاليًا واستهلاكًا منخفضًا للطاقة وحجمًا صغيرًا لتشغيل الذكاء الاصطناعي مباشرة على الهواتف والأجهزة.",
+   "ai": true
   },
   {
    "id": "4b07cf2a67b7",
