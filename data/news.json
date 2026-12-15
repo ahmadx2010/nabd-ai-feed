@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T20:27:53Z",
+ "updated": "2026-12-15T20:35:59Z",
  "categories": [
   {
    "key": "big",
@@ -1123,7 +1123,9 @@
    "ar_detail": true,
    "ar_title": "Perplexity: أفضل 9 أدوات لبناء وكلاء الذكاء الاصطناعي بلا برمجة",
    "ar_summary": "تستعرض Perplexity تسع أدوات لبناء وكلاء الذكاء الاصطناعي دون كتابة كود، وتقدم قائمة معايير لاختيار الأنسب.",
-   "ai": true
+   "ai": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "b998739adf02",
