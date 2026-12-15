@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T15:04:24Z",
+ "updated": "2026-12-15T15:05:23Z",
  "categories": [
   {
    "key": "big",
@@ -414,10 +414,14 @@
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_Hero-ais-dark.max-600x600.format-webp.webp",
    "published": "2026-12-15T15:00:00Z",
    "found": "2026-12-15T15:04:24Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "كيف يستخدم العلماء الذكاء الاصطناعي فعلاً؟ بيانات جديدة",
+   "ar_summary": "حلّلت Google وGoogle DeepMind وMIT FutureTech أكثر من مليون تفاعل علمي مع الذكاء الاصطناعي واستطلعت 1600 عالم. يوفر الباحثون في المتوسط 8 ساعات أسبوعياً ويقولون إنهم باتوا قادرين على معالجة أسئلة كانت مستحيلة.",
+   "ai": true
   },
   {
    "id": "c1c3550a5101",
@@ -432,7 +436,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "تشغيل تحديثات إصدارات Dependabot عبر واجهة REST",
+   "ar_summary": "أتاحت GitHub تشغيل تحديثات إصدارات Dependabot مباشرة عبر واجهة REST API. الميزة متاحة عموماً على github.com لجميع الخطط.",
+   "ai": true
   },
   {
    "id": "77ed80f7ef22",
@@ -504,7 +512,11 @@
    "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "استخدام الذكاء الاصطناعي يتسارع، وكذلك الفجوة بين الشركات",
+   "ar_summary": "تضاعف استخدام الذكاء الاصطناعي في المؤسسات أكثر من مرتين في 2026 وانتشر الوكلاء الأذكياء في مختلف القطاعات. يستعرض تقرير OpenAI كيف تعمل الشركات الرائدة مع الذكاء الاصطناعي وكيف تستعد المؤسسات لعصر الوكلاء في 2027.",
+   "ai": true
   },
   {
    "id": "a814d064536f",
