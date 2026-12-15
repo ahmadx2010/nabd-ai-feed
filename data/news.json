@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T00:35:45Z",
+ "updated": "2026-12-15T01:02:21Z",
  "categories": [
   {
    "key": "big",
@@ -1069,6 +1069,21 @@
    "ar_title": "كيف تبني فرق MIXI البرمجيات باستخدام Codex",
    "ar_summary": "تستخدم شركة MIXI اليابانية Codex لاختبار الألعاب على الهواتف وبناء الأدوات في فرق مختلفة. وتمكن موظف لم يبرمج من قبل من ربط روبوت بحساس لإجراء تجربة خلال نحو أسبوع.",
    "ai": true
+  },
+  {
+   "id": "e7d1442e1656",
+   "company": "openai",
+   "kind": "blog",
+   "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+   "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+   "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/tOrPMx3iF4DzejSEW2A98/c3a4f860afa1ab3a2adb6ff846f5fd66/Ollive-AI-SEO.png?w=1600&h=900&fit=fill",
+   "published": "2026-12-14T00:00:00Z",
+   "found": "2026-12-15T01:02:21Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "69907553ca5a",
@@ -15499,25 +15514,6 @@
    "ar_detail": true,
    "ar_title": "كيف تستخدم كبرى الشركات ذكاء ElevenLabs الصوتي في أعمالها",
    "ar_summary": "تستعرض ElevenLabs قصص عملاء مثل Yahoo وWestgate وKPN وDoppel وPocket وTwilio الذين يوظفون الذكاء الاصطناعي الصوتي، من وكلاء الاستقبال إلى تخصيص النماذج للهولندية. وتشير الشركة إلى أن المؤسسات تشكّل أكثر من 55% من إيراداتها.",
-   "ai": true
-  },
-  {
-   "id": "a5c3d3213852",
-   "company": "elevenlabs",
-   "kind": "blog",
-   "title": "Building the interaction layer for AI: Everything announced at ElevenLabs Summit NYC",
-   "summary": "Everything ElevenLabs announced at its NYC Summit: fine-tuning, Interaction Engine, Memory, Routines, ElevenAI, Partner Program, and Marketplace.",
-   "url": "https://elevenlabs.io/blog/nyc-summit",
-   "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/jd8xet1p04m-Horizontal.webp",
-   "published": "2026-11-11T12:00:00Z",
-   "found": "2026-11-11T16:09:02Z",
-   "importance": 2,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "كل ما أعلنته ElevenLabs في قمة نيويورك: طبقة التفاعل للذكاء الاصطناعي",
-   "ar_summary": "كشفت ElevenLabs في قمتها بنيويورك عن نماذج ووكلاء وخيارات نشر جديدة، منها ضبط النماذج لقطاعات محددة وبرنامج الشركاء وسوق التطبيقات. تهدف الشركة لبناء طبقة تفاعل طبيعية بين البشر والذكاء الاصطناعي.",
    "ai": true
   }
  ]
