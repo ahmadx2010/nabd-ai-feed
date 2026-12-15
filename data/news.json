@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T16:09:01Z",
+ "updated": "2026-12-15T16:37:47Z",
  "categories": [
   {
    "key": "big",
@@ -395,10 +395,14 @@
    "image": "https://blog.github.com/media/blog/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/header.jpg",
    "published": "2026-12-15T16:00:00Z",
    "found": "2026-12-15T16:09:01Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "كيف يوفر GitHub Copilot Fusion الطاقة في مهام وكلاء البرمجة",
+   "ar_summary": "في تحليل مع مختبر Microsoft AI for Good، استهلك Copilot Fusion طاقة أقل بنحو 41% لكل محاولة من أقرب منافس على اختبار Terminal-Bench 4.1.",
+   "ai": true
   },
   {
    "id": "ba2aeecae33d",
@@ -429,10 +433,14 @@
    "image": "https://blog.github.com/media/changelog/github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option/social.png",
    "published": "2026-12-15T15:42:40Z",
    "found": "2026-12-15T15:59:49Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "GitHub Copilot يدعم الآن استخدام الحاسوب في الجلسات السحابية",
+   "ar_summary": "يمكنك الآن أن تطلب من Copilot تشغيل التطبيقات واختبارها وتصحيحها في السحابة دون إعدادها على جهازك.",
+   "ai": true
   },
   {
    "id": "9c607104a2cb",
@@ -444,10 +452,14 @@
    "image": "https://blog.github.com/media/changelog/pull-request-artifacts-public-preview/header.png",
    "published": "2026-12-15T15:42:40Z",
    "found": "2026-12-15T15:59:49Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "عناصر طلبات الدمج (Artifacts) متاحة بمعاينة عامة على GitHub",
+   "ar_summary": "أضافت GitHub تبويب Artifacts لطلبات الدمج ليرفق الأشخاص والوكلاء تحليلات وعروضًا وأدلة تفاعلية حول التغيير.",
+   "ai": true
   },
   {
    "id": "59318741f0d8",
@@ -462,7 +474,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "Agent Merge السحابي يضيف إصلاح ملاحظات المراجعة وتفعيلًا أسهل",
+   "ar_summary": "صار بإمكان Agent Merge معالجة ملاحظات المراجعة وتنبيهات فحص الشيفرة تلقائيًا، مع إمكانية تفعيله عبر المستودعات بسياسة واحدة.",
+   "ai": true
   },
   {
    "id": "4792e6df9edd",
@@ -477,7 +493,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "أتمتة Copilot: مشاركة أسهل وأدوات جديدة",
+   "ar_summary": "يمكن الآن نسخ أتمتات Copilot بين المستودعات ومشاركتها برابط، كما تعمل مع artifacts وتبدّل الفروع.",
+   "ai": true
   },
   {
    "id": "85be15fa7b85",
@@ -489,10 +509,14 @@
    "image": "https://blog.github.com/media/changelog/copilot-code-review-max-adaptive-security-scans-and-holiday-discount/header.jpeg",
    "published": "2026-12-15T15:42:40Z",
    "found": "2026-12-15T15:59:49Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "مراجعة شيفرة Copilot: أوضاع Max وAdaptive وفحوص الأمان متاحة عمومًا مع خصم 30%",
+   "ar_summary": "أصبحت خمس ميزات في Copilot Code Review متاحة عمومًا، منها الجهد التكيفي والأقصى وفحص الأسرار، مع خصم 30% حتى 31 ديسمبر.",
+   "ai": true
   },
   {
    "id": "b4f63228d394",
@@ -504,10 +528,14 @@
    "image": "https://blog.github.com/changelog-social/new-releases.jpg",
    "published": "2026-12-15T15:42:40Z",
    "found": "2026-12-15T15:59:49Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "GitHub Noodles: مساحة عمل تعاونية للبشر والوكلاء بمعاينة تقنية",
+   "ar_summary": "كشفت GitHub عن Noodles، مساحة عمل حية بجانب المستودعات تجمع الملاحظات والنماذج الأولية والقرارات للبشر ووكلاء البرمجة.",
+   "ai": true
   },
   {
    "id": "39d7d4108173",
@@ -519,10 +547,14 @@
    "image": "https://blog.github.com/media/changelog/new-ways-to-build-and-test-with-copilot-in-the-cloud/image_32.jpg",
    "published": "2026-12-15T15:42:40Z",
    "found": "2026-12-15T15:59:49Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "طرق جديدة للبناء والاختبار مع Copilot في السحابة",
+   "ar_summary": "صارت جلسات Copilot السحابية توفر وصولًا إلى الملفات وطرفية وتمرير المنافذ واتصال Tailscale، وكلها متاحة عمومًا.",
+   "ai": true
   },
   {
    "id": "e490eb3706e3",
@@ -705,10 +737,14 @@
    "image": "https://huggingface.co/blog/assets/phonon-small/thumbnail.png",
    "published": "2026-12-15T00:00:00Z",
    "found": "2026-12-15T15:59:49Z",
-   "importance": 2,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "Phonon يصغّر حجمه: ثلاثة نماذج مفتوحة لتحويل النص إلى كلام بحجم 12 إلى 22 ميغابايت",
+   "ar_summary": "أعلنت Gradium إتاحة ثلاثة نماذج مفتوحة المصدر أصغر بكثير لتحويل النص إلى كلام، تبدأ من 11.5 ميغابايت للتحميل، وتعمل دون خادم أو اتصال بالشبكة.",
+   "ai": true
   },
   {
    "id": "7bdf2308ef13",
@@ -10615,7 +10651,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "Replit تتيح الاتصال الآمن بشبكتك الخاصة عبر Tunnels",
+   "ar_summary": "تقدم Replit ميزة Tunnels التي تربط بيئاتها بالخدمات داخل الشبكة الخاصة مثل قواعد البيانات وواجهات API الداخلية بأمان.",
+   "ai": true
   },
   {
    "id": "e56c8a71f46f",
