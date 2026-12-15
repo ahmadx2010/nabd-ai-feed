@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T17:23:38Z",
+ "updated": "2026-12-15T17:32:05Z",
  "categories": [
   {
    "key": "big",
@@ -386,6 +386,36 @@
  },
  "items": [
   {
+   "id": "4655025a1918",
+   "company": "gemini",
+   "kind": "blog",
+   "title": "How Gemini 4 is helping scientists accelerate their research",
+   "summary": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background.",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/accelerating-science__header__1.max-600x600.format-webp.webp",
+   "published": "2026-12-15T17:30:00Z",
+   "found": "2026-12-15T17:32:05Z",
+   "importance": 2,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
+   "id": "953a00ad349d",
+   "company": "openai",
+   "kind": "video",
+   "title": "Estimate your tax refund with ChatGPT",
+   "summary": "With Tax Checkup in ChatGPT, you can get an early estimate of what you may owe or get back on your 2026 U.S. taxes and explore personalized ways to save on taxes. Start your Tax Checkup → https://chatgpt.com/finances/taxes?utm_source=youtube&utm_medium=organic_social&utm_campaign=getting_started_tax_checkup&utm_content=description See how ChatGPT can use details you’ve shared, like a job change,…",
+   "url": "https://www.youtube.com/watch?v=Vlt3h-Bj8zo",
+   "image": "https://i3.ytimg.com/vi/Vlt3h-Bj8zo/hqdefault.jpg",
+   "published": "2026-12-15T17:16:18Z",
+   "found": "2026-12-15T17:32:05Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
    "id": "949a592d7199",
    "company": "openai",
    "kind": "video",
@@ -747,6 +777,21 @@
    "ai": true
   },
   {
+   "id": "b998739adf02",
+   "company": "openai",
+   "kind": "blog",
+   "title": "How Meesho lets AI clear low-risk pull requests",
+   "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
+   "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/1ZxLeBjivfDXeYCjecRiM5/97480570d4b4c9a6afa77ecb7b76e762/meesho-vellum-seo-layout-proof.png?w=1600&h=900&fit=fill",
+   "published": "2026-12-15T08:00:00Z",
+   "found": "2026-12-15T17:32:05Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
    "id": "6276ecf02783",
    "company": "openai",
    "kind": "blog",
@@ -821,6 +866,21 @@
    "ar_title": "Anthropic تكشف عملية تجنيد خادعة من روسيا وتعطّلها",
    "ar_summary": "رصدت Anthropic وOpenAI وMeta عملية مرتبطة بروسيا استخدمت Claude لإدارة حملة تجنيد خادعة لأجانب للقتال في أوكرانيا. حُظرت الحسابات وشاركت الشركات التفاصيل لمساعدة المنصات الأخرى.",
    "ai": true
+  },
+  {
+   "id": "1c1029e3ac6a",
+   "company": "huggingface",
+   "kind": "blog",
+   "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+   "summary": "",
+   "url": "https://huggingface.co/blog/diffusersjs",
+   "image": "https://huggingface.co/blog/assets/diffusersjs/thumbnail.png",
+   "published": "2026-12-15T00:00:00Z",
+   "found": "2026-12-15T17:32:05Z",
+   "importance": 2,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "7bdf2308ef13",
@@ -15446,80 +15506,6 @@
    "ai": true,
    "fetched": true,
    "img_tried": true
-  },
-  {
-   "id": "cfc794051fa7",
-   "company": "samsung",
-   "kind": "blog",
-   "title": "Finding the Perfect TV: A Guide to Samsung TVs",
-   "summary": "Choosing the right TV is a long-term decision that involves several factors — including screen size, picture quality, brightness, viewing environment, and preferred content. Advances in TV technology have expanded the options available, from OLED, QLED, and Neo QLED to the latest Micro RGB. AI capabilities now go beyond picture and sound optimization to support […]",
-   "url": "https://news.samsung.com/global/finding-the-perfect-tv-a-guide-to-samsung-tvs",
-   "image": "https://img.global.news.samsung.com/global/wp-content/uploads/2026/11/11144613/Samsung-TVs-and-Displays-Finding-the-perfect-TV-A-Guide-Samsung-TVs_Thumb932-728x410.jpg",
-   "published": "2026-11-12T08:00:00Z",
-   "found": "2026-11-12T00:46:14Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "دليل سامسونج لاختيار التلفزيون المناسب: الحجم والإضاءة وميزات الذكاء الاصطناعي",
-   "ar_summary": "تقدم غرفة أخبار سامسونج دليلاً لاختيار التلفزيون يشمل حجم الشاشة وجودة الصورة والسطوع وبيئة المشاهدة. وتشير إلى أن قدرات الذكاء الاصطناعي تتجاوز تحسين الصورة والصوت إلى اكتشاف المحتوى وربط الأجهزة.",
-   "ai": true
-  },
-  {
-   "id": "f28f90d2895a",
-   "company": "openai",
-   "kind": "blog",
-   "title": "Gilbert + Tobin rethinks the business of law with AI",
-   "summary": "A conversation with Sam Nickless, Partner and Chief Executive Officer at Gilbert + Tobin.",
-   "url": "https://openai.com/index/gilbert-tobin-sam-nickless",
-   "image": null,
-   "published": "2026-11-12T00:00:00Z",
-   "found": "2026-11-11T00:45:53Z",
-   "importance": 0,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "Gilbert + Tobin تعيد التفكير في أعمال المحاماة بالذكاء الاصطناعي",
-   "ar_summary": "حوار مع سام نيكليس، الشريك والرئيس التنفيذي لشركة Gilbert + Tobin، حول استخدام الذكاء الاصطناعي في قطاع المحاماة.",
-   "ai": true
-  },
-  {
-   "id": "b06379671ede",
-   "company": "openai",
-   "kind": "blog",
-   "title": "Supporting research on AI and children’s safety",
-   "summary": "OpenAI commits $2 million to research on AI and children’s safety. The work supports shared tools to measure risks and opportunities for young people.",
-   "url": "https://openai.com/index/children-first-declaration",
-   "image": null,
-   "published": "2026-11-12T00:00:00Z",
-   "found": "2026-11-12T10:31:08Z",
-   "importance": 1,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "OpenAI تدعم الأبحاث حول الذكاء الاصطناعي وسلامة الأطفال",
-   "ar_summary": "تلتزم OpenAI بتمويل أبحاث تتعلق بالذكاء الاصطناعي وسلامة الأطفال بمبلغ مليوني دولار. يدعم العمل أدوات مشتركة لقياس المخاطر والفرص للشباب.",
-   "ai": true
-  },
-  {
-   "id": "56dac742ff29",
-   "company": "huggingface",
-   "kind": "blog",
-   "title": "The Definitive Fine-Tuning Guide for 3D Generation Models",
-   "summary": "",
-   "url": "https://huggingface.co/blog/3d-lora-finetuning",
-   "image": "https://huggingface.co/blog/assets/3d-lora-finetuning/thumbnail.gif",
-   "published": "2026-11-12T00:00:00Z",
-   "found": "2026-11-12T14:29:06Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "الدليل الشامل لضبط نماذج توليد المجسمات ثلاثية الأبعاد",
-   "ar_summary": "تقدم Hugging Face نصوصًا برمجية وحاويات لضبط نموذج TRELLIS.2 لتوليد المجسمات ثلاثية الأبعاد باستخدام LoRA، محليًا أو عبر Hugging Face Jobs.",
-   "ai": true
   }
  ]
 }
