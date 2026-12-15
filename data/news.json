@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T17:13:21Z",
+ "updated": "2026-12-15T17:22:29Z",
  "categories": [
   {
    "key": "big",
@@ -790,6 +790,21 @@
    "ar_title": "Phonon يصغّر حجمه: ثلاثة نماذج مفتوحة لتحويل النص إلى كلام بحجم 12 إلى 22 ميغابايت",
    "ar_summary": "أعلنت Gradium إتاحة ثلاثة نماذج مفتوحة المصدر أصغر بكثير لتحويل النص إلى كلام، تبدأ من 11.5 ميغابايت للتحميل، وتعمل دون خادم أو اتصال بالشبكة.",
    "ai": true
+  },
+  {
+   "id": "12a1b36de72c",
+   "company": "anthropic",
+   "kind": "blog",
+   "title": "Disrupting a deceptive recruitment operation",
+   "summary": "How a Russia-based operation misused Claude to deceptively recruit foreign nationals for the war in Ukraine, and how we disrupted it.",
+   "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+   "image": "https://assets.claude.com/0e4f1f705b3d2e48f42be98bdf6e572af63647a0.webp",
+   "published": "2026-12-15T00:00:00Z",
+   "found": "2026-12-15T17:22:29Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "7bdf2308ef13",
@@ -15488,25 +15503,6 @@
    "ar_detail": true,
    "ar_title": "الدليل الشامل لضبط نماذج توليد المجسمات ثلاثية الأبعاد",
    "ar_summary": "تقدم Hugging Face نصوصًا برمجية وحاويات لضبط نموذج TRELLIS.2 لتوليد المجسمات ثلاثية الأبعاد باستخدام LoRA، محليًا أو عبر Hugging Face Jobs.",
-   "ai": true
-  },
-  {
-   "id": "ec76f0777475",
-   "company": "windsurf",
-   "kind": "blog",
-   "title": "Cognition and McKinsey form an alliance to help enterprises prove the value of AI in software engineering | Devin",
-   "summary": "Cognition and McKinsey & Company are pairing Devin with McKinsey's operating model work so enterprises can tie added engineering capacity to measurable business results.",
-   "url": "https://windsurf.com/blog/cognition-mckinsey-alliance",
-   "image": "https://devin.ai/images/blog/cognition-mckinsey-alliance/cover.png",
-   "published": "2026-11-12T00:00:00Z",
-   "found": "2026-11-12T15:42:39Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "Cognition وماكينزي تتحالفان لمساعدة الشركات على إثبات قيمة الذكاء الاصطناعي في هندسة البرمجيات",
-   "ar_summary": "أعلنت Cognition، مطوّرة Devin، تحالفًا مع ماكينزي لربط قدرات الهندسة الإضافية بنتائج أعمال قابلة للقياس. يجمع التحالف بين تنفيذ Devin للمشاريع وخبرة ماكينزي في إعادة تصميم نماذج التشغيل.",
    "ai": true
   }
  ]
