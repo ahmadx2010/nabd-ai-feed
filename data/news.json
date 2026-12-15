@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T20:35:59Z",
+ "updated": "2026-12-15T21:03:14Z",
  "categories": [
   {
    "key": "big",
@@ -403,6 +403,21 @@
    "ar_title": "الذكاء الاصطناعي المعزول عن الشبكات: متى يكون ضروريًا؟",
    "ar_summary": "تشرح Cohere مفهوم الذكاء الاصطناعي المعزول (air-gapped)، وفوائده الأمنية وحدوده، ومتطلبات تشغيله للأعباء الحساسة.",
    "ai": true
+  },
+  {
+   "id": "c47799078b66",
+   "company": "google",
+   "kind": "blog",
+   "title": "Google Research 2026: Asking bold questions, accelerating breakthroughs",
+   "summary": "Algorithms & Theory",
+   "url": "https://research.google/blog/asking-bold-questions-accelerating-breakthroughs/",
+   "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/EOY2026Figure0-HeroCollage.gif",
+   "published": "2026-12-15T20:59:02Z",
+   "found": "2026-12-15T21:03:14Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "dcf03f0b70e1",
@@ -15504,24 +15519,6 @@
    "ar_detail": true,
    "ar_title": "IBM تطلق LLMON: لغة ترميز مخصّصة للنماذج اللغوية في Granite 4.1",
    "ar_summary": "كشفت IBM عن LLMON، لغة ترميز مصممة للنماذج اللغوية توضّح بنية السياق بين التعليمات والبيانات، وأتاحت نسختين تجريبيتين من Granite 4.1 بحجم 3B و8B تدعمانها. تهدف اللغة إلى تقليل هشاشة النماذج الصغيرة ومقاومة هجمات حقن الأوامر.",
-   "ai": true
-  },
-  {
-   "id": "6850eb9ed704",
-   "company": "replit",
-   "kind": "blog",
-   "title": "Build where your business works: Replit at Microsoft Ignite",
-   "summary": "The people closest to a business problem often know what needs to change, but haven’t always had the tools to change it themselves. AI is giving more of them the ability to turn that knowledge into working software, shortening the distance between identifying a problem and solving it. Making that possible across a company means connecting AI to the data, tools, and systems people already use. In…",
-   "url": "https://replit.com/blog/build-where-your-business-works-replit-at-microsoft-ignite",
-   "image": "https://cdn.sanity.io/images/bj34pdbp/migration/c4917c950201122d51637bac4f106f5d726086d0-3840x2008.webp",
-   "published": "2026-11-12T18:41:29Z",
-   "found": "2026-11-18T17:00:03Z",
-   "importance": 0,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "Replit في Microsoft Ignite: بناء البرمجيات حيث تعمل شركتك",
-   "ar_summary": "تعرض Replit كيف يمنح الذكاء الاصطناعي الموظفين القدرة على تحويل معرفتهم بمشكلات العمل إلى برمجيات عاملة، عبر ربطه بالبيانات والأدوات والأنظمة التي يستخدمونها.",
    "ai": true
   }
  ]
