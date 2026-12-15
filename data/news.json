@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T08:13:14Z",
+ "updated": "2026-12-15T14:09:20Z",
  "categories": [
   {
    "key": "big",
@@ -403,6 +403,21 @@
    "ar_title": "سامسونج UFS 5.0 ضمن الفائزين بجوائز CES 2027 للابتكار كأول وحدة تخزين من الجيل الجديد مخصصة للذكاء الاصطناعي على الجهاز",
    "ar_summary": "حصلت وحدة التخزين UFS 5.0 من سامسونج على تكريم ضمن جوائز CES Innovation Awards لعام 2027 في فئة الأجهزة المحمولة. صُممت لتوفر أداءً عاليًا واستهلاكًا منخفضًا للطاقة وحجمًا صغيرًا لتشغيل الذكاء الاصطناعي مباشرة على الهواتف والأجهزة.",
    "ai": true
+  },
+  {
+   "id": "77ed80f7ef22",
+   "company": "google",
+   "kind": "blog",
+   "title": "3 things we learned from 60 million AI interactions",
+   "summary": "Text \"AI & Economy ATLAS v2.0 2026\" over a wireframe globe shape. At the top right is the Google G",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_Hero-atlas-2.0-dark.max-600x600.format-webp.webp",
+   "published": "2026-12-15T14:00:00Z",
+   "found": "2026-12-15T14:09:20Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "4b07cf2a67b7",
@@ -15499,25 +15514,6 @@
    "ar_detail": true,
    "ar_title": "ElevenLabs توسع برنامج الشركاء لتسريع تبني وكلاء الذكاء الاصطناعي في المؤسسات",
    "ar_summary": "أطلقت ElevenLabs برنامج الشركاء بحوافز تجارية وشهادات جديدة ودعم تقني، ويضم أكثر من 550 شريكاً في 44 دولة. يهدف إلى مساعدة الشركات على نشر وكلاء الذكاء الاصطناعي على نطاق واسع.",
-   "ai": true
-  },
-  {
-   "id": "781844fdfff7",
-   "company": "elevenlabs",
-   "kind": "blog",
-   "title": "McKinsey and ElevenLabs collaborate to take natural AI conversations to enterprise scale",
-   "summary": "McKinsey and ElevenLabs announce an alliance to help enterprises prove and scale conversational AI agents, starting with telecom and insurance.",
-   "url": "https://elevenlabs.io/blog/mckinsey",
-   "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/xnc1dpl24a-blog-elevenlabs-x-mckinsey-16x9--1-.webp",
-   "published": "2026-11-11T12:00:00Z",
-   "found": "2026-11-11T15:59:54Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "McKinsey وElevenLabs تتعاونان لنقل المحادثات الذكية الطبيعية إلى مستوى المؤسسات",
-   "ar_summary": "أعلنت McKinsey وElevenLabs تحالفاً لمساعدة المؤسسات على إثبات قيمة وكلاء المحادثة ثم توسيعهم، بدءاً بقطاعي الاتصالات والتأمين. يجمع التحالف خبرة McKinsey وQuantumBlack مع منصة ElevenAgents.",
    "ai": true
   }
  ]
