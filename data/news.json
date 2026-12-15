@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T16:55:08Z",
+ "updated": "2026-12-15T17:13:21Z",
  "categories": [
   {
    "key": "big",
@@ -385,6 +385,36 @@
   }
  },
  "items": [
+  {
+   "id": "949a592d7199",
+   "company": "openai",
+   "kind": "video",
+   "title": "How CodeRabbit’s ASCII rabbit came to life with Codex",
+   "summary": "That rabbit hopping toward a carrot during a CodeRabbit review is made entirely of text characters. Product designer Isabella Wang estimates it took her about 20 minutes to animate the final design with Codex. She shipped it that night. Watch the full video: https://youtu.be/FL5Gp-2FZyk Read Isabella’s story: https://openai.com/business/customer-stories/coderabbit-design-production-codex/",
+   "url": "https://www.youtube.com/shorts/wSk3_fZnWbw",
+   "image": "https://i4.ytimg.com/vi/wSk3_fZnWbw/hqdefault.jpg",
+   "published": "2026-12-15T17:02:59Z",
+   "found": "2026-12-15T17:13:21Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
+   "id": "3c8cd77d192f",
+   "company": "openai",
+   "kind": "video",
+   "title": "How a CodeRabbit designer used Codex to ship on day one",
+   "summary": "On her first day at CodeRabbit, product designer Isabella Wang asked Codex, “Hi, how do I make a PR?” By the end of the day, her first change was live. Now Isabella uses Codex to turn designs into working previews and ship them herself. Watch how she built CodeRabbit’s loading animation out of parentheses, dots, and underscores, and why the rabbit needed a different set of characters to hop back…",
+   "url": "https://www.youtube.com/watch?v=FL5Gp-2FZyk",
+   "image": "https://i3.ytimg.com/vi/FL5Gp-2FZyk/hqdefault.jpg",
+   "published": "2026-12-15T16:55:52Z",
+   "found": "2026-12-15T17:13:21Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
   {
    "id": "f6fa911d7f73",
    "company": "openai",
@@ -15477,44 +15507,6 @@
    "ar_detail": true,
    "ar_title": "Cognition وماكينزي تتحالفان لمساعدة الشركات على إثبات قيمة الذكاء الاصطناعي في هندسة البرمجيات",
    "ar_summary": "أعلنت Cognition، مطوّرة Devin، تحالفًا مع ماكينزي لربط قدرات الهندسة الإضافية بنتائج أعمال قابلة للقياس. يجمع التحالف بين تنفيذ Devin للمشاريع وخبرة ماكينزي في إعادة تصميم نماذج التشغيل.",
-   "ai": true
-  },
-  {
-   "id": "7ca0fec9fce8",
-   "company": "apple",
-   "kind": "blog",
-   "title": "Theoretical Limits of Language Model Alignment",
-   "summary": "Language model (LM) alignment improves model outputs to reflect human preferences while preserving the capabilities of the base model. The most common alignment approaches are (i) reinforcement learning, which maximizes the expected reward under a KL-divergence constraint, and (ii) best-of-NNN alignment, which selects the highest-reward output among NNN independent samples. Despite their…",
-   "url": "https://machinelearning.apple.com/research/theoretical-limits-alignment",
-   "image": "https://mlr.cdn-apple.com/media/Home_1200x630_48225d82e9.png",
-   "published": "2026-11-12T00:00:00Z",
-   "found": "2026-11-12T17:42:15Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "الحدود النظرية لمواءمة نماذج اللغة",
-   "ar_summary": "ورقة بحثية من أبل تحدد نظرياً أقصى مكسب في المكافأة ممكن تحت قيد تباعد KL عند مواءمة نماذج اللغة، وتبيّن أن best-of-N قريب من الحد الأمثل بينما PPO وGRPO دون ذلك.",
-   "ai": true
-  },
-  {
-   "id": "4275e8c16ec7",
-   "company": "windsurf",
-   "kind": "blog",
-   "title": "Devin's new Teams plan | Devin",
-   "summary": "The Devin Teams plan now includes Devin Desktop for every user, free sessions powered by SWE-2, SSO, cost controls, and a standard BAA for Teams customers.",
-   "url": "https://windsurf.com/blog/devins-new-teams-plan",
-   "image": "https://devin.ai/images/blog/devins-new-teams-plan/cover.png",
-   "published": "2026-11-12T00:00:00Z",
-   "found": "2026-11-12T21:31:23Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "Devin يطلق خطة Teams جديدة مع Devin Desktop للجميع وجلسات مجانية بنموذج SWE-2",
-   "ar_summary": "أعلنت Devin ترقية خطة Teams بحيث يحصل كل مستخدم على Devin Desktop وجلسات مجانية مدعومة بنموذج SWE-2، مع إضافة SSO وضوابط للتكلفة واتفاقية BAA قياسية.",
    "ai": true
   }
  ]
