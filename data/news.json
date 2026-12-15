@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T15:50:40Z",
+ "updated": "2026-12-15T15:51:20Z",
  "categories": [
   {
    "key": "big",
@@ -398,7 +398,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "Ash يشغّل ذراعًا روبوتية حقيقية من Jetson بذاكرة 8 جيجابايت بمهارات تعلّمها في المحاكاة",
+   "ar_summary": "عرض فريق Multiverse Computing نموذج Ash-Droid وهو يتحكم في ذراع روبوتية حقيقية من نوع SO-101 عبر لوحة Jetson Orin Nano Super، بمهارات تعلّمها بالكامل في المحاكاة دون أي تسجيل على الذراع الفعلية.",
+   "ai": true
   },
   {
    "id": "e490eb3706e3",
@@ -432,7 +436,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "IBM تقدّم RAD-TFM لبناء نماذج بيانات جدولية أساسية أكثر متانة وتخصصًا",
+   "ar_summary": "قدّمت IBM Research إطار RAD-TFM الذي يكشف نقاط ضعف نماذج البيانات الجدولية الأساسية ويعالجها ببيانات اصطناعية تكيفية، متفوقًا بما يصل إلى 10.8 نقطة مئوية في AUC المعياري.",
+   "ai": true
   },
   {
    "id": "a4534d543522",
