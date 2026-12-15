@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T00:25:37Z",
+ "updated": "2026-12-15T00:35:45Z",
  "categories": [
   {
    "key": "big",
@@ -414,10 +414,14 @@
    "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/z7j25syff0s-Blog-cover.webp",
    "published": "2026-12-15T12:00:00Z",
    "found": "2026-12-15T00:07:20Z",
-   "importance": 0,
+   "importance": 2,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "ElevenLabs تطلق Eleven Dubbing v2.5: أول نموذج دبلجة قادر على الغناء",
+   "ar_summary": "أطلقت ElevenLabs نموذج Eleven Dubbing v2.5 الذي يدبلج الأغاني والفيديو بأكثر من 90 لغة مع الحفاظ على صوت المتحدث الأصلي وأدائه. ويُعد أول نموذج دبلجة يستطيع الغناء بحسب الشركة.",
+   "ai": true
   },
   {
    "id": "a814d064536f",
@@ -432,7 +436,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "OpenAI تنشر الأداء الكامل لعرض GPT-6.3 Astra: أندانتي رخمانينوف",
+   "ar_summary": "نشرت OpenAI الأداء الكامل للعرض التجريبي الذي قُدم مع GPT-6.3 Astra، حيث يعزف جونا كيم وكريستين ماكليفي مقطوعة رخمانينوف. وطُلب من GPT-6.3 Astra في Codex تتبع اللحن بين العازفين واختيار لقطات الكاميرا.",
+   "ai": true
   },
   {
    "id": "7bdf2308ef13",
@@ -1056,7 +1064,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "كيف تبني فرق MIXI البرمجيات باستخدام Codex",
+   "ar_summary": "تستخدم شركة MIXI اليابانية Codex لاختبار الألعاب على الهواتف وبناء الأدوات في فرق مختلفة. وتمكن موظف لم يبرمج من قبل من ربط روبوت بحساس لإجراء تجربة خلال نحو أسبوع.",
+   "ai": true
   },
   {
    "id": "69907553ca5a",
