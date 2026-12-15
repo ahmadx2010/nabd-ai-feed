@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T18:08:50Z",
+ "updated": "2026-12-15T18:10:28Z",
  "categories": [
   {
    "key": "big",
@@ -398,7 +398,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "الذكاء الاصطناعي المعزول عن الشبكات: متى يكون ضروريًا؟",
+   "ar_summary": "تشرح Cohere مفهوم الذكاء الاصطناعي المعزول (air-gapped)، وفوائده الأمنية وحدوده، ومتطلبات تشغيله للأعباء الحساسة.",
+   "ai": true
   },
   {
    "id": "c89a305ded37",
@@ -410,10 +414,14 @@
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/lyria_blog_social-share_16-9.width-1300.png",
    "published": "2026-12-15T18:01:30Z",
    "found": "2026-12-15T18:08:50Z",
-   "importance": 0,
+   "importance": 2,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "Lyria 4: توليد الموسيقى يتطور إلى شراكة إنتاج",
+   "ar_summary": "تقدم ديب مايند Lyria 4 الذي يخطط للأغنية قبل توليدها، ويبني على تسجيلات المستخدم ويعدّل أقساماً أو آلات محددة. يتوفر في Flow Music وGemini API وAI Studio وتطبيق Gemini لمشتركي Ultra المؤهلين.",
+   "ai": true
   },
   {
    "id": "0eed3d618a97",
@@ -425,10 +433,14 @@
    "image": "https://cdn-uploads.huggingface.co/production/uploads/6a3a5406ee74945e9f5fa547/u9vCeCzVpPfYz-xp9lgbe.png",
    "published": "2026-12-15T18:00:53Z",
    "found": "2026-12-15T18:08:50Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "نموذج NVIDIA Kumo-Labs للتنبؤ بالبيانات الجدولية عبر نماذج اللغة",
+   "ar_summary": "قدمت NVIDIA نموذج Kumo-Labs TLP متعدد الوسائط يجمع مشفّر بيانات جدولية مع نموذج لغوي للتنبؤ من الجداول مع وصف نصي، وهو مفتوح بترخيص OpenMDW-1.1.",
+   "ai": true
   },
   {
    "id": "72acf6de757c",
@@ -443,7 +455,11 @@
    "importance": 2,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "جوجل تطلق Lyria 4 في Flow Music: تحكم أدق في صناعة الموسيقى",
+   "ar_summary": "أطلقت جوجل نموذج Lyria 4 لتوليد الموسيقى داخل Google Flow Music، ويتيح رفع مراجع صوتية وتحويل الدندنة إلى آلات وتعديل المقاطع المنفصلة دون البدء من جديد. كل مقطع يحمل علامة SynthID المائية.",
+   "ai": true
   },
   {
    "id": "4c69712ca765",
@@ -458,7 +474,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "صناعة مقطوعة مع Mathame وLyria 4",
+   "ar_summary": "فيديو من ديب مايند يوثق جلسة إبداعية في ميلانو مع الثنائي Mathame استخدموا فيها Lyria 4 لتحويل أفكار أولية إلى مقطوعة كاملة.",
+   "ai": true
   },
   {
    "id": "c082269cff0e",
@@ -470,10 +490,14 @@
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/accelerating-science__header__16x9.width-1300.png",
    "published": "2026-12-15T17:53:30Z",
    "found": "2026-12-15T17:59:42Z",
-   "importance": 2,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "كيف يساعد Gemini 4 العلماء على تسريع أبحاثهم",
+   "ar_summary": "تعرض ديب مايند دراسات حالة لاستخدام نماذج Gemini داخل منصة Antigravity في الفيزياء الكمومية وهندسة الإنزيمات وبرمجيات المحاكاة، مع برنامج وصول مجاني تجريبي لأكثر من 10 آلاف باحث.",
+   "ai": true
   },
   {
    "id": "4655025a1918",
@@ -485,10 +509,14 @@
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/accelerating-science__header__1.max-600x600.format-webp.webp",
    "published": "2026-12-15T17:30:00Z",
    "found": "2026-12-15T17:32:05Z",
-   "importance": 2,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "كيف يساعد Gemini 4 العلماء على تسريع أبحاثهم",
+   "ar_summary": "تعرض جوجل دراسات حالة لاستخدام Gemini داخل Antigravity في الفيزياء الكمومية والإنزيمات والمحاكاة، مع برنامج وصول مجاني تجريبي للباحثين.",
+   "ai": true
   },
   {
    "id": "953a00ad349d",
@@ -503,7 +531,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "قدّر استرداد ضرائبك مع ChatGPT",
+   "ar_summary": "تتيح ميزة Tax Checkup في ChatGPT تقديرًا مبكرًا لما قد يدفعه المستخدم أو يستردّه من ضرائب 2026 الأمريكية، مع اقتراحات للتوفير.",
+   "ai": true
   },
   {
    "id": "949a592d7199",
@@ -879,7 +911,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "وحدة التحكم بحدود الجلسات: كيف تؤمّن شبكات الصوت",
+   "ar_summary": "دليل من ElevenLabs يشرح وظيفة SBC في تأمين VoIP بالتشفير وعبور NAT وكيفية ربطها بمنصة ElevenLabs.",
+   "ai": true
   },
   {
    "id": "b998739adf02",
@@ -894,7 +930,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "كيف تترك Meesho للذكاء الاصطناعي إقرار طلبات الدمج منخفضة المخاطر",
+   "ar_summary": "بنت Meesho نظام مراجعة شيفرة باسم mReview بالاعتماد على GPT-6.1 Sol وCodex SDK، يتحقق من الأخطاء المثبتة ويحيل التغييرات عالية المخاطر للمراجعة البشرية.",
+   "ai": true
   },
   {
    "id": "6276ecf02783",
@@ -982,10 +1022,14 @@
    "image": "https://huggingface.co/blog/assets/diffusersjs/thumbnail.png",
    "published": "2026-12-15T00:00:00Z",
    "found": "2026-12-15T17:32:05Z",
-   "importance": 2,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "Diffusers.js: توليد الصور والفيديو والموسيقى محليًا داخل المتصفح",
+   "ar_summary": "أطلقت Hugging Face مكتبة Diffusers.js بلغة JavaScript لتشغيل نماذج الانتشار محليًا في المتصفح عبر WebGPU دون خادم أو مفتاح API، وتدعم ثماني عائلات نماذج للصور والفيديو والموسيقى.",
+   "ai": true
   },
   {
    "id": "7bdf2308ef13",
