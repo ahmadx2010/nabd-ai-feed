@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T14:09:20Z",
+ "updated": "2026-12-15T14:19:20Z",
  "categories": [
   {
    "key": "big",
@@ -414,10 +414,14 @@
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_Hero-atlas-2.0-dark.max-600x600.format-webp.webp",
    "published": "2026-12-15T14:00:00Z",
    "found": "2026-12-15T14:09:20Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "ثلاثة دروس من تحليل 60 مليون تفاعل مع الذكاء الاصطناعي",
+   "ar_summary": "أصدرت غوغل تقرير «AI & Economy ATLAS 2.0» الذي يحلل 60 مليون تفاعل مجهول الهوية في 151 دولة لفهم كيف يستخدم الناس أدوات مثل Gemini في العمل والحياة اليومية. يُظهر التقرير أن الشباب يقودون التبني وأن الوصول إلى الإنترنت هو العائق الأكبر.",
+   "ai": true
   },
   {
    "id": "4b07cf2a67b7",
