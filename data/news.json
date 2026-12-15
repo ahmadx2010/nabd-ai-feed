@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T21:12:24Z",
+ "updated": "2026-12-15T21:13:47Z",
  "categories": [
   {
    "key": "big",
@@ -416,7 +416,11 @@
    "found": "2026-12-15T21:12:24Z",
    "importance": 0,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "وكلاء Deep Agents للاكتشاف العلمي مع LangSmith ونماذج مفتوحة الأوزان",
+   "ar_summary": "تدوينة من LangChain تتناول استخدام Deep Agents وLangSmith مع نماذج مفتوحة الأوزان في الاكتشاف العلمي.",
+   "ai": true
   },
   {
    "id": "c47799078b66",
@@ -428,10 +432,14 @@
    "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/EOY2026Figure0-HeroCollage.gif",
    "published": "2026-12-15T20:59:02Z",
    "found": "2026-12-15T21:03:14Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "Google Research 2026: طرح أسئلة جريئة وتسريع الاختراقات",
+   "ar_summary": "استعرض يوسي ماتياس حصاد Google Research لعام 2026، من أدوات الاكتشاف العلمي الوكيلية مثل Co-Scientist إلى التقدم في الحوسبة الكمومية والتطبيقات العالمية.",
+   "ai": true
   },
   {
    "id": "025f8b29dc50",
@@ -446,7 +454,11 @@
    "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "إتاحة GitHub Enterprise Server 3.23 رسميًا",
+   "ar_summary": "أعلنت GitHub عن توفر الإصدار 3.23 من GitHub Enterprise Server مع ميزات جديدة تشمل فلاتر أدق في المشاريع وكشف الأسرار بالذكاء الاصطناعي داخل الشبكة وحماية أقوى للحزم.",
+   "ai": true
   },
   {
    "id": "dcf03f0b70e1",
@@ -12511,7 +12523,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "Replit في Microsoft Ignite: بناء التطبيقات حيث تعمل الأعمال",
+   "ar_summary": "أعلنت Replit توسيع تعاونها مع Microsoft بثلاثة تكاملات: Microsoft Fabric وLocal Work على Windows وTeams، مع وصول مبكر لخيارات النشر على Azure.",
+   "ai": true
   },
   {
    "id": "2fb1a32b0a32",
