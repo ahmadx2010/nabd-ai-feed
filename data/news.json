@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T17:41:15Z",
+ "updated": "2026-12-15T17:59:42Z",
  "categories": [
   {
    "key": "big",
@@ -396,6 +396,36 @@
    "published": "2026-12-16T18:04:00Z",
    "found": "2026-12-15T17:41:15Z",
    "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
+   "id": "4c69712ca765",
+   "company": "deepmind",
+   "kind": "video",
+   "title": "Making a track with Mathame and Lyria 4",
+   "summary": "We invited electronic duo Mathame (Matteo and Amedeo), local session musicians, a creative technologist, and a research engineer to Milan for a creative session using Lyria 4. With no rigid goal other than seeing what they could build together, they started from rough fragments—a hummed phone melody and a lyric or two—moving back and forth between live instruments, vocals, and the model. Along…",
+   "url": "https://www.youtube.com/watch?v=7xRooahzm-8",
+   "image": "https://i4.ytimg.com/vi/7xRooahzm-8/hqdefault.jpg",
+   "published": "2026-12-15T17:57:04Z",
+   "found": "2026-12-15T17:59:42Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
+   "id": "c082269cff0e",
+   "company": "gemini",
+   "kind": "blog",
+   "title": "How Gemini 4 is helping scientists accelerate their research",
+   "summary": "",
+   "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/accelerating-science__header__16x9.width-1300.png",
+   "published": "2026-12-15T17:53:30Z",
+   "found": "2026-12-15T17:59:42Z",
+   "importance": 2,
    "detail": true,
    "fetched": true,
    "img_tried": true
@@ -15463,43 +15493,6 @@
    "ar_detail": true,
    "ar_title": "ElevenLabs تحدّث أدوات الكتب الصوتية في ElevenCreative",
    "ar_summary": "أضافت ElevenCreative إلى Studio شريطًا جانبيًا لقاموس النطق، ودعم المؤثرات الصوتية والموسيقى على الخط الزمني، وتشغيلًا فوريًا أثناء التوليد.",
-   "ai": true
-  },
-  {
-   "id": "17c1d391457e",
-   "company": "openai",
-   "kind": "video",
-   "title": "What Codex Unlocks for Holiday Extras",
-   "summary": "What happens when the people who understand your customers can build the software to help them? At Holiday Extras, Codex is helping turn that ambition into reality—from rebuilding its main app in two weeks to responding faster to customer feedback. Hear how CEO Matthew Pack, David Lee and Liam Thompson are giving colleagues the confidence to build, improving the travel experience and rethinking…",
-   "url": "https://www.youtube.com/watch?v=vu3YlUMkvyg",
-   "image": "https://i3.ytimg.com/vi/vu3YlUMkvyg/hqdefault.jpg",
-   "published": "2026-11-12T09:45:17Z",
-   "found": "2026-11-12T09:54:18Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "ماذا يتيح Codex لشركة Holiday Extras",
-   "ar_summary": "فيديو من OpenAI يعرض كيف ساعد Codex شركة Holiday Extras على إعادة بناء تطبيقها الرئيسي خلال أسبوعين والاستجابة أسرع لملاحظات العملاء.",
-   "ai": true
-  },
-  {
-   "id": "0990939c7d6e",
-   "company": "openai",
-   "kind": "blog",
-   "title": "Holiday Extras is rethinking what it can build with Codex",
-   "summary": "With Codex, Holiday Extras is turning customer expertise into better apps, higher booking conversion and new possibilities for growth.",
-   "url": "https://openai.com/business/customer-stories/holidays-extras-codex",
-   "image": null,
-   "published": "2026-11-12T09:30:00Z",
-   "found": "2026-11-12T10:31:08Z",
-   "importance": 0,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "Holiday Extras تعيد التفكير فيما يمكنها بناؤه باستخدام Codex",
-   "ar_summary": "تستخدم Holiday Extras أداة Codex من OpenAI لتحويل خبرة عملائها إلى تطبيقات أفضل ورفع معدل تحويل الحجوزات وفتح فرص نمو جديدة.",
    "ai": true
   }
  ]
