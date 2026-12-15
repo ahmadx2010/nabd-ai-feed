@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T15:59:49Z",
+ "updated": "2026-12-15T16:09:01Z",
  "categories": [
   {
    "key": "big",
@@ -385,6 +385,21 @@
   }
  },
  "items": [
+  {
+   "id": "1f0500997857",
+   "company": "copilot",
+   "kind": "blog",
+   "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
+   "summary": "In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1. The post How GitHub Copilot Fusion can save energy on coding agent tasks appeared first on The GitHub Blog .",
+   "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
+   "image": "https://blog.github.com/media/blog/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/header.jpg",
+   "published": "2026-12-15T16:00:00Z",
+   "found": "2026-12-15T16:09:01Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
   {
    "id": "ba2aeecae33d",
    "company": "huggingface",
@@ -15464,25 +15479,6 @@
    "ar_detail": true,
    "ar_title": "Pika مقابل Runway: مقارنة الأسعار",
    "ar_summary": "مقارنة من Pika لأسعار خدمتها وخدمة Runway لتوليد الفيديو، تشمل الخطط وتكلفة مقطع مدته 5 ثوانٍ. تبدأ خطط Pika من 10 دولارات شهريًا وتتضمن نموذج Seedance 2.5.",
-   "ai": true
-  },
-  {
-   "id": "c7dbc4bf0cc1",
-   "company": "runway",
-   "kind": "blog",
-   "title": "Runway News | Praxis-1 Is Now Available",
-   "summary": "Praxis-1, Runway’s world action model for robotics, is now available with open weights under Apache 2.0. Download it on Hugging Face and GitHub.",
-   "url": "https://runwayml.com/news/company-news/praxis-1-is-now-available",
-   "image": "https://d3phaj0sisr2ct.cloudfront.net/site/images/sanity/2026/11/frame-8-bddb7fbc-4647-44e5-bf65-1fbb7e559b24.png",
-   "published": "2026-11-11T23:25:00Z",
-   "found": "2026-11-11T15:05:04Z",
-   "importance": 2,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "Runway تطلق Praxis-1 بأوزان مفتوحة لنماذج الروبوتات",
-   "ar_summary": "أتاحت Runway نموذج Praxis-1، وهو نموذج «عالم-فعل» للروبوتات، بأوزان مفتوحة وبترخيص Apache 2.0 على Hugging Face وGitHub. يتيح ذلك لمطوري الروبوتات والباحثين تشغيل النموذج وتكييفه على أجهزتهم الخاصة.",
    "ai": true
   }
  ]
