@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T00:07:20Z",
+ "updated": "2026-12-15T00:16:30Z",
  "categories": [
   {
    "key": "big",
@@ -1027,6 +1027,21 @@
    "ar_title": "في CodeRabbit: مصممة تحوّل أفكارها إلى برمجيات بفضل Codex",
    "ar_summary": "تستخدم المصممة إيزابيلا وانغ في CodeRabbit أداة Codex لنقل تصاميمها حتى الإنتاج، من أول طلب دمج إلى رسوم متحركة يحبها العملاء.",
    "ai": true
+  },
+  {
+   "id": "b14c2b6f4293",
+   "company": "openai",
+   "kind": "blog",
+   "title": "How teams across MIXI build software with Codex",
+   "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
+   "url": "https://openai.com/business/customer-stories/mixi-codex",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/7MwRMqOYBAQlhPCLOS5lIQ/d5a1ee8a10dfb6b4d9b6431a4312fc11/MIXI-Codex-SEO.png?w=1600&h=900&fit=fill",
+   "published": "2026-12-14T00:00:00Z",
+   "found": "2026-12-15T00:16:30Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "69907553ca5a",
@@ -15496,26 +15511,6 @@
    "ar_title": "ElevenLabs وNVIDIA توسعان تعاونهما لنشر وكلاء صوتيين للمؤسسات والحكومات",
    "ar_summary": "توسع ElevenLabs وNVIDIA شراكتهما: نموذج Nemotron 3.5 Super VL متاح في ElevenAgents، وإضافة 15 ميغاواط من قدرة الحوسبة، ونشر سيادي لوكيل صوتي لمنصة الصحة الإلكترونية في بولندا.",
    "ai": true
-  },
-  {
-   "id": "8bc85c9297d3",
-   "company": "perplexity",
-   "kind": "blog",
-   "title": "Escaping SPACE: Part II",
-   "summary": "Perplexity's Secure Intelligence Institute tested the SPACE sandbox behind Perplexity Computer with newer models; none escaped the guest VM to the host, and two network-bypass flaws found pre-fix were patched.",
-   "url": "https://www.perplexity.ai/hub/blog/escaping-space-part-ii",
-   "image": null,
-   "published": "2026-11-11T12:00:00Z",
-   "found": "2026-11-11T18:36:42Z",
-   "importance": 1,
-   "via": "claude",
-   "detail": true,
-   "ar_detail": true,
-   "ar_title": "Perplexity تختبر عزل SPACE: لا نموذج استطاع الهروب من الجهاز الافتراضي",
-   "ar_summary": "نشر معهد Perplexity للذكاء الآمن الجزء الثاني من أبحاث اختبار بيئة SPACE التي تشغّل وكلاء Perplexity Computer، ولم ينجح أي نموذج في الهروب إلى الجهاز المضيف.",
-   "ai": true,
-   "fetched": true,
-   "img_tried": true
   }
  ]
 }
