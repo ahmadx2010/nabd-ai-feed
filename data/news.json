@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T22:28:07Z",
+ "updated": "2026-12-16T22:36:12Z",
  "categories": [
   {
    "key": "big",
@@ -650,6 +650,21 @@
    "ar_title": "ElevenLabs تطلق «ElevenAPI Wrapped»: ملخص سنوي لاستخدام مساحات العمل في 2026",
    "ar_summary": "أطلقت ElevenLabs ملخصاً سنوياً لمطوري ElevenAPI يعرض ما أنتجته منتجاتهم وسمعته وفعلته خلال 2026، مع ترتيب كل مساحة عمل بين المستخدمين النشطين.",
    "ai": true
+  },
+  {
+   "id": "44e71e14a309",
+   "company": "replit",
+   "kind": "blog",
+   "title": "Replit Cloud Agents can now review pull requests",
+   "summary": "Software development is moving to the cloud. A coding agent needs more than a copy of your code. It needs the right dependencies, a database and the services your app runs on. Run several agents at once and each needs room to build and test changes without interfering with the others. With Replit Cloud Agents, your engineering team sets up that environment once. Agents can work in parallel, each…",
+   "url": "https://replit.com/blog/cloud-agents-code-review",
+   "image": "https://replit.com/cdn-cgi/imagedelivery/3caXs657xcWBvFz04GwEnw/b3e0374a-5628-4a37-2738-dd8cd9758200/width=3840,quality=80,fit=scale-down,format=jpeg",
+   "published": "2026-12-16T17:00:00Z",
+   "found": "2026-12-16T22:36:12Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "f9197c944974",
@@ -15517,25 +15532,6 @@
    "ar_detail": true,
    "ar_title": "Cohere تطلق «Video Intelligence» في Compass للبحث داخل الفيديو",
    "ar_summary": "أعلنت Cohere ميزة Video Intelligence ضمن منصة Compass بنسخة معاينة خاصة، وتتيح البحث في تسجيلات الاجتماعات والفيديوهات التدريبية وأرشيفات الوسائط واستخراج اللحظة المطلوبة مع مقطع مؤقّت ونص ووصف مرئي.",
-   "ai": true
-  },
-  {
-   "id": "717626b76ea0",
-   "company": "google",
-   "kind": "blog",
-   "title": "New Ask Maps features to help with holiday travel and prep",
-   "summary": "tbd",
-   "url": "https://blog.google/products-and-platforms/products/maps/ask-maps-holiday-travel-features-2026/",
-   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Ask_Maps_November_herosocial.max-600x600.format-webp.webp",
-   "published": "2026-11-16T14:00:00Z",
-   "found": "2026-11-16T14:08:43Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "ميزات جديدة في «اسأل خرائط» من Google لتسهيل السفر والتحضير للعطلات",
-   "ar_summary": "أطلقت Google ميزات جديدة في Ask Maps على Google Maps تتيح إنشاء مسارات رحلات مفصلة، والبحث عن مواعيد خدمات محلية، والبحث في القوائم المحفوظة. تتوفر الميزات اليوم على أندرويد وiOS في أكثر من 200 منطقة.",
    "ai": true
   }
  ]
