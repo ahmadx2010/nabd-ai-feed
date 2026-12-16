@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T06:32:06Z",
+ "updated": "2026-12-16T06:41:13Z",
  "categories": [
   {
    "key": "big",
@@ -452,6 +452,21 @@
    "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/tk5xqp3i5qj-MCP-guide-cover-v2-16x9.webp",
    "published": "2026-12-16T12:00:00Z",
    "found": "2026-12-16T06:32:06Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
+   "id": "bd3f3d42e2e5",
+   "company": "elevenlabs",
+   "kind": "blog",
+   "title": "How xQc used the ElevenLabs MCP to add voices, sound effects, and music to his games",
+   "summary": "See how xQc used the ElevenLabs MCP to add a narrator, sound effects, and music to his games, plus prompts to try in your own projects.",
+   "url": "https://elevenlabs.io/blog/xqc-elevenlabs-mcp",
+   "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/5c780a7pweq-xQc-MCP-cover-v2-16x9.webp",
+   "published": "2026-12-16T12:00:00Z",
+   "found": "2026-12-16T06:41:13Z",
    "importance": 0,
    "detail": true,
    "fetched": true,
@@ -15502,25 +15517,6 @@
    "ar_detail": true,
    "ar_title": "SOFIA for Business: أبحاث أكسفورد عن رائدات الأعمال تتحول إلى وكيل صوتي",
    "ar_summary": "أطلقت كلية أكسفورد سعيد للأعمال بالتعاون مع ElevenLabs Impact أداة SOFIA for Business، التي تتيح للمؤسسين التحدث مع أبحاث رائدات الأعمال والمساهمة فيها.",
-   "ai": true
-  },
-  {
-   "id": "cb5a4d17dfb8",
-   "company": "elevenlabs",
-   "kind": "blog",
-   "title": "Introducing Forward Deployed Creatives in ElevenCreative",
-   "summary": "Forward Deployed Creatives build workflows in ElevenCreative alongside your team, or produce finished, on-brand creative for your team to approve.",
-   "url": "https://elevenlabs.io/blog/introducing-forward-deployed-creatives",
-   "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/on3hk6ewfg-4x5.webp",
-   "published": "2026-11-13T12:00:00Z",
-   "found": "2026-11-13T20:35:13Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "ElevenLabs تطلق «المبدعين المدمجين» ضمن ElevenCreative لمساعدة الفرق على إنتاج محتوى بالذكاء الاصطناعي",
-   "ar_summary": "أعلنت ElevenLabs عن خدمة Forward Deployed Creatives، وهم مختصون في الإبداع يعملون مع فرق العملاء داخل منصة ElevenCreative، أو ينتجون مواد إبداعية جاهزة تتوافق مع هوية العلامة لتعتمدها الفرق.",
    "ai": true
   }
  ]
