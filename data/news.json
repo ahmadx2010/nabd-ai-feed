@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T18:27:47Z",
+ "updated": "2026-12-16T18:36:54Z",
  "categories": [
   {
    "key": "big",
@@ -385,6 +385,21 @@
   }
  },
  "items": [
+  {
+   "id": "8a4d74d4409d",
+   "company": "deepmind",
+   "kind": "video",
+   "title": "Edit stems & extend tracks | How to with Lyria 4 (Ep. 2)",
+   "summary": "Learn how to edit stems, extend arrangements, and in-paint audio in Lyria 4 without destroying your mix. In Episode 2 of “How to with Lyria 4,” creative technologist Arlander and research engineer Andrea demonstrate how to isolate specific stem elements and make precise, targeted changes—giving creatives granular control over individual song layers while keeping the rest of the production intact.…",
+   "url": "https://www.youtube.com/watch?v=a22ukUDFHgY",
+   "image": "https://i2.ytimg.com/vi/a22ukUDFHgY/hqdefault.jpg",
+   "published": "2026-12-16T18:15:50Z",
+   "found": "2026-12-16T18:36:54Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
   {
    "id": "7e836c26e525",
    "company": "cohere",
@@ -15506,24 +15521,6 @@
    "ar_detail": true,
    "ar_title": "OpenAI توسّع ChatGPT for Healthcare بوكلاء استخدام الحاسوب وإضافات جديدة",
    "ar_summary": "تقدّم OpenAI لـ ChatGPT for Healthcare وكلاء يستخدمون الحاسوب، وإجابات سريرية محسّنة، وإضافات جديدة تعمل عبر برمجيات الرعاية الصحية لإنجاز المهام الفعلية.",
-   "ai": true
-  },
-  {
-   "id": "724333834a57",
-   "company": "openai",
-   "kind": "video",
-   "title": "La Cousinade",
-   "summary": "Une cousinade avec 63 cousins. Un site créé avec ChatGPT.",
-   "url": "https://www.youtube.com/watch?v=soNLXvgUqNY",
-   "image": "https://i4.ytimg.com/vi/soNLXvgUqNY/hqdefault.jpg",
-   "published": "2026-11-16T05:00:26Z",
-   "found": "2026-11-16T08:02:31Z",
-   "importance": 0,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "La Cousinade: موقع لتجمّع 63 من أبناء العمومة صُنع بواسطة ChatGPT",
-   "ar_summary": "فيديو من OpenAI يروي قصة تجمّع عائلي ضم 63 من أبناء العمومة، تم إنشاء موقع الفعالية فيه باستخدام ChatGPT.",
    "ai": true
   }
  ]
