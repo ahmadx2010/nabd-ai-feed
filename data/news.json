@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T10:20:43Z",
+ "updated": "2026-12-16T10:29:51Z",
  "categories": [
   {
    "key": "big",
@@ -479,6 +479,21 @@
    "ar_title": "كيف استخدم xQc خادم ElevenLabs MCP لإضافة أصوات ومؤثرات وموسيقى إلى ألعابه",
    "ar_summary": "تعرض ElevenLabs كيف أضاف الستريمر xQc راوياً ومؤثرات صوتية وموسيقى متصاعدة إلى ألعاب بناها مباشرة مع وكلاء ذكاء اصطناعي عبر ElevenLabs MCP.",
    "ai": true
+  },
+  {
+   "id": "6297511a237e",
+   "company": "lovable",
+   "kind": "blog",
+   "title": "Lovable’s first tender offer: sharing the value our team has built | Lovable",
+   "summary": "Lovable has completed its first tender offer. Existing investors increased their stake, and eligible team members, including alumni, could sell part of their vested equity at our Series C share price.",
+   "url": "https://lovable.dev/blog/first-tender-offer",
+   "image": "https://assets.lovable.dev/content/news/covers/first-tender-offer.jpg",
+   "published": "2026-12-16T10:00:00Z",
+   "found": "2026-12-16T10:29:51Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "12a79c0f586a",
@@ -15502,24 +15517,6 @@
    "ar_detail": true,
    "ar_title": "DeepSeek تتيح تجربة تطبيقها الكاملة عبر واجهة API",
    "ar_summary": "أعلنت DeepSeek أن إمكانات تطبيقها من بحث وملفات وروابط وفحوص أمان وصوت أصبحت متاحة للمطورين عبر واجهة API، لبناء تطبيقات محادثة أغنى أو إعادة إنشاء التطبيق كاملاً.",
-   "ai": true
-  },
-  {
-   "id": "5bf4951adbe9",
-   "company": "openai",
-   "kind": "blog",
-   "title": "Introducing ChatGPT Wallet",
-   "summary": "Introducing ChatGPT Wallet, a secure way for agents in ChatGPT Work, Codex, and dots to complete purchases with user approval and existing card protections.",
-   "url": "https://openai.com/index/introducing-chatgpt-wallet",
-   "image": null,
-   "published": "2026-11-13T15:00:00Z",
-   "found": "2026-11-13T15:59:13Z",
-   "importance": 2,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "OpenAI تطلق ChatGPT Wallet لإتمام المشتريات بأمان عبر الوكلاء",
-   "ar_summary": "أعلنت OpenAI عن ChatGPT Wallet، وهي طريقة آمنة تتيح للوكلاء داخل ChatGPT Work وCodex إتمام عمليات الشراء بموافقة المستخدم، مع الاستفادة من حمايات البطاقات الحالية.",
    "ai": true
   }
  ]
