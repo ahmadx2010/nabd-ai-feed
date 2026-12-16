@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T05:37:44Z",
+ "updated": "2026-12-16T05:55:22Z",
  "categories": [
   {
    "key": "big",
@@ -403,6 +403,21 @@
    "ar_title": "الذكاء الاصطناعي المعزول عن الشبكات: متى يكون ضروريًا؟",
    "ar_summary": "تشرح Cohere مفهوم الذكاء الاصطناعي المعزول (air-gapped)، وفوائده الأمنية وحدوده، ومتطلبات تشغيله للأعباء الحساسة.",
    "ai": true
+  },
+  {
+   "id": "ea76bd6067d7",
+   "company": "samsung",
+   "kind": "blog",
+   "title": "Samsung and KDDI Deepen Strategic Partnership To Advance AI-Driven Network Evolution",
+   "summary": "Samsung Electronics today announced a strategic partnership agreement with KDDI to continue modernizing its network across Japan, accelerating KDDI’s adoption of AI-native RAN capabilities through a software-driven platform designed to support evolving AI workloads while also laying a 6G-ready foundation. Under the agreement, Samsung will support the widespread deployment of KDDI’s AI-native Open…",
+   "url": "https://news.samsung.com/global/samsung-and-kddi-deepen-strategic-partnership-to-advance-ai-driven-network-evolution",
+   "image": "https://img.global.news.samsung.com/global/wp-content/uploads/2026/12/15110420/Samsung-Network-Solutions-AI-native-Open-RAN_Thumb932-728x410.jpg",
+   "published": "2026-12-16T14:00:00Z",
+   "found": "2026-12-16T05:55:22Z",
+   "importance": 2,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "0ced037fccf7",
@@ -15506,25 +15521,6 @@
    "ar_detail": true,
    "ar_title": "النماذج المفتوحة المصدر لتحويل النص إلى كلام مقابل الواجهات المدفوعة: كيف تختار؟",
    "ar_summary": "مقال من ElevenLabs يقارن بين نماذج TTS المفتوحة المصدر وواجهات API المدفوعة من حيث التكلفة والتحكم والترخيص وإقامة البيانات، ويشرح كيفية تقييم النماذج قبل الالتزام بأحدها.",
-   "ai": true
-  },
-  {
-   "id": "1abe1020ed46",
-   "company": "manus",
-   "kind": "blog",
-   "title": "50 Creative Game Ideas to Kickstart Your Next Project",
-   "summary": "Find game ideas you can finish: 50 creative video game ideas by genre and difficulty, each with a starter prompt, plus how to build one without coding.",
-   "url": "https://manus.im/blog/game-ideas",
-   "image": "https://files.manuscdn.com/assets/dashboard/materials/2026/11/13/1b01f2807ee6f1f5555113216b9ee82c315b1ea3c082041046bbb7bd0033889e.webp",
-   "published": "2026-11-13T10:10:24Z",
-   "found": "2026-11-13T10:10:24Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "50 فكرة لعبة مبتكرة لبدء مشروعك القادم",
-   "ar_summary": "تقدم Manus قائمة من 50 فكرة لعبة مقسمة حسب النوع ومستوى الصعوبة، مع طلب مبدئي لكل فكرة، وشرحًا لكيفية بناء لعبة بدون برمجة.",
    "ai": true
   }
  ]
