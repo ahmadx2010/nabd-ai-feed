@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T19:23:42Z",
+ "updated": "2026-12-16T19:59:51Z",
  "categories": [
   {
    "key": "big",
@@ -403,6 +403,21 @@
    "ar_title": "Cohere: كيف يكشف تحليل «الاستثناءات» عن وفورات حقيقية في وقت الموظفين عند أتمتة سير العمل",
    "ar_summary": "تشرح Cohere أن الاكتفاء بمعدل الأتمتة قد يعطي صورة مبالغًا فيها عن الوقت الذي وفّره الذكاء الاصطناعي، وتقترح التركيز على الحالات الاستثنائية التي تحتاج تدخلًا بشريًا لقياس المكاسب الفعلية.",
    "ai": true
+  },
+  {
+   "id": "4015b3cb56ff",
+   "company": "copilot",
+   "kind": "blog",
+   "title": "Assign code scanning alerts to agentic autofix via REST API",
+   "summary": "You can now use the GitHub REST API to assign up to 25 GitHub code scanning alerts from the same repository to a single agentic autofix session. This lets you automate the same workflow as selecting… The post Assign code scanning alerts to agentic autofix via REST API appeared first on The GitHub Blog .",
+   "url": "https://blog.github.com/changelog/2026-12-16-assign-code-scanning-alerts-to-agentic-autofix-with-github-rest-api/",
+   "image": "https://blog.github.com/media/changelog/assign-code-scanning-alerts-to-agentic-autofix-with-github-rest-api/assignment-api.png",
+   "published": "2026-12-16T19:42:21Z",
+   "found": "2026-12-16T19:59:51Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "8a4d74d4409d",
@@ -15516,24 +15531,6 @@
    "ar_detail": true,
    "ar_title": "ميتا: 94% من أصحاب الأعمال الصغيرة في سنغافورة يحتاجون إلى مزيد من الإرشاد حول الذكاء الاصطناعي",
    "ar_summary": "نظّمت ميتا «يوم المهارات 2026» في سنغافورة بمشاركة أكثر من 180 شركة صغيرة ورائد أعمال، ضمن أكاديمية نمو الأعمال الصغيرة. وأظهر استطلاع لـ YouGov أن 94% من أصحاب الأعمال يرون حاجتهم إلى إرشاد أكبر للاستفادة من الذكاء الاصطناعي.",
-   "ai": true
-  },
-  {
-   "id": "b0ded74e06b0",
-   "company": "openai",
-   "kind": "blog",
-   "title": "Advancing computer-use agents for healthcare teams",
-   "summary": "",
-   "url": "https://openai.com/index/advancing-computer-use-for-healthcare-teams",
-   "image": null,
-   "published": "2026-11-16T06:00:00Z",
-   "found": "2026-11-16T14:54:41Z",
-   "importance": 1,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "تطوير وكلاء استخدام الحاسوب لفرق الرعاية الصحية من OpenAI",
-   "ar_summary": "تعرض OpenAI تطوير وكلاء الذكاء الاصطناعي الذين يستخدمون الحاسوب لمساعدة الفرق الصحية في أعمالها اليومية.",
    "ai": true
   }
  ]
