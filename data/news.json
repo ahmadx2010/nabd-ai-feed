@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T21:40:41Z",
+ "updated": "2026-12-16T21:41:41Z",
  "categories": [
   {
    "key": "big",
@@ -398,7 +398,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "فرق GitHub المؤسسية تدعم الآن حتى 15,000 عضو",
+   "ar_summary": "رفعت GitHub الحد الافتراضي لأعضاء الفرق المؤسسية في Enterprise Cloud من 5,000 إلى 15,000 عضو، ما يسهّل إدارة الوصول وتخصيص مقاعد Copilot للمجموعات الكبيرة.",
+   "ai": true
   },
   {
    "id": "ef00d2c2eb7a",
@@ -543,10 +547,14 @@
    "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/h75otdpps64-ElevenAPI-Wrapped---Blog-and-link-preview-1200x630.webp",
    "published": "2026-12-16T17:00:00Z",
    "found": "2026-12-16T21:04:24Z",
-   "importance": 2,
+   "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "ElevenLabs تطلق «ElevenAPI Wrapped»: ملخص سنوي لاستخدام مساحات العمل في 2026",
+   "ar_summary": "أطلقت ElevenLabs ملخصاً سنوياً لمطوري ElevenAPI يعرض ما أنتجته منتجاتهم وسمعته وفعلته خلال 2026، مع ترتيب كل مساحة عمل بين المستخدمين النشطين.",
+   "ai": true
   },
   {
    "id": "f9197c944974",
