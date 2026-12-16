@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T21:41:41Z",
+ "updated": "2026-12-16T21:50:14Z",
  "categories": [
   {
    "key": "big",
@@ -385,6 +385,21 @@
   }
  },
  "items": [
+  {
+   "id": "7fb1018d2444",
+   "company": "cohere",
+   "kind": "blog",
+   "title": "Introducing North Code | Cohere",
+   "summary": "North Code: our sovereign AI coding platform for enterprises. Build and maintain code under a central governance layer and deploy on infrastructure you control.",
+   "url": "https://cohere.com/blog/introducing-north-code",
+   "image": "https://cdn.sanity.io/images/rjtqmwfu/web3-prod/60877ad7947c2976a3c39ea36a1007bc28868d6b-3840x2160.png?rect=0,72,3840,2016&w=1200&h=630&q=80&fit=crop&auto=format",
+   "published": "2026-12-17T17:49:00Z",
+   "found": "2026-12-16T21:50:14Z",
+   "importance": 2,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
   {
    "id": "bd0bba0d9dce",
    "company": "copilot",
@@ -1279,6 +1294,21 @@
    "ar_title": "Together AI تعرض تقطير المعرفة متعدد المعلّمين (MOPD) على نموذج Qwen3.8-27B",
    "ar_summary": "طبّقت Together AI طريقة التقطير متعدد المعلّمين على Qwen3.8-27B، فدمجت ثلاثة خبراء مدرَّبين بـ GRPO في نموذج طالب واحد يقترب أداؤه من كل خبير بفارق 1.5 نقطة، بتكلفة نحو 122 دولارًا من وقت GPU.",
    "ai": true
+  },
+  {
+   "id": "3981d5143fdf",
+   "company": "apple",
+   "kind": "blog",
+   "title": "PhotoPeel: Decomposing Photos into Multiple Layers",
+   "summary": "Image layer decomposition converts an image into editable RGBA foreground layers and a background image. However, pretrained diffusion models typically use VAEs that encode only RGB images. Most decomposition methods therefore train a specialized RGBA-VAE or an additional alpha decoder, which adds a separate training stage before adapting the diffusion backbone. We introduce PhotoPeel, which…",
+   "url": "https://machinelearning.apple.com/research/photopeel-layer-decomposition",
+   "image": "https://mlr.cdn-apple.com/media/Home_1200x630_48225d82e9.png",
+   "published": "2026-12-16T00:00:00Z",
+   "found": "2026-12-16T21:50:14Z",
+   "importance": 1,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "8c4677a18131",
@@ -15499,44 +15529,6 @@
    "ai": true,
    "fetched": true,
    "img_tried": true
-  },
-  {
-   "id": "8b70d99b098d",
-   "company": "elevenlabs",
-   "kind": "blog",
-   "title": "Kotoba is joining ElevenLabs",
-   "summary": "ElevenLabs is acquiring Kotoba, the leading Japanese voice AI lab, to bring natural, culturally fluent AI agents and voice interfaces to Japan.",
-   "url": "https://elevenlabs.io/blog/kotoba",
-   "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/7bmftwo9yq5-Kotoba-and-ElevenLabs-2.webp",
-   "published": "2026-11-16T12:00:00Z",
-   "found": "2026-11-16T20:07:14Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "ElevenLabs تستحوذ على Kotoba، مختبر الذكاء الاصطناعي الصوتي الياباني",
-   "ar_summary": "أعلنت ElevenLabs استحواذها على Kotoba، المختبر الياباني الرائد في الذكاء الاصطناعي الصوتي، لتقديم وكلاء وواجهات صوتية طبيعية ومتوافقة ثقافيًا في اليابان.",
-   "ai": true
-  },
-  {
-   "id": "587e227a3e26",
-   "company": "elevenlabs",
-   "kind": "blog",
-   "title": "What is an LLM? A practical guide to language models",
-   "summary": "Learn what a large language model (LLM) is, how LLMs work, how they are trained, the main architectures, real examples, and their limitations.",
-   "url": "https://elevenlabs.io/blog/what-is-an-llm",
-   "image": null,
-   "published": "2026-11-16T12:00:00Z",
-   "found": "2026-11-16T23:01:18Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "ElevenLabs: ما هو النموذج اللغوي الكبير؟ دليل عملي",
-   "ar_summary": "دليل تعليمي من ElevenLabs يشرح ماهية النماذج اللغوية الكبيرة (LLM) وكيف تعمل وتُدرَّب وبنيتها وأمثلة واقعية وحدودها.",
-   "ai": true
   }
  ]
 }
