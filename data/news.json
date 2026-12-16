@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T02:33:17Z",
+ "updated": "2026-12-16T02:34:09Z",
  "categories": [
   {
    "key": "big",
@@ -417,7 +417,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "فحص الأسرار في GitHub يضيف كواشف لمفاتيح Datadog ورموز Siemens",
+   "ar_summary": "أصبح فحص الأسرار (Secret Scanning) في GitHub ينبّه المطورين عند اكتشاف مفاتيح تطبيقات Datadog v2 أو رموز Siemens داخل مستودعاتهم.",
+   "ai": true
   },
   {
    "id": "8d580650b007",
@@ -429,10 +433,14 @@
    "image": "https://blog.github.com/changelog-social/new-releases.jpg",
    "published": "2026-12-16T02:12:13Z",
    "found": "2026-12-16T02:24:10Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "فحص الأسرار عند الطلب يصل إلى VS Code Chat",
+   "ar_summary": "توسّع GitHub فحص الأسرار عند الطلب ليشمل جلسات Copilot في VS Code Chat، ويبقى اختياريًا حتى 29 يناير 2027 ثم يعمل افتراضيًا أثناء المراجعات الأمنية.",
+   "ai": true
   },
   {
    "id": "8c4677a18131",
