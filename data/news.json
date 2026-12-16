@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T06:23:33Z",
+ "updated": "2026-12-16T06:32:06Z",
  "categories": [
   {
    "key": "big",
@@ -441,6 +441,21 @@
    "ar_title": "ElevenLabs تطلق Voice Design v4 لتصميم أصوات أكثر طبيعية ولهجات أدق",
    "ar_summary": "أعلنت ElevenLabs عن Voice Design v4 ضمن ElevenCreative، وهو نموذج ينتج أصواتًا أكثر طبيعية ويلتقط اللهجات الإقليمية بدقة أكبر مع تفاصيل صوتية مميزة وثابتة.",
    "ai": true
+  },
+  {
+   "id": "493ba42dc163",
+   "company": "elevenlabs",
+   "kind": "blog",
+   "title": "How to get started with the ElevenLabs MCP",
+   "summary": "Connect the ElevenLabs MCP to Claude, ChatGPT, or Codex with one sign-in, then create voiceovers, sound effects, music, and dubs from chat.",
+   "url": "https://elevenlabs.io/blog/get-started-with-elevenlabs-mcp",
+   "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/tk5xqp3i5qj-MCP-guide-cover-v2-16x9.webp",
+   "published": "2026-12-16T12:00:00Z",
+   "found": "2026-12-16T06:32:06Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "d91a2acc4902",
@@ -15506,25 +15521,6 @@
    "ar_detail": true,
    "ar_title": "ElevenLabs تطلق «المبدعين المدمجين» ضمن ElevenCreative لمساعدة الفرق على إنتاج محتوى بالذكاء الاصطناعي",
    "ar_summary": "أعلنت ElevenLabs عن خدمة Forward Deployed Creatives، وهم مختصون في الإبداع يعملون مع فرق العملاء داخل منصة ElevenCreative، أو ينتجون مواد إبداعية جاهزة تتوافق مع هوية العلامة لتعتمدها الفرق.",
-   "ai": true
-  },
-  {
-   "id": "98fa1e92ab08",
-   "company": "elevenlabs",
-   "kind": "blog",
-   "title": "Open source TTS vs paid APIs: How to choose wisely",
-   "summary": "Compare open source TTS vs paid APIs on cost, control, licensing, and data residency, and learn how to evaluate models before you commit.",
-   "url": "https://elevenlabs.io/blog/open-source-tts-vs-paid-apis",
-   "image": null,
-   "published": "2026-11-13T12:00:00Z",
-   "found": "2026-11-13T23:48:24Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "النماذج المفتوحة المصدر لتحويل النص إلى كلام مقابل الواجهات المدفوعة: كيف تختار؟",
-   "ar_summary": "مقال من ElevenLabs يقارن بين نماذج TTS المفتوحة المصدر وواجهات API المدفوعة من حيث التكلفة والتحكم والترخيص وإقامة البيانات، ويشرح كيفية تقييم النماذج قبل الالتزام بأحدها.",
    "ai": true
   }
  ]
