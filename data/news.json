@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T12:29:49Z",
+ "updated": "2026-12-16T14:46:46Z",
  "categories": [
   {
    "key": "big",
@@ -498,6 +498,21 @@
    "ar_title": "كيف استخدم xQc خادم ElevenLabs MCP لإضافة أصوات ومؤثرات وموسيقى إلى ألعابه",
    "ar_summary": "تعرض ElevenLabs كيف أضاف الستريمر xQc راوياً ومؤثرات صوتية وموسيقى متصاعدة إلى ألعاب بناها مباشرة مع وكلاء ذكاء اصطناعي عبر ElevenLabs MCP.",
    "ai": true
+  },
+  {
+   "id": "075b3019fff4",
+   "company": "elevenlabs",
+   "kind": "blog",
+   "title": "iHeartMedia localizes English podcasts into Arabic with ElevenLabs",
+   "summary": "iHeartMedia grows its global brand footprint by localizing their leading content for new audiences with ElevenLabs.",
+   "url": "https://elevenlabs.io/blog/iheartmedia",
+   "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/qiw9c7fujcb-ElevenLabs_IHMSecondary1_PartnerProgram_linkedin_1200x628.webp",
+   "published": "2026-12-16T12:00:00Z",
+   "found": "2026-12-16T14:46:46Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "2b95c6403f60",
@@ -15507,25 +15522,6 @@
    "ar_detail": true,
    "ar_title": "XYBench: مساعدة المستخدم على حل المشكلة الكامنة وراء سؤاله",
    "ar_summary": "أطلق معهد Allen AI مع باحثين من Carnegie Mellon وNVIDIA وJohns Hopkins معيار XYBench الذي يضم أكثر من 8 آلاف سؤال لقياس قدرة المساعدات الذكية على كشف المفاهيم الخاطئة في طلبات المستخدمين. وأظهرت النتائج أن النماذج الخمسة المختبَرة تميل للبقاء ضمن النهج الخاطئ الأصلي.",
-   "ai": true
-  },
-  {
-   "id": "12b9210cca15",
-   "company": "gemini",
-   "kind": "blog",
-   "title": "Connect Google Wallet to Gemini for personal finance insights",
-   "summary": "Personal Intelligence",
-   "url": "https://blog.google/innovation-and-ai/products/gemini-app/google-wallet-gemini-app/",
-   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Personal_Intelligence_Wallet_27.max-600x600.format-webp.webp",
-   "published": "2026-11-13T17:00:00Z",
-   "found": "2026-11-13T17:13:11Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "ربط Google Wallet بـ Gemini للحصول على رؤى مالية شخصية",
-   "ar_summary": "أضافت Google خدمة Wallet إلى تطبيقات Personal Intelligence في Gemini، فبات بإمكان جميع مستخدمي تطبيق Gemini في الولايات المتحدة الحصول على إجابات مبنية على عاداتهم الإنفاقية.",
    "ai": true
   }
  ]
