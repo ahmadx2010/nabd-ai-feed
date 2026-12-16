@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T05:55:22Z",
+ "updated": "2026-12-16T06:23:33Z",
  "categories": [
   {
    "key": "big",
@@ -414,10 +414,14 @@
    "image": "https://img.global.news.samsung.com/global/wp-content/uploads/2026/12/15110420/Samsung-Network-Solutions-AI-native-Open-RAN_Thumb932-728x410.jpg",
    "published": "2026-12-16T14:00:00Z",
    "found": "2026-12-16T05:55:22Z",
-   "importance": 2,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "سامسونج وKDDI تعمّقان شراكتهما لتطوير شبكات اليابان بالذكاء الاصطناعي",
+   "ar_summary": "أعلنت سامسونج للإلكترونيات اتفاق شراكة استراتيجية مع KDDI لمواصلة تحديث شبكتها في اليابان وتسريع اعتماد قدرات AI-native RAN عبر منصة برمجية تدعم أحمال الذكاء الاصطناعي وتمهّد لشبكات 6G.",
+   "ai": true
   },
   {
    "id": "0ced037fccf7",
