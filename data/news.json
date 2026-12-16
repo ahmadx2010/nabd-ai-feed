@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T20:09:02Z",
+ "updated": "2026-12-16T20:10:25Z",
  "categories": [
   {
    "key": "big",
@@ -417,7 +417,11 @@
    "importance": 2,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "Gemini Live 1 وGemini Live Duplex 1: محادثات صوتية ومرئية أكثر طبيعية",
+   "ar_summary": "أعلنت Google DeepMind عن نموذجي Gemini Live 1 وGemini Live Duplex 1 للمحادثة الصوتية والمرئية الفورية. النموذج الثاني هو أول نموذج «ثنائي الاتجاه» يرى ويسمع ويتحدث في الوقت نفسه.",
+   "ai": true
   },
   {
    "id": "05865f2fd7b5",
@@ -432,7 +436,11 @@
    "importance": 2,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "Gemini Live 1 وGemini Live Duplex 1: محادثات صوتية ومرئية أكثر طبيعية",
+   "ar_summary": "كشفت Google عن نموذجي Gemini Live 1 وGemini Live Duplex 1 للمحادثة الفورية. يستطيع Duplex 1 الرؤية والاستماع والكلام في آن واحد، ويمكن تجربة Gemini Live 1 في تطبيق Gemini.",
+   "ai": true
   },
   {
    "id": "4015b3cb56ff",
@@ -447,7 +455,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "إسناد تنبيهات فحص الشيفرة إلى الإصلاح التلقائي الوكيلي عبر REST API",
+   "ar_summary": "يمكن الآن استخدام GitHub REST API لإسناد ما يصل إلى 25 تنبيه فحص شيفرة من المستودع نفسه إلى جلسة إصلاح تلقائي وكيلي واحدة.",
+   "ai": true
   },
   {
    "id": "8a4d74d4409d",
@@ -904,6 +916,24 @@
    "ar_detail": true,
    "ar_title": "دليل ElevenLabs للرد الآلي خارج أوقات الدوام: دعم العملاء على مدار الساعة",
    "ar_summary": "يشرح دليل من ElevenLabs كيف تستطيع الشركات استخدام موظفي استقبال بالذكاء الاصطناعي للرد على المكالمات خارج الدوام وحجز المواعيد وتوجيه الحالات المعقدة إلى الموظفين.",
+   "ai": true
+  },
+  {
+   "id": "61c325b17ae5",
+   "company": "perplexity",
+   "kind": "blog",
+   "title": "Perplexity Guardian 1 Decider for cybersecurity",
+   "summary": "Perplexity released Guardian 1 Decider, a decision model for cybersecurity that detects prompt injection, suspicious actions and phishing across large volumes of logs, available via the Decisions API, Batch API and OpenRouter.",
+   "url": "https://www.perplexity.ai/hub/blog/perplexity-guardian-1-decider-for-cybersecurity",
+   "image": null,
+   "published": "2026-12-16T12:00:00Z",
+   "found": "2026-12-16T20:10:25Z",
+   "importance": 1,
+   "via": "claude",
+   "detail": true,
+   "ar_detail": true,
+   "ar_title": "Perplexity تطلق Guardian 1 Decider لاكتشاف التهديدات الأمنية",
+   "ar_summary": "أطلقت Perplexity نموذج Guardian 1 Decider المخصص للأمن السيبراني، لاكتشاف حقن الأوامر والإجراءات المشبوهة والتصيد في كميات ضخمة من السجلات بسرعة وتكلفة منخفضة.",
    "ai": true
   },
   {
@@ -15507,24 +15537,6 @@
    "ai": true,
    "fetched": true,
    "img_tried": true
-  },
-  {
-   "id": "f054a54f8228",
-   "company": "openai",
-   "kind": "blog",
-   "title": "How Revolut raises ambition without lowering the bar",
-   "summary": "Discover how Revolut uses OpenAI models and Codex to cut coding time by 30–60%, scale financial crime investigations, and innovate without compromising security.",
-   "url": "https://openai.com/business/customer-stories/revolut",
-   "image": null,
-   "published": "2026-11-16T09:30:00Z",
-   "found": "2026-11-17T06:30:46Z",
-   "importance": 0,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "كيف ترفع Revolut سقف طموحها دون خفض معايير الجودة",
-   "ar_summary": "تستخدم Revolut نماذج OpenAI وCodex لتقليص وقت البرمجة بنسبة 30 إلى 60%، وتوسيع نطاق التحقيق في الجرائم المالية، والابتكار دون المساس بالأمان.",
-   "ai": true
   }
  ]
 }
