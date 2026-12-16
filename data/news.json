@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T17:04:50Z",
+ "updated": "2026-12-16T17:06:31Z",
  "categories": [
   {
    "key": "big",
@@ -416,7 +416,11 @@
    "found": "2026-12-16T16:55:41Z",
    "importance": 0,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "كيف بنينا Raven لتحليل مسارات الوكلاء بطول مليون رمز",
+   "ar_summary": "مقالة من LangChain تشرح كيفية بناء Raven 1 للتعامل مع مسارات وكلاء طويلة تصل إلى مليون رمز.",
+   "ai": true
   },
   {
    "id": "2277f9277406",
@@ -428,9 +432,13 @@
    "image": null,
    "published": "2026-12-16T16:55:41Z",
    "found": "2026-12-16T16:55:41Z",
-   "importance": 0,
+   "importance": 1,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "Raven 1: تقييم مسارات الوكلاء",
+   "ar_summary": "تقدّم LangChain نموذج Raven 1 المخصص لتقييم مسارات عمل وكلاء الذكاء الاصطناعي.",
+   "ai": true
   },
   {
    "id": "f2271f3f7f5d",
@@ -442,10 +450,14 @@
    "image": "https://blog.github.com/changelog-social/new-releases.jpg",
    "published": "2026-12-16T16:50:08Z",
    "found": "2026-12-16T17:04:50Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "تطبيقات MCP التفاعلية في تطبيق GitHub Copilot بنسخة معاينة عامة",
+   "ar_summary": "أصبح بإمكان مستخدمي تطبيق GitHub Copilot استخدام تطبيقات MCP التفاعلية داخل المحادثة أو في اللوحة الجانبية ضمن معاينة عامة.",
+   "ai": true
   },
   {
    "id": "bc709024b65f",
@@ -460,7 +472,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "كيف تختبر Brex أداة OpenAI Daybreak في المراجعات الأمنية",
+   "ar_summary": "تشرح مسؤولة الثقة في Brex كيف اختبر فريقها Daybreak لتحديد النتائج الجديرة بالمراجعة، مع بقاء قرار الإصلاح للمهندسين.",
+   "ai": true
   },
   {
    "id": "e199167a3a32",
@@ -475,7 +491,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "كيف تختبر Brex أداة OpenAI Daybreak لتسريع المراجعات الأمنية",
+   "ar_summary": "فيديو عن اختبار Brex لأداة Daybreak في أمان التطبيقات، حيث قلّت الإنذارات الكاذبة وتفرغ المهندسون للتحقيقات المعقدة.",
+   "ai": true
   },
   {
    "id": "69fc2fefe470",
@@ -490,7 +510,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "نطاقات IP جديدة لأداة GitHub Enterprise Importer",
+   "ar_summary": "على من يستخدم قوائم سماح لعمليات الترحيل إلى GitHub Enterprise Cloud إضافة ستة نطاقات IP صادرة جديدة.",
+   "ai": true
   },
   {
    "id": "486cd75f8f63",
@@ -540,10 +564,14 @@
    "image": "https://cdn.sanity.io/images/rjtqmwfu/web3-prod/5357cc605f9302e2549d702bb94387dae4f82424-9044x5064.png?rect=0,158,9044,4748&w=1200&h=630&q=80&fit=crop&auto=format",
    "published": "2026-12-16T16:00:00Z",
    "found": "2026-12-16T16:46:34Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "Cohere Parse 5.1: تحليل مستندات دقيق للمؤسسات",
+   "ar_summary": "أطلقت Cohere النموذج Parse 5.1 لتحليل المستندات بدعم 80 لغة ودقة أعلى وسرعة أكبر بسعر دولار لكل 1000 صفحة.",
+   "ai": true
   },
   {
    "id": "8ba0b5150a93",
@@ -695,6 +723,42 @@
    "ar_detail": true,
    "ar_title": "iHeartMedia تترجم بودكاستاتها الإنجليزية إلى العربية باستخدام ElevenLabs",
    "ar_summary": "تستخدم iHeartMedia تقنيتي الدبلجة واستنساخ الصوت من ElevenLabs لترجمة أشهر برامجها الإنجليزية إلى العربية الفصحى ضمن أكبر شبكة بودكاست عربية مقرها الدوحة.",
+   "ai": true
+  },
+  {
+   "id": "6c7596c205a1",
+   "company": "perplexity",
+   "kind": "blog",
+   "title": "Hydra: Scaling multi-agent reinforcement learning for research",
+   "summary": "Perplexity trains teams of language-model agents with reinforcement learning to do open-ended web research, matching Claude Opus 5.5 at under a fifth of the cost, and releases the hydra-1-flash weights.",
+   "url": "https://www.perplexity.ai/hub/blog/hydra-multi-agent-rl-for-research",
+   "image": null,
+   "published": "2026-12-16T12:00:00Z",
+   "found": "2026-12-16T17:06:31Z",
+   "importance": 2,
+   "via": "claude",
+   "detail": true,
+   "ar_detail": true,
+   "ar_title": "Perplexity تكشف Hydra: فرق وكلاء ذكاء اصطناعي مدرَّبة بالتعلم المعزز للبحث",
+   "ar_summary": "أعلنت Perplexity نظام Hydra الذي يدرّب فرقًا من وكلاء النماذج اللغوية بالتعلم المعزز لإجراء بحث مفتوح على الويب، وحقق أداءً يعادل Claude Opus 5.5 بأقل من خُمس التكلفة.",
+   "ai": true
+  },
+  {
+   "id": "ee93f112023d",
+   "company": "perplexity",
+   "kind": "blog",
+   "title": "Perplexity integrates with CrowdStrike Falcon for added sandbox visibility",
+   "summary": "Enterprise Perplexity Computer customers can now run the CrowdStrike Falcon sensor inside agent sandboxes and send telemetry to their own CrowdStrike console.",
+   "url": "https://www.perplexity.ai/hub/blog/crowdstrike-falcon-adds-sandbox-visibility",
+   "image": null,
+   "published": "2026-12-16T12:00:00Z",
+   "found": "2026-12-16T17:06:31Z",
+   "importance": 1,
+   "via": "claude",
+   "detail": true,
+   "ar_detail": true,
+   "ar_title": "Perplexity تدمج CrowdStrike Falcon لزيادة رؤية الأمان في بيئات الوكلاء",
+   "ar_summary": "أصبح بإمكان عملاء Perplexity Computer من المؤسسات تشغيل حساس CrowdStrike Falcon داخل بيئات عزل الوكلاء وإرسال البيانات إلى لوحتهم الخاصة.",
    "ai": true
   },
   {
@@ -976,7 +1040,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "كيف تختبر Brex أداة Daybreak لتسريع المراجعات الأمنية",
+   "ar_summary": "تختبر Brex أداة Daybreak من OpenAI في أمان التطبيقات، وتشارك رئيسة الثقة ما تعلمه المهندسون عن ترتيب أولويات التنبيهات.",
+   "ai": true
   },
   {
    "id": "8c4677a18131",
@@ -15458,43 +15526,6 @@
    "ar_detail": true,
    "ar_title": "كيف جعلت Together AI منصتها أسهل في الاستخدام لوكلاء البرمجة",
    "ar_summary": "بنت Together AI اختبارات تقيس مدى كفاءة وكلاء البرمجة في استخدام منصتها، وبتعديلات صغيرة على الوثائق والمهارات ورسائل الأخطاء ارتفع معدل إنجاز المهام من 75% إلى 97%.",
-   "ai": true
-  },
-  {
-   "id": "853b24ff0d6e",
-   "company": "huggingface",
-   "kind": "blog",
-   "title": "Hugging Face and OpenRouter join forces to make open-weight models easy to run",
-   "summary": "",
-   "url": "https://huggingface.co/blog/openrouter",
-   "image": "https://huggingface.co/blog/assets/openrouter/thumbnail.jpg",
-   "published": "2026-11-16T00:00:00Z",
-   "found": "2026-11-16T17:03:29Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "Hugging Face وOpenRouter تتعاونان لتسهيل تشغيل النماذج مفتوحة الأوزان",
-   "ar_summary": "تحوّلت خدمة Inference Providers في Hugging Face إلى موجّه OpenRouter، ما يتيح استدعاء أي نموذج مفتوح الأوزان على المنصة برمز Hugging Face نفسه وعبر واجهة واحدة، مع اختيار أفضل مزود لكل طلب.",
-   "ai": true
-  },
-  {
-   "id": "3899b6e8ee3c",
-   "company": "openai",
-   "kind": "blog",
-   "title": "At Holiday Extras, dots get to work before anyone asks",
-   "summary": "Dots deliver launch reports unprompted, flag issues people might miss, and talk through upcoming meetings on the commute to work.",
-   "url": "https://openai.com/business/customer-stories/holiday-extras-dots",
-   "image": null,
-   "published": "2026-11-16T00:00:00Z",
-   "found": "2026-11-16T21:20:13Z",
-   "importance": 0,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "في Holiday Extras: «dots» تبدأ العمل قبل أن يطلب أحد",
-   "ar_summary": "تعرض OpenAI قصة عميل شركة Holiday Extras التي تستخدم وكلاء «dots» لإرسال تقارير الإطلاق تلقائياً وتنبيه الفريق إلى المشكلات التي قد تفوته، وحتى مناقشة الاجتماعات القادمة أثناء التنقل إلى العمل.",
    "ai": true
   }
  ]
