@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T10:29:51Z",
+ "updated": "2026-12-16T10:48:06Z",
  "categories": [
   {
    "key": "big",
@@ -479,6 +479,21 @@
    "ar_title": "كيف استخدم xQc خادم ElevenLabs MCP لإضافة أصوات ومؤثرات وموسيقى إلى ألعابه",
    "ar_summary": "تعرض ElevenLabs كيف أضاف الستريمر xQc راوياً ومؤثرات صوتية وموسيقى متصاعدة إلى ألعاب بناها مباشرة مع وكلاء ذكاء اصطناعي عبر ElevenLabs MCP.",
    "ai": true
+  },
+  {
+   "id": "2f325878adb4",
+   "company": "gemini",
+   "kind": "video",
+   "title": "Proving passive 3D quantum memory with Gemini 4 and Lean",
+   "summary": "Quantum computers are incredibly sensitive, spending 99.9% of their time correcting errors. A \"passive\" quantum memory, capable of storing fragile quantum bits (qubits) as reliably as a conventional hard drive stores classical bits, has been a dream in the field since the early days. In just six weeks, Stanford physicist and visiting Google DeepMind researcher Professor Patrick Hayden used Gemini…",
+   "url": "https://www.youtube.com/watch?v=gDcIGyv1BKI",
+   "image": "https://i4.ytimg.com/vi/gDcIGyv1BKI/hqdefault.jpg",
+   "published": "2026-12-16T10:28:33Z",
+   "found": "2026-12-16T10:48:06Z",
+   "importance": 2,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "6297511a237e",
@@ -15498,25 +15513,6 @@
    "ar_detail": true,
    "ar_title": "LangChain تعلن عن جولة التمويل Series C",
    "ar_summary": "نشرت LangChain إعلاناً عن جولة تمويل من الفئة C. لم يتوفر نص المقال لمعرفة التفاصيل.",
-   "ai": true
-  },
-  {
-   "id": "c1a85d8bd619",
-   "company": "deepseek",
-   "kind": "blog",
-   "title": "The full DeepSeek App experience, now via API | DeepSeek API Docs",
-   "summary": "Search, files, links, safety, and voice. The capabilities behind the DeepSeek App are now available through the DeepSeek API.",
-   "url": "https://api-docs.deepseek.com/news/news261113",
-   "image": "https://api-docs.deepseek.com/img/deepseek-social-card.jpeg",
-   "published": "2026-11-13T15:04:13Z",
-   "found": "2026-11-13T15:04:13Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "DeepSeek تتيح تجربة تطبيقها الكاملة عبر واجهة API",
-   "ar_summary": "أعلنت DeepSeek أن إمكانات تطبيقها من بحث وملفات وروابط وفحوص أمان وصوت أصبحت متاحة للمطورين عبر واجهة API، لبناء تطبيقات محادثة أغنى أو إعادة إنشاء التطبيق كاملاً.",
    "ai": true
   }
  ]
