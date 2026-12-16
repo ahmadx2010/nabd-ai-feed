@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T16:19:34Z",
+ "updated": "2026-12-16T16:28:20Z",
  "categories": [
   {
    "key": "big",
@@ -403,6 +403,21 @@
    "ar_title": "الذكاء الاصطناعي المعزول عن الشبكات: متى يكون ضروريًا؟",
    "ar_summary": "تشرح Cohere مفهوم الذكاء الاصطناعي المعزول (air-gapped)، وفوائده الأمنية وحدوده، ومتطلبات تشغيله للأعباء الحساسة.",
    "ai": true
+  },
+  {
+   "id": "69fc2fefe470",
+   "company": "copilot",
+   "kind": "blog",
+   "title": "New IP ranges for GitHub Enterprise Importer",
+   "summary": "If you've configured an allowlist for migrations to GitHub Enterprise Cloud, you'll need to add six new outbound IP ranges as part of an infrastructure transition: The post New IP ranges for GitHub Enterprise Importer appeared first on The GitHub Blog .",
+   "url": "https://blog.github.com/changelog/2026-12-16-adding-new-github-enterprise-importer-gei-ip-ranges-to-support-gc-cus-02-traffic/",
+   "image": "https://blog.github.com/changelog-social/improvements.jpg",
+   "published": "2026-12-16T16:11:41Z",
+   "found": "2026-12-16T16:28:20Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "486cd75f8f63",
@@ -15509,25 +15524,6 @@
    "ai": true,
    "fetched": true,
    "img_tried": true
-  },
-  {
-   "id": "90d40fe08702",
-   "company": "google",
-   "kind": "blog",
-   "title": "Advancing science & engineering with Antigravity’s /teamwork",
-   "summary": "Education Innovation",
-   "url": "https://research.google/blog/advancing-science-engineering-with-antigravitys-teamwork-feature/",
-   "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/AntigravityTeamwork_HeroFinal.jpg",
-   "published": "2026-11-13T20:47:18Z",
-   "found": "2026-11-13T20:53:24Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "Google تعرض نتائج ميزة /teamwork في Antigravity لحل مسائل علمية وهندسية مفتوحة",
-   "ar_summary": "كشفت Google Research عن نتائج أنظمة الوكلاء المتعددين في ميزة /teamwork من Antigravity، التي ساهمت بالتعاون مع خبراء بشريين في حل مسائل مفتوحة في الرياضيات والكيمياء وهندسة البرمجيات، وتتيح الأدوات الآن للباحثين.",
-   "ai": true
   }
  ]
 }
