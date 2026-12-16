@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T17:50:47Z",
+ "updated": "2026-12-16T17:52:07Z",
  "categories": [
   {
    "key": "big",
@@ -414,10 +414,14 @@
    "image": "https://blog.github.com/media/blog/how-to-use-evals-to-make-github-copilot-more-effective/header.png",
    "published": "2026-12-16T17:31:44Z",
    "found": "2026-12-16T17:50:47Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "كيف تستخدم التقييمات (Evals) لجعل GitHub Copilot أكثر فاعلية",
+   "ar_summary": "دليل عملي خطوة بخطوة من GitHub لإنشاء مهارات (Skills) لـ Copilot وتحسينها عبر تقييمات تقيس جودة النتائج مع مدخلات ونماذج مختلفة.",
+   "ai": true
   },
   {
    "id": "f9197c944974",
@@ -779,6 +783,24 @@
    "ai": true,
    "fetched": true,
    "img_tried": true
+  },
+  {
+   "id": "82c5292d8100",
+   "company": "perplexity",
+   "kind": "blog",
+   "title": "Context poisoning: why AI chats go wrong and how to recover",
+   "summary": "Perplexity explains how a wrong detail entering an AI conversation can persist in later answers, and how to detect, fix and prevent it.",
+   "url": "https://www.perplexity.ai/hub/blog/context-poisoning",
+   "image": null,
+   "published": "2026-12-16T12:00:00Z",
+   "found": "2026-12-16T17:52:07Z",
+   "importance": 0,
+   "via": "claude",
+   "detail": true,
+   "ar_detail": true,
+   "ar_title": "تسميم السياق: لماذا تسوء محادثات الذكاء الاصطناعي وكيف تتعافى منها",
+   "ar_summary": "تشرح Perplexity كيف يؤدي تفصيل خاطئ يدخل المحادثة إلى تكرار الخطأ في الإجابات اللاحقة، وتقدم نصائح للكشف عنه وتصحيحه والوقاية منه.",
+   "ai": true
   },
   {
    "id": "2b95c6403f60",
@@ -15508,24 +15530,6 @@
    "ar_detail": true,
    "ar_title": "قمة AI Day Seoul من NVIDIA تجمع قادة الصناعة والشركات الناشئة والمطورين في كوريا",
    "ar_summary": "اختتمت NVIDIA فعاليات AI Day Seoul في مركز COEX بحضور أكثر من 2000 مشارك، وركزت على الذكاء الاصطناعي الفيزيائي ووكلاء الذكاء الاصطناعي. شاركت فيها شركات كورية كبرى وناشئة تستخدم منصات NVIDIA.",
-   "ai": true
-  },
-  {
-   "id": "e3915f7e4cf0",
-   "company": "openai",
-   "kind": "blog",
-   "title": "The King’s Trust and OpenAI launch £1m partnership",
-   "summary": "The King’s Trust and OpenAI launch a £1m partnership to help up to 25,000 young people across the UK build practical AI skills for work.",
-   "url": "https://openai.com/index/the-kings-trust-and-openai",
-   "image": null,
-   "published": "2026-11-16T00:00:00Z",
-   "found": "2026-11-16T12:00:24Z",
-   "importance": 0,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "شراكة بقيمة مليون جنيه بين The King's Trust وOpenAI لتعليم الشباب مهارات الذكاء الاصطناعي",
-   "ar_summary": "أطلقت The King's Trust وOpenAI شراكة بقيمة مليون جنيه إسترليني لمساعدة ما يصل إلى 25 ألف شاب في المملكة المتحدة على اكتساب مهارات عملية في الذكاء الاصطناعي للعمل.",
    "ai": true
   }
  ]
