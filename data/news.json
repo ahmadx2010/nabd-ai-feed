@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T21:04:24Z",
+ "updated": "2026-12-16T21:40:41Z",
  "categories": [
   {
    "key": "big",
@@ -385,6 +385,21 @@
   }
  },
  "items": [
+  {
+   "id": "bd0bba0d9dce",
+   "company": "copilot",
+   "kind": "blog",
+   "title": "Enterprise teams now support up to 15,000 members",
+   "summary": "You can now manage access and assign GitHub Copilot seats to larger groups without splitting them across multiple enterprise teams. On GitHub Enterprise Cloud, the default limit has tripled from 5,00… The post Enterprise teams now support up to 15,000 members appeared first on The GitHub Blog .",
+   "url": "https://blog.github.com/changelog/2026-12-16-enterprise-teams-now-support-up-to-15000-members/",
+   "image": "https://blog.github.com/changelog-social/improvements.jpg",
+   "published": "2026-12-16T21:24:56Z",
+   "found": "2026-12-16T21:40:41Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
   {
    "id": "ef00d2c2eb7a",
    "company": "cohere",
@@ -15514,26 +15529,6 @@
    "ar_title": "ElevenLabs: ما هو النموذج اللغوي الكبير؟ دليل عملي",
    "ar_summary": "دليل تعليمي من ElevenLabs يشرح ماهية النماذج اللغوية الكبيرة (LLM) وكيف تعمل وتُدرَّب وبنيتها وأمثلة واقعية وحدودها.",
    "ai": true
-  },
-  {
-   "id": "f3cd84cefecd",
-   "company": "luma",
-   "kind": "news",
-   "title": "Building canvas-native agents: lessons from Laya",
-   "summary": "Luma describes how it built Laya, a canvas-organization subagent that Orca, its main agent, delegates to for reading and arranging creative boards.",
-   "url": "https://lumalabs.ai/news/building-canvas-native-agents",
-   "image": "https://cdn.sanity.io/images/2ylxvaa2/production/a36120c0ca4be2c23210b748919d8cf2dae7cb16-1920x1080.png?rect=0,36,1920,1008&w=1200&h=630&fm=jpg",
-   "published": "2026-11-16T12:00:00Z",
-   "found": "2026-11-17T01:20:29Z",
-   "importance": 0,
-   "via": "claude",
-   "detail": true,
-   "ar_detail": true,
-   "ar_title": "Luma تشرح كيف بنت وكلاء أذكياء يفهمون لوحة العمل الإبداعية",
-   "ar_summary": "تستعرض Luma تجربتها في بناء Laya، وكيل فرعي ينظّم لوحات العمل الإبداعية ويفوّضه إليه الوكيل الرئيسي Orca.",
-   "ai": true,
-   "fetched": true,
-   "img_tried": true
   }
  ]
 }

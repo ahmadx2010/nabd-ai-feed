@@ -1,0 +1,3 @@
+{
+ "body": "You can now manage access and assign GitHub Copilot seats to larger groups without splitting them across multiple enterprise teams. On GitHub Enterprise Cloud, the default limit has tripled from 5,000 to 15,000 members for all enterprise teams, with no special exception needed. You can still assign each team to up to 1,000 organizations.\n\nIn a separate upcoming public preview, you will be able to create a team with a higher member limit in exchange for fewer organization assignments.\n\nTo add members to an existing team or create a new one, see Creating enterprise teams .\n\nThe post Enterprise teams now support up to 15,000 members appeared first on The GitHub Blog ."
+}
