@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T15:33:34Z",
+ "updated": "2026-12-16T15:41:59Z",
  "categories": [
   {
    "key": "big",
@@ -764,6 +764,21 @@
    "ar_title": "كيف تحوّل Deutsche Telekom المكالمات إلى تواصل حقيقي بترجمة فورية بنماذج OpenAI",
    "ar_summary": "تستخدم Deutsche Telekom نماذج OpenAI وCodex لبناء ترجمة فورية داخل المكالمات الهاتفية عبر الشبكة نفسها دون الحاجة إلى تطبيق إضافي. وأُطلقت الخدمة في ديسمبر 2026.",
    "ai": true
+  },
+  {
+   "id": "f258e33b5eb5",
+   "company": "huggingface",
+   "kind": "blog",
+   "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+   "summary": "",
+   "url": "https://huggingface.co/blog/tokenizers-v1-release",
+   "image": "https://huggingface.co/blog/assets/tokenizers-v1-release/thumbnail.gif",
+   "published": "2026-12-16T00:00:00Z",
+   "found": "2026-12-16T15:41:59Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "8c4677a18131",
@@ -15507,25 +15522,6 @@
    "ar_detail": true,
    "ar_title": "6 طرق غير مألوفة لاستخدام ChatGPT",
    "ar_summary": "سألت OpenAI ستة أشخاص عن أكثر استخداماتهم غير المتوقعة لـ ChatGPT، من الأسلوب الشخصي إلى الأمور اليومية وإيقاف الاشتراكات العشوائية.",
-   "ai": true
-  },
-  {
-   "id": "2427bacb74a9",
-   "company": "huggingface",
-   "kind": "blog",
-   "title": "Build a Robot Pick-and-Place Simulation with SimReady Assets",
-   "summary": "",
-   "url": "https://huggingface.co/blog/nvidia/simready-assets-robot-pick-and-place",
-   "image": "https://cdn-uploads.huggingface.co/production/uploads/6abfe9e7d7cf09a9b38ef308/HFZWtQ2i9VN_agjeUw2HB.gif",
-   "published": "2026-11-13T18:00:39Z",
-   "found": "2026-11-13T18:08:45Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "بناء محاكاة روبوتية للالتقاط والوضع باستخدام أصول SimReady",
-   "ar_summary": "دليل عملي من NVIDIA على Hugging Face يوضح تركيب مشهد في Isaac Sim باستخدام ذراع UR17G وقابض Robotiq 2F-140 وعلبة مشروب، وتشغيل مهمة التقاط ووضع بأوامر يولّدها وكيل ذكي.",
    "ai": true
   }
  ]
