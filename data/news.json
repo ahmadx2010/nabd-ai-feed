@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T22:36:12Z",
+ "updated": "2026-12-16T23:13:34Z",
  "categories": [
   {
    "key": "big",
@@ -661,10 +661,14 @@
    "image": "https://replit.com/cdn-cgi/imagedelivery/3caXs657xcWBvFz04GwEnw/b3e0374a-5628-4a37-2738-dd8cd9758200/width=3840,quality=80,fit=scale-down,format=jpeg",
    "published": "2026-12-16T17:00:00Z",
    "found": "2026-12-16T22:36:12Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "وكلاء Replit السحابيون باتوا قادرين على مراجعة طلبات الدمج",
+   "ar_summary": "أطلقت Replit ميزة Code Review التي تتيح لوكلاء Cloud Agents مراجعة طلبات السحب على GitHub، بما فيها تلك المكتوبة خارج Replit. وإذا كان الوكيل هو من فتح الطلب فيمكنه إصلاح الملاحظات ودفع تعديل جديد.",
+   "ai": true
   },
   {
    "id": "f9197c944974",
