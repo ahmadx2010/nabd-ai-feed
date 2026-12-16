@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T15:41:59Z",
+ "updated": "2026-12-16T15:51:06Z",
  "categories": [
   {
    "key": "big",
@@ -441,6 +441,21 @@
    "ar_title": "سامسونج وKDDI تعمّقان شراكتهما لتطوير شبكات اليابان بالذكاء الاصطناعي",
    "ar_summary": "أعلنت سامسونج للإلكترونيات اتفاق شراكة استراتيجية مع KDDI لمواصلة تحديث شبكتها في اليابان وتسريع اعتماد قدرات AI-native RAN عبر منصة برمجية تدعم أحمال الذكاء الاصطناعي وتمهّد لشبكات 6G.",
    "ai": true
+  },
+  {
+   "id": "19e31c1d63ba",
+   "company": "huggingface",
+   "kind": "blog",
+   "title": "Hugging Face Memo Series",
+   "summary": "",
+   "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+   "image": "https://cdn-uploads.huggingface.co/production/uploads/69e4f82040d9346df5107200/n5Q0fFQLJjq-wA6Sfpd6g.png",
+   "published": "2026-12-16T12:20:44Z",
+   "found": "2026-12-16T15:51:06Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "8a68ebd654cb",
@@ -15504,24 +15519,6 @@
    "ar_detail": true,
    "ar_title": "نموذج Gemini 4 Hydrogen متاح الآن في GitHub Copilot",
    "ar_summary": "أعلنت GitHub إتاحة Gemini 4 Hydrogen، أحدث نماذج Flash من Google، بشكل عام في Copilot. صُمم للبرمجة الوكيلية السريعة واستخدام الأدوات وسير العمل متعدد الخطوات مع تحسّن في اتباع التعليمات.",
-   "ai": true
-  },
-  {
-   "id": "f71f0c8b7eba",
-   "company": "openai",
-   "kind": "video",
-   "title": "6 Underrated Ways to Use ChatGPT",
-   "summary": "We asked 6 people for their most underrated way to use ChatGPT. Their answers covered personal style, everyday logistics, and stopping random subscription charges. What’s yours?",
-   "url": "https://www.youtube.com/shorts/ErOVIC-MGVA",
-   "image": "https://i2.ytimg.com/vi/ErOVIC-MGVA/hqdefault.jpg",
-   "published": "2026-11-13T18:15:41Z",
-   "found": "2026-11-13T18:45:00Z",
-   "importance": 0,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "6 طرق غير مألوفة لاستخدام ChatGPT",
-   "ar_summary": "سألت OpenAI ستة أشخاص عن أكثر استخداماتهم غير المتوقعة لـ ChatGPT، من الأسلوب الشخصي إلى الأمور اليومية وإيقاف الاشتراكات العشوائية.",
    "ai": true
   }
  ]
