@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T16:00:17Z",
+ "updated": "2026-12-16T16:09:24Z",
  "categories": [
   {
    "key": "big",
@@ -403,6 +403,36 @@
    "ar_title": "الذكاء الاصطناعي المعزول عن الشبكات: متى يكون ضروريًا؟",
    "ar_summary": "تشرح Cohere مفهوم الذكاء الاصطناعي المعزول (air-gapped)، وفوائده الأمنية وحدوده، ومتطلبات تشغيله للأعباء الحساسة.",
    "ai": true
+  },
+  {
+   "id": "486cd75f8f63",
+   "company": "gemini",
+   "kind": "blog",
+   "title": "Advancing frontier cyber defense with Gemini Titanium",
+   "summary": "",
+   "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16-9.width-1300.png",
+   "published": "2026-12-16T16:00:35Z",
+   "found": "2026-12-16T16:09:24Z",
+   "importance": 2,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
+   "id": "49d14c1f92e5",
+   "company": "gemini",
+   "kind": "blog",
+   "title": "Advancing frontier cyber defense with Gemini Titanium",
+   "summary": "Gemini Titanium logo on a metallic blue background",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16.max-600x600.format-webp.webp",
+   "published": "2026-12-16T16:00:00Z",
+   "found": "2026-12-16T16:09:24Z",
+   "importance": 2,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "8ba0b5150a93",
@@ -15477,44 +15507,6 @@
    "ar_detail": true,
    "ar_title": "Google تعرض نتائج ميزة /teamwork في Antigravity لحل مسائل علمية وهندسية مفتوحة",
    "ar_summary": "كشفت Google Research عن نتائج أنظمة الوكلاء المتعددين في ميزة /teamwork من Antigravity، التي ساهمت بالتعاون مع خبراء بشريين في حل مسائل مفتوحة في الرياضيات والكيمياء وهندسة البرمجيات، وتتيح الأدوات الآن للباحثين.",
-   "ai": true
-  },
-  {
-   "id": "bc1ca702be31",
-   "company": "copilot",
-   "kind": "blog",
-   "title": "Upcoming deprecation of selected GitHub Copilot models in December",
-   "summary": "We will deprecate the following models across all GitHub Copilot experiences (including Copilot Chat, inline edits, ask and agent modes, and code completions) on December 14, 2026: Model Deprecation date… The post Upcoming deprecation of selected GitHub Copilot models in December appeared first on The GitHub Blog .",
-   "url": "https://github.blog/changelog/2026-11-13-upcoming-deprecation-of-selected-github-copilot-models-in-december",
-   "image": "https://github.blog/wp-content/uploads/2026/11/645867806-878ea927-48c9-4765-a896-4a5f3d7b8f2e.jpg",
-   "published": "2026-11-13T20:40:05Z",
-   "found": "2026-11-13T20:53:24Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "GitHub تعلن إيقاف عدد من النماذج في Copilot يوم 14 ديسمبر",
-   "ar_summary": "ستوقف GitHub نماذج محددة في جميع تجارب Copilot بتاريخ 14 ديسمبر 2026، مع استمرار Claude Haiku 4.5 للمشتركين الأفراد على الخطط السنوية.",
-   "ai": true
-  },
-  {
-   "id": "18a36c2817e7",
-   "company": "copilot",
-   "kind": "blog",
-   "title": "GitHub Enterprise Server support in the GitHub Copilot app",
-   "summary": "You can now bring your work on GitHub Enterprise Server (GHES) into the GitHub Copilot app. Add your GHES account to work with remote repositories, issues, and pull requests. This… The post GitHub Enterprise Server support in the GitHub Copilot app appeared first on The GitHub Blog .",
-   "url": "https://github.blog/changelog/2026-11-13-github-enterprise-server-support-in-the-github-copilot-app",
-   "image": "https://github.blog/wp-content/uploads/2026/11/ghes.jpeg",
-   "published": "2026-11-13T18:27:13Z",
-   "found": "2026-11-13T18:45:00Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "دعم GitHub Enterprise Server في تطبيق GitHub Copilot",
-   "ar_summary": "أصبح بإمكان المستخدمين إضافة حساب GitHub Enterprise Server إلى تطبيق GitHub Copilot للعمل مع المستودعات والمشكلات وطلبات الدمج. الميزة كانت تجريبية وأصبحت متاحة للجميع.",
    "ai": true
   }
  ]
