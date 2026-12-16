@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T18:00:31Z",
+ "updated": "2026-12-16T18:27:47Z",
  "categories": [
   {
    "key": "big",
@@ -801,6 +801,21 @@
    "ar_title": "تسميم السياق: لماذا تسوء محادثات الذكاء الاصطناعي وكيف تتعافى منها",
    "ar_summary": "تشرح Perplexity كيف يؤدي تفصيل خاطئ يدخل المحادثة إلى تكرار الخطأ في الإجابات اللاحقة، وتقدم نصائح للكشف عنه وتصحيحه والوقاية منه.",
    "ai": true,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
+   "id": "7a386841ab5d",
+   "company": "elevenlabs",
+   "kind": "blog",
+   "title": "After-hours answering guide: How to provide 24/7 customer support",
+   "summary": "Read the ElevenLabs after-hours answering guide to see how to take calls when your team is offline. Learn how AI receptionists keep customers covered 24/7",
+   "url": "https://elevenlabs.io/blog/after-hours-answering-guide",
+   "image": null,
+   "published": "2026-12-16T12:00:00Z",
+   "found": "2026-12-16T18:27:47Z",
+   "importance": 0,
+   "detail": true,
    "fetched": true,
    "img_tried": true
   },
@@ -15509,25 +15524,6 @@
    "ar_detail": true,
    "ar_title": "La Cousinade: موقع لتجمّع 63 من أبناء العمومة صُنع بواسطة ChatGPT",
    "ar_summary": "فيديو من OpenAI يروي قصة تجمّع عائلي ضم 63 من أبناء العمومة، تم إنشاء موقع الفعالية فيه باستخدام ChatGPT.",
-   "ai": true
-  },
-  {
-   "id": "03fbc9c3fea2",
-   "company": "apple",
-   "kind": "blog",
-   "title": "Apple launches research study to explore the use of AI for health",
-   "summary": "",
-   "url": "https://www.apple.com/newsroom/2026/11/apple-launches-research-study-to-explore-the-use-of-ai-for-health/",
-   "image": "https://www.apple.com/newsroom/images/2026/11/apple-launches-research-study-to-explore-the-use-of-ai-for-health/tile/Apple-Health-AI-Usage-Study-hero-lp.jpg.og.jpg?202611160118",
-   "published": "2026-11-16T01:18:33Z",
-   "found": "2026-11-16T01:29:08Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "آبل تطلق دراسة بحثية لاستكشاف استخدام الذكاء الاصطناعي في الصحة",
-   "ar_summary": "أعلنت آبل إطلاق «دراسة آبل لاستخدام الذكاء الاصطناعي الصحي» في الولايات المتحدة بالتعاون مع OpenEvidence، لفهم كيف يتفاعل الناس مع أدوات الذكاء الاصطناعي الصحية المحادثية ومدى ثقتهم بها.",
    "ai": true
   }
  ]
