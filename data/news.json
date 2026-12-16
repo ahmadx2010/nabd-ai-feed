@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T20:10:25Z",
+ "updated": "2026-12-16T20:18:38Z",
  "categories": [
   {
    "key": "big",
@@ -934,7 +934,9 @@
    "ar_detail": true,
    "ar_title": "Perplexity تطلق Guardian 1 Decider لاكتشاف التهديدات الأمنية",
    "ar_summary": "أطلقت Perplexity نموذج Guardian 1 Decider المخصص للأمن السيبراني، لاكتشاف حقن الأوامر والإجراءات المشبوهة والتصيد في كميات ضخمة من السجلات بسرعة وتكلفة منخفضة.",
-   "ai": true
+   "ai": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "2b95c6403f60",
