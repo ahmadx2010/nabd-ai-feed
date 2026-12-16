@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T06:41:13Z",
+ "updated": "2026-12-16T07:09:30Z",
  "categories": [
   {
    "key": "big",
@@ -452,10 +452,14 @@
    "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/tk5xqp3i5qj-MCP-guide-cover-v2-16x9.webp",
    "published": "2026-12-16T12:00:00Z",
    "found": "2026-12-16T06:32:06Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "دليل البدء مع ElevenLabs MCP لإنشاء الصوت والموسيقى من داخل Claude وChatGPT",
+   "ar_summary": "تشرح ElevenLabs كيفية ربط خادم MCP الخاص بها بمساعدات مثل Claude وChatGPT وCodex بتسجيل دخول واحد، لإنشاء تعليقات صوتية ومؤثرات وموسيقى ودبلجة مباشرة من المحادثة.",
+   "ai": true
   },
   {
    "id": "bd3f3d42e2e5",
@@ -470,7 +474,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "كيف استخدم xQc خادم ElevenLabs MCP لإضافة أصوات ومؤثرات وموسيقى إلى ألعابه",
+   "ar_summary": "تعرض ElevenLabs كيف أضاف الستريمر xQc راوياً ومؤثرات صوتية وموسيقى متصاعدة إلى ألعاب بناها مباشرة مع وكلاء ذكاء اصطناعي عبر ElevenLabs MCP.",
+   "ai": true
   },
   {
    "id": "d91a2acc4902",
