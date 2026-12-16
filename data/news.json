@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T21:59:23Z",
+ "updated": "2026-12-16T22:17:34Z",
  "categories": [
   {
    "key": "big",
@@ -396,6 +396,36 @@
    "published": "2026-12-17T17:49:00Z",
    "found": "2026-12-16T21:50:14Z",
    "importance": 2,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
+   "id": "b6d3d5247cd1",
+   "company": "notion",
+   "kind": "blog",
+   "title": "December 16, 2026 – Now in beta: Custom Blocks",
+   "summary": "Build the data visualizations and interactive tools you’ve always wanted in Notion. Or make something just for fun.",
+   "url": "https://www.notion.com/releases/2026-12-16",
+   "image": "https://images.ctfassets.net/spoqsaf9291f/1Ww9Cjr8BoZyxKBcMSPYVF/5b60fd85ef3927b4ffc17a44bbd4416c/Releases_Page_Cover_Custom_Blocks_Modal_Gallery.png",
+   "published": "2026-12-16T22:17:34Z",
+   "found": "2026-12-16T22:17:34Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
+   "id": "8dcbd0184e43",
+   "company": "copilot",
+   "kind": "blog",
+   "title": "GitHub CLI: Expiring tokens by default for new sign-ins",
+   "summary": "Starting with GitHub CLI 2.108, when you sign in with gh auth login through the OAuth device flow in your browser, GitHub CLI will request short-lived OAuth access tokens by default. Since October, y… The post GitHub CLI: Expiring tokens by default for new sign-ins appeared first on The GitHub Blog .",
+   "url": "https://blog.github.com/changelog/2026-12-16-github-cli-expiring-tokens-by-default-for-new-logins-ga/",
+   "image": "https://blog.github.com/media/changelog/github-cli-expiring-tokens-by-default-for-new-logins-ga/social.jpg",
+   "published": "2026-12-16T21:58:26Z",
+   "found": "2026-12-16T22:17:34Z",
+   "importance": 0,
    "detail": true,
    "fetched": true,
    "img_tried": true
@@ -15482,44 +15512,6 @@
    "ar_detail": true,
    "ar_title": "ميزات جديدة في «اسأل خرائط» من Google لتسهيل السفر والتحضير للعطلات",
    "ar_summary": "أطلقت Google ميزات جديدة في Ask Maps على Google Maps تتيح إنشاء مسارات رحلات مفصلة، والبحث عن مواعيد خدمات محلية، والبحث في القوائم المحفوظة. تتوفر الميزات اليوم على أندرويد وiOS في أكثر من 200 منطقة.",
-   "ai": true
-  },
-  {
-   "id": "d1737df71af8",
-   "company": "elevenlabs",
-   "kind": "blog",
-   "title": "The Year of More: $200,000 for what you create next",
-   "summary": "The new ElevenCreative competition rewards work that brings voice, sound, image, and video together.",
-   "url": "https://elevenlabs.io/blog/the-year-of-more",
-   "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/k31pmekoew-Minimal-Chair-%E2%80%94-1_1--feed---in-app-notification--1080x1080.webp",
-   "published": "2026-11-16T12:00:00Z",
-   "found": "2026-11-16T15:12:59Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "ElevenLabs تطلق مسابقة «Year of More» بجوائز 200 ألف دولار",
-   "ar_summary": "أطلقت ElevenLabs مسابقة ElevenCreative بجوائز إجمالية 200 ألف دولار تكافئ أعمالًا تجمع الصوت والصورة والفيديو، وتُعلن الجائزة الكبرى 50 ألف دولار في 1 ديسمبر 2026.",
-   "ai": true
-  },
-  {
-   "id": "acd9d81f8120",
-   "company": "elevenlabs",
-   "kind": "blog",
-   "title": "Autotorino automates dealership calls with ElevenAgents",
-   "summary": "Automated call handling more than doubled call volume capacity across the dealer network by using ElevenLabs.",
-   "url": "https://elevenlabs.io/blog/autotorino-agents",
-   "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/m67i5st2gwp-Autotorino--1-.webp",
-   "published": "2026-11-16T12:00:00Z",
-   "found": "2026-11-16T16:44:48Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "Autotorino تؤتمت مكالمات وكالات السيارات باستخدام ElevenAgents",
-   "ar_summary": "اعتمدت مجموعة Autotorino الإيطالية لوكالات السيارات على وكيل صوتي مبني على ElevenAgents من ElevenLabs، فضاعفت أكثر من مرة قدرة شبكتها على استيعاب المكالمات.",
    "ai": true
   }
  ]
