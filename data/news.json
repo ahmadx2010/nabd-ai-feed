@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T21:50:14Z",
+ "updated": "2026-12-16T21:59:23Z",
  "categories": [
   {
    "key": "big",
@@ -396,6 +396,36 @@
    "published": "2026-12-17T17:49:00Z",
    "found": "2026-12-16T21:50:14Z",
    "importance": 2,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
+   "id": "1ba6720a6c94",
+   "company": "google",
+   "kind": "blog",
+   "title": "Building planetary resilience against disease outbreaks",
+   "summary": "Earth AI",
+   "url": "https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/",
+   "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/OutbreakResilienceFigure1-GoogleEarthAIHero.gif",
+   "published": "2026-12-16T21:50:44Z",
+   "found": "2026-12-16T21:59:23Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
+   "id": "691d655c9e41",
+   "company": "amazon",
+   "kind": "blog",
+   "title": "Trusting the bytes: Automated formal verification at the machine code level",
+   "summary": "LLMs are transforming formal verification into a tool that can validate code quickly and at scale, at both programming-language and machine level.",
+   "url": "https://www.amazon.science/blog/trusting-the-bytes-automated-formal-verification-at-the-machine-code-level",
+   "image": "https://cdn.amazon.science/dims4/default/ef5b8ec/2147483647/strip/true/crop/2752x1445+0+52/resize/1200x630!/quality/90/?url=https%3A%2F%2Famzn-science-production-science.s3.us-east-1.amazonaws.com%2Fscience%2F70%2F77%2F93728aa44930b5bce5b3608214e5%2Fkeccak-batching-16x9.png",
+   "published": "2026-12-16T21:39:50Z",
+   "found": "2026-12-16T21:59:23Z",
+   "importance": 0,
    "detail": true,
    "fetched": true,
    "img_tried": true
@@ -15491,44 +15521,6 @@
    "ar_title": "Autotorino تؤتمت مكالمات وكالات السيارات باستخدام ElevenAgents",
    "ar_summary": "اعتمدت مجموعة Autotorino الإيطالية لوكالات السيارات على وكيل صوتي مبني على ElevenAgents من ElevenLabs، فضاعفت أكثر من مرة قدرة شبكتها على استيعاب المكالمات.",
    "ai": true
-  },
-  {
-   "id": "f891bd93f3d2",
-   "company": "openai",
-   "kind": "blog",
-   "title": "Science at the Frontier: How scientists use ChatGPT",
-   "summary": "Explore how more than 1,800 scientists use ChatGPT in research. See findings on daily workflows, reported productivity, and expectations for discovery.",
-   "url": "https://openai.com/index/science-at-the-frontier",
-   "image": null,
-   "published": "2026-11-16T12:00:00Z",
-   "found": "2026-11-16T17:30:47Z",
-   "importance": 1,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "العلم في الطليعة: كيف يستخدم العلماء ChatGPT",
-   "ar_summary": "تستعرض OpenAI نتائج دراسة شملت أكثر من 1800 عالم يستخدمون ChatGPT في أبحاثهم، وتشمل سير العمل اليومي والإنتاجية المُبلَّغ عنها وتوقعاتهم للاكتشافات العلمية.",
-   "ai": true
-  },
-  {
-   "id": "35f68b36f748",
-   "company": "perplexity",
-   "kind": "blog",
-   "title": "Introducing Perplexity's Monitor API",
-   "summary": "Perplexity's Monitor API lets developers track web developments at scale with plain-language monitors that send relevant updates to a webhook.",
-   "url": "https://www.perplexity.ai/hub/blog/introducing-perplexitys-monitor-api",
-   "image": null,
-   "published": "2026-11-16T12:00:00Z",
-   "found": "2026-11-16T19:12:44Z",
-   "importance": 1,
-   "via": "claude",
-   "detail": true,
-   "ar_detail": true,
-   "ar_title": "Perplexity تطلق Monitor API لمراقبة الويب تلقائيًا",
-   "ar_summary": "أطلقت Perplexity واجهة Monitor API التي تتيح للمطورين تتبع مستجدات الويب عبر مراقبات تُعرَّف بلغة طبيعية وترسل التحديثات المهمة إلى webhook.",
-   "ai": true,
-   "fetched": true,
-   "img_tried": true
   }
  ]
 }
