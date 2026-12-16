@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T10:48:06Z",
+ "updated": "2026-12-16T10:58:15Z",
  "categories": [
   {
    "key": "big",
@@ -490,10 +490,14 @@
    "image": "https://i4.ytimg.com/vi/gDcIGyv1BKI/hqdefault.jpg",
    "published": "2026-12-16T10:28:33Z",
    "found": "2026-12-16T10:48:06Z",
-   "importance": 2,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "إثبات إمكانية الذاكرة الكمومية السلبية ثلاثية الأبعاد باستخدام Gemini 4 وLean",
+   "ar_summary": "استخدم البروفيسور باتريك هايدن من ستانفورد، الباحث الزائر في Google DeepMind، نماذج Gemini داخل Google Antigravity لإكمال الحلقة الأخيرة في إثبات إمكانية الذاكرة الكمومية السلبية ثلاثية الأبعاد، وذلك خلال ستة أسابيع فقط.",
+   "ai": true
   },
   {
    "id": "6297511a237e",
@@ -508,7 +512,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "Lovable تُكمل أول عرض شراء أسهم للموظفين",
+   "ar_summary": "أعلنت Lovable إتمام أول عرض شراء (tender offer) لأسهمها، حيث زاد المستثمرون الحاليون حصصهم وتمكن الموظفون الحاليون والسابقون من بيع جزء من أسهمهم المستحقة بسعر الجولة C.",
+   "ai": true
   },
   {
    "id": "12a79c0f586a",
@@ -675,7 +683,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "كيف تحوّل Deutsche Telekom المكالمات إلى تواصل حقيقي بترجمة فورية بنماذج OpenAI",
+   "ar_summary": "تستخدم Deutsche Telekom نماذج OpenAI وCodex لبناء ترجمة فورية داخل المكالمات الهاتفية عبر الشبكة نفسها دون الحاجة إلى تطبيق إضافي. وأُطلقت الخدمة في ديسمبر 2026.",
+   "ai": true
   },
   {
    "id": "8c4677a18131",
