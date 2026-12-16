@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T18:36:54Z",
+ "updated": "2026-12-16T18:37:50Z",
  "categories": [
   {
    "key": "big",
@@ -398,7 +398,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "تعديل المسارات الصوتية وتمديد المقاطع في Lyria 4 (الحلقة 2)",
+   "ar_summary": "في الحلقة الثانية من سلسلة «How to with Lyria 4» يشرح فريق Google DeepMind كيفية تعديل المسارات الصوتية المنفصلة وتمديد الترتيبات وإكمال الأجزاء الصوتية دون إفساد المزيج.",
+   "ai": true
   },
   {
    "id": "7e836c26e525",
@@ -832,7 +836,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "دليل ElevenLabs للرد الآلي خارج أوقات الدوام: دعم العملاء على مدار الساعة",
+   "ar_summary": "يشرح دليل من ElevenLabs كيف تستطيع الشركات استخدام موظفي استقبال بالذكاء الاصطناعي للرد على المكالمات خارج الدوام وحجز المواعيد وتوجيه الحالات المعقدة إلى الموظفين.",
+   "ai": true
   },
   {
    "id": "2b95c6403f60",
@@ -1132,7 +1140,11 @@
    "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "Together AI تعرض تقطير المعرفة متعدد المعلّمين (MOPD) على نموذج Qwen3.8-27B",
+   "ar_summary": "طبّقت Together AI طريقة التقطير متعدد المعلّمين على Qwen3.8-27B، فدمجت ثلاثة خبراء مدرَّبين بـ GRPO في نموذج طالب واحد يقترب أداؤه من كل خبير بفارق 1.5 نقطة، بتكلفة نحو 122 دولارًا من وقت GPU.",
+   "ai": true
   },
   {
    "id": "8c4677a18131",
