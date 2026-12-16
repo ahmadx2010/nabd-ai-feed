@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T14:46:46Z",
+ "updated": "2026-12-16T15:05:13Z",
  "categories": [
   {
    "key": "big",
@@ -403,6 +403,21 @@
    "ar_title": "الذكاء الاصطناعي المعزول عن الشبكات: متى يكون ضروريًا؟",
    "ar_summary": "تشرح Cohere مفهوم الذكاء الاصطناعي المعزول (air-gapped)، وفوائده الأمنية وحدوده، ومتطلبات تشغيله للأعباء الحساسة.",
    "ai": true
+  },
+  {
+   "id": "8ba0b5150a93",
+   "company": "copilot",
+   "kind": "blog",
+   "title": "Download GitHub Enterprise Server licenses with the REST API",
+   "summary": "GitHub Enterprise owners can now download the latest metered GitHub Enterprise Server license through the REST API. This lets you automate license retrieval without visiting the website or supplying… The post Download GitHub Enterprise Server licenses with the REST API appeared first on The GitHub Blog .",
+   "url": "https://blog.github.com/changelog/2026-12-16-ghes-metered-license-apis-ga/",
+   "image": "https://blog.github.com/changelog-social/new-releases.jpg",
+   "published": "2026-12-16T14:49:35Z",
+   "found": "2026-12-16T15:05:13Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "ea76bd6067d7",
@@ -15503,25 +15518,6 @@
    "ar_detail": true,
    "ar_title": "بناء محاكاة روبوتية للالتقاط والوضع باستخدام أصول SimReady",
    "ar_summary": "دليل عملي من NVIDIA على Hugging Face يوضح تركيب مشهد في Isaac Sim باستخدام ذراع UR17G وقابض Robotiq 2F-140 وعلبة مشروب، وتشغيل مهمة التقاط ووضع بأوامر يولّدها وكيل ذكي.",
-   "ai": true
-  },
-  {
-   "id": "8400bdfe1e2a",
-   "company": "huggingface",
-   "kind": "blog",
-   "title": "XYBench: Helping with the problem behind the question",
-   "summary": "",
-   "url": "https://huggingface.co/blog/allenai/xybench",
-   "image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/aOWdQgZ8ioJcx9Eii4iob.png",
-   "published": "2026-11-13T17:02:35Z",
-   "found": "2026-11-13T17:04:02Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "XYBench: مساعدة المستخدم على حل المشكلة الكامنة وراء سؤاله",
-   "ar_summary": "أطلق معهد Allen AI مع باحثين من Carnegie Mellon وNVIDIA وJohns Hopkins معيار XYBench الذي يضم أكثر من 8 آلاف سؤال لقياس قدرة المساعدات الذكية على كشف المفاهيم الخاطئة في طلبات المستخدمين. وأظهرت النتائج أن النماذج الخمسة المختبَرة تميل للبقاء ضمن النهج الخاطئ الأصلي.",
    "ai": true
   }
  ]

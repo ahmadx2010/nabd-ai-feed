@@ -1,0 +1,3 @@
+{
+ "body": "GitHub Enterprise owners can now download the latest metered GitHub Enterprise Server license through the REST API. This lets you automate license retrieval without visiting the website or supplying a license reference.\n\nEnterprise owners, billing managers, and users granted the custom enterprise billing-read or billing-write permission can use the endpoint on github.com and ghe.com. The API downloads the existing license file; it does not create or renew a license.\n\nLearn more about downloading your GitHub Enterprise Server license and the REST API endpoints for licensing .\n\nThe post Download GitHub Enterprise Server licenses with the REST API appeared first on The GitHub Blog ."
+}
