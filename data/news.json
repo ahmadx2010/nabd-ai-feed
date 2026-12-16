@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T10:58:15Z",
+ "updated": "2026-12-16T12:01:27Z",
  "categories": [
   {
    "key": "big",
@@ -479,6 +479,21 @@
    "ar_title": "كيف استخدم xQc خادم ElevenLabs MCP لإضافة أصوات ومؤثرات وموسيقى إلى ألعابه",
    "ar_summary": "تعرض ElevenLabs كيف أضاف الستريمر xQc راوياً ومؤثرات صوتية وموسيقى متصاعدة إلى ألعاب بناها مباشرة مع وكلاء ذكاء اصطناعي عبر ElevenLabs MCP.",
    "ai": true
+  },
+  {
+   "id": "2b95c6403f60",
+   "company": "copilot",
+   "kind": "blog",
+   "title": "Weekly scheduled AI scans for repositories",
+   "summary": "You can now schedule AI Scan for repositories to run weekly on the default branch, so you can keep scans running without manually starting each one. Weekly scans can be enabled in repository settings… The post Weekly scheduled AI scans for repositories appeared first on The GitHub Blog .",
+   "url": "https://blog.github.com/changelog/2026-12-16-code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview/",
+   "image": "https://blog.github.com/media/changelog/code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview/weekly-scan-status-social.png",
+   "published": "2026-12-16T11:50:25Z",
+   "found": "2026-12-16T12:01:27Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "2f325878adb4",
@@ -15507,24 +15522,6 @@
    "ar_detail": true,
    "ar_title": "كيف تستخدم Mozilla نموذج GPT-6 Cyber لاكتشاف ثغرات Firefox وإصلاحها",
    "ar_summary": "يناقش برايان غرينستيد من Mozilla مع كلينت غيبلر من OpenAI كيف تستخدم الفرق وكلاء الذكاء الاصطناعي لتعزيز أمان Firefox. وتشير Mozilla إلى زيادة تقارب 8 أضعاف في اكتشاف الثغرات وإصلاحها بين 2025 و2026.",
-   "ai": true
-  },
-  {
-   "id": "7434f622c930",
-   "company": "langchain",
-   "kind": "blog",
-   "title": "Series C",
-   "summary": "",
-   "url": "https://blog.langchain.com/blog/series-c",
-   "image": null,
-   "published": "2026-11-13T15:59:13Z",
-   "found": "2026-11-13T15:59:13Z",
-   "importance": 1,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "LangChain تعلن عن جولة التمويل Series C",
-   "ar_summary": "نشرت LangChain إعلاناً عن جولة تمويل من الفئة C. لم يتوفر نص المقال لمعرفة التفاصيل.",
    "ai": true
   }
  ]
