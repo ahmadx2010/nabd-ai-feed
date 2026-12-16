@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T02:24:10Z",
+ "updated": "2026-12-16T02:33:17Z",
  "categories": [
   {
    "key": "big",
@@ -403,6 +403,21 @@
    "ar_title": "الذكاء الاصطناعي المعزول عن الشبكات: متى يكون ضروريًا؟",
    "ar_summary": "تشرح Cohere مفهوم الذكاء الاصطناعي المعزول (air-gapped)، وفوائده الأمنية وحدوده، ومتطلبات تشغيله للأعباء الحساسة.",
    "ai": true
+  },
+  {
+   "id": "39f50b944522",
+   "company": "copilot",
+   "kind": "blog",
+   "title": "Secret scanning adds detectors for Datadog and Siemens",
+   "summary": "Secret scanning now alerts you when it detects Datadog v2 application keys or Siemens code tokens in your repositories. The post Secret scanning adds detectors for Datadog and Siemens appeared first on The GitHub Blog .",
+   "url": "https://blog.github.com/changelog/2026-12-15-new-secret-scanning-alerts-for-datadog-and-siemens-ga/",
+   "image": "https://blog.github.com/changelog-social/improvements.jpg",
+   "published": "2026-12-16T02:20:04Z",
+   "found": "2026-12-16T02:33:17Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "8d580650b007",
@@ -15502,24 +15517,6 @@
    "ar_detail": true,
    "ar_title": "صانع الألعاب بالذكاء الاصطناعي مقابل محرك الألعاب: ما الذي يجب معرفته قبل الاختيار",
    "ar_summary": "مقارنة من Manus بين أدوات صنع الألعاب بالذكاء الاصطناعي ومحركات الألعاب من حيث سهولة الاستخدام والتحكم الإبداعي والتكلفة.",
-   "ai": true
-  },
-  {
-   "id": "d1318183fe17",
-   "company": "openai",
-   "kind": "blog",
-   "title": "Shield helps technicians hand off legacy portal work with OpenAI",
-   "summary": "Shield uses OpenAI to help IT technicians hand off work in legacy portals. Its Forge agents navigate systems so technicians can focus on issues needing their judgment.",
-   "url": "https://openai.com/business/customer-stories/shield",
-   "image": null,
-   "published": "2026-11-13T08:00:00Z",
-   "found": "2026-11-14T00:25:09Z",
-   "importance": 0,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "Shield تستعين بـ OpenAI لتسليم أعمال البوابات القديمة لوكلاء ذكيين",
-   "ar_summary": "تستخدم شركة Shield تقنيات OpenAI لمساعدة فنيي تقنية المعلومات على تفويض العمل في البوابات القديمة. يتنقل وكلاء Forge داخل هذه الأنظمة ليتفرغ الفنيون للمشكلات التي تتطلب حكمهم الشخصي.",
    "ai": true
   }
  ]
