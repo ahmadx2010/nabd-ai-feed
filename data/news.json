@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T17:14:27Z",
+ "updated": "2026-12-16T17:50:47Z",
  "categories": [
   {
    "key": "big",
@@ -403,6 +403,21 @@
    "ar_title": "الذكاء الاصطناعي المعزول عن الشبكات: متى يكون ضروريًا؟",
    "ar_summary": "تشرح Cohere مفهوم الذكاء الاصطناعي المعزول (air-gapped)، وفوائده الأمنية وحدوده، ومتطلبات تشغيله للأعباء الحساسة.",
    "ai": true
+  },
+  {
+   "id": "f3c823453d69",
+   "company": "copilot",
+   "kind": "blog",
+   "title": "How to use evals to make GitHub Copilot more effective",
+   "summary": "This step-by-step guide will help you make and improve the skills you use every day. The post How to use evals to make GitHub Copilot more effective appeared first on The GitHub Blog .",
+   "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
+   "image": "https://blog.github.com/media/blog/how-to-use-evals-to-make-github-copilot-more-effective/header.png",
+   "published": "2026-12-16T17:31:44Z",
+   "found": "2026-12-16T17:50:47Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "f9197c944974",
@@ -15511,25 +15526,6 @@
    "ar_detail": true,
    "ar_title": "شراكة بقيمة مليون جنيه بين The King's Trust وOpenAI لتعليم الشباب مهارات الذكاء الاصطناعي",
    "ar_summary": "أطلقت The King's Trust وOpenAI شراكة بقيمة مليون جنيه إسترليني لمساعدة ما يصل إلى 25 ألف شاب في المملكة المتحدة على اكتساب مهارات عملية في الذكاء الاصطناعي للعمل.",
-   "ai": true
-  },
-  {
-   "id": "30fd866bdc3e",
-   "company": "together",
-   "kind": "blog",
-   "title": "How we make Together AI easy for coding agents to use",
-   "summary": "We built agent evals to test how effective coding agents are at using Together AI. Small fixes to our docs, skills, and API errors lifted task completion rate from 75% to 97%.",
-   "url": "https://www.together.ai/blog/how-we-make-it-easy-for-agents-to-use-together-ai",
-   "image": "https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/6afa9c16b3022b51465a4929_how-we-make-it-easy-for-agents-to-use-together-ai.png",
-   "published": "2026-11-16T00:00:00Z",
-   "found": "2026-11-16T16:44:48Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "كيف جعلت Together AI منصتها أسهل في الاستخدام لوكلاء البرمجة",
-   "ar_summary": "بنت Together AI اختبارات تقيس مدى كفاءة وكلاء البرمجة في استخدام منصتها، وبتعديلات صغيرة على الوثائق والمهارات ورسائل الأخطاء ارتفع معدل إنجاز المهام من 75% إلى 97%.",
    "ai": true
   }
  ]
