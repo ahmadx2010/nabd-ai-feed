@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T22:45:10Z",
+ "updated": "2026-12-16T02:24:10Z",
  "categories": [
   {
    "key": "big",
@@ -403,6 +403,21 @@
    "ar_title": "الذكاء الاصطناعي المعزول عن الشبكات: متى يكون ضروريًا؟",
    "ar_summary": "تشرح Cohere مفهوم الذكاء الاصطناعي المعزول (air-gapped)، وفوائده الأمنية وحدوده، ومتطلبات تشغيله للأعباء الحساسة.",
    "ai": true
+  },
+  {
+   "id": "8d580650b007",
+   "company": "copilot",
+   "kind": "blog",
+   "title": "On-demand secret scanning expands to VS Code Chat",
+   "summary": "On-demand secret scanning now extends to VS Code Chat’s Copilot harness sessions, alongside existing support in Copilot CLI, the Copilot app, and supported Copilot SDK integrations. It remains opt-in… The post On-demand secret scanning expands to VS Code Chat appeared first on The GitHub Blog .",
+   "url": "https://blog.github.com/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat/",
+   "image": "https://blog.github.com/changelog-social/new-releases.jpg",
+   "published": "2026-12-16T02:12:13Z",
+   "found": "2026-12-16T02:24:10Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "8c4677a18131",
@@ -15505,24 +15520,6 @@
    "ar_detail": true,
    "ar_title": "Shield تستعين بـ OpenAI لتسليم أعمال البوابات القديمة لوكلاء ذكيين",
    "ar_summary": "تستخدم شركة Shield تقنيات OpenAI لمساعدة فنيي تقنية المعلومات على تفويض العمل في البوابات القديمة. يتنقل وكلاء Forge داخل هذه الأنظمة ليتفرغ الفنيون للمشكلات التي تتطلب حكمهم الشخصي.",
-   "ai": true
-  },
-  {
-   "id": "ebd9eb949639",
-   "company": "openai",
-   "kind": "blog",
-   "title": "Our first phase of embedded assessments",
-   "summary": "OpenAI begins embedded assessments with Apollo Research, METR, and Transluce, and Goodfire to independently evaluate model alignment, safeguards, and monitoring systems.",
-   "url": "https://openai.com/index/our-first-phase-of-embedded-assessments",
-   "image": null,
-   "published": "2026-11-13T08:00:00Z",
-   "found": "2026-11-16T17:03:29Z",
-   "importance": 1,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "المرحلة الأولى من التقييمات المدمجة في OpenAI",
-   "ar_summary": "تبدأ OpenAI تقييمات مدمجة مع Apollo Research وMETR وTransluce وGoodfire لتقييم توافق النماذج وإجراءات الحماية وأنظمة المراقبة بشكل مستقل.",
    "ai": true
   }
  ]
