@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T17:06:31Z",
+ "updated": "2026-12-16T17:14:27Z",
  "categories": [
   {
    "key": "big",
@@ -741,7 +741,9 @@
    "ar_detail": true,
    "ar_title": "Perplexity تكشف Hydra: فرق وكلاء ذكاء اصطناعي مدرَّبة بالتعلم المعزز للبحث",
    "ar_summary": "أعلنت Perplexity نظام Hydra الذي يدرّب فرقًا من وكلاء النماذج اللغوية بالتعلم المعزز لإجراء بحث مفتوح على الويب، وحقق أداءً يعادل Claude Opus 5.5 بأقل من خُمس التكلفة.",
-   "ai": true
+   "ai": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "ee93f112023d",
@@ -759,7 +761,9 @@
    "ar_detail": true,
    "ar_title": "Perplexity تدمج CrowdStrike Falcon لزيادة رؤية الأمان في بيئات الوكلاء",
    "ar_summary": "أصبح بإمكان عملاء Perplexity Computer من المؤسسات تشغيل حساس CrowdStrike Falcon داخل بيئات عزل الوكلاء وإرسال البيانات إلى لوحتهم الخاصة.",
-   "ai": true
+   "ai": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "2b95c6403f60",
