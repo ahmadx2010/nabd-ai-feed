@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T15:05:13Z",
+ "updated": "2026-12-16T15:33:34Z",
  "categories": [
   {
    "key": "big",
@@ -417,7 +417,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "تنزيل تراخيص GitHub Enterprise Server عبر واجهة REST API",
+   "ar_summary": "أصبح بإمكان مالكي GitHub Enterprise تنزيل أحدث ترخيص مقيس لـ GitHub Enterprise Server عبر واجهة REST API. يتيح ذلك أتمتة الحصول على التراخيص دون زيارة الموقع.",
+   "ai": true
   },
   {
    "id": "ea76bd6067d7",
@@ -524,10 +528,14 @@
    "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/qiw9c7fujcb-ElevenLabs_IHMSecondary1_PartnerProgram_linkedin_1200x628.webp",
    "published": "2026-12-16T12:00:00Z",
    "found": "2026-12-16T14:46:46Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "iHeartMedia تترجم بودكاستاتها الإنجليزية إلى العربية باستخدام ElevenLabs",
+   "ar_summary": "تستخدم iHeartMedia تقنيتي الدبلجة واستنساخ الصوت من ElevenLabs لترجمة أشهر برامجها الإنجليزية إلى العربية الفصحى ضمن أكبر شبكة بودكاست عربية مقرها الدوحة.",
+   "ai": true
   },
   {
    "id": "2b95c6403f60",
