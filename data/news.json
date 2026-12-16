@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T19:59:51Z",
+ "updated": "2026-12-16T20:09:02Z",
  "categories": [
   {
    "key": "big",
@@ -403,6 +403,36 @@
    "ar_title": "Cohere: كيف يكشف تحليل «الاستثناءات» عن وفورات حقيقية في وقت الموظفين عند أتمتة سير العمل",
    "ar_summary": "تشرح Cohere أن الاكتفاء بمعدل الأتمتة قد يعطي صورة مبالغًا فيها عن الوقت الذي وفّره الذكاء الاصطناعي، وتقترح التركيز على الحالات الاستثنائية التي تحتاج تدخلًا بشريًا لقياس المكاسب الفعلية.",
    "ai": true
+  },
+  {
+   "id": "1b0d3f6ab7d7",
+   "company": "gemini",
+   "kind": "blog",
+   "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+   "summary": "",
+   "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-live-duplex-1-and-gemini-live-1-bundle.width-1300_xoCI79j.png",
+   "published": "2026-12-16T20:03:38Z",
+   "found": "2026-12-16T20:09:02Z",
+   "importance": 2,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
+   "id": "05865f2fd7b5",
+   "company": "gemini",
+   "kind": "blog",
+   "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+   "summary": "a text card reading \"Gemini Live 1 & Gemini Live Duplex 1\"",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-live-duplex-1-and-gemini.max-600x600.format-webp_jw3bj7r.webp",
+   "published": "2026-12-16T20:00:00Z",
+   "found": "2026-12-16T20:09:02Z",
+   "importance": 2,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "4015b3cb56ff",
@@ -15494,43 +15524,6 @@
    "ar_detail": true,
    "ar_title": "كيف ترفع Revolut سقف طموحها دون خفض معايير الجودة",
    "ar_summary": "تستخدم Revolut نماذج OpenAI وCodex لتقليص وقت البرمجة بنسبة 30 إلى 60%، وتوسيع نطاق التحقيق في الجرائم المالية، والابتكار دون المساس بالأمان.",
-   "ai": true
-  },
-  {
-   "id": "91e58e2ea930",
-   "company": "openai",
-   "kind": "blog",
-   "title": "LVMH’s Media Division announces strategic partnership with OpenAI",
-   "summary": "LVMH’s Media Division and OpenAI announce a partnership to support journalism with AI and make its publications more accessible through ChatGPT.",
-   "url": "https://openai.com/index/lvmh-media-division-partnership",
-   "image": null,
-   "published": "2026-11-16T09:00:00Z",
-   "found": "2026-11-16T10:01:13Z",
-   "importance": 1,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "قسم الإعلام في LVMH يعلن شراكة استراتيجية مع OpenAI",
-   "ar_summary": "أعلن قسم الإعلام في مجموعة LVMH وشركة OpenAI عن شراكة لدعم الصحافة باستخدام الذكاء الاصطناعي، وجعل منشورات القسم أكثر سهولة في الوصول عبر ChatGPT.",
-   "ai": true
-  },
-  {
-   "id": "d1b03aef750d",
-   "company": "meta",
-   "kind": "blog",
-   "title": "94% of Singapore Small Business Owners Surveyed Say More AI Guidance Is Needed",
-   "summary": "More than 180 small businesses, heartland merchants and creator-entrepreneurs joined Meta Upskill Day 2026 in Singapore, part of Meta's Small Business Growth Academy, with Senior Minister of State Low Yen Ling attending as Guest of Honour. The post 94% of Singapore Small Business Owners Surveyed Say More AI Guidance Is Needed appeared first on Meta Newsroom .",
-   "url": "https://about.fb.com/news/2026/11/94-of-singapore-small-business-owners-surveyed-say-more-ai-guidance-is-needed/",
-   "image": "https://about.fb.com/wp-content/uploads/2026/11/WOL_1057.jpg?w=960",
-   "published": "2026-11-16T06:25:27Z",
-   "found": "2026-11-16T06:49:12Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "ميتا: 94% من أصحاب الأعمال الصغيرة في سنغافورة يحتاجون إلى مزيد من الإرشاد حول الذكاء الاصطناعي",
-   "ar_summary": "نظّمت ميتا «يوم المهارات 2026» في سنغافورة بمشاركة أكثر من 180 شركة صغيرة ورائد أعمال، ضمن أكاديمية نمو الأعمال الصغيرة. وأظهر استطلاع لـ YouGov أن 94% من أصحاب الأعمال يرون حاجتهم إلى إرشاد أكبر للاستفادة من الذكاء الاصطناعي.",
    "ai": true
   }
  ]
