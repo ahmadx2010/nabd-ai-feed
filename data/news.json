@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T22:17:34Z",
+ "updated": "2026-12-16T22:28:07Z",
  "categories": [
   {
    "key": "big",
@@ -398,7 +398,11 @@
    "importance": 2,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "Cohere تطلق North Code: منصة برمجة سيادية بالذكاء الاصطناعي للمؤسسات",
+   "ar_summary": "أعلنت Cohere عن North Code، منصة برمجة آمنة للمؤسسات تجمع وكلاء البرمجة ومراجعة أمنية اختيارية لكل طلب دمج وحوكمة مركزية، مع إمكانية النشر على بنية تحتية تتحكم بها الشركة.",
+   "ai": true
   },
   {
    "id": "b6d3d5247cd1",
@@ -410,10 +414,14 @@
    "image": "https://images.ctfassets.net/spoqsaf9291f/1Ww9Cjr8BoZyxKBcMSPYVF/5b60fd85ef3927b4ffc17a44bbd4416c/Releases_Page_Cover_Custom_Blocks_Modal_Gallery.png",
    "published": "2026-12-16T22:17:34Z",
    "found": "2026-12-16T22:17:34Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "Notion تطلق «الكتل المخصصة» (Custom Blocks) بنسخة تجريبية",
+   "ar_summary": "أطلقت Notion ميزة Custom Blocks بنسخة بيتا، تتيح بناء تصورات بيانات وأدوات تفاعلية مبنية على بيانات Notion باستخدام وكيل Notion أو أي وكيل برمجة.",
+   "ai": true
   },
   {
    "id": "8dcbd0184e43",
@@ -425,10 +433,14 @@
    "image": "https://blog.github.com/media/changelog/github-cli-expiring-tokens-by-default-for-new-logins-ga/social.jpg",
    "published": "2026-12-16T21:58:26Z",
    "found": "2026-12-16T22:17:34Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "GitHub CLI: رموز دخول منتهية الصلاحية افتراضيًا لتسجيلات الدخول الجديدة",
+   "ar_summary": "بدءًا من GitHub CLI 2.108، سيطلب الأمر gh auth login رموز وصول OAuth قصيرة العمر افتراضيًا لتقليل مدة إمكانية استغلال أي رمز مسرّب.",
+   "ai": true
   },
   {
    "id": "1ba6720a6c94",
@@ -440,10 +452,14 @@
    "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/OutbreakResilienceFigure1-GoogleEarthAIHero.gif",
    "published": "2026-12-16T21:50:44Z",
    "found": "2026-12-16T21:59:23Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "Google تطلق مبادرة «مرونة التفشي» لمواجهة الأوبئة باستخدام Earth AI",
+   "ar_summary": "أعلنت Google Research مبادرة Outbreak Resilience التي توظّف Earth AI لدعم شركاء الصحة العامة في الاستعداد المبكر لتفشي الأمراض، مع إتاحة وصول مبكر لقدرات تجريبية للشركاء الموثوقين.",
+   "ai": true
   },
   {
    "id": "691d655c9e41",
@@ -455,10 +471,14 @@
    "image": "https://cdn.amazon.science/dims4/default/ef5b8ec/2147483647/strip/true/crop/2752x1445+0+52/resize/1200x630!/quality/90/?url=https%3A%2F%2Famzn-science-production-science.s3.us-east-1.amazonaws.com%2Fscience%2F70%2F77%2F93728aa44930b5bce5b3608214e5%2Fkeccak-batching-16x9.png",
    "published": "2026-12-16T21:39:50Z",
    "found": "2026-12-16T21:59:23Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "Amazon: نماذج اللغة تتيح التحقق الصوري من الشيفرة على مستوى لغة الآلة",
+   "ar_summary": "أظهرت Amazon أن النماذج اللغوية قادرة على توليد براهين للتحقق الصوري من ثنائيات مكتبات التشفير ما بعد الكمّي في أيام بدل سنوات، مع تحسين الأداء بنسبة 1.2 إلى 1.6 مرة.",
+   "ai": true
   },
   {
    "id": "bd0bba0d9dce",
@@ -1368,7 +1388,11 @@
    "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "PhotoPeel: تفكيك الصور إلى طبقات متعددة قابلة للتحرير",
+   "ar_summary": "تقدم أبحاث Apple نموذج PhotoPeel الذي يحوّل الصورة إلى طبقات أمامية RGBA قابلة للتحرير وخلفية مكتملة، دون تدريب مشفّر جديد، مع مجموعة بيانات اصطناعية من 170 ألف مشهد.",
+   "ai": true
   },
   {
    "id": "8c4677a18131",
