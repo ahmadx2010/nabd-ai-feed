@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T10:12:12Z",
+ "updated": "2026-12-16T10:20:43Z",
  "categories": [
   {
    "key": "big",
@@ -631,6 +631,21 @@
    "ar_title": "فحص الأسرار عند الطلب يصل إلى VS Code Chat",
    "ar_summary": "توسّع GitHub فحص الأسرار عند الطلب ليشمل جلسات Copilot في VS Code Chat، ويبقى اختياريًا حتى 29 يناير 2027 ثم يعمل افتراضيًا أثناء المراجعات الأمنية.",
    "ai": true
+  },
+  {
+   "id": "bab42aca1526",
+   "company": "openai",
+   "kind": "blog",
+   "title": "How Deutsche Telekom turns conversation into connection",
+   "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+   "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/7a167cvwcnjPwXHAPjX8h3/8af485d502f7687f26be2e80ff4f416f/Deutsche-Telekom-Option-A-SEO-review-v3.png?w=1600&h=900&fit=fill",
+   "published": "2026-12-16T00:00:00Z",
+   "found": "2026-12-16T10:20:43Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "8c4677a18131",
@@ -15505,25 +15520,6 @@
    "ar_detail": true,
    "ar_title": "OpenAI تطلق ChatGPT Wallet لإتمام المشتريات بأمان عبر الوكلاء",
    "ar_summary": "أعلنت OpenAI عن ChatGPT Wallet، وهي طريقة آمنة تتيح للوكلاء داخل ChatGPT Work وCodex إتمام عمليات الشراء بموافقة المستخدم، مع الاستفادة من حمايات البطاقات الحالية.",
-   "ai": true
-  },
-  {
-   "id": "40e78db6601d",
-   "company": "huggingface",
-   "kind": "blog",
-   "title": "llama.cpp v1.0.0 : A stronger foundation for the local AI ecosystem",
-   "summary": "",
-   "url": "https://huggingface.co/blog/ggml-org/llama-cpp-v1",
-   "image": "https://cdn-uploads.huggingface.co/production/uploads/63148d3b996c52bf0142cdbe/2PgU1GxpJX_LVORaP2RRy.png",
-   "published": "2026-11-13T14:05:22Z",
-   "found": "2026-11-13T14:08:56Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "إطلاق llama.cpp v1.0.0: أساس أقوى لمنظومة الذكاء الاصطناعي المحلي",
-   "ar_summary": "أعلن فريق ggml-org إطلاق الإصدار 1.0.0 من مكتبتي llama.cpp وggml، مع التزام بإصدارات دلالية تُظهر أي تغييرات غير متوافقة في الواجهات. الخطوة تمنح المطورين استقرارًا أكبر للبناء على الذكاء الاصطناعي المحلي.",
    "ai": true
   }
  ]
