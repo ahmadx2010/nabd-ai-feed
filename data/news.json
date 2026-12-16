@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T02:34:09Z",
+ "updated": "2026-12-16T05:00:12Z",
  "categories": [
   {
    "key": "big",
@@ -403,6 +403,21 @@
    "ar_title": "الذكاء الاصطناعي المعزول عن الشبكات: متى يكون ضروريًا؟",
    "ar_summary": "تشرح Cohere مفهوم الذكاء الاصطناعي المعزول (air-gapped)، وفوائده الأمنية وحدوده، ومتطلبات تشغيله للأعباء الحساسة.",
    "ai": true
+  },
+  {
+   "id": "0ced037fccf7",
+   "company": "elevenlabs",
+   "kind": "blog",
+   "title": "Introducing Voice Design v4",
+   "summary": "Voice Design v4 produces more natural results and captures regional accents with greater nuance, from accents to sublte nuances like a lisp.",
+   "url": "https://elevenlabs.io/blog/voice-design-v4",
+   "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/qzppggh28s8-voice-design_-landscape.webp",
+   "published": "2026-12-16T12:00:00Z",
+   "found": "2026-12-16T05:00:12Z",
+   "importance": 2,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "39f50b944522",
@@ -15506,25 +15521,6 @@
    "ar_detail": true,
    "ar_title": "كيف تصنع لعبة جوال دون أي برمجة",
    "ar_summary": "دليل من Manus لصنع لعبة جوال بدون برمجة: اختيار أداة بلا كود، التصميم للمس، الاختبار على الهاتف، والنشر على الويب أو متاجر التطبيقات.",
-   "ai": true
-  },
-  {
-   "id": "4a308126c831",
-   "company": "manus",
-   "kind": "blog",
-   "title": "AI Game Maker vs. Game Engine: What to Know Before You Choose",
-   "summary": "Should you use an AI game maker or a game engine? Compare ease of use, creative control, and costs to find the best fit for your skills and game idea.",
-   "url": "https://manus.im/blog/ai-game-maker-vs-game-engine",
-   "image": "https://files.manuscdn.com/assets/dashboard/materials/2026/11/12/0362537c171a63e35074a922964928516016a56d7ec481f4770e5492749c13cd.webp",
-   "published": "2026-11-13T10:10:24Z",
-   "found": "2026-11-13T10:10:24Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "صانع الألعاب بالذكاء الاصطناعي مقابل محرك الألعاب: ما الذي يجب معرفته قبل الاختيار",
-   "ar_summary": "مقارنة من Manus بين أدوات صنع الألعاب بالذكاء الاصطناعي ومحركات الألعاب من حيث سهولة الاستخدام والتحكم الإبداعي والتكلفة.",
    "ai": true
   }
  ]
