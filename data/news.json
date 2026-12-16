@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T20:18:38Z",
+ "updated": "2026-12-16T21:04:24Z",
  "categories": [
   {
    "key": "big",
@@ -517,6 +517,21 @@
    "ar_title": "كيف تستخدم التقييمات (Evals) لجعل GitHub Copilot أكثر فاعلية",
    "ar_summary": "دليل عملي خطوة بخطوة من GitHub لإنشاء مهارات (Skills) لـ Copilot وتحسينها عبر تقييمات تقيس جودة النتائج مع مدخلات ونماذج مختلفة.",
    "ai": true
+  },
+  {
+   "id": "92df34e00b24",
+   "company": "elevenlabs",
+   "kind": "blog",
+   "title": "Introducing ElevenAPI Wrapped",
+   "summary": "See what your products said, heard and did with ElevenLabs in 2026, and where you rank among active ElevenAPI workspaces.",
+   "url": "https://elevenlabs.io/blog/elevenapi-wrapped",
+   "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/h75otdpps64-ElevenAPI-Wrapped---Blog-and-link-preview-1200x630.webp",
+   "published": "2026-12-16T17:00:00Z",
+   "found": "2026-12-16T21:04:24Z",
+   "importance": 2,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "f9197c944974",
@@ -15516,26 +15531,6 @@
    "ar_detail": true,
    "ar_title": "Luma تشرح كيف بنت وكلاء أذكياء يفهمون لوحة العمل الإبداعية",
    "ar_summary": "تستعرض Luma تجربتها في بناء Laya، وكيل فرعي ينظّم لوحات العمل الإبداعية ويفوّضه إليه الوكيل الرئيسي Orca.",
-   "ai": true,
-   "fetched": true,
-   "img_tried": true
-  },
-  {
-   "id": "f2c132e5ccc1",
-   "company": "perplexity",
-   "kind": "blog",
-   "title": "AGI vs. AI: Key differences and how to evaluate AGI claims",
-   "summary": "Perplexity explains the difference between AI and AGI and how to scrutinize AGI claims.",
-   "url": "https://www.perplexity.ai/hub/blog/agi-vs-ai",
-   "image": null,
-   "published": "2026-11-16T12:00:00Z",
-   "found": "2026-11-17T01:20:29Z",
-   "importance": 0,
-   "via": "claude",
-   "detail": true,
-   "ar_detail": true,
-   "ar_title": "Perplexity: الفرق بين الذكاء الاصطناعي وAGI وكيف نقيّم ادعاءاته",
-   "ar_summary": "تشرح Perplexity الفرق بين الذكاء الاصطناعي العام AGI والذكاء الاصطناعي الحالي، وتقدم معايير لتقييم الادعاءات المتعلقة به.",
    "ai": true,
    "fetched": true,
    "img_tried": true
