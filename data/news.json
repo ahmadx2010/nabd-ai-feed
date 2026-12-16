@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T23:58:10Z",
+ "updated": "2026-12-16T23:59:10Z",
  "categories": [
   {
    "key": "big",
@@ -417,7 +417,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "ميسي يطلب من ChatGPT التخطيط لإجازة عائلية",
+   "ar_summary": "يخطط ميسي لإجازة عائلية، وساعده ChatGPT في إعداد برنامج حافل بالأنشطة. أضاف ميسي تعديلاً واحداً: يوماً كاملاً بلا أي خطة.",
+   "ai": true
   },
   {
    "id": "b6d3d5247cd1",
