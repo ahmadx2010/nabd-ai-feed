@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T05:18:27Z",
+ "updated": "2026-12-16T05:37:44Z",
  "categories": [
   {
    "key": "big",
@@ -414,10 +414,14 @@
    "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/qzppggh28s8-voice-design_-landscape.webp",
    "published": "2026-12-16T12:00:00Z",
    "found": "2026-12-16T05:00:12Z",
-   "importance": 2,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "ElevenLabs تطلق Voice Design v4 لتصميم أصوات أكثر طبيعية ولهجات أدق",
+   "ar_summary": "أعلنت ElevenLabs عن Voice Design v4 ضمن ElevenCreative، وهو نموذج ينتج أصواتًا أكثر طبيعية ويلتقط اللهجات الإقليمية بدقة أكبر مع تفاصيل صوتية مميزة وثابتة.",
+   "ai": true
   },
   {
    "id": "d91a2acc4902",
@@ -432,7 +436,11 @@
    "importance": 2,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "Meta تطلق وكيل Muse الشخصي الذكي في الهند",
+   "ar_summary": "أصبح Muse، وكيل الذكاء الاصطناعي الشخصي من Meta، متاحًا في الهند، ويمكنه تنفيذ مهام مثل إرسال البريد وحجز السفر ووضع الخطط، عبر تطبيقه أو واتساب.",
+   "ai": true
   },
   {
    "id": "39f50b944522",
