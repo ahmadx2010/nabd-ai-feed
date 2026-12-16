@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T16:09:24Z",
+ "updated": "2026-12-16T16:19:34Z",
  "categories": [
   {
    "key": "big",
@@ -417,7 +417,11 @@
    "importance": 2,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "جوجل تطلق Gemini Titanium: نموذج متقدم للدفاع السيبراني",
+   "ar_summary": "كشفت جوجل ديب مايند عن Gemini Titanium، نموذجها الرائد في الأمن السيبراني، ويتاح للشركاء المعتمدين عبر مستوى Fairwind Beacon الجديد. يهدف النموذج إلى مواجهة الهجمات السيبرانية المدعومة بالذكاء الاصطناعي.",
+   "ai": true
   },
   {
    "id": "49d14c1f92e5",
@@ -432,7 +436,11 @@
    "importance": 2,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "جوجل تطلق Gemini Titanium: نموذج متقدم للدفاع السيبراني",
+   "ar_summary": "كشفت جوجل عن Gemini Titanium، نموذجها الرائد في الأمن السيبراني، ويتاح للشركاء المعتمدين عبر مستوى Fairwind Beacon الجديد. يهدف النموذج إلى مواجهة الهجمات السيبرانية المدعومة بالذكاء الاصطناعي.",
+   "ai": true
   },
   {
    "id": "8ba0b5150a93",
@@ -482,10 +490,14 @@
    "image": "https://cdn-uploads.huggingface.co/production/uploads/69e4f82040d9346df5107200/n5Q0fFQLJjq-wA6Sfpd6g.png",
    "published": "2026-12-16T12:20:44Z",
    "found": "2026-12-16T15:51:06Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "Hugging Face تطلق سلسلة مذكرات سياسات، وأولها عن أمن النماذج المفتوحة والمغلقة",
+   "ar_summary": "أطلقت Hugging Face سلسلة مذكرات موجزة تقدّم رؤية المصدر المفتوح لصناع القرار. تتناول المذكرة الأولى المخاطر والفوائد الأمنية للنماذج المفتوحة مقابل المغلقة.",
+   "ai": true
   },
   {
    "id": "8a68ebd654cb",
@@ -820,10 +832,14 @@
    "image": "https://huggingface.co/blog/assets/tokenizers-v1-release/thumbnail.gif",
    "published": "2026-12-16T00:00:00Z",
    "found": "2026-12-16T15:41:59Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "إصدار tokenizers v1.0.0 من Hugging Face: أسرع بما يصل إلى 50 ضعفاً",
+   "ar_summary": "أصدرت Hugging Face النسخة 1.0.0 من مكتبة tokenizers بسرعة تصل إلى 50 ضعف النسخة 0.23، مع نفس معرّفات الرموز في 99.99% من عمليات الترميز.",
+   "ai": true
   },
   {
    "id": "03613f4deef3",
@@ -835,10 +851,14 @@
    "image": "https://assets.claude.com/d21ec8a92c5f5f5fe61cfaa1dde688b9598de4e4.jpg",
    "published": "2026-12-16T00:00:00Z",
    "found": "2026-12-16T16:00:17Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "Anthropic وArm تطوّران معيار Model Hardware Standard لتشغيل الأجهزة المادية عبر الوكلاء",
+   "ar_summary": "تعمل Anthropic مع Arm وHHMI Janelia على توسيع معيار MHS الذي يتيح لوكلاء الذكاء الاصطناعي تشغيل الأجهزة المادية بأمان، من المستشعرات إلى الروبوتات.",
+   "ai": true
   },
   {
    "id": "8c4677a18131",
