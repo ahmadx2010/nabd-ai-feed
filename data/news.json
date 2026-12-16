@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T23:13:34Z",
+ "updated": "2026-12-16T23:58:10Z",
  "categories": [
   {
    "key": "big",
@@ -403,6 +403,21 @@
    "ar_title": "Cohere تطلق North Code: منصة برمجة سيادية بالذكاء الاصطناعي للمؤسسات",
    "ar_summary": "أعلنت Cohere عن North Code، منصة برمجة آمنة للمؤسسات تجمع وكلاء البرمجة ومراجعة أمنية اختيارية لكل طلب دمج وحوكمة مركزية، مع إمكانية النشر على بنية تحتية تتحكم بها الشركة.",
    "ai": true
+  },
+  {
+   "id": "1821af631c9c",
+   "company": "openai",
+   "kind": "video",
+   "title": "Messi asks ChatGPT to plan a family vacation",
+   "summary": "Messi is planning a family vacation and ChatGPT helped pull together a jam packed itinerary. He made one change: a day with absolutely nothing planned. Try it yourself: “Help us plan a trip with something fun for everyone.”",
+   "url": "https://www.youtube.com/shorts/7XmtxeF4mck",
+   "image": "https://i4.ytimg.com/vi/7XmtxeF4mck/hqdefault.jpg",
+   "published": "2026-12-16T23:39:22Z",
+   "found": "2026-12-16T23:58:10Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "b6d3d5247cd1",
@@ -15517,25 +15532,6 @@
    "ar_detail": true,
    "ar_title": "NVIDIA تتعاون مع IBM وFermilab لمنصة تصميم مشترك كمي-كلاسيكي وخوارزمية أسرع 13,000 مرة",
    "ar_summary": "أعلنت NVIDIA تعاوناً مع IBM ومختبر Fermilab لإطلاق منصة تصميم مشترك للحوسبة الكمية، إضافة إلى خوارزمية فك ترميز جديدة في CUDA-Q أسرع حتى 13,000 مرة لتصحيح أخطاء الحوسبة الكمية.",
-   "ai": true
-  },
-  {
-   "id": "074991d4c711",
-   "company": "cohere",
-   "kind": "blog",
-   "title": "Introducing Video Intelligence in Compass | Cohere",
-   "summary": "Make recorded meetings, training videos, and media archives searchable with Video Intelligence in Compass, now available in Private Preview.",
-   "url": "https://cohere.com/blog/video-intelligence-preview",
-   "image": "https://cdn.sanity.io/images/rjtqmwfu/web3-prod/11af2766b29ecda62856d776df612dc7bf49e79a-3840x2160.jpg?rect=0,72,3840,2016&w=1200&h=630&q=80&fit=crop&auto=format",
-   "published": "2026-11-16T15:32:57Z",
-   "found": "2026-11-16T14:45:32Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "Cohere تطلق «Video Intelligence» في Compass للبحث داخل الفيديو",
-   "ar_summary": "أعلنت Cohere ميزة Video Intelligence ضمن منصة Compass بنسخة معاينة خاصة، وتتيح البحث في تسجيلات الاجتماعات والفيديوهات التدريبية وأرشيفات الوسائط واستخراج اللحظة المطلوبة مع مقطع مؤقّت ونص ووصف مرئي.",
    "ai": true
   }
  ]
