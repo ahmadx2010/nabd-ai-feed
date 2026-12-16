@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T18:37:50Z",
+ "updated": "2026-12-16T19:13:37Z",
  "categories": [
   {
    "key": "big",
@@ -385,6 +385,21 @@
   }
  },
  "items": [
+  {
+   "id": "ef00d2c2eb7a",
+   "company": "cohere",
+   "kind": "blog",
+   "title": "Finding Time Savings in AI Workflow Exceptions | Cohere",
+   "summary": "Even with AI, some cases still need human involvement. Focusing on these exceptions helps you identify new ways to free up time for your team.",
+   "url": "https://cohere.com/blog/ai-workflow-exceptions",
+   "image": "https://cdn.sanity.io/images/rjtqmwfu/web3-prod/23db1aa77c89deab03a0cdeaa35378eb7da99342-3840x2160.png?rect=0,72,3840,2016&w=1200&h=630&q=80&fit=crop&auto=format",
+   "published": "2026-12-16T20:19:00Z",
+   "found": "2026-12-16T19:13:37Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
   {
    "id": "8a4d74d4409d",
    "company": "deepmind",
@@ -15515,24 +15530,6 @@
    "ar_detail": true,
    "ar_title": "تطوير وكلاء استخدام الحاسوب لفرق الرعاية الصحية من OpenAI",
    "ar_summary": "تعرض OpenAI تطوير وكلاء الذكاء الاصطناعي الذين يستخدمون الحاسوب لمساعدة الفرق الصحية في أعمالها اليومية.",
-   "ai": true
-  },
-  {
-   "id": "cfcc7acb02e9",
-   "company": "openai",
-   "kind": "blog",
-   "title": "More ways to move care forward with ChatGPT for Healthcare",
-   "summary": "Introducing computer-use agents, improved clinical answers, and new healthcare plugins that work across healthcare software to get real work done.",
-   "url": "https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare",
-   "image": null,
-   "published": "2026-11-16T06:00:00Z",
-   "found": "2026-11-16T14:54:41Z",
-   "importance": 1,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "OpenAI توسّع ChatGPT for Healthcare بوكلاء استخدام الحاسوب وإضافات جديدة",
-   "ar_summary": "تقدّم OpenAI لـ ChatGPT for Healthcare وكلاء يستخدمون الحاسوب، وإجابات سريرية محسّنة، وإضافات جديدة تعمل عبر برمجيات الرعاية الصحية لإنجاز المهام الفعلية.",
    "ai": true
   }
  ]
