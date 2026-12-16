@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T12:19:40Z",
+ "updated": "2026-12-16T12:29:49Z",
  "categories": [
   {
    "key": "big",
@@ -436,7 +436,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "كيف تبني مقطوعة من مرجع صوتي وتعدّل الكلمات مع Lyria 4 (الحلقة 1)",
+   "ar_summary": "حلقة أولى من سلسلة «How to with Lyria 4» تشرح كيفية بناء مقطوعة موسيقية انطلاقًا من مرجع صوتي، وتعديل الكلمات وترجمة المقاطع الغنائية مع الحفاظ على اللحن.",
+   "ai": true
   },
   {
    "id": "0ced037fccf7",
@@ -505,10 +509,14 @@
    "image": "https://blog.github.com/media/changelog/code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview/weekly-scan-status-social.png",
    "published": "2026-12-16T11:50:25Z",
    "found": "2026-12-16T12:01:27Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "فحوصات أسبوعية مجدولة بالذكاء الاصطناعي للمستودعات على GitHub",
+   "ar_summary": "أتاح GitHub جدولة «AI Scan» للمستودعات أسبوعيًا على الفرع الافتراضي، لتستمر الفحوصات دون تشغيلها يدويًا. الميزة في المعاينة العامة.",
+   "ai": true
   },
   {
    "id": "2f325878adb4",
