@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T16:28:20Z",
+ "updated": "2026-12-16T16:46:34Z",
  "categories": [
   {
    "key": "big",
@@ -456,6 +456,21 @@
    "ar_title": "جوجل تطلق Gemini Titanium: نموذج متقدم للدفاع السيبراني",
    "ar_summary": "كشفت جوجل عن Gemini Titanium، نموذجها الرائد في الأمن السيبراني، ويتاح للشركاء المعتمدين عبر مستوى Fairwind Beacon الجديد. يهدف النموذج إلى مواجهة الهجمات السيبرانية المدعومة بالذكاء الاصطناعي.",
    "ai": true
+  },
+  {
+   "id": "c8d7392533f6",
+   "company": "cohere",
+   "kind": "blog",
+   "title": "Cohere Parse 5.1: Accurate Document Parsing for Enterprise",
+   "summary": "Cohere Parse 5.1 delivers leading document parsing accuracy, support for 80 languages, and higher throughput for $1.00 per 1,000 pages.",
+   "url": "https://cohere.com/blog/parse-5-1",
+   "image": "https://cdn.sanity.io/images/rjtqmwfu/web3-prod/5357cc605f9302e2549d702bb94387dae4f82424-9044x5064.png?rect=0,158,9044,4748&w=1200&h=630&q=80&fit=crop&auto=format",
+   "published": "2026-12-16T16:00:00Z",
+   "found": "2026-12-16T16:46:34Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "8ba0b5150a93",
@@ -15504,26 +15519,6 @@
    "ar_title": "هندسة الأهداف: كيف نصمم أهداف وكلاء الذكاء الاصطناعي",
    "ar_summary": "مقال لهاريسون تشيس من LangChain بالتعاون مع Actively AI يرى أن الوكلاء ينتقلون إلى السعي وراء أهداف مفتوحة، وأن تصميم نطاق الهدف بحيث يسهل تقديم الملاحظات هو العنصر الحاسم.",
    "ai": true
-  },
-  {
-   "id": "0322ae2a5869",
-   "company": "luma",
-   "kind": "news",
-   "title": "A smart organizer for your Luma canvas",
-   "summary": "Ask the Luma agent to organize a board, a frame or a selection. It can group and label up to 10,000 assets.",
-   "url": "https://lumalabs.ai/news/ai-board-manager",
-   "image": "https://static.cdn-luma.com/files/sanity/80e8495c-1963-42bb-a5b2-a540f9baea19.jpg",
-   "published": "2026-11-14T06:00:00Z",
-   "found": "2026-11-14T03:10:24Z",
-   "importance": 0,
-   "via": "claude",
-   "detail": true,
-   "ar_detail": true,
-   "ar_title": "منظّم ذكي للوحة العمل في Luma",
-   "ar_summary": "يمكن الآن طلب ترتيب لوحة أو إطار أو مجموعة عناصر من وكيل Luma، فيقوم بتجميع الملفات ووسمها، بدعم حتى 10,000 أصل.",
-   "ai": true,
-   "fetched": true,
-   "img_tried": true
   }
  ]
 }
