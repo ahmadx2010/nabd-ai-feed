@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T17:36:38Z",
+ "updated": "2026-12-17T17:37:13Z",
  "categories": [
   {
    "key": "big",
@@ -418,6 +418,36 @@
    "ar_title": "Cohere تطلق North Code: منصة برمجة سيادية بالذكاء الاصطناعي للمؤسسات",
    "ar_summary": "أعلنت Cohere عن North Code، منصة برمجة آمنة للمؤسسات تجمع وكلاء البرمجة ومراجعة أمنية اختيارية لكل طلب دمج وحوكمة مركزية، مع إمكانية النشر على بنية تحتية تتحكم بها الشركة.",
    "ai": true
+  },
+  {
+   "id": "744102fd44d5",
+   "company": "anthropic",
+   "kind": "video",
+   "title": "The latest from our biology team",
+   "summary": "Since we recorded our last episode, our biology team’s work with Claude has picked up pace. Our producer caught up with the team ahead of a big announcement. What do you want to know about AI? Send your questions to podcast@anthropic.com. https://anthropic.com/podcast/the-latest-from-our-biology-team",
+   "url": "https://www.youtube.com/watch?v=mY9lemOtqmU",
+   "image": "https://i2.ytimg.com/vi/mY9lemOtqmU/hqdefault.jpg",
+   "published": "2026-12-17T17:24:23Z",
+   "found": "2026-12-17T17:37:13Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
+   "id": "5c896f4badc7",
+   "company": "anthropic",
+   "kind": "video",
+   "title": "Introducing Claude Conjectures",
+   "summary": "Our molecular biology team has worked with Claude to produce tens of thousands of candidate discoveries. Today, we’re sharing the first several hundred in an open catalog, Claude Conjectures, and providing up to $100 million in grants for scientists to test them. The conjectures are supported by strong evidence, but they haven’t been confirmed by experiment. Some won’t hold up and others may…",
+   "url": "https://www.youtube.com/watch?v=1tyywaRhWck",
+   "image": "https://i2.ytimg.com/vi/1tyywaRhWck/hqdefault.jpg",
+   "published": "2026-12-17T17:12:59Z",
+   "found": "2026-12-17T17:37:13Z",
+   "importance": 2,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "fd799736359e",
@@ -15479,43 +15509,6 @@
    "ar_detail": true,
    "ar_title": "NVIDIA تكشف عن عدة DGX Spark للحوسبة العالية الأداء: مختبر حوسبة فائقة على المكتب",
    "ar_summary": "أعلنت NVIDIA في مؤتمر SC26 عن «DGX Spark HPC Developer Kit»، وهو عنقود من أربعة أجهزة DGX Spark مترابطة مباشرة، يتيح للباحثين والمطورين تشغيل أحمال علمية ونماذج ذكاء اصطناعي ووكلاء على مكاتبهم دون انتظار عنقود مشترك.",
-   "ai": true
-  },
-  {
-   "id": "11d51b8e09bb",
-   "company": "copilot",
-   "kind": "blog",
-   "title": "GitHub Copilot weekly releases — November 9",
-   "summary": "This week, bring GitHub Enterprise Server repositories into the Copilot app and see which agent sessions need you first in VS Code. You can also try two new models, Claude… The post GitHub Copilot weekly releases — November 9 appeared first on The GitHub Blog .",
-   "url": "https://github.blog/changelog/2026-11-16-github-copilot-weekly-releases-november-9",
-   "image": "https://github.blog/wp-content/uploads/2026/11/704388312-a81cb7a4-689b-4708-8038-6441ed0b733c.jpg",
-   "published": "2026-11-16T21:34:53Z",
-   "found": "2026-11-16T21:47:57Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "إصدارات GitHub Copilot الأسبوعية: دعم GitHub Enterprise Server ونموذجان جديدان",
-   "ar_summary": "أعلنت GitHub عن تحديثات الأسبوع لـ Copilot، منها إتاحة مستودعات GitHub Enterprise Server في تطبيق Copilot، وإضافة نموذجي Claude Fable 5.2 وGemini 4 Carbon، وميزات جديدة في VS Code لإدارة جلسات الوكلاء.",
-   "ai": true
-  },
-  {
-   "id": "ed812786f009",
-   "company": "microsoft",
-   "kind": "blog",
-   "title": "What drives the cost of AI at work",
-   "summary": "The post What drives the cost of AI at work appeared first on Source .",
-   "url": "https://news.microsoft.com/source/2026/11/16/what-ai-at-work-really-costs/",
-   "image": "https://news.microsoft.com/source/wp-content/uploads/2026/11/TCO-Report_Blog_Header-Updated_1920.webp",
-   "published": "2026-11-16T21:06:29Z",
-   "found": "2026-11-17T21:19:08Z",
-   "importance": 0,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "ما الذي يحدد تكلفة الذكاء الاصطناعي في العمل؟",
-   "ar_summary": "مقال من Microsoft يتناول العوامل التي تحدد تكلفة استخدام الذكاء الاصطناعي في بيئة العمل.",
    "ai": true
   }
  ]
