@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T18:22:48Z",
+ "updated": "2026-12-17T18:24:01Z",
  "categories": [
   {
    "key": "big",
@@ -417,7 +417,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "نظرة على الذكاء الاصطناعي في 2026 مع هانا فراي",
+   "ar_summary": "حلقة خاصة من بودكاست Google DeepMind تستعرض فيها هانا فراي أبرز محطات 2026، من فهم الدماغ والتنبؤ بالطقس إلى استدلال النماذج وعالم ما بعد AGI.",
+   "ai": true
   },
   {
    "id": "80626ec2ed07",
@@ -429,10 +433,14 @@
    "image": "https://i4.ytimg.com/vi/OdtnEOckO10/hqdefault.jpg",
    "published": "2026-12-17T18:00:11Z",
    "found": "2026-12-17T18:22:48Z",
-   "importance": 2,
+   "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "كيف اختبرت CodeRabbit نموذج GPT-6.3 Astra على آلاف طلبات الدمج",
+   "ar_summary": "أعادت CodeRabbit تشغيل آلاف طلبات الدمج من مشاريع مفتوحة المصدر لقياس قدرة GPT-6.3 Astra على اكتشاف الأخطاء الممتدة عبر ملفات متعددة. ولّد النموذج نحو 20% تعليقات مراجعة أكثر مع تكرار أقل.",
+   "ai": true
   },
   {
    "id": "f4110be563fa",
@@ -444,10 +452,14 @@
    "image": "https://cdn-uploads.huggingface.co/production/uploads/662836b742709fe826510597/NJ8ktkGyLA3eZ5bAJjnkQ.png",
    "published": "2026-12-17T17:52:43Z",
    "found": "2026-12-17T17:55:30Z",
-   "importance": 2,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "Granite Switch 4.1.2: تعزيز النماذج الرائدة بنموذج Granite Switch الصغير",
+   "ar_summary": "أصدرت IBM الإصدار Granite Switch 4.1.2 بمحوّل قرار (Decision) محسّن يرفع الأداء بشكل كبير، مع مجموعة محوّلات للوكلاء متاحة عبر خادم MCP.",
+   "ai": true
   },
   {
    "id": "7fb1018d2444",
@@ -478,10 +490,14 @@
    "image": "https://blog.github.com/media/changelog/sync-your-copilot-customizations-to-the-cloud-with-dotfiles/header.jpg",
    "published": "2026-12-17T17:45:23Z",
    "found": "2026-12-17T18:04:36Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "خصّص GitHub Copilot في السحابة عبر ملفات dotfiles",
+   "ar_summary": "يمكنك الآن جلب مهاراتك ووكلائك المخصصين وتعليماتك الشخصية إلى Copilot في السحابة عبر دفعها إلى مستودع dotfiles، لتتبعك في جميع الجلسات السحابية.",
+   "ai": true
   },
   {
    "id": "744102fd44d5",
@@ -496,7 +512,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "آخر مستجدات فريق البيولوجيا في Anthropic",
+   "ar_summary": "حلقة بودكاست تلتقي فيها منتجة البودكاست بفريق البيولوجيا في Anthropic قبيل إعلان كبير، بعد تسارع عمل الفريق مع Claude.",
+   "ai": true
   },
   {
    "id": "5c896f4badc7",
@@ -511,7 +531,11 @@
    "importance": 2,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "Anthropic تطلق Claude Conjectures: فهرس مفتوح لفرضيات علمية مع منح حتى 100 مليون دولار",
+   "ar_summary": "أنتج فريق البيولوجيا الجزيئية في Anthropic مع Claude عشرات الآلاف من الاكتشافات المرشحة، وتشارك اليوم أول بضع مئات منها في فهرس مفتوح مع منح تصل إلى 100 مليون دولار للعلماء لاختبارها.",
+   "ai": true
   },
   {
    "id": "fd799736359e",
