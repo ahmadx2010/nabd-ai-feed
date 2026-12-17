@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T17:55:30Z",
+ "updated": "2026-12-17T18:04:36Z",
  "categories": [
   {
    "key": "big",
@@ -437,6 +437,21 @@
    "ar_title": "Cohere تطلق North Code: منصة برمجة سيادية بالذكاء الاصطناعي للمؤسسات",
    "ar_summary": "أعلنت Cohere عن North Code، منصة برمجة آمنة للمؤسسات تجمع وكلاء البرمجة ومراجعة أمنية اختيارية لكل طلب دمج وحوكمة مركزية، مع إمكانية النشر على بنية تحتية تتحكم بها الشركة.",
    "ai": true
+  },
+  {
+   "id": "fa43638fa3fb",
+   "company": "copilot",
+   "kind": "blog",
+   "title": "Customize GitHub Copilot in the cloud with dotfiles",
+   "summary": "You can now bring your personal skills, custom agents, and custom instructions into Copilot in the cloud by pushing them to your dotfiles repository. Your customizations follow you across cloud sessi… The post Customize GitHub Copilot in the cloud with dotfiles appeared first on The GitHub Blog .",
+   "url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles/",
+   "image": "https://blog.github.com/media/changelog/sync-your-copilot-customizations-to-the-cloud-with-dotfiles/header.jpg",
+   "published": "2026-12-17T17:45:23Z",
+   "found": "2026-12-17T18:04:36Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "744102fd44d5",
@@ -15512,24 +15527,6 @@
    "ar_detail": true,
    "ar_title": "Devin Bots: زملاء هندسة يمتلكون الأهداف ويقودون فرقاً من Devin",
    "ar_summary": "قدّمت Devin «Bots»، وكلاء دائمون بذاكرة وأدوات خاصة يقودون عدة نسخ من Devin بالتوازي لتحقيق أهداف كبيرة أو مستمرة، ولا يعرضون عليك إلا القرارات التي تحتاج حكمك.",
-   "ai": true
-  },
-  {
-   "id": "0604bc2b50fc",
-   "company": "openai",
-   "kind": "blog",
-   "title": "Astra for Law leads in legal intelligence",
-   "summary": "Astra for Law ranked first in a launch evaluation spanning 24 areas of law. Every ChatGPT Enterprise customer can now request access.",
-   "url": "https://openai.com/index/astra-law-6-2",
-   "image": null,
-   "published": "2026-11-17T00:00:00Z",
-   "found": "2026-11-17T18:15:43Z",
-   "importance": 1,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "Astra for Law يتصدر الذكاء القانوني",
-   "ar_summary": "احتل Astra for Law المركز الأول في تقييم إطلاق شمل 24 مجالاً قانونياً، ويمكن لعملاء ChatGPT Enterprise طلب الوصول.",
    "ai": true
   }
  ]
