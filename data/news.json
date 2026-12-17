@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T22:14:47Z",
+ "updated": "2026-12-17T22:40:42Z",
  "categories": [
   {
    "key": "big",
@@ -385,6 +385,49 @@
   }
  },
  "items": [
+  {
+   "id": "fbab2927a803",
+   "company": "openai",
+   "kind": "video",
+   "title": "Keep the day moving | with ChatGPT",
+   "summary": "ChatGPT can help you understand complex documents in real time on the go so you can move through your day and know your next move without missing a beat.",
+   "url": "https://www.youtube.com/watch?v=G0-g_luTZMc",
+   "image": "https://i4.ytimg.com/vi/G0-g_luTZMc/hqdefault.jpg",
+   "published": "2026-12-17T22:32:30Z",
+   "found": "2026-12-17T22:40:42Z",
+   "importance": 0,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
+   "id": "dfe7d8050536",
+   "company": "openai",
+   "kind": "video",
+   "title": "Make a thought a thing | with ChatGPT",
+   "summary": "Got a vision? ChatGPT can bring your idea to life in real time then browse sites to help you get it in front of the people who can help make it real.",
+   "url": "https://www.youtube.com/watch?v=ag_WUtb08j8",
+   "image": "https://i2.ytimg.com/vi/ag_WUtb08j8/hqdefault.jpg",
+   "published": "2026-12-17T22:32:30Z",
+   "found": "2026-12-17T22:40:42Z",
+   "importance": 0,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
+   "id": "dfffe87fe1f5",
+   "company": "openai",
+   "kind": "video",
+   "title": "Closing Day | Make a Day Do Anything with ChatGPT",
+   "summary": "When the corner store where they work goes up for sale, Trey and his co-workers have a wild idea: what if they buy it themselves? With ChatGPT, you can take on things you've never done before and use your dot to break down new concepts, handle the paperwork, and guide your next steps. Make a Day Do Anything with ChatGPT. Music: Gimme Some Lovin’ by The Spencer Davis Group, Can You Get to That by…",
+   "url": "https://www.youtube.com/watch?v=vLfgtS5Kr7U",
+   "image": "https://i3.ytimg.com/vi/vLfgtS5Kr7U/hqdefault.jpg",
+   "published": "2026-12-17T22:32:30Z",
+   "found": "2026-12-17T22:40:42Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
   {
    "id": "2407e9440e6d",
    "company": "copilot",
@@ -15487,65 +15530,6 @@
    "ar_title": "كيف أعادت PostNord بناء خدمة عملائها الهاتفية على منصة ElevenAgents",
    "ar_summary": "استبدلت PostNord، أكبر مشغّل بريد في دول الشمال الأوروبي، نظام الرد الآلي الهاتفي في السويد بنظام جديد من ElevenLabs، ما رفع نسبة إتمام المهام من 45% إلى 60%.",
    "ai": true
-  },
-  {
-   "id": "b22006398e4d",
-   "company": "elevenlabs",
-   "kind": "blog",
-   "title": "Scribe v3 Live Medical helps conversational agents get clinical details right",
-   "summary": "Scribe v3 Live Medical helps agents catch drug names and clinical terms on live calls, with the lowest WER of the medical models we tested.",
-   "url": "https://elevenlabs.io/blog/scribe-v3-live-medical",
-   "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/r79y1odp3ia-Scribe-v3-Live-Medical-Cover.webp",
-   "published": "2026-11-17T12:00:00Z",
-   "found": "2026-11-17T18:06:10Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "ElevenLabs تطلق Scribe v3 Live Medical للتفريغ الصوتي الطبي في المكالمات المباشرة",
-   "ar_summary": "أطلقت ElevenLabs نموذج Scribe v3 Live Medical الذي يلتقط أسماء الأدوية والمصطلحات السريرية بدقة أثناء المكالمات المباشرة، وهو متاح الآن في ElevenAgents.",
-   "ai": true
-  },
-  {
-   "id": "d8da04244f6b",
-   "company": "perplexity",
-   "kind": "blog",
-   "title": "Introducing Multiagent for the most complex work",
-   "summary": "Perplexity Computer gets a new Multiagent effort level in which a lead agent coordinates up to 16 agents running different frontier models in parallel. Available to Max subscribers on the web.",
-   "url": "https://www.perplexity.ai/hub/blog/introducing-computer-multiagent",
-   "image": null,
-   "published": "2026-11-17T12:00:00Z",
-   "found": "2026-11-17T18:07:38Z",
-   "importance": 2,
-   "via": "claude",
-   "detail": true,
-   "ar_detail": true,
-   "ar_title": "Perplexity تطلق «Multiagent» لتنسيق فريق وكلاء ذكاء اصطناعي في المهام المعقدة",
-   "ar_summary": "أضافت Perplexity مستوى جهد جديدًا باسم Multiagent إلى Computer، يقوده وكيل رئيسي ينسّق حتى 16 وكيلًا يعملون بالتوازي بنماذج رائدة مختلفة. الميزة متاحة لمشتركي Max على الويب.",
-   "ai": true,
-   "fetched": true,
-   "img_tried": true
-  },
-  {
-   "id": "213370c9979c",
-   "company": "perplexity",
-   "kind": "blog",
-   "title": "Introducing Orchestrator: One API for frontier and open-weight models",
-   "summary": "Perplexity launches the Orchestrator API giving access to 85+ frontier and open-weight models through one API with unified billing and automatic failover.",
-   "url": "https://www.perplexity.ai/hub/blog/introducing-orchestrator",
-   "image": null,
-   "published": "2026-11-17T12:00:00Z",
-   "found": "2026-11-17T18:07:38Z",
-   "importance": 2,
-   "via": "claude",
-   "detail": true,
-   "ar_detail": true,
-   "ar_title": "Perplexity تطلق Orchestrator: واجهة API واحدة للنماذج الرائدة ومفتوحة الأوزان",
-   "ar_summary": "أطلقت Perplexity واجهة Orchestrator التي تتيح الوصول إلى أكثر من 85 نموذجًا من عدة مزودين عبر API واحدة، مع فوترة موحدة وتبديل تلقائي عند الأعطال.",
-   "ai": true,
-   "fetched": true,
-   "img_tried": true
   }
  ]
 }
