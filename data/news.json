@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T04:52:02Z",
+ "updated": "2026-12-17T05:10:14Z",
  "categories": [
   {
    "key": "big",
@@ -414,6 +414,21 @@
    "image": "https://replit.com/cdn-cgi/imagedelivery/3caXs657xcWBvFz04GwEnw/d65d9b31-3f74-4f1e-d21d-a1b23d7e1500/width=2400,quality=80,fit=scale-down,format=jpeg",
    "published": "2026-12-17T16:00:00Z",
    "found": "2026-12-17T04:52:02Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
+   "id": "99192f69f895",
+   "company": "openai",
+   "kind": "video",
+   "title": "How MIXI uses Codex to test games and help employees build software",
+   "summary": "MIXI uses Codex to playtest mobile games like Monster Strike and help employees across the company build software. See how a business team member with no programming experience prototyped software for MIXI’s conversational robot, Romi, in a day. Read the full story: https://openai.com/business/customer-stories/mixi-codex/",
+   "url": "https://www.youtube.com/watch?v=UOM938uBhm0",
+   "image": "https://i2.ytimg.com/vi/UOM938uBhm0/hqdefault.jpg",
+   "published": "2026-12-17T04:55:00Z",
+   "found": "2026-12-17T05:10:14Z",
    "importance": 0,
    "detail": true,
    "fetched": true,
@@ -15513,25 +15528,6 @@
    "ar_detail": true,
    "ar_title": "NVIDIA تعلن عن Rubin HPC: معالج رسومي جديد لتسريع الوكلاء في العلوم والهندسة والتحليلات",
    "ar_summary": "كشفت NVIDIA في مؤتمر SC26 عن Rubin HPC، وهو معالج رسومي جديد ضمن منصة Vera Rubin مصمم لتسريع المحاكاة ومعالجة البيانات في العلوم والهندسة والتحليلات.",
-   "ai": true
-  },
-  {
-   "id": "6f916eab7b0f",
-   "company": "nvidia",
-   "kind": "blog",
-   "title": "NVIDIA Expands Vera CPU Platform to Accelerate Scientific Discovery",
-   "summary": "Vera Delivers Higher Performance for Agentic Science and 2x Greater Energy Efficiency Than x86 CPUsNews Summary: The NVIDIA Vera CPU rack-scale platform combines NVIDIA processors, NVIDIA ...",
-   "url": "https://nvidianews.nvidia.com/news/nvidia-expands-vera-cpu-platform-to-accelerate-scientific-discovery",
-   "image": "https://iprsoftwaremedia.com/219/files/202611/0fc96b845afdacf341433c2e07bbc743/6afb28ff3d633274ba9a0854_76b16e61-2ca4-41f9-9c44-f68760521d8/76b16e61-2ca4-41f9-9c44-f68760521d8_thmb.jpg?v=67078793-fffc-41bb-acb9-05cad6d34edc",
-   "published": "2026-11-16T16:00:00Z",
-   "found": "2026-11-16T16:07:57Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "NVIDIA توسّع منصة Vera CPU لتسريع الاكتشاف العلمي",
-   "ar_summary": "أعلنت NVIDIA منصة Vera CPU على مستوى الحامل للحوسبة عالية الأداء، بكفاءة طاقة أعلى بمرتين من معالجات x86، وقد اختارها مركز DKRZ لحاسوبه الفائق HLRE-5 لعلوم المناخ.",
    "ai": true
   }
  ]
