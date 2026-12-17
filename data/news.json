@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T15:33:27Z",
+ "updated": "2026-12-17T16:01:41Z",
  "categories": [
   {
    "key": "big",
@@ -585,10 +585,14 @@
    "image": "https://huggingface.co/blog/assets/smolswarm/thumbnail.png",
    "published": "2026-12-17T00:00:00Z",
    "found": "2026-12-17T15:33:27Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "SmolSwarm: تعلّم التعاون بين الوكلاء عبر التقطير الذاتي",
+   "ar_summary": "تعرض Hugging Face وصفة مفتوحة لتدريب نماذج صغيرة على العمل كفريق، بحيث تضاهي أربعة وكلاء مدرَّبين أداء ستة عشر وكيلًا عاديًا باستهلاك رموز أقل بكثير.",
+   "ai": true
   },
   {
    "id": "1821af631c9c",
