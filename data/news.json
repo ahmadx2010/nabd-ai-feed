@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T19:18:45Z",
+ "updated": "2026-12-17T19:27:56Z",
  "categories": [
   {
    "key": "big",
@@ -403,6 +403,21 @@
    "ar_title": "Suno تطلق Spin: طريقة جديدة لتشكيل الأغنية لحظيًا",
    "ar_summary": "أضافت Suno ميزة Spin التي تتيح البدء من مزاج أو نوع موسيقي أو أغنية موجودة، ثم تعديل الأغنية ديناميكيًا بتغيير الأصوات والإيقاع والكلمات. الميزة متاحة في تطبيق iOS وAndroid.",
    "ai": true
+  },
+  {
+   "id": "826ff95d406e",
+   "company": "huggingface",
+   "kind": "blog",
+   "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+   "summary": "",
+   "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+   "image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/u2YP8FnS0RgYVvNUfoFPG.png",
+   "published": "2026-12-17T19:24:18Z",
+   "found": "2026-12-17T19:27:56Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "934a65c3ab73",
@@ -15525,25 +15540,6 @@
    "ar_detail": true,
    "ar_title": "مجلس إدارة NVIDIA يُنشئ لجنة للأمن القومي والرقابة على الصادرات",
    "ar_summary": "أعلنت NVIDIA تشكيل لجنة دائمة جديدة في مجلس الإدارة للإشراف على سياسات الأمن القومي والامتثال لضوابط التصدير وإدارة مخاطر التجارة العالمية.",
-   "ai": true
-  },
-  {
-   "id": "7b86eb7de593",
-   "company": "openai",
-   "kind": "video",
-   "title": "How Revolut’s lean teams take on bigger challenges with OpenAI",
-   "summary": "What can one engineer build when a project looks like it needs a whole team? At Revolut, an engineer used Codex to build an internal code review service himself. Its designers used Codex to turn seven years of design documentation into a format AI could read in a single day. OpenAI also helps Revolut’s financial crime team investigate flagged payments and respond faster to make shopping safer.…",
-   "url": "https://www.youtube.com/watch?v=ZIpm-0RczCk",
-   "image": "https://i3.ytimg.com/vi/ZIpm-0RczCk/hqdefault.jpg",
-   "published": "2026-11-17T09:45:35Z",
-   "found": "2026-11-17T10:01:04Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "كيف تواجه فرق Revolut الصغيرة تحديات أكبر مع OpenAI",
-   "ar_summary": "فيديو عن استخدام Revolut لـ Codex لبناء خدمة داخلية لمراجعة الشيفرة وتحويل توثيق التصميم إلى صيغة مقروءة للذكاء الاصطناعي، إضافة إلى تسريع التحقيق في الدفعات المشبوهة.",
    "ai": true
   }
  ]
