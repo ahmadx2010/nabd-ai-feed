@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T12:58:30Z",
+ "updated": "2026-12-17T13:52:32Z",
  "categories": [
   {
    "key": "big",
@@ -403,6 +403,21 @@
    "ar_title": "Cohere تطلق North Code: منصة برمجة سيادية بالذكاء الاصطناعي للمؤسسات",
    "ar_summary": "أعلنت Cohere عن North Code، منصة برمجة آمنة للمؤسسات تجمع وكلاء البرمجة ومراجعة أمنية اختيارية لكل طلب دمج وحوكمة مركزية، مع إمكانية النشر على بنية تحتية تتحكم بها الشركة.",
    "ai": true
+  },
+  {
+   "id": "fd799736359e",
+   "company": "elevenlabs",
+   "kind": "blog",
+   "title": "Introducing Eleven Lipsync, our first lip sync model",
+   "summary": "Add lip sync to dubbed video with one API call. Eleven Lipsync matches every speaker's lips to any audio track.",
+   "url": "https://elevenlabs.io/blog/eleven-lipsync",
+   "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/ctbj8g7so9u-eleven-lipsync-blog-cover-16x9.webp",
+   "published": "2026-12-17T17:00:00Z",
+   "found": "2026-12-17T13:52:32Z",
+   "importance": 2,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "68efb44e488c",
@@ -15517,25 +15532,6 @@
    "ar_detail": true,
    "ar_title": "Lambda ترفع كفاءة ومرونة مصانع الذكاء الاصطناعي بتقنية NVIDIA Photonics",
    "ar_summary": "تستخدم Lambda مفاتيح NVIDIA Photonics ذات البصريات المدمجة لربط أنظمة GB300 NVL72 التي تضم أكثر من 10,000 معالج، مع طاقة أقل وموثوقية أعلى.",
-   "ai": true
-  },
-  {
-   "id": "cd6b6d848fb0",
-   "company": "nvidia",
-   "kind": "blog",
-   "title": "NVIDIA Expands Slurm to Bring Quantum Computing Into Supercomputing",
-   "summary": "Quantum processor deployments at supercomputing centers have grown nearly sevenfold over the past five years, with nearly 30 supercomputing centers around the world now in the process of deploying over 50 quantum processors. Many of these centers use Slurm to run scientific supercomputing workloads, so expanding its support for quantum processors builds on familiar workflows […]",
-   "url": "https://blogs.nvidia.com/blog/slurm-quantum-computing-supercomputing/",
-   "image": "https://iprsoftwaremedia.com/219/files/202611/8b747eead1b8ef6c1dfc3d55377be2b1/6afb28c63d633273ede86c46_quantum-computing-blog-slurm-kv-sc26-1920x1080-5942487-842x450/quantum-computing-blog-slurm-kv-sc26-1920x1080-5942487-842x450_thmb.jpg?v=e31159fd-be06-4464-ab88-7ac22611f8c6",
-   "published": "2026-11-16T16:00:47Z",
-   "found": "2026-11-16T16:07:57Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "NVIDIA توسّع Slurm لدمج الحوسبة الكمية في الحواسيب الفائقة",
-   "ar_summary": "إصدار جديد من Slurm يتيح لمصنّعي المعالجات الكمية ربط أجهزتهم بمراكز الحوسبة الفائقة عبر واجهة واحدة، ويدعم واجهتي QRMI وQDMI.",
    "ai": true
   }
  ]
