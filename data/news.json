@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T22:58:55Z",
+ "updated": "2026-12-17T23:00:38Z",
  "categories": [
   {
    "key": "big",
@@ -395,10 +395,14 @@
    "image": "https://cdn-uploads.huggingface.co/production/uploads/6675fe702b487c2e01abd27d/noq1nh9ezP-i4qwnpkt2u.png",
    "published": "2026-12-17T22:51:03Z",
    "found": "2026-12-17T22:58:55Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "ضبط Nemotron 3.5 Decision من NVIDIA لتحديد لحظة تسليم المهام بين النماذج في الوكلاء",
+   "ar_summary": "ضبطت NVIDIA نموذج Nemotron 3.5 Decision للتنبؤ بالوقت المناسب لتسليم وكيل برمجي مهمته من نموذج قوي إلى نموذج أكثر كفاءة. خفّض هذا الأسلوب تكلفة الـ API بنحو 44% على Terminal-Bench 2.1 مع نسبة حل مماثلة.",
+   "ai": true
   },
   {
    "id": "fbab2927a803",
@@ -412,7 +416,11 @@
    "found": "2026-12-17T22:40:42Z",
    "importance": 0,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "حافظ على سير يومك | مع ChatGPT",
+   "ar_summary": "يعرض OpenAI كيف يساعدك ChatGPT على فهم المستندات المعقدة في الوقت الفعلي أثناء التنقل لتعرف خطوتك التالية.",
+   "ai": true
   },
   {
    "id": "dfe7d8050536",
@@ -426,7 +434,11 @@
    "found": "2026-12-17T22:40:42Z",
    "importance": 0,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "حوّل الفكرة إلى واقع | مع ChatGPT",
+   "ar_summary": "فيديو من OpenAI يوضح كيف يحوّل ChatGPT فكرتك إلى واقع في الوقت الفعلي ويتصفح المواقع لمساعدتك في إيصالها لمن يستطيع دعمها.",
+   "ai": true
   },
   {
    "id": "dfffe87fe1f5",
@@ -441,7 +453,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "يوم الإغلاق | اجعل يومك يفعل أي شيء مع ChatGPT",
+   "ar_summary": "في إعلان من OpenAI، يقرر موظفون شراء المتجر الذي يعملون فيه بعد عرضه للبيع، ويستعينون بـ ChatGPT لفهم المفاهيم الجديدة وإنجاز الأوراق وتحديد الخطوات التالية.",
+   "ai": true
   },
   {
    "id": "2407e9440e6d",
@@ -536,6 +552,24 @@
    "ar_detail": true,
    "ar_title": "مايكروسوفت: عندما تصبح الدعاية ترفيهاً.. كيف يغيّر الذكاء الاصطناعي عمليات التأثير الأجنبي",
    "ar_summary": "بحث جديد من مركز مايكروسوفت لتحليل التهديدات يرصد اتجاهين في عمليات التأثير المدعومة بالذكاء الاصطناعي: شبكات تجارية تنتج محتوى سياسياً، ودعاية مولَّدة علناً بالذكاء الاصطناعي تستخدم الترفيه لجذب الجمهور.",
+   "ai": true
+  },
+  {
+   "id": "418bb7e153dd",
+   "company": "perplexity",
+   "kind": "blog",
+   "title": "A software factory explained: The costs, components, and examples",
+   "summary": "Perplexity explains what a software factory is, where AI agents write and test code under human-defined rules, and breaks down its components, costs and real-world examples.",
+   "url": "https://www.perplexity.ai/hub/blog/software-factory",
+   "image": null,
+   "published": "2026-12-17T20:00:00Z",
+   "found": "2026-12-17T23:00:38Z",
+   "importance": 0,
+   "via": "claude",
+   "detail": true,
+   "ar_detail": true,
+   "ar_title": "بيربلكسيتي تشرح «مصنع البرمجيات»: المكونات والتكاليف والأمثلة",
+   "ar_summary": "تشرح Perplexity مفهوم مصنع البرمجيات الذي تكتب فيه وكلاء الذكاء الاصطناعي الشيفرة وتختبرها وفق قواعد يضعها البشر، مع مكوناته وتكاليفه وأمثلة من شركات كبرى.",
    "ai": true
   },
   {
@@ -1196,10 +1230,14 @@
    "image": "https://mlr.cdn-apple.com/media/Home_1200x630_48225d82e9.png",
    "published": "2026-12-17T00:00:00Z",
    "found": "2026-12-17T22:58:55Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "أبحاث Apple: نماذج الخبراء المختلطة أسرع مع فك التشفير التخميني عبر التفعيل المشترك للخبراء",
+   "ar_summary": "تدرس Apple كيف يؤثر تصميم الموجّه في نماذج MoE على سرعتها مع فك التشفير التخميني، وتجد أن زيادة التفعيل المشترك للخبراء ترفع الإنتاجية 21% دون خسارة في الدقة.",
+   "ai": true
   },
   {
    "id": "1821af631c9c",
@@ -15502,25 +15540,6 @@
    "ar_detail": true,
    "ar_title": "LangChain: ما تعلمناه من بناء وكلاء استباقيين",
    "ar_summary": "نشرت LangChain مقالاً عن دروسها المستفادة من بناء وكلاء ذكاء اصطناعي استباقيين. لم يتوفر نص المقال في المصدر.",
-   "ai": true
-  },
-  {
-   "id": "53dff2f089e7",
-   "company": "suno",
-   "kind": "blog",
-   "title": "Introducing Visuals on Suno",
-   "summary": "Turn your Suno songs into a video clip, a lyrics video or a whole world for your music that’s ready to share.",
-   "url": "https://suno.com/blog/introducing-visuals",
-   "image": "https://cdn.sanity.io/images/cl7b1q1i/production/89947c59d1f2c8fda3d2133d67c0f7e11da012c5-3840x2160.jpg?rect=0,72,3840,2016&w=1200&h=630&fit=crop&auto=format",
-   "published": "2026-11-17T15:00:11Z",
-   "found": "2026-11-17T15:03:04Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "Suno تطلق «Visuals»: حوّل أغانيك إلى فيديوهات وصور",
-   "ar_summary": "أطلقت Suno أداة Visuals الجديدة التي تحوّل أغانيك إلى مقاطع فيديو وفيديوهات كلمات وعوالم بصرية جاهزة للمشاركة. الأداة متاحة اليوم على الويب.",
    "ai": true
   }
  ]
