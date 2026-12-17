@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T23:00:38Z",
+ "updated": "2026-12-17T23:08:21Z",
  "categories": [
   {
    "key": "big",
@@ -570,7 +570,9 @@
    "ar_detail": true,
    "ar_title": "بيربلكسيتي تشرح «مصنع البرمجيات»: المكونات والتكاليف والأمثلة",
    "ar_summary": "تشرح Perplexity مفهوم مصنع البرمجيات الذي تكتب فيه وكلاء الذكاء الاصطناعي الشيفرة وتختبرها وفق قواعد يضعها البشر، مع مكوناته وتكاليفه وأمثلة من شركات كبرى.",
-   "ai": true
+   "ai": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "826ff95d406e",
@@ -971,6 +973,21 @@
    "ar_title": "Perplexity: «البنية الحاسوبية الناشئة للذكاء» ونظام وكلاء يتصدر مؤشر البرمجة",
    "ar_summary": "تقدم أبحاث Perplexity رؤية تعتبر تحويل ذكاء النماذج إلى قيمة مشكلة هندسة أنظمة، وتعرض نظام تشغيل وكلاء أعيد بناؤه وحقق أعلى نتيجة في مؤشر Artificial Analysis للوكلاء البرمجيين.",
    "ai": true,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
+   "id": "32d9f8c00dd6",
+   "company": "lovable",
+   "kind": "blog",
+   "title": "Create native mobile apps with Lovable | Lovable",
+   "summary": "Create iOS and Android apps by chatting with Lovable, test them in cloud device previews or on your own phone, and send them to the App Store and Google Play.",
+   "url": "https://lovable.dev/blog/native-mobile-apps-in-lovable",
+   "image": "https://assets.lovable.dev/content/news/covers/native-mobile-apps-in-lovable.jpg",
+   "published": "2026-12-17T14:00:00Z",
+   "found": "2026-12-17T23:08:21Z",
+   "importance": 0,
+   "detail": true,
    "fetched": true,
    "img_tried": true
   },
@@ -15522,24 +15539,6 @@
    "ar_detail": true,
    "ar_title": "جوجل تطلق وضع «المهام» في Gemini لإنجاز أعمالك اليومية",
    "ar_summary": "يتيح تحديث Gemini الجديد تنفيذ مهام معقدة مثل حجز المواعيد وإدارة الفواتير وطلب البقالة عبر الاتصال بالبريد والتقويم وطرق الدفع، ضمن بيئات معزولة آمنة، وبدأ طرحه مجاناً في عدة دول.",
-   "ai": true
-  },
-  {
-   "id": "23e4df7857b7",
-   "company": "langchain",
-   "kind": "blog",
-   "title": "What Weve Learned Building Proactive Agents",
-   "summary": "",
-   "url": "https://blog.langchain.com/blog/what-weve-learned-building-proactive-agents",
-   "image": null,
-   "published": "2026-11-17T16:53:03Z",
-   "found": "2026-11-17T16:53:03Z",
-   "importance": 0,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "LangChain: ما تعلمناه من بناء وكلاء استباقيين",
-   "ar_summary": "نشرت LangChain مقالاً عن دروسها المستفادة من بناء وكلاء ذكاء اصطناعي استباقيين. لم يتوفر نص المقال في المصدر.",
    "ai": true
   }
  ]
