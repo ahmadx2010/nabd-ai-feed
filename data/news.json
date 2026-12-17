@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T20:41:00Z",
+ "updated": "2026-12-17T20:42:13Z",
  "categories": [
   {
    "key": "big",
@@ -414,10 +414,14 @@
    "image": "https://blog.github.com/changelog-social/improvements.jpg",
    "published": "2026-12-17T20:17:50Z",
    "found": "2026-12-17T20:31:53Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "GitHub: إعادة تشغيل الفحوصات وإدارة المراجعات من صفحة Overview الجديدة للطلبات",
+   "ar_summary": "أضافت GitHub إلى صفحة Overview الجديدة لطلبات الدمج إمكانية إعادة تشغيل الفحوصات الفاشلة وإلغاء المراجعات مباشرة. كما تضمن التحديث إصلاحات عدة لتحسين تجربة الاستخدام.",
+   "ai": true
   },
   {
    "id": "21ad56452f5f",
@@ -432,7 +436,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "OpenAI: الاتصال بمساعدك dot عبر Apple CarPlay",
+   "ar_summary": "فيديو من OpenAI يعرض مطوراً يتصل بمساعده «Croissant» عبر CarPlay أثناء قيادته للتحضير لحديث، ثم يطلب منه تحديث وثائق وعرض تجريبي إلى GPT Live 1.1 وفتح طلب دمج مسودة.",
+   "ai": true
   },
   {
    "id": "db4e2da767a1",
@@ -444,10 +452,14 @@
    "image": "https://blogs.microsoft.com/wp-content/uploads/sites/5/2026/12/MTAC-blog-header-1920x1080-A-1024x576.png",
    "published": "2026-12-17T20:02:21Z",
    "found": "2026-12-17T20:04:40Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "مايكروسوفت: عندما تصبح الدعاية ترفيهاً.. كيف يغيّر الذكاء الاصطناعي عمليات التأثير الأجنبي",
+   "ar_summary": "بحث جديد من مركز مايكروسوفت لتحليل التهديدات يرصد اتجاهين في عمليات التأثير المدعومة بالذكاء الاصطناعي: شبكات تجارية تنتج محتوى سياسياً، ودعاية مولَّدة علناً بالذكاء الاصطناعي تستخدم الترفيه لجذب الجمهور.",
+   "ai": true
   },
   {
    "id": "826ff95d406e",
@@ -996,7 +1008,11 @@
    "found": "2026-12-17T20:41:00Z",
    "importance": 0,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "خمسة مخاوف حول الذكاء الاصطناعي والعمل وما تقوله الأدلة حتى الآن",
+   "ar_summary": "مقال من مايكروسوفت يستعرض خمسة مخاوف شائعة بشأن تأثير الذكاء الاصطناعي على العمل ويقارنها بما تظهره الأدلة المتاحة حتى الآن.",
+   "ai": true
   },
   {
    "id": "3bf7f4bcfffb",
@@ -1087,7 +1103,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "Apple: تخصيص مبني على الصلة لبحث Apple Music",
+   "ar_summary": "تقدم أبحاث Apple آلية تخصيص لبحث Apple Music تجمع ذوق المستخدم مع نيته، وحققت زيادة 0.26% في التحويل في اختبار A/B وتعمل الآن عالمياً.",
+   "ai": true
   },
   {
    "id": "1821af631c9c",
