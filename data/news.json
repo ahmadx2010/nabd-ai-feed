@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T18:24:01Z",
+ "updated": "2026-12-17T18:32:30Z",
  "categories": [
   {
    "key": "big",
@@ -746,6 +746,21 @@
    "ar_title": "تبديل الأنماط الموسيقية وإعادة تصميم المقاطع مع Lyria 4 (الحلقة 3)",
    "ar_summary": "في الحلقة الثالثة من سلسلة «How to with Lyria 4» يشرح فريق Google DeepMind كيفية تبديل النمط الموسيقي وإعادة توزيع المقطوعات مع الحفاظ على الفكرة الموسيقية الأساسية. يعرض الفيديو تحويل مقطوعة إلى نمط Jungle من أوائل الألفينات وإلى توزيع كلاسيكي.",
    "ai": true
+  },
+  {
+   "id": "ec20de4376ee",
+   "company": "mistral",
+   "kind": "blog",
+   "title": "Mistral 5. Nano and Flash | Mistral",
+   "summary": "The most powerful AI platform for enterprises. Customize, fine-tune, and deploy AI assistants, autonomous agents, and multimodal AI with open models.",
+   "url": "https://mistral.ai/news/mistral-5/",
+   "image": "https://mistral.ai/cms-media/api/media/file/cover-mistral-sovereign%20copie.webp",
+   "published": "2026-12-17T12:00:06Z",
+   "found": "2026-12-17T18:32:30Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "78062b7fa413",
@@ -15526,24 +15541,6 @@
    "ar_detail": true,
    "ar_title": "OpenAI تطلق ChatGPT for Sales لدعم فرق المبيعات",
    "ar_summary": "أعلنت OpenAI عن إضافة Sales الجديدة في ChatGPT مع أكثر من 30 إضافة جديدة وموسّعة من الشركاء. تساعد الأدوات على دراسة العملاء المحتملين وتحضير العروض وتحديث أنظمة CRM ودفع الصفقات للأمام.",
-   "ai": true
-  },
-  {
-   "id": "590cb0b9c5dd",
-   "company": "openai",
-   "kind": "blog",
-   "title": "Strengthening NATO and allied cyber defenses with AI",
-   "summary": "How OpenAI is working with NATO and allied cyber agencies to help trusted defenders find vulnerabilities, test fixes and protect essential systems.",
-   "url": "https://openai.com/index/strengthening-nato-allied-cyber-defences-ai",
-   "image": null,
-   "published": "2026-11-17T00:00:00Z",
-   "found": "2026-11-17T07:25:26Z",
-   "importance": 1,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "OpenAI تعزز الدفاعات السيبرانية لحلف الناتو والحلفاء بالذكاء الاصطناعي",
-   "ar_summary": "تعمل OpenAI مع الناتو والوكالات السيبرانية الحليفة لمساعدة المدافعين الموثوقين على اكتشاف الثغرات واختبار الإصلاحات وحماية الأنظمة الحيوية.",
    "ai": true
   }
  ]
