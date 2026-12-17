@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T09:26:55Z",
+ "updated": "2026-12-17T09:55:27Z",
  "categories": [
   {
    "key": "big",
@@ -436,7 +436,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "كيف تجعل PerfectTed الذكاء الاصطناعي ميزة للجميع عبر ChatGPT وCodex",
+   "ar_summary": "فيديو من OpenAI يعرّف بالشريكة المؤسسة ماريسا بوستر وفريق PerfectTed الذين يستخدمون ChatGPT لتحويل أفكارهم إلى واقع، من تصاميم مطبوعة ثلاثية الأبعاد إلى حملات على مستوى البلاد.",
+   "ai": true
   },
   {
    "id": "32e10fb99800",
@@ -508,7 +512,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "PerfectTed تجعل الذكاء الاصطناعي ميزة للجميع",
+   "ar_summary": "تعرض OpenAI كيف تستخدم PerfectTed أدوات ChatGPT وCodex وواجهة OpenAI البرمجية لإطلاق الإبداع وأتمتة سير العمل وتمكين فريقها من توسيع علامة ماتشا عالمية.",
+   "ai": true
   },
   {
    "id": "1821af631c9c",
