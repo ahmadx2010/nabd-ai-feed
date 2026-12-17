@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T20:31:53Z",
+ "updated": "2026-12-17T20:41:00Z",
  "categories": [
   {
    "key": "big",
@@ -983,6 +983,20 @@
    "ar_title": "GitHub Copilot متاح الآن بشكل عام داخل Xcode",
    "ar_summary": "مع Xcode 27.3 يمكن للمطورين استخدام GitHub Copilot مباشرة في مساعد البرمجة المدمج في Xcode دون الحاجة إلى نسخة تجريبية. يجلب التكامل قدرات Copilot الوكيلية إلى بيئة Xcode الأصلية.",
    "ai": true
+  },
+  {
+   "id": "99e665f7258b",
+   "company": "microsoft",
+   "kind": "blog",
+   "title": "Five concerns about AI and work, and what the evidence shows so far",
+   "summary": "The post Five concerns about AI and work, and what the evidence shows so far appeared first on Source .",
+   "url": "https://microsoft.github.io/nfw-reader/posts/five-concerns-ai-work",
+   "image": "https://microsoft.github.io/nfw-reader/og/five-concerns-ai-work.png",
+   "published": "2026-12-17T00:15:00Z",
+   "found": "2026-12-17T20:41:00Z",
+   "importance": 0,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "3bf7f4bcfffb",
@@ -15513,25 +15527,6 @@
    "ai": true,
    "fetched": true,
    "img_tried": true
-  },
-  {
-   "id": "9729e350f38f",
-   "company": "elevenlabs",
-   "kind": "blog",
-   "title": "The AI retail assistant: from customer question to completed transaction",
-   "summary": "Learn how to build an AI agent to handle customer booking conversations from start to finish with ElevenAgents",
-   "url": "https://elevenlabs.io/blog/retail-ai-assistant-webinar-recap",
-   "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/jxghfr45t4m-elevenbooking-from-customer-question-to-completed-transactio-landscape.webp",
-   "published": "2026-11-17T12:00:00Z",
-   "found": "2026-11-17T21:09:37Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "مساعد التجزئة بالذكاء الاصطناعي: من سؤال العميل إلى إتمام الصفقة",
-   "ar_summary": "ملخص ندوة من ElevenLabs حول بناء وكيل صوتي بمنصة ElevenAgents يتولى محادثات الحجز كاملةً من البداية إلى النهاية.",
-   "ai": true
   }
  ]
 }
