@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T21:54:29Z",
+ "updated": "2026-12-17T22:13:52Z",
  "categories": [
   {
    "key": "big",
@@ -398,7 +398,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "خادم GitHub MCP يتيح الآن سرد نتائج GitHub Code Quality",
+   "ar_summary": "أضاف خادم GitHub MCP أداة جديدة باسم list_code_quality_findings تتيح لوكلاء الذكاء الاصطناعي العثور على نتائج جودة الشيفرة وفرزها داخل المستودع دون الحاجة للبحث عن أرقامها يدويًا.",
+   "ai": true
   },
   {
    "id": "a47746584018",
