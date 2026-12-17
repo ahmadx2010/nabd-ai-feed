@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T23:08:21Z",
+ "updated": "2026-12-17T23:17:28Z",
  "categories": [
   {
    "key": "big",
@@ -1047,6 +1047,21 @@
    "ar_title": "ElevenLabs: أسباب توقف وكلاء الصوت وخطة الاستجابة",
    "ar_summary": "تشرح ElevenLabs أسباب توقف وكلاء الصوت وكيف تتعامل ElevenAgents مع أعطال النماذج وذروة الطلب عبر التبديل التلقائي بين النماذج وقوائم الانتظار.",
    "ai": true
+  },
+  {
+   "id": "317a972bc5e9",
+   "company": "elevenlabs",
+   "kind": "blog",
+   "title": "Introducing Apps in ElevenCreative",
+   "summary": "Turn repeat creative workflows into custom tools anyone on your team can run. Choose from hundreds of ready-made Apps or build your own with Producer.",
+   "url": "https://elevenlabs.io/blog/elevencreative-apps",
+   "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/thgb8jno7j-Apps-landscape--1-.webp",
+   "published": "2026-12-17T12:00:00Z",
+   "found": "2026-12-17T23:17:28Z",
+   "importance": 2,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "78062b7fa413",
@@ -15520,25 +15535,6 @@
    "ar_detail": true,
    "ar_title": "OpenAI تطلق GPT-6.2 Astra وSol",
    "ar_summary": "تقدّم OpenAI نموذجي GPT-6.2 Astra وSol بمخرجات مهنية أفضل وبرمجة واستخدام حاسوب أكفأ وبتكلفة أقل عبر ChatGPT Work وCodex وAPI.",
-   "ai": true
-  },
-  {
-   "id": "357d085ae06f",
-   "company": "gemini",
-   "kind": "blog",
-   "title": "Put Gemini to work for you",
-   "summary": "A user interface displaying the prompt \"What can I get done for you?\" above an input box containing placeholder text \"Describe a task\".",
-   "url": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/",
-   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Hero_2784_x_1566.max-600x600.format-webp.webp",
-   "published": "2026-11-17T17:00:00Z",
-   "found": "2026-11-17T17:02:11Z",
-   "importance": 2,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "جوجل تطلق وضع «المهام» في Gemini لإنجاز أعمالك اليومية",
-   "ar_summary": "يتيح تحديث Gemini الجديد تنفيذ مهام معقدة مثل حجز المواعيد وإدارة الفواتير وطلب البقالة عبر الاتصال بالبريد والتقويم وطرق الدفع، ضمن بيئات معزولة آمنة، وبدأ طرحه مجاناً في عدة دول.",
    "ai": true
   }
  ]
