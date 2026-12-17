@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T16:01:41Z",
+ "updated": "2026-12-17T16:28:24Z",
  "categories": [
   {
    "key": "big",
@@ -593,6 +593,21 @@
    "ar_title": "SmolSwarm: تعلّم التعاون بين الوكلاء عبر التقطير الذاتي",
    "ar_summary": "تعرض Hugging Face وصفة مفتوحة لتدريب نماذج صغيرة على العمل كفريق، بحيث تضاهي أربعة وكلاء مدرَّبين أداء ستة عشر وكيلًا عاديًا باستهلاك رموز أقل بكثير.",
    "ai": true
+  },
+  {
+   "id": "2521eacaea28",
+   "company": "huggingface",
+   "kind": "blog",
+   "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+   "summary": "",
+   "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+   "image": "https://huggingface.co/blog/assets/mapping-evaluation-ecosystem/thumbnail.png",
+   "published": "2026-12-17T00:00:00Z",
+   "found": "2026-12-17T16:28:24Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "1821af631c9c",
@@ -15518,24 +15533,6 @@
    "ar_detail": true,
    "ar_title": "توسيع الوصول إلى الذكاء الاصطناعي للعلماء",
    "ar_summary": "توسّع OpenAI برنامج ChatGPT للباحثين الأكاديميين ليمنح 200 ألف باحث حول العالم وصولًا مجانيًا إلى نماذجها المتقدمة.",
-   "ai": true
-  },
-  {
-   "id": "b1c71d07875a",
-   "company": "openai",
-   "kind": "blog",
-   "title": "Strengthening the fight against online child sexual abuse with new tools and support",
-   "summary": "New tools, practical guidance, and partnerships will help prevent, detect and respond to online child sexual exploitation and abuse.",
-   "url": "https://openai.com/index/strengthening-online-child-safety",
-   "image": null,
-   "published": "2026-11-16T17:00:00Z",
-   "found": "2026-11-16T17:30:47Z",
-   "importance": 1,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "تعزيز مكافحة الاستغلال الجنسي للأطفال عبر الإنترنت بأدوات ودعم جديدين",
-   "ar_summary": "تعلن OpenAI عن أدوات وإرشادات عملية وشراكات جديدة للمساعدة في منع الاستغلال الجنسي للأطفال عبر الإنترنت واكتشافه والاستجابة له.",
    "ai": true
   }
  ]
