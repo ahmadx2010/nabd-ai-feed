@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T19:56:35Z",
+ "updated": "2026-12-17T20:04:40Z",
  "categories": [
   {
    "key": "big",
@@ -403,6 +403,21 @@
    "ar_title": "Suno تطلق Spin: طريقة جديدة لتشكيل الأغنية لحظيًا",
    "ar_summary": "أضافت Suno ميزة Spin التي تتيح البدء من مزاج أو نوع موسيقي أو أغنية موجودة، ثم تعديل الأغنية ديناميكيًا بتغيير الأصوات والإيقاع والكلمات. الميزة متاحة في تطبيق iOS وAndroid.",
    "ai": true
+  },
+  {
+   "id": "db4e2da767a1",
+   "company": "microsoft",
+   "kind": "blog",
+   "title": "When propaganda becomes entertainment: How AI is changing foreign influence operations",
+   "summary": "The post When propaganda becomes entertainment: How AI is changing foreign influence operations appeared first on Source .",
+   "url": "https://blogs.microsoft.com/on-the-issues/2026/12/17/when-propaganda-becomes-entertainment-how-ai-is-changing-foreign-influence-operations/",
+   "image": "https://blogs.microsoft.com/wp-content/uploads/sites/5/2026/12/MTAC-blog-header-1920x1080-A-1024x576.png",
+   "published": "2026-12-17T20:02:21Z",
+   "found": "2026-12-17T20:04:40Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "826ff95d406e",
@@ -15529,25 +15544,6 @@
    "ar_detail": true,
    "ar_title": "ياهو تضيف الصوت إلى أداة Yahoo Scout للإجابات الذكية عبر منصة ElevenAgents",
    "ar_summary": "استخدمت ياهو منصة ElevenAgents من ElevenLabs لإضافة محادثة صوتية طبيعية إلى أداة Yahoo Scout الجديدة للإجابات بالذكاء الاصطناعي، وانتقلت من بداية المشروع إلى الإنتاج خلال 6 أسابيع.",
-   "ai": true
-  },
-  {
-   "id": "350fb3acef43",
-   "company": "nvidia",
-   "kind": "blog",
-   "title": "NVIDIA Board of Directors Establishes National Security and Export Control Oversight Committee",
-   "summary": "NVIDIA (NASDAQ: NVDA) today announced that the Board of Directors has established the National Security and Export Control Oversight Committee, a new standing committee responsible for board-level oversight of the company’s national security policies, export control compliance and global trade risk management.",
-   "url": "https://nvidianews.nvidia.com/news/nvidia-board-of-directors-establishes-national-security-and-export-control-oversight-committee",
-   "image": null,
-   "published": "2026-11-17T10:00:00Z",
-   "found": "2026-11-17T10:10:10Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "مجلس إدارة NVIDIA يُنشئ لجنة للأمن القومي والرقابة على الصادرات",
-   "ar_summary": "أعلنت NVIDIA تشكيل لجنة دائمة جديدة في مجلس الإدارة للإشراف على سياسات الأمن القومي والامتثال لضوابط التصدير وإدارة مخاطر التجارة العالمية.",
    "ai": true
   }
  ]
