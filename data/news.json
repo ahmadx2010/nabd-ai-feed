@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T16:28:24Z",
+ "updated": "2026-12-17T16:39:34Z",
  "categories": [
   {
    "key": "big",
@@ -422,6 +422,21 @@
    "ar_title": "ElevenLabs تطلق Eleven Lipsync، أول نموذج لمزامنة الشفاه",
    "ar_summary": "أطلقت ElevenLabs نموذج Eleven Lipsync الذي يطابق حركة شفاه كل متحدث مع أي مسار صوتي جديد عبر استدعاء API واحد، لتكتمل بذلك حزمة الدبلجة والتوطين.",
    "ai": true
+  },
+  {
+   "id": "e400bfed8206",
+   "company": "copilot",
+   "kind": "blog",
+   "title": "GitHub Code Quality checks billing before you enable it",
+   "summary": "On GitHub Team and GitHub Enterprise Cloud, you now need billing set up for your organization or enterprise to enable GitHub Code Quality on private or internal repositories. This check leaves existi… The post GitHub Code Quality checks billing before you enable it appeared first on The GitHub Blog .",
+   "url": "https://blog.github.com/changelog/2026-12-17-billing-prerequisites-for-enabling-code-quality-ga/",
+   "image": "https://blog.github.com/media/changelog/billing-prerequisites-for-enabling-code-quality-ga/code-quality-billing-social.png",
+   "published": "2026-12-17T16:20:31Z",
+   "found": "2026-12-17T16:39:34Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "68efb44e488c",
@@ -15515,24 +15530,6 @@
    "ar_detail": true,
    "ar_title": "LangChain تعيد بناء LangSmith حول الوكيل",
    "ar_summary": "تعلن LangChain في مقالة جديدة عن إعادة بناء منصة LangSmith لتتمحور حول الوكلاء الأذكياء.",
-   "ai": true
-  },
-  {
-   "id": "f26f2a4dfd6b",
-   "company": "openai",
-   "kind": "blog",
-   "title": "Broadening access to AI for scientists",
-   "summary": "We’re expanding our ChatGPT for Academic Researchers program to offer 200,000 researchers worldwide free access to our frontier models.",
-   "url": "https://openai.com/index/expanding-chatgpt-for-academic-researchers",
-   "image": null,
-   "published": "2026-11-16T17:00:00Z",
-   "found": "2026-11-16T17:30:47Z",
-   "importance": 1,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "توسيع الوصول إلى الذكاء الاصطناعي للعلماء",
-   "ar_summary": "توسّع OpenAI برنامج ChatGPT للباحثين الأكاديميين ليمنح 200 ألف باحث حول العالم وصولًا مجانيًا إلى نماذجها المتقدمة.",
    "ai": true
   }
  ]

@@ -1,0 +1,3 @@
+{
+ "body": "On GitHub Team and GitHub Enterprise Cloud, you now need billing set up for your organization or enterprise to enable GitHub Code Quality on private or internal repositories. This check leaves existing settings unchanged.\n\nOn GitHub Free, Code Quality now skips CodeQL scans on private or internal repositories. Scans can resume with the same settings if you upgrade your organization to a paid plan or make the repository public.\n\nIf billing blocks you, check your billing settings and try enabling Code Quality again .\n\nThe post GitHub Code Quality checks billing before you enable it appeared first on The GitHub Blog ."
+}
