@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T01:31:24Z",
+ "updated": "2026-12-17T04:52:02Z",
  "categories": [
   {
    "key": "big",
@@ -403,6 +403,21 @@
    "ar_title": "Cohere تطلق North Code: منصة برمجة سيادية بالذكاء الاصطناعي للمؤسسات",
    "ar_summary": "أعلنت Cohere عن North Code، منصة برمجة آمنة للمؤسسات تجمع وكلاء البرمجة ومراجعة أمنية اختيارية لكل طلب دمج وحوكمة مركزية، مع إمكانية النشر على بنية تحتية تتحكم بها الشركة.",
    "ai": true
+  },
+  {
+   "id": "68efb44e488c",
+   "company": "replit",
+   "kind": "blog",
+   "title": "Replit Cloud Agents now keep your apps safe with OpenAI Daybreak Trusted Access",
+   "summary": "In October, critical vulnerabilities surfaced across software that much of the internet depends on. AI is making flaws faster to find and faster to exploit, and every company now faces the same two questions about its own code: what is vulnerable, and how quickly can it be fixed? As teams ship code faster than ever, security review has to keep pace. Replit uses OpenAI models through OpenAI…",
+   "url": "https://replit.com/blog/openai-daybreak-early-access",
+   "image": "https://replit.com/cdn-cgi/imagedelivery/3caXs657xcWBvFz04GwEnw/d65d9b31-3f74-4f1e-d21d-a1b23d7e1500/width=2400,quality=80,fit=scale-down,format=jpeg",
+   "published": "2026-12-17T16:00:00Z",
+   "found": "2026-12-17T04:52:02Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "fb3d6ee26fd8",
@@ -15517,25 +15532,6 @@
    "ar_detail": true,
    "ar_title": "NVIDIA توسّع منصة Vera CPU لتسريع الاكتشاف العلمي",
    "ar_summary": "أعلنت NVIDIA منصة Vera CPU على مستوى الحامل للحوسبة عالية الأداء، بكفاءة طاقة أعلى بمرتين من معالجات x86، وقد اختارها مركز DKRZ لحاسوبه الفائق HLRE-5 لعلوم المناخ.",
-   "ai": true
-  },
-  {
-   "id": "4cd283f18910",
-   "company": "nvidia",
-   "kind": "blog",
-   "title": "NVIDIA Introduces Nemotron for Science to Accelerate Discoveries With Agents",
-   "summary": "New Open Dataset and Post-Training Recipes Help Researchers Adapt Nemotron 3.5 Super VL for Life Sciences and ChemistryNews Summary: NVIDIA Nemotron for Science brings together the Nemotron ...",
-   "url": "https://nvidianews.nvidia.com/news/nvidia-introduces-nemotron-for-science-to-accelerate-discoveries-with-agents",
-   "image": "https://iprsoftwaremedia.com/219/files/202611/d0ed5e8b50ea2ba9274ebd0468836eb3/6afb29043d633274ba9a085d_d53cd8d8-0dec-4949-8fc0-2813db89a91/d53cd8d8-0dec-4949-8fc0-2813db89a91_thmb.jpg?v=5eeb559b-2509-4523-8f4a-8e230f9b4f24",
-   "published": "2026-11-16T16:00:00Z",
-   "found": "2026-11-16T16:07:57Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "NVIDIA تطلق Nemotron for Science لتسريع الاكتشافات العلمية بالوكلاء",
-   "ar_summary": "قدمت NVIDIA حزمة Nemotron for Science التي تجمع نموذج Nemotron 3.5 Super VL ومجموعة بيانات كيمياء مفتوحة ووصفات تدريب لمساعدة الباحثين على بناء وكلاء علميين متخصصين.",
    "ai": true
   }
  ]
