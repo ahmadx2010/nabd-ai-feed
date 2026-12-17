@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T14:29:02Z",
+ "updated": "2026-12-17T14:30:16Z",
  "categories": [
   {
    "key": "big",
@@ -414,10 +414,14 @@
    "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/ctbj8g7so9u-eleven-lipsync-blog-cover-16x9.webp",
    "published": "2026-12-17T17:00:00Z",
    "found": "2026-12-17T13:52:32Z",
-   "importance": 2,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "ElevenLabs تطلق Eleven Lipsync، أول نموذج لمزامنة الشفاه",
+   "ar_summary": "أطلقت ElevenLabs نموذج Eleven Lipsync الذي يطابق حركة شفاه كل متحدث مع أي مسار صوتي جديد عبر استدعاء API واحد، لتكتمل بذلك حزمة الدبلجة والتوطين.",
+   "ai": true
   },
   {
    "id": "68efb44e488c",
@@ -451,7 +455,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "ما تعلمناه من الفنانين حول أدوات الإبداع في 2026",
+   "ar_summary": "تستعرض Google دروسًا من تعاونها خلال العام مع مخرجين وموسيقيين ومصممين ومؤسسات ثقافية، وكيف تشكّل هذه التجارب تحديثات Google Flow وLyria 4 وGoogle Arts & Culture.",
+   "ai": true
   },
   {
    "id": "f37ed56f5dc8",
