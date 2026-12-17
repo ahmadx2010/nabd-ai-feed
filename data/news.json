@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T05:10:14Z",
+ "updated": "2026-12-17T05:20:12Z",
  "categories": [
   {
    "key": "big",
@@ -414,10 +414,14 @@
    "image": "https://replit.com/cdn-cgi/imagedelivery/3caXs657xcWBvFz04GwEnw/d65d9b31-3f74-4f1e-d21d-a1b23d7e1500/width=2400,quality=80,fit=scale-down,format=jpeg",
    "published": "2026-12-17T16:00:00Z",
    "found": "2026-12-17T04:52:02Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "Replit تفتح الوصول المبكر للفحص الأمني في وكلاء السحابة عبر OpenAI Daybreak",
+   "ar_summary": "أعلنت Replit فتح الوصول المبكر لميزة الفحص الأمني في Cloud Agents باستخدام نماذج OpenAI عبر برنامج Daybreak Trusted Access. تحقق الميزة من الثغرات داخل بيئات معزولة وتقدم نتائج مدعومة بإثبات عملي.",
+   "ai": true
   },
   {
    "id": "99192f69f895",
@@ -432,7 +436,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "كيف تستخدم MIXI أداة Codex لاختبار الألعاب ومساعدة الموظفين على بناء البرمجيات",
+   "ar_summary": "تستخدم شركة MIXI أداة Codex لاختبار ألعاب الجوال مثل Monster Strike ولمساعدة موظفيها على بناء البرمجيات. أحد موظفي الأعمال دون خبرة برمجية صمم نموذجاً أولياً لروبوت Romi خلال يوم واحد.",
+   "ai": true
   },
   {
    "id": "fb3d6ee26fd8",
