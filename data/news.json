@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T20:42:13Z",
+ "updated": "2026-12-17T21:54:29Z",
  "categories": [
   {
    "key": "big",
@@ -385,6 +385,21 @@
   }
  },
  "items": [
+  {
+   "id": "2407e9440e6d",
+   "company": "copilot",
+   "kind": "blog",
+   "title": "List GitHub Code Quality findings with the GitHub MCP server",
+   "summary": "The GitHub MCP server now includes a list_code_quality_findings tool, so your AI agents can find and triage GitHub Code Quality findings in a repository without you looking up finding numbers first. The post List GitHub Code Quality findings with the GitHub MCP server appeared first on The GitHub Blog .",
+   "url": "https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server/",
+   "image": "https://blog.github.com/changelog-social/improvements.jpg",
+   "published": "2026-12-17T21:38:38Z",
+   "found": "2026-12-17T21:54:29Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
   {
    "id": "a47746584018",
    "company": "suno",
@@ -15524,26 +15539,6 @@
    "ar_detail": true,
    "ar_title": "Perplexity تطلق Orchestrator: واجهة API واحدة للنماذج الرائدة ومفتوحة الأوزان",
    "ar_summary": "أطلقت Perplexity واجهة Orchestrator التي تتيح الوصول إلى أكثر من 85 نموذجًا من عدة مزودين عبر API واحدة، مع فوترة موحدة وتبديل تلقائي عند الأعطال.",
-   "ai": true,
-   "fetched": true,
-   "img_tried": true
-  },
-  {
-   "id": "c8d72fca3027",
-   "company": "perplexity",
-   "kind": "blog",
-   "title": "Orchestrator: One API for reliable inference",
-   "summary": "Perplexity's Orchestrator gives access to open-weight and proprietary models through one API with unified billing, automatic provider failover and preview automatic routing.",
-   "url": "https://www.perplexity.ai/hub/blog/orchestrator-one-api-for-reliable-inference",
-   "image": null,
-   "published": "2026-11-17T12:00:00Z",
-   "found": "2026-11-17T18:54:28Z",
-   "importance": 1,
-   "via": "claude",
-   "detail": true,
-   "ar_detail": true,
-   "ar_title": "Perplexity تطلق Orchestrator: واجهة API واحدة لاستدلال موثوق عبر نماذج متعددة",
-   "ar_summary": "تتيح خدمة Orchestrator من Perplexity الوصول إلى نماذج مفتوحة ونماذج مغلقة من مزوّدين آخرين عبر واجهة API واحدة وفوترة موحدة، مع تحويل تلقائي عند فشل المزوّد وتوجيه تلقائي تجريبي.",
    "ai": true,
    "fetched": true,
    "img_tried": true
