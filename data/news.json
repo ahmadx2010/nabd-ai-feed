@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T23:26:34Z",
+ "updated": "2026-12-17T23:45:52Z",
  "categories": [
   {
    "key": "big",
@@ -986,10 +986,14 @@
    "image": "https://assets.lovable.dev/content/news/covers/native-mobile-apps-in-lovable.jpg",
    "published": "2026-12-17T14:00:00Z",
    "found": "2026-12-17T23:08:21Z",
-   "importance": 0,
+   "importance": 2,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "Lovable تتيح إنشاء تطبيقات موبايل أصلية لنظامي iOS وAndroid",
+   "ar_summary": "أطلقت Lovable إمكانية إنشاء تطبيقات موبايل أصلية عبر المحادثة، واختبارها في معاينات سحابية أو على الهاتف، ثم إرسالها إلى App Store وGoogle Play من المشروع نفسه.",
+   "ai": true
   },
   {
    "id": "f37ed56f5dc8",
@@ -1058,10 +1062,14 @@
    "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/thgb8jno7j-Apps-landscape--1-.webp",
    "published": "2026-12-17T12:00:00Z",
    "found": "2026-12-17T23:17:28Z",
-   "importance": 2,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "ElevenLabs تطلق «Apps» في ElevenCreative لتحويل سير العمل الإبداعي إلى أدوات جاهزة",
+   "ar_summary": "أعلنت ElevenLabs عن ميزة Apps داخل ElevenCreative، وهي تحوّل سير العمل الإبداعي المتكرر إلى أدوات مخصصة يستخدمها أي فرد في الفريق. تتوفر مئات التطبيقات الجاهزة، ويمكن بناء تطبيق خاص عبر Producer.",
+   "ai": true
   },
   {
    "id": "0dee08ac4c6b",
@@ -1076,7 +1084,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "دليل ElevenLabs وAccenture: حالات استخدام وكلاء الذكاء الاصطناعي في البنوك",
+   "ar_summary": "دليل من ElevenLabs وAccenture يشرح أي حالات استخدام لوكلاء الذكاء الاصطناعي في البنوك تستحق الأتمتة أولًا، وكيف تُقاس القيمة بما يتجاوز تكلفة المكالمة.",
+   "ai": true
   },
   {
    "id": "78062b7fa413",
