@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T01:21:08Z",
+ "updated": "2026-12-17T01:31:24Z",
  "categories": [
   {
    "key": "big",
@@ -414,10 +414,14 @@
    "image": "https://blog.github.com/media/changelog/github-copilot-in-xcode-now-in-stable-ga/header.png",
    "published": "2026-12-17T01:09:56Z",
    "found": "2026-12-17T01:21:08Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "GitHub Copilot متاح الآن بشكل عام داخل Xcode",
+   "ar_summary": "مع Xcode 27.3 يمكن للمطورين استخدام GitHub Copilot مباشرة في مساعد البرمجة المدمج في Xcode دون الحاجة إلى نسخة تجريبية. يجلب التكامل قدرات Copilot الوكيلية إلى بيئة Xcode الأصلية.",
+   "ai": true
   },
   {
    "id": "1821af631c9c",
