@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T16:48:44Z",
+ "updated": "2026-12-17T16:52:05Z",
  "categories": [
   {
    "key": "big",
@@ -436,7 +436,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "GitHub Code Quality يتحقق من إعدادات الفوترة قبل التفعيل",
+   "ar_summary": "أصبح تفعيل GitHub Code Quality على المستودعات الخاصة أو الداخلية في خطط Team وEnterprise Cloud يتطلب إعداد الفوترة للمؤسسة. أما في الخطة المجانية فيتخطى الفحص المستودعات الخاصة.",
+   "ai": true
   },
   {
    "id": "258113e6d1c6",
@@ -448,10 +452,14 @@
    "image": "https://cdn.sanity.io/images/rjtqmwfu/web3-prod/9e737067a537ef4bcf7bd3b9faa22320bb3dd7c6-3840x2160.png?rect=0,72,3840,2016&w=1200&h=630&q=80&fit=crop&auto=format",
    "published": "2026-12-17T16:15:00Z",
    "found": "2026-12-17T16:48:44Z",
-   "importance": 2,
+   "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "AMD وCohere: شراكة لتشغيل بحث المؤسسات في Cohere Compass",
+   "ar_summary": "توفر AMD الحوسبة المتسارعة والبرمجيات المفتوحة التي تشغّل البحث والاسترجاع في منصة Cohere Compass. وتتناول مقابلة مصوّرة مع مسؤول في AMD أهمية الشراكة ورؤيته للذكاء الاصطناعي السيادي.",
+   "ai": true
   },
   {
    "id": "68efb44e488c",
@@ -634,10 +642,14 @@
    "image": "https://huggingface.co/blog/assets/mapping-evaluation-ecosystem/thumbnail.png",
    "published": "2026-12-17T00:00:00Z",
    "found": "2026-12-17T16:28:24Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "رسم خريطة منظومة تقييم الذكاء الاصطناعي: الخبرة والوصول والانفتاح",
+   "ar_summary": "تقدم Hugging Face بالتعاون مع EvalEval Coalition دليلًا تفاعليًا يضم 72 جهة تعمل في التقييم الخارجي لنماذج الذكاء الاصطناعي. ويبيّن التحليل تفاوت وصول المقيّمين إلى النماذج الحدودية.",
+   "ai": true
   },
   {
    "id": "1821af631c9c",
