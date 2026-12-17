@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T12:21:07Z",
+ "updated": "2026-12-17T12:58:30Z",
  "categories": [
   {
    "key": "big",
@@ -436,7 +436,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "تبديل الأنماط الموسيقية وإعادة تصميم المقاطع مع Lyria 4 (الحلقة 3)",
+   "ar_summary": "في الحلقة الثالثة من سلسلة «How to with Lyria 4» يشرح فريق Google DeepMind كيفية تبديل النمط الموسيقي وإعادة توزيع المقطوعات مع الحفاظ على الفكرة الموسيقية الأساسية. يعرض الفيديو تحويل مقطوعة إلى نمط Jungle من أوائل الألفينات وإلى توزيع كلاسيكي.",
+   "ai": true
   },
   {
    "id": "78062b7fa413",
