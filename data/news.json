@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T22:40:42Z",
+ "updated": "2026-12-17T22:58:55Z",
  "categories": [
   {
    "key": "big",
@@ -385,6 +385,21 @@
   }
  },
  "items": [
+  {
+   "id": "59f1bf3e6f68",
+   "company": "huggingface",
+   "kind": "blog",
+   "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+   "summary": "",
+   "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+   "image": "https://cdn-uploads.huggingface.co/production/uploads/6675fe702b487c2e01abd27d/noq1nh9ezP-i4qwnpkt2u.png",
+   "published": "2026-12-17T22:51:03Z",
+   "found": "2026-12-17T22:58:55Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
   {
    "id": "fbab2927a803",
    "company": "openai",
@@ -1170,6 +1185,21 @@
    "ar_title": "Apple: تخصيص مبني على الصلة لبحث Apple Music",
    "ar_summary": "تقدم أبحاث Apple آلية تخصيص لبحث Apple Music تجمع ذوق المستخدم مع نيته، وحققت زيادة 0.26% في التحويل في اختبار A/B وتعمل الآن عالمياً.",
    "ai": true
+  },
+  {
+   "id": "0c76e263238a",
+   "company": "apple",
+   "kind": "blog",
+   "title": "Efficient Mixture-of-Experts with Speculative Decoding via Expert Coactivation",
+   "summary": "Mixture-of-Experts (MoE) models are increasingly deployed alongside Speculative Decoding (SD) to accelerate inference, but combining the two is challenging. SD improves the inference speed of dense models by verifying groups of tokens in parallel. However, the inference speedup for SD with MoEs depends heavily on the number of tokens being verified. Using more verification tokens results in more…",
+   "url": "https://machinelearning.apple.com/research/efficient-mixture-experts-speculative-decoding",
+   "image": "https://mlr.cdn-apple.com/media/Home_1200x630_48225d82e9.png",
+   "published": "2026-12-17T00:00:00Z",
+   "found": "2026-12-17T22:58:55Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "1821af631c9c",
@@ -15491,44 +15521,6 @@
    "ar_detail": true,
    "ar_title": "Suno تطلق «Visuals»: حوّل أغانيك إلى فيديوهات وصور",
    "ar_summary": "أطلقت Suno أداة Visuals الجديدة التي تحوّل أغانيك إلى مقاطع فيديو وفيديوهات كلمات وعوالم بصرية جاهزة للمشاركة. الأداة متاحة اليوم على الويب.",
-   "ai": true
-  },
-  {
-   "id": "b198e88d7ab7",
-   "company": "nvidia",
-   "kind": "blog",
-   "title": "Ian Buck Kicks Off NVIDIA’s Week at SC26 as Science Enters the Age of Agents",
-   "summary": "NVIDIA’s Ian Buck kicked off the company’s week at SC26 in Chicago on Monday with new tools for AI agents, software that can plan experiments, run code and check results on researchers’ own systems. In NVIDIA’s special address, Buck announced Nemotron for Science, the Rubin HPC GPU and an expanded Vera CPU platform for high-performance […]",
-   "url": "https://blogs.nvidia.com/blog/ian-buck-sc26/",
-   "image": "https://blogs.nvidia.com/wp-content/uploads/2026/11/Buck-Talk-SC26-scaled.jpeg",
-   "published": "2026-11-17T14:00:10Z",
-   "found": "2026-11-17T16:25:24Z",
-   "importance": 2,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "إيان باك يفتتح أسبوع NVIDIA في SC26: العلم يدخل عصر الوكلاء الأذكياء",
-   "ar_summary": "افتتح إيان باك من NVIDIA فعاليات SC26 في شيكاغو بإعلان أدوات جديدة لوكلاء الذكاء الاصطناعي العلميين، منها Nemotron for Science ومعالج Rubin HPC ومنصة Vera CPU الموسّعة، إضافة إلى تعاون كمي مع IBM وFermilab.",
-   "ai": true
-  },
-  {
-   "id": "2bd9a2245c49",
-   "company": "elevenlabs",
-   "kind": "blog",
-   "title": "How the Nordics' leading postal operator rebuilt its customer support on ElevenAgents",
-   "summary": "Yahoo used the ElevenAgents platform to add conversational voice to its new Yahoo Scout AI answer tool, going from kickoff to production in 6 weeks.",
-   "url": "https://elevenlabs.io/blog/postnord",
-   "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/w7xjkvb77xo-Postnord.webp",
-   "published": "2026-11-17T12:00:00Z",
-   "found": "2026-11-16T12:37:00Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "كيف أعادت PostNord بناء خدمة عملائها الهاتفية على منصة ElevenAgents",
-   "ar_summary": "استبدلت PostNord، أكبر مشغّل بريد في دول الشمال الأوروبي، نظام الرد الآلي الهاتفي في السويد بنظام جديد من ElevenLabs، ما رفع نسبة إتمام المهام من 45% إلى 60%.",
    "ai": true
   }
  ]
