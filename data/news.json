@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T16:39:34Z",
+ "updated": "2026-12-17T16:48:44Z",
  "categories": [
   {
    "key": "big",
@@ -434,6 +434,21 @@
    "published": "2026-12-17T16:20:31Z",
    "found": "2026-12-17T16:39:34Z",
    "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
+   "id": "258113e6d1c6",
+   "company": "cohere",
+   "kind": "blog",
+   "title": "AMD and Cohere Partnership | Cohere",
+   "summary": "AMD delivers accelerated computing and open software that powers Cohere Compass's search and retrieval. Watch our video with Chris Smith (AMD) to learn more.",
+   "url": "https://cohere.com/blog/video-interview-amd-cohere",
+   "image": "https://cdn.sanity.io/images/rjtqmwfu/web3-prod/9e737067a537ef4bcf7bd3b9faa22320bb3dd7c6-3840x2160.png?rect=0,72,3840,2016&w=1200&h=630&q=80&fit=crop&auto=format",
+   "published": "2026-12-17T16:15:00Z",
+   "found": "2026-12-17T16:48:44Z",
+   "importance": 2,
    "detail": true,
    "fetched": true,
    "img_tried": true
@@ -15512,24 +15527,6 @@
    "ar_detail": true,
    "ar_title": "أصوات إقليمية جديدة تصل إلى تطبيق Gemini",
    "ar_summary": "يطرح Gemini 66 صوتًا إقليميًا جديدًا على أندرويد وiOS، بلهجات محلية طبيعية يختارها المستخدم لتفاعلاته مع التطبيق.",
-   "ai": true
-  },
-  {
-   "id": "acb010d74852",
-   "company": "langchain",
-   "kind": "blog",
-   "title": "We Rebuilt Langsmith Around The Agent",
-   "summary": "",
-   "url": "https://blog.langchain.com/blog/we-rebuilt-langsmith-around-the-agent",
-   "image": null,
-   "published": "2026-11-16T18:34:53Z",
-   "found": "2026-11-16T18:34:53Z",
-   "importance": 1,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "LangChain تعيد بناء LangSmith حول الوكيل",
-   "ar_summary": "تعلن LangChain في مقالة جديدة عن إعادة بناء منصة LangSmith لتتمحور حول الوكلاء الأذكياء.",
    "ai": true
   }
  ]
