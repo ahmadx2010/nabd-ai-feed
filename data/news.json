@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T09:17:47Z",
+ "updated": "2026-12-17T09:26:55Z",
  "categories": [
   {
    "key": "big",
@@ -422,6 +422,21 @@
    "ar_title": "Replit تفتح الوصول المبكر للفحص الأمني في وكلاء السحابة عبر OpenAI Daybreak",
    "ar_summary": "أعلنت Replit فتح الوصول المبكر لميزة الفحص الأمني في Cloud Agents باستخدام نماذج OpenAI عبر برنامج Daybreak Trusted Access. تحقق الميزة من الثغرات داخل بيئات معزولة وتقدم نتائج مدعومة بإثبات عملي.",
    "ai": true
+  },
+  {
+   "id": "78062b7fa413",
+   "company": "openai",
+   "kind": "video",
+   "title": "How PerfectTed is making AI everyone’s advantage with ChatGPT and Codex",
+   "summary": "Meet co-founder Marisa Poster and the team at PerfectTed, who are using ChatGPT to bring bigger ideas to life—from custom 3D-printed designs to nationwide campaigns. Discover how the growing matcha brand is helping people across the business build new skills, solve problems and take their ideas further. Read the full story: https://openai.com/business/customer-stories/perfectted/",
+   "url": "https://www.youtube.com/watch?v=orzfno7-BBo",
+   "image": "https://i4.ytimg.com/vi/orzfno7-BBo/hqdefault.jpg",
+   "published": "2026-12-17T09:09:39Z",
+   "found": "2026-12-17T09:26:55Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "32e10fb99800",
@@ -15513,25 +15528,6 @@
    "ar_detail": true,
    "ar_title": "NVIDIA تتصدر MLPerf Training وEndpoints مع أول ظهور لمنصة Vera Rubin",
    "ar_summary": "حققت منصة NVIDIA Vera Rubin في أول مشاركة لها نتائج متصدرة في MLPerf Training v6.1 وأول تقديم لها في MLPerf Endpoints، بتحسن يزيد على 10 أضعاف في الأداء لكل واط للذكاء الاصطناعي الوكيلي.",
-   "ai": true
-  },
-  {
-   "id": "7ffe4f27310f",
-   "company": "nvidia",
-   "kind": "blog",
-   "title": "NVIDIA CUDA-X Libraries Give Agents the Tools to Accelerate Scientific Discovery",
-   "summary": "With expanded NVIDIA CUDA-X libraries, including cuPhoton, cuPotential and cuSpa, researchers can sift through vast amounts of data to accelerate research, from astrophysics and materials science to single-cell biology. The speedups are helping scientists analyze larger datasets and model more complex systems. The new libraries give AI agents the tools to help researchers make discoveries […]",
-   "url": "https://blogs.nvidia.com/blog/cuda-x-libraries-agents-accelerate-scientific-discovery/",
-   "image": "https://iprsoftwaremedia.com/219/files/202611/db6e2d286ac92cbf1879180c97d91f05/6afb28d23d633273ede86c54_hpc-for-dev-tech-blog-cuda-x-sc26-1920x1080-5818376-842x450/hpc-for-dev-tech-blog-cuda-x-sc26-1920x1080-5818376-842x450_thmb.jpg?v=706e42b3-e3a2-4c54-a3ea-db5e60cb72b9",
-   "published": "2026-11-16T16:00:16Z",
-   "found": "2026-11-16T16:07:57Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "مكتبات NVIDIA CUDA-X الجديدة تمنح الوكلاء أدوات لتسريع الاكتشاف العلمي",
-   "ar_summary": "توسعت مكتبات CUDA-X بإضافة cuPhoton وcuPotential وcuSpa، لتسريع أبحاث الفلك وعلوم المواد وبيولوجيا الخلية الواحدة وتوفير أدوات للوكلاء.",
    "ai": true
   }
  ]
