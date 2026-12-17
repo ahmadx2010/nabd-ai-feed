@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T17:38:18Z",
+ "updated": "2026-12-17T17:46:23Z",
  "categories": [
   {
    "key": "big",
@@ -621,7 +621,9 @@
    "ar_detail": true,
    "ar_title": "Perplexity تطلق «Perplexity for Engineering»: وكيل برمجة يعمل محليًا وعن بُعد وفي السحابة",
    "ar_summary": "أطلقت Perplexity وكيل برمجة جديدًا يعمل على الجهاز المحلي والخوادم البعيدة والسحابة، ويتيح اختيار نموذج مختلف لكل مهمة مع وكلاء «Teammates» دائمين. متاح الآن لمشتركي Pro وMax.",
-   "ai": true
+   "ai": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "9536f9f14d79",
