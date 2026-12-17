@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T13:52:32Z",
+ "updated": "2026-12-17T14:29:02Z",
  "categories": [
   {
    "key": "big",
@@ -437,6 +437,21 @@
    "ar_title": "Replit تفتح الوصول المبكر للفحص الأمني في وكلاء السحابة عبر OpenAI Daybreak",
    "ar_summary": "أعلنت Replit فتح الوصول المبكر لميزة الفحص الأمني في Cloud Agents باستخدام نماذج OpenAI عبر برنامج Daybreak Trusted Access. تحقق الميزة من الثغرات داخل بيئات معزولة وتقدم نتائج مدعومة بإثبات عملي.",
    "ai": true
+  },
+  {
+   "id": "9536f9f14d79",
+   "company": "google",
+   "kind": "blog",
+   "title": "What artists taught us about creative tools in 2026",
+   "summary": "Scrolling collage of various artistic works",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_thumbnail.max-600x600.format-webp.webp",
+   "published": "2026-12-17T14:00:00Z",
+   "found": "2026-12-17T14:29:02Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "f37ed56f5dc8",
@@ -15513,25 +15528,6 @@
    "ar_detail": true,
    "ar_title": "كيف تسرّع Check Point أبحاث الثغرات باستخدام Daybreak من OpenAI",
    "ar_summary": "يشرح المدير التقني لـ Check Point كيف يستخدم فريقه OpenAI Daybreak لتحليل الثغرات وتحويلها إلى حمايات للعملاء، إذ أصبح عمل كان يستغرق ساعات يُنجز في دقائق.",
-   "ai": true
-  },
-  {
-   "id": "f149dc1a48ff",
-   "company": "nvidia",
-   "kind": "blog",
-   "title": "Lambda Boosts AI Factory Resiliency and Efficiency With NVIDIA Photonics",
-   "summary": "To train an AI model, thousands of GPUs have to work together, requiring a network that’s fast, efficient and resilient. Lambda is tackling the network piece of the puzzle with NVIDIA Photonics co-packaged optics (CPO) switches. The cloud provider is using the switches to connect NVIDIA GB300 NVL72 racks with more than 10,000 GPUs, delivering […]",
-   "url": "https://blogs.nvidia.com/blog/lambda-photonics/",
-   "image": "https://iprsoftwaremedia.com/219/files/202611/befca5dee11864ed333ed687e0a46764/6afb28c13d633273ede86c3f_ethernet-lambda-blog-1920x1080-1-842x450/ethernet-lambda-blog-1920x1080-1-842x450_thmb.jpg?v=2285facb-c724-4d79-b673-7e85e0712054",
-   "published": "2026-11-16T16:00:51Z",
-   "found": "2026-11-16T16:07:57Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "Lambda ترفع كفاءة ومرونة مصانع الذكاء الاصطناعي بتقنية NVIDIA Photonics",
-   "ar_summary": "تستخدم Lambda مفاتيح NVIDIA Photonics ذات البصريات المدمجة لربط أنظمة GB300 NVL72 التي تضم أكثر من 10,000 معالج، مع طاقة أقل وموثوقية أعلى.",
    "ai": true
   }
  ]
