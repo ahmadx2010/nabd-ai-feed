@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T17:37:13Z",
+ "updated": "2026-12-17T17:38:18Z",
  "categories": [
   {
    "key": "big",
@@ -395,10 +395,14 @@
    "image": "https://cdn.sanity.io/images/cl7b1q1i/production/b0988c97434c49a019b6e8c889add04617a09570-1920x1080.png?rect=0,36,1920,1008&w=1200&h=630&fit=crop&auto=format",
    "published": "2026-12-17T21:05:00Z",
    "found": "2026-12-17T17:36:38Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "Suno تطلق Spin: طريقة جديدة لتشكيل الأغنية لحظيًا",
+   "ar_summary": "أضافت Suno ميزة Spin التي تتيح البدء من مزاج أو نوع موسيقي أو أغنية موجودة، ثم تعديل الأغنية ديناميكيًا بتغيير الأصوات والإيقاع والكلمات. الميزة متاحة في تطبيق iOS وAndroid.",
+   "ai": true
   },
   {
    "id": "7fb1018d2444",
@@ -478,10 +482,14 @@
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Research_activation_fund_header.max-600x600.format-webp.webp",
    "published": "2026-12-17T17:00:00Z",
    "found": "2026-12-17T17:09:25Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "صندوق جديد من Google.org لمساعدة العلماء على اختبار الأفكار التي يولّدها الذكاء الاصطناعي",
+   "ar_summary": "أطلقت Google.org بالتعاون مع ديب مايند صندوقًا يوفر التمويل والحوسبة ونماذج Gemini لتسع جهات بحثية، لاختبار الفرضيات العلمية التي يولّدها الذكاء الاصطناعي في المختبرات.",
+   "ai": true
   },
   {
    "id": "839530fbda48",
@@ -493,10 +501,14 @@
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Finance_iOSApp_SocialShare_2784.max-600x600.format-webp_7tnTmM5.webp",
    "published": "2026-12-17T17:00:00Z",
    "found": "2026-12-17T17:09:25Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "تطبيق Google Finance الجديد يصل إلى iOS بنطاق عالمي",
+   "ar_summary": "أطلقت غوغل تطبيق Google Finance على iOS عالميًا بعد ظهوره على أندرويد، ويقدم بيانات سوق لحظية وتتبعًا للمحافظ ورؤى مدعومة بالذكاء الاصطناعي.",
+   "ai": true
   },
   {
    "id": "7379159793ef",
@@ -508,10 +520,14 @@
    "image": "https://images.ctfassets.net/kftzwdyauwt9/74vlTnjmA6cU4vDZbt1CYN/4008eb2179983156071aa79a59e80706/global-post-election-report-social.png?w=1600&h=900&fit=fill",
    "published": "2026-12-17T17:00:00Z",
    "found": "2026-12-17T17:36:38Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "OpenAI تنشر تقريرها العالمي بعد انتخابات 2026",
+   "ar_summary": "استعرضت OpenAI كيف ساعد ChatGPT الناخبين في الوصول إلى معلومات موثوقة خلال انتخابات 2026، وجهودها للحد من إساءة استخدام الذكاء الاصطناعي ودعم حماة النظم الانتخابية.",
+   "ai": true
   },
   {
    "id": "90dc83743882",
@@ -526,7 +542,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "تقييمات مخاطر الأسرار في GitHub تعرض الآن التسريبات العامة الخاصة بالمؤسسة",
+   "ar_summary": "صار بإمكان مسؤولي GitHub Enterprise Cloud رؤية عدد الأسرار التي رصدتها المراقبة العامة ونُسبت إلى مؤسستهم، حتى دون اشتراك في GitHub Secret Protection.",
+   "ai": true
   },
   {
    "id": "e400bfed8206",
@@ -583,6 +603,24 @@
    "ar_detail": true,
    "ar_title": "Replit تفتح الوصول المبكر للفحص الأمني في وكلاء السحابة عبر OpenAI Daybreak",
    "ar_summary": "أعلنت Replit فتح الوصول المبكر لميزة الفحص الأمني في Cloud Agents باستخدام نماذج OpenAI عبر برنامج Daybreak Trusted Access. تحقق الميزة من الثغرات داخل بيئات معزولة وتقدم نتائج مدعومة بإثبات عملي.",
+   "ai": true
+  },
+  {
+   "id": "f1e934b3ab8e",
+   "company": "perplexity",
+   "kind": "blog",
+   "title": "Introducing Perplexity for Engineering",
+   "summary": "Perplexity launches a coding agent that runs across local machines, remote servers and the cloud, with per-task model choice and persistent Teammates.",
+   "url": "https://perplexity.ai/hub/blog/introducing-perplexity-for-engineering",
+   "image": null,
+   "published": "2026-12-17T15:00:00Z",
+   "found": "2026-12-17T17:38:18Z",
+   "importance": 2,
+   "via": "claude",
+   "detail": true,
+   "ar_detail": true,
+   "ar_title": "Perplexity تطلق «Perplexity for Engineering»: وكيل برمجة يعمل محليًا وعن بُعد وفي السحابة",
+   "ar_summary": "أطلقت Perplexity وكيل برمجة جديدًا يعمل على الجهاز المحلي والخوادم البعيدة والسحابة، ويتيح اختيار نموذج مختلف لكل مهمة مع وكلاء «Teammates» دائمين. متاح الآن لمشتركي Pro وMax.",
    "ai": true
   },
   {
@@ -1051,10 +1089,14 @@
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/FINAL__2_-__A__BLOG-IMG__Embedd.max-600x600.format-webp.webp",
    "published": "2026-12-16T17:00:00Z",
    "found": "2026-12-17T17:09:25Z",
-   "importance": 2,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "غوغل تطلق EmbeddingGemma for Biomedicine: نموذج تضمين مفتوح للذكاء الاصطناعي الصحي",
+   "ar_summary": "أصدرت غوغل نموذج تضمين مفتوحًا وخفيفًا متعدد الوسائط للمطورين في المجال الصحي، يربط الصور الطبية والنصوص السريرية وبيانات الخلية الواحدة في فضاء تضمين مشترك ويعمل محليًا دون اتصال.",
+   "ai": true
   },
   {
    "id": "f9197c944974",
@@ -15490,25 +15532,6 @@
    "ar_detail": true,
    "ar_title": "Pika Enact: معاينة بحثية لإخراج مشاهد الفيديو مباشرةً وهي تُعرض",
    "ar_summary": "أطلقت Pika معاينة بحثية لـ Pika Enact، وهي بيئة بث مباشر مبنية على Pika H3 Flex تتيح التحكم بالتموضع وتوجيه الممثلين والكاميرا أثناء توليد المشهد. تولّد الأداة الفيديو والصوت في مقاطع لا تتجاوز أجزاء من الثانية وتستجيب للتوجيهات فورًا.",
-   "ai": true
-  },
-  {
-   "id": "23e0c35a1797",
-   "company": "nvidia",
-   "kind": "blog",
-   "title": "NVIDIA DGX Spark Developer Kit Turns a Desk Into a Supercomputing Lab",
-   "summary": "At SC26, an annual supercomputing conference taking place this week in Chicago, NVIDIA is introducing the DGX Spark HPC Developer Kit for researchers, academics and developers. The kit is a four-node cluster of NVIDIA DGX Spark systems, each connected directly to its two neighbors in a ring, with an NVIDIA HPC SDK installation playbook coming […]",
-   "url": "https://blogs.nvidia.com/blog/dgx-spark-hpc-developer-kit-sc26/",
-   "image": "https://iprsoftwaremedia.com/219/files/202611/605255c85d8350f63ab2fd828ac080dd/6afb8b903d6332997cbeb04c_SC-Local-AI-DGX-Spark-Clusters-Blog-Header-842x450/SC-Local-AI-DGX-Spark-Clusters-Blog-Header-842x450_thmb.jpg?v=058dcd92-b6ba-41e3-8667-966e6b50606a",
-   "published": "2026-11-16T23:00:05Z",
-   "found": "2026-11-16T23:10:50Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "NVIDIA تكشف عن عدة DGX Spark للحوسبة العالية الأداء: مختبر حوسبة فائقة على المكتب",
-   "ar_summary": "أعلنت NVIDIA في مؤتمر SC26 عن «DGX Spark HPC Developer Kit»، وهو عنقود من أربعة أجهزة DGX Spark مترابطة مباشرة، يتيح للباحثين والمطورين تشغيل أحمال علمية ونماذج ذكاء اصطناعي ووكلاء على مكاتبهم دون انتظار عنقود مشترك.",
    "ai": true
   }
  ]
