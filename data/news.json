@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T18:32:30Z",
+ "updated": "2026-12-17T18:50:47Z",
  "categories": [
   {
    "key": "big",
@@ -403,6 +403,21 @@
    "ar_title": "Suno تطلق Spin: طريقة جديدة لتشكيل الأغنية لحظيًا",
    "ar_summary": "أضافت Suno ميزة Spin التي تتيح البدء من مزاج أو نوع موسيقي أو أغنية موجودة، ثم تعديل الأغنية ديناميكيًا بتغيير الأصوات والإيقاع والكلمات. الميزة متاحة في تطبيق iOS وAndroid.",
    "ai": true
+  },
+  {
+   "id": "934a65c3ab73",
+   "company": "cohere",
+   "kind": "blog",
+   "title": "How AI Amplifies Human Creativity",
+   "summary": "Learn why human uniqueness—curiosity, adaptability, and wonder—remains irreplaceable in the age of artificial intelligence.",
+   "url": "https://cohere.com/blog/how-ai-amplifies-what-makes-us-unique",
+   "image": "https://cdn.sanity.io/images/rjtqmwfu/web3-prod/2648f3060896bd690427f266b8a91e9692fb9381-7008x3942.png?rect=0,132,7008,3679&w=1200&h=630&q=80&fit=crop&auto=format",
+   "published": "2026-12-17T18:41:00Z",
+   "found": "2026-12-17T18:50:47Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "8485ed6425a7",
@@ -15523,24 +15538,6 @@
    "ar_detail": true,
    "ar_title": "جعل سبع سنوات من توثيق التصميم مقروءة للذكاء الاصطناعي في يوم",
    "ar_summary": "استخدم فريق التصميم في Revolut أداة Codex لتحويل توثيق نظام التصميم إلى صيغة يقرؤها الذكاء الاصطناعي خلال يوم واحد.",
-   "ai": true
-  },
-  {
-   "id": "c6c361c53bc4",
-   "company": "openai",
-   "kind": "blog",
-   "title": "Introducing ChatGPT for Sales",
-   "summary": "Explore the new Sales plugin and 30+ new and expanded partner plugins in ChatGPT to research prospects, prepare pitches, update your CRM, and move deals forward.",
-   "url": "https://openai.com/index/introducing-chatgpt-for-sales",
-   "image": null,
-   "published": "2026-11-17T08:00:00Z",
-   "found": "2026-11-17T22:50:49Z",
-   "importance": 1,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "OpenAI تطلق ChatGPT for Sales لدعم فرق المبيعات",
-   "ar_summary": "أعلنت OpenAI عن إضافة Sales الجديدة في ChatGPT مع أكثر من 30 إضافة جديدة وموسّعة من الشركاء. تساعد الأدوات على دراسة العملاء المحتملين وتحضير العروض وتحديث أنظمة CRM ودفع الصفقات للأمام.",
    "ai": true
   }
  ]
