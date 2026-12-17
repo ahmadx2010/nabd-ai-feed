@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T16:52:05Z",
+ "updated": "2026-12-17T17:00:18Z",
  "categories": [
   {
    "key": "big",
@@ -422,6 +422,21 @@
    "ar_title": "ElevenLabs تطلق Eleven Lipsync، أول نموذج لمزامنة الشفاه",
    "ar_summary": "أطلقت ElevenLabs نموذج Eleven Lipsync الذي يطابق حركة شفاه كل متحدث مع أي مسار صوتي جديد عبر استدعاء API واحد، لتكتمل بذلك حزمة الدبلجة والتوطين.",
    "ai": true
+  },
+  {
+   "id": "90dc83743882",
+   "company": "copilot",
+   "kind": "blog",
+   "title": "Secret risk assessments now show enterprise public leaks",
+   "summary": "You can now see how many secrets GitHub public monitoring has attributed to your enterprise in a secret risk assessment, even if your enterprise doesn't have GitHub Secret Protection. This feature is… The post Secret risk assessments now show enterprise public leaks appeared first on The GitHub Blog .",
+   "url": "https://blog.github.com/changelog/2026-12-17-secret-risk-assessments-show-enterprise-public-leaks/",
+   "image": "https://blog.github.com/media/changelog/secret-risk-assessments-show-enterprise-public-leaks/header.jpeg",
+   "published": "2026-12-17T16:46:51Z",
+   "found": "2026-12-17T17:00:18Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "e400bfed8206",
@@ -15520,25 +15535,6 @@
    "ar_detail": true,
    "ar_title": "LangChain: من المهام إلى الأهداف",
    "ar_summary": "مقالة جديدة على مدونة LangChain بعنوان «من المهام إلى الأهداف» تتناول التحول في بناء الوكلاء الأذكياء.",
-   "ai": true
-  },
-  {
-   "id": "c7c8448629a5",
-   "company": "gemini",
-   "kind": "blog",
-   "title": "Regional voices are rolling out in the Gemini app.",
-   "summary": "Gemini now offers 66 regional voices on Android and iOS. Choose a natural, local dialect for your app interactions. Pick your favorite voice today.",
-   "url": "https://blog.google/innovation-and-ai/products/gemini-app/regional-voices/",
-   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/super-g_1.max-600x600.format-webp.webp",
-   "published": "2026-11-16T18:45:00Z",
-   "found": "2026-11-16T19:02:18Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "أصوات إقليمية جديدة تصل إلى تطبيق Gemini",
-   "ar_summary": "يطرح Gemini 66 صوتًا إقليميًا جديدًا على أندرويد وiOS، بلهجات محلية طبيعية يختارها المستخدم لتفاعلاته مع التطبيق.",
    "ai": true
   }
  ]
