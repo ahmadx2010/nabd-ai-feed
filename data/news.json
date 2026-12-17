@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T06:32:41Z",
+ "updated": "2026-12-17T06:51:53Z",
  "categories": [
   {
    "key": "big",
@@ -433,10 +433,14 @@
    "image": "http://static1.squarespace.com/static/6213c340453c3f502425776e/62f2452bc121595f4d87c713/6b22f0a295458e789f9a5f73/1797488801147/Stable_Audio_Signature_Models_Intro_Blog_Thumbnail_1x1.png?format=1500w",
    "published": "2026-12-17T06:23:58Z",
    "found": "2026-12-17T06:32:41Z",
-   "importance": 2,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "Stability AI تطلق «Signature Models» لتخصيص Stable Audio 3 بأسلوبك الصوتي",
+   "ar_summary": "أعلنت Stability AI عن Signature Models التي تتيح تكييف نموذج Stable Audio 3 مع أسلوب صوتي خاص بالمستخدم وبدء التدريب في دقائق. تتوفر الميزة على StableAudio.com وعبر واجهة برمجية للمطورين.",
+   "ai": true
   },
   {
    "id": "99192f69f895",
