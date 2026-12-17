@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T09:55:27Z",
+ "updated": "2026-12-17T12:21:07Z",
  "categories": [
   {
    "key": "big",
@@ -422,6 +422,21 @@
    "ar_title": "Replit تفتح الوصول المبكر للفحص الأمني في وكلاء السحابة عبر OpenAI Daybreak",
    "ar_summary": "أعلنت Replit فتح الوصول المبكر لميزة الفحص الأمني في Cloud Agents باستخدام نماذج OpenAI عبر برنامج Daybreak Trusted Access. تحقق الميزة من الثغرات داخل بيئات معزولة وتقدم نتائج مدعومة بإثبات عملي.",
    "ai": true
+  },
+  {
+   "id": "f37ed56f5dc8",
+   "company": "deepmind",
+   "kind": "video",
+   "title": "Swap genres & restyle tracks | How to with Lyria 4 (Ep.3)",
+   "summary": "Learn how to swap genres, restyle arrangements, and transform tracks in Lyria 4 while preserving core musical ideas. In Episode 3 of “How to with Lyria 4,” creative technologist Arlander and research engineer Andrea demonstrate restyling by turning a track into early 2000s Jungle and a classical arrangement—showing how to extract new stems or reimagine older projects even without original working…",
+   "url": "https://www.youtube.com/watch?v=aCTQE97erXo",
+   "image": "https://i2.ytimg.com/vi/aCTQE97erXo/hqdefault.jpg",
+   "published": "2026-12-17T12:10:42Z",
+   "found": "2026-12-17T12:21:07Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "78062b7fa413",
@@ -15517,25 +15532,6 @@
    "ar_detail": true,
    "ar_title": "NVIDIA توسّع Slurm لدمج الحوسبة الكمية في الحواسيب الفائقة",
    "ar_summary": "إصدار جديد من Slurm يتيح لمصنّعي المعالجات الكمية ربط أجهزتهم بمراكز الحوسبة الفائقة عبر واجهة واحدة، ويدعم واجهتي QRMI وQDMI.",
-   "ai": true
-  },
-  {
-   "id": "3197bf91500d",
-   "company": "nvidia",
-   "kind": "blog",
-   "title": "NVIDIA Sweeps MLPerf Training and Endpoints as Vera Rubin Debuts With Leading Performance",
-   "summary": "In its MLPerf benchmarks debut, with results released today, the NVIDIA Vera Rubin platform delivers leading performance across training, post-training and agentic inference. NVIDIA swept every MLPerf Training v6.1 benchmark and, in its first MLPerf Endpoints submission, delivered more than 10x generational gains in throughput per watt for agentic AI — measuring how much agentic […]",
-   "url": "https://blogs.nvidia.com/blog/mlperf-training-endpoints-vera-rubin/",
-   "image": "https://iprsoftwaremedia.com/219/files/202611/837cf2a3d20c56631e114bcba0d8f6ff/6afb28cc3d633273ede86c4d_vera-rubin-mlperf-training-endpoints-842x450/vera-rubin-mlperf-training-endpoints-842x450_thmb.jpg?v=90f38449-e20b-49e5-9b95-dfa1a86d6b98",
-   "published": "2026-11-16T16:00:25Z",
-   "found": "2026-11-16T16:07:57Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "NVIDIA تتصدر MLPerf Training وEndpoints مع أول ظهور لمنصة Vera Rubin",
-   "ar_summary": "حققت منصة NVIDIA Vera Rubin في أول مشاركة لها نتائج متصدرة في MLPerf Training v6.1 وأول تقديم لها في MLPerf Endpoints، بتحسن يزيد على 10 أضعاف في الأداء لكل واط للذكاء الاصطناعي الوكيلي.",
    "ai": true
   }
  ]
