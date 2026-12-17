@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T05:20:12Z",
+ "updated": "2026-12-17T06:32:41Z",
  "categories": [
   {
    "key": "big",
@@ -422,6 +422,21 @@
    "ar_title": "Replit تفتح الوصول المبكر للفحص الأمني في وكلاء السحابة عبر OpenAI Daybreak",
    "ar_summary": "أعلنت Replit فتح الوصول المبكر لميزة الفحص الأمني في Cloud Agents باستخدام نماذج OpenAI عبر برنامج Daybreak Trusted Access. تحقق الميزة من الثغرات داخل بيئات معزولة وتقدم نتائج مدعومة بإثبات عملي.",
    "ai": true
+  },
+  {
+   "id": "32e10fb99800",
+   "company": "stability",
+   "kind": "blog",
+   "title": "Make an audio model yours: Introducing Signature Models",
+   "summary": "Adapt Stable Audio 3 to your signature sound and start training in minutes. Learn how to train and use your first model here.",
+   "url": "https://stability.ai/news-updates/introducing-stable-audio-signature-models",
+   "image": "http://static1.squarespace.com/static/6213c340453c3f502425776e/62f2452bc121595f4d87c713/6b22f0a295458e789f9a5f73/1797488801147/Stable_Audio_Signature_Models_Intro_Blog_Thumbnail_1x1.png?format=1500w",
+   "published": "2026-12-17T06:23:58Z",
+   "found": "2026-12-17T06:32:41Z",
+   "importance": 2,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "99192f69f895",
@@ -15517,25 +15532,6 @@
    "ar_detail": true,
    "ar_title": "CUDA في عامها العشرين: كيف غيّرت المنصة الحوسبة العلمية",
    "ar_summary": "تحتفل NVIDIA في SC26 بمرور عقدين على CUDA وتكرّم الباحثين والمطورين الذين جعلوا حوسبة المعالجات الرسومية أساساً للعلم والذكاء الاصطناعي الحديث.",
-   "ai": true
-  },
-  {
-   "id": "13aacf9f27d8",
-   "company": "nvidia",
-   "kind": "blog",
-   "title": "NVIDIA Announces Rubin HPC — A New GPU to Accelerate Agents for Science, Engineering and Analytics",
-   "summary": "Announced today at SC26, NVIDIA Rubin HPC is a new GPU in the NVIDIA Vera Rubin platform designed to accelerate simulation and data processing for science, engineering and analytics workflows. As agents help scientists and engineers explore more candidate materials, molecules and designs, they rely on simulations to test those ideas and guide their next […]",
-   "url": "https://blogs.nvidia.com/blog/rubin-hpc/",
-   "image": "https://iprsoftwaremedia.com/219/files/202611/31e818325fb8b8b1a59aab108894924b/6afb28dd3d633273ede86c62_hpc-blog-rubin-hpc-gpu-1920x1080-5957124-1-842x450/hpc-blog-rubin-hpc-gpu-1920x1080-5957124-1-842x450_thmb.jpg?v=9cab12bc-99ad-436e-93eb-3b1b8616ee86",
-   "published": "2026-11-16T16:00:01Z",
-   "found": "2026-11-16T16:07:57Z",
-   "importance": 2,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "NVIDIA تعلن عن Rubin HPC: معالج رسومي جديد لتسريع الوكلاء في العلوم والهندسة والتحليلات",
-   "ar_summary": "كشفت NVIDIA في مؤتمر SC26 عن Rubin HPC، وهو معالج رسومي جديد ضمن منصة Vera Rubin مصمم لتسريع المحاكاة ومعالجة البيانات في العلوم والهندسة والتحليلات.",
    "ai": true
   }
  ]
