@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T18:04:36Z",
+ "updated": "2026-12-17T18:22:48Z",
  "categories": [
   {
    "key": "big",
@@ -403,6 +403,36 @@
    "ar_title": "Suno تطلق Spin: طريقة جديدة لتشكيل الأغنية لحظيًا",
    "ar_summary": "أضافت Suno ميزة Spin التي تتيح البدء من مزاج أو نوع موسيقي أو أغنية موجودة، ثم تعديل الأغنية ديناميكيًا بتغيير الأصوات والإيقاع والكلمات. الميزة متاحة في تطبيق iOS وAndroid.",
    "ai": true
+  },
+  {
+   "id": "8485ed6425a7",
+   "company": "deepmind",
+   "kind": "video",
+   "title": "A look back at AI in 2026 with Hannah Fry",
+   "summary": "That’s a wrap! 2026 has been a landmark year for AI research—from understanding the human brain and forecasting extreme weather to exploring how models reason and what a post-AGI world may look like. In this special year-in-review episode of Google DeepMind: The Podcast, Professor Hannah Fry revisits standout moments and conversations across Google DeepMind to look back at how AI and science have…",
+   "url": "https://www.youtube.com/watch?v=l3FJZzTTXl0",
+   "image": "https://i1.ytimg.com/vi/l3FJZzTTXl0/hqdefault.jpg",
+   "published": "2026-12-17T18:00:28Z",
+   "found": "2026-12-17T18:22:48Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
+   "id": "80626ec2ed07",
+   "company": "openai",
+   "kind": "video",
+   "title": "How CodeRabbit tested GPT-6.3 Astra on thousands of pull requests",
+   "summary": "CodeRabbit replayed thousands of pull requests from open-source projects to see how well GPT-6.3 Astra could catch bugs that span multiple files. In early testing, Astra generated roughly 20% more code review comments than the previous generation of Astra and Sol, with fewer duplicates. CodeRabbit co-founder and CEO Harjot Gill shares where he saw the biggest improvements in AI code review and…",
+   "url": "https://www.youtube.com/watch?v=OdtnEOckO10",
+   "image": "https://i4.ytimg.com/vi/OdtnEOckO10/hqdefault.jpg",
+   "published": "2026-12-17T18:00:11Z",
+   "found": "2026-12-17T18:22:48Z",
+   "importance": 2,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "f4110be563fa",
@@ -15490,43 +15520,6 @@
    "ar_detail": true,
    "ar_title": "OpenAI تعزز الدفاعات السيبرانية لحلف الناتو والحلفاء بالذكاء الاصطناعي",
    "ar_summary": "تعمل OpenAI مع الناتو والوكالات السيبرانية الحليفة لمساعدة المدافعين الموثوقين على اكتشاف الثغرات واختبار الإصلاحات وحماية الأنظمة الحيوية.",
-   "ai": true
-  },
-  {
-   "id": "58da9c66b145",
-   "company": "openai",
-   "kind": "blog",
-   "title": "Introducing OpenAI for Chile",
-   "summary": "OpenAI and the Government of Chile are partnering to support responsible AI adoption, build public-sector skills and help local startups develop AI applications.",
-   "url": "https://openai.com/index/introducing-openai-for-chile",
-   "image": null,
-   "published": "2026-11-17T00:00:00Z",
-   "found": "2026-11-17T13:58:58Z",
-   "importance": 1,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "OpenAI تطلق مبادرة «OpenAI for Chile» بالشراكة مع حكومة تشيلي",
-   "ar_summary": "أعلنت OpenAI شراكة مع حكومة تشيلي لدعم التبني المسؤول للذكاء الاصطناعي وبناء مهارات القطاع العام ومساعدة الشركات الناشئة المحلية على تطوير تطبيقات الذكاء الاصطناعي.",
-   "ai": true
-  },
-  {
-   "id": "a3ff2bdd6392",
-   "company": "windsurf",
-   "kind": "blog",
-   "title": "Introducing Devin Bots: from tasks to outcomes | Devin",
-   "summary": "Introducing Devin Bots: engineering teammates that own your goals and lead teams of Devins to deliver them.",
-   "url": "https://windsurf.com/blog/introducing-devin-bots",
-   "image": "https://devin.ai/images/blog/introducing-devin-bots/cover.jpg",
-   "published": "2026-11-17T00:00:00Z",
-   "found": "2026-11-17T17:02:11Z",
-   "importance": 2,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "Devin Bots: زملاء هندسة يمتلكون الأهداف ويقودون فرقاً من Devin",
-   "ar_summary": "قدّمت Devin «Bots»، وكلاء دائمون بذاكرة وأدوات خاصة يقودون عدة نسخ من Devin بالتوازي لتحقيق أهداف كبيرة أو مستمرة، ولا يعرضون عليك إلا القرارات التي تحتاج حكمك.",
    "ai": true
   }
  ]
