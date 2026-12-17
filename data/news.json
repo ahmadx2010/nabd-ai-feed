@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T19:27:56Z",
+ "updated": "2026-12-17T19:56:35Z",
  "categories": [
   {
    "key": "big",
@@ -417,7 +417,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "إضافة التجزئة والتأشير بلا نص إلى vLLM لنموذج Molmo 3",
+   "ar_summary": "يشرح الفريق تجربة نقل نموذج Molmo 3 للرؤية واللغة إلى vLLM، مع دعم رؤوس الانتباه الخاصة بالتأشير وتجزئة الصور دون إخراج الإحداثيات كنص.",
+   "ai": true
   },
   {
    "id": "934a65c3ab73",
@@ -1005,7 +1009,11 @@
    "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "Devin تقيس الفارق بين Gemini 4 Neon وClaude Opus 5.5 في جلسات حقيقية",
+   "ar_summary": "تقول Devin إنها بدأت توجيه جزء من مهامها إلى Gemini 4 Neon بدل Opus 5.5، بعدما أظهرت جلسات حية أن Neon يرفع نسبة إنجاز المهام رغم تقارب النموذجين في اختبارات البرمجة.",
+   "ai": true
   },
   {
    "id": "1821af631c9c",
