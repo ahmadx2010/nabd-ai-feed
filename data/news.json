@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T22:13:52Z",
+ "updated": "2026-12-17T22:14:47Z",
  "categories": [
   {
    "key": "big",
@@ -395,13 +395,13 @@
    "image": "https://blog.github.com/changelog-social/improvements.jpg",
    "published": "2026-12-17T21:38:38Z",
    "found": "2026-12-17T21:54:29Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
    "img_tried": true,
    "ar_detail": true,
-   "ar_title": "خادم GitHub MCP يتيح الآن سرد نتائج GitHub Code Quality",
-   "ar_summary": "أضاف خادم GitHub MCP أداة جديدة باسم list_code_quality_findings تتيح لوكلاء الذكاء الاصطناعي العثور على نتائج جودة الشيفرة وفرزها داخل المستودع دون الحاجة للبحث عن أرقامها يدويًا.",
+   "ar_title": "خادم GitHub MCP يتيح لوكلاء الذكاء الاصطناعي عرض نتائج GitHub Code Quality",
+   "ar_summary": "أضاف خادم GitHub MCP أداة جديدة باسم list_code_quality_findings تتيح لوكلاء الذكاء الاصطناعي العثور على نتائج GitHub Code Quality وفرزها في المستودع دون الحاجة للبحث عن أرقامها مسبقًا.",
    "ai": true
   },
   {
