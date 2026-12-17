@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T18:50:47Z",
+ "updated": "2026-12-17T19:08:58Z",
  "categories": [
   {
    "key": "big",
@@ -772,6 +772,21 @@
    "image": "https://mistral.ai/cms-media/api/media/file/cover-mistral-sovereign%20copie.webp",
    "published": "2026-12-17T12:00:06Z",
    "found": "2026-12-17T18:32:30Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
+   "id": "e09f546e3d1c",
+   "company": "elevenlabs",
+   "kind": "blog",
+   "title": "Voice agent downtime: Causes, fixes, and your response plan",
+   "summary": "Learn what causes voice agent downtime, how ElevenAgents handles LLM failures and capacity spikes, and how to build a failover plan that keeps calls moving",
+   "url": "https://elevenlabs.io/blog/voice-agent-downtime",
+   "image": null,
+   "published": "2026-12-17T12:00:00Z",
+   "found": "2026-12-17T19:08:58Z",
    "importance": 0,
    "detail": true,
    "fetched": true,
@@ -15519,25 +15534,6 @@
    "ar_detail": true,
    "ar_title": "استجابة أسرع للاحتيال لتسوّق أكثر أماناً مع Revolut",
    "ar_summary": "يتحدث David Abitbol عن اختبار أنظمة الذكاء الاصطناعي قبل تشغيلها ودورها في التحقيق بالدفعات المشبوهة.",
-   "ai": true
-  },
-  {
-   "id": "9c409e1fafef",
-   "company": "openai",
-   "kind": "video",
-   "title": "Making seven years of design documentation AI-readable in a day | Revolut’s Dmytro Pavlov",
-   "summary": "Revolut’s designers had spent seven years documenting how their design system works. Senior Designer Dmytro Pavlov shares how his team used Codex to turn that material into a format AI could read in a single day. Along the way, they spotted gaps in their templates and made the guidance clearer for the designers who use it. Read the full story: https://openai.com/business/customer-stories/revolut/",
-   "url": "https://www.youtube.com/watch?v=hAASMPKkaXA",
-   "image": "https://i1.ytimg.com/vi/hAASMPKkaXA/hqdefault.jpg",
-   "published": "2026-11-17T09:45:10Z",
-   "found": "2026-11-17T10:01:04Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "جعل سبع سنوات من توثيق التصميم مقروءة للذكاء الاصطناعي في يوم",
-   "ar_summary": "استخدم فريق التصميم في Revolut أداة Codex لتحويل توثيق نظام التصميم إلى صيغة يقرؤها الذكاء الاصطناعي خلال يوم واحد.",
    "ai": true
   }
  ]
