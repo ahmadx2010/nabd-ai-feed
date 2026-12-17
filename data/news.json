@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T17:09:25Z",
+ "updated": "2026-12-17T17:36:38Z",
  "categories": [
   {
    "key": "big",
@@ -386,6 +386,21 @@
  },
  "items": [
   {
+   "id": "a47746584018",
+   "company": "suno",
+   "kind": "blog",
+   "title": "Start a Spin: a new way to create on Suno",
+   "summary": "Spin is a new way to create on Suno that lets you shape your song in real time.",
+   "url": "https://suno.com/blog/start-a-spin-a-new-way-to-create-on-suno",
+   "image": "https://cdn.sanity.io/images/cl7b1q1i/production/b0988c97434c49a019b6e8c889add04617a09570-1920x1080.png?rect=0,36,1920,1008&w=1200&h=630&fit=crop&auto=format",
+   "published": "2026-12-17T21:05:00Z",
+   "found": "2026-12-17T17:36:38Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
    "id": "7fb1018d2444",
    "company": "cohere",
    "kind": "blog",
@@ -448,6 +463,21 @@
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Finance_iOSApp_SocialShare_2784.max-600x600.format-webp_7tnTmM5.webp",
    "published": "2026-12-17T17:00:00Z",
    "found": "2026-12-17T17:09:25Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
+   "id": "7379159793ef",
+   "company": "openai",
+   "kind": "blog",
+   "title": "Global post-election report",
+   "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+   "url": "https://openai.com/index/global-post-election-report",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/74vlTnjmA6cU4vDZbt1CYN/4008eb2179983156071aa79a59e80706/global-post-election-report-social.png?w=1600&h=900&fit=fill",
+   "published": "2026-12-17T17:00:00Z",
+   "found": "2026-12-17T17:36:38Z",
    "importance": 0,
    "detail": true,
    "fetched": true,
@@ -15486,44 +15516,6 @@
    "ar_detail": true,
    "ar_title": "ما الذي يحدد تكلفة الذكاء الاصطناعي في العمل؟",
    "ar_summary": "مقال من Microsoft يتناول العوامل التي تحدد تكلفة استخدام الذكاء الاصطناعي في بيئة العمل.",
-   "ai": true
-  },
-  {
-   "id": "f9ace2a74e66",
-   "company": "copilot",
-   "kind": "blog",
-   "title": "GitHub Copilot models deprecated on November 16, 2026",
-   "summary": "As of today, November 16, 2026, we have deprecated the following models across most GitHub Copilot experiences (including Copilot Chat, inline edits, ask and agent modes, and code completions). Note… The post GitHub Copilot models deprecated on November 16, 2026 appeared first on The GitHub Blog .",
-   "url": "https://github.blog/changelog/2026-11-16-github-copilot-models-deprecated-on-november-16-2026",
-   "image": "https://github.blog/wp-content/uploads/2026/11/708090845-dba83c99-f90a-44f8-b5dc-ea4d634a8dee.jpg",
-   "published": "2026-11-16T20:25:20Z",
-   "found": "2026-11-16T20:34:27Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "GitHub Copilot تُنهي دعم عدد من النماذج اعتبارًا من 16 نوفمبر 2026",
-   "ar_summary": "أعلنت GitHub إيقاف عدد من النماذج في معظم تجارب Copilot اعتبارًا من اليوم، وسيجري تفعيل بدائل مقترحة تلقائيًا لعملاء Business وEnterprise.",
-   "ai": true
-  },
-  {
-   "id": "66395cf5113b",
-   "company": "nvidia",
-   "kind": "blog",
-   "title": "How the World’s Most Advanced AI Infrastructure Supply Chain Invents the Future",
-   "summary": "Deb Shoquist leads operations at NVIDIA, overseeing the supply chain and manufacturing behind its AI platforms. That description sums up the job, but it doesn’t begin to encompass what Shoquist has made possible over decades. Shoquist, her team and their global network of manufacturing partners enable NVIDIA to introduce world-leading technologies year-round. Much of the […]",
-   "url": "https://blogs.nvidia.com/blog/ai-infrastructure-supply-chain/",
-   "image": "https://iprsoftwaremedia.com/219/files/202611/e70fe99dd0851d7a72d32513653816ef/6afb61043d6332c39bac9ed1_IMG_9825-1-842x450/IMG_9825-1-842x450_thmb.jpg?v=ac76e83d-8708-4732-accd-c17f33cdb0ea",
-   "published": "2026-11-16T20:00:37Z",
-   "found": "2026-11-16T20:07:14Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "كيف تصنع سلسلة توريد NVIDIA أكثر بنى الذكاء الاصطناعي تقدمًا",
-   "ar_summary": "تتحدث NVIDIA عن ديب شوكويست، المسؤولة عن العمليات وسلسلة التوريد والتصنيع خلف منصاتها. وتعتمد الشركة على شبكة عالمية من الشركاء المصنّعين لإطلاق تقنيات جديدة على مدار العام.",
    "ai": true
   }
  ]
