@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T23:17:28Z",
+ "updated": "2026-12-17T23:26:34Z",
  "categories": [
   {
    "key": "big",
@@ -1059,6 +1059,21 @@
    "published": "2026-12-17T12:00:00Z",
    "found": "2026-12-17T23:17:28Z",
    "importance": 2,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
+   "id": "0dee08ac4c6b",
+   "company": "elevenlabs",
+   "kind": "blog",
+   "title": "AI agent use cases in banking: what to automate and how",
+   "summary": "Learn which AI agent use cases in banking to automate first, how to score each journey, and how to scale with Accenture and ElevenLabs.",
+   "url": "https://elevenlabs.io/blog/ai-agent-use-cases-banking",
+   "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/u4m6g6qpb4-ai-agent-use-cases-in-banking-landscape.webp",
+   "published": "2026-12-17T12:00:00Z",
+   "found": "2026-12-17T23:26:34Z",
+   "importance": 0,
    "detail": true,
    "fetched": true,
    "img_tried": true
@@ -15517,24 +15532,6 @@
    "ar_detail": true,
    "ar_title": "فيديو: GPT-6.2 Astra وGPT-6.2 Sol — نماذج مبنية للعالم الحقيقي",
    "ar_summary": "فيديو من OpenAI يقدّم GPT-6.2 Astra للمهام الصعبة وGPT-6.2 Sol الأكثر كفاءة للاستخدام اليومي، وهما متاحان في ChatGPT وCodex وواجهة API.",
-   "ai": true
-  },
-  {
-   "id": "549a77347d5e",
-   "company": "openai",
-   "kind": "blog",
-   "title": "Introducing GPT-6.2 Astra and Sol",
-   "summary": "Introducing GPT‑6.2 Astra and Sol, with better professional outputs, coding, computer use, and efficiency at lower cost across ChatGPT Work, Codex, and the API.",
-   "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol",
-   "image": null,
-   "published": "2026-11-17T17:45:00Z",
-   "found": "2026-11-17T18:15:43Z",
-   "importance": 2,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "OpenAI تطلق GPT-6.2 Astra وSol",
-   "ar_summary": "تقدّم OpenAI نموذجي GPT-6.2 Astra وSol بمخرجات مهنية أفضل وبرمجة واستخدام حاسوب أكفأ وبتكلفة أقل عبر ChatGPT Work وCodex وAPI.",
    "ai": true
   }
  ]
