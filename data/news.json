@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T20:06:54Z",
+ "updated": "2026-12-18T20:16:01Z",
  "categories": [
   {
    "key": "big",
@@ -769,6 +769,21 @@
    "ar_title": "Perplexity تطلق «زملاء الهندسة»: وكلاء ذكاء اصطناعي دائمون لمهام التطوير اليومية",
    "ar_summary": "أعلنت Perplexity عن Engineering Teammates، وكلاء ذكاء اصطناعي دائمون يتولون مهام هندسية متكررة مثل مراجعة الكود وأعطال CI وتغييرات الاعتماديات، ويأتون مع 12 وكيلاً جاهزاً.",
    "ai": true,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
+   "id": "7937d54a3be5",
+   "company": "openai",
+   "kind": "blog",
+   "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+   "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+   "url": "https://openai.com/index/human-oversight-of-ai-research",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/d6my0HGaLHZcSrLzN5sml/55b3a7267a1f00e9ed20f8e756e2474b/measuring-human-oversight-of-agent-mediated-ai-research-social.png?w=1600&h=900&fit=fill",
+   "published": "2026-12-18T11:30:00Z",
+   "found": "2026-12-18T20:16:01Z",
+   "importance": 0,
+   "detail": true,
    "fetched": true,
    "img_tried": true
   },
@@ -15517,25 +15532,6 @@
    "ar_detail": true,
    "ar_title": "ساتيا ناديلا يستعرض رؤية مايكروسوفت لـ«منظومة الذكاء الاصطناعي الرائدة» في افتتاح Ignite",
    "ar_summary": "شارك الرئيس التنفيذي لمايكروسوفت أبرز ما قاله في كلمته الافتتاحية لمؤتمر Ignite حول بناء منظومة متكاملة تحوّل تقدم الذكاء الاصطناعي إلى أثر عملي. وتشير التعليقات إلى وصول GPT-6.2 ونماذج Meta إلى Foundry.",
-   "ai": true
-  },
-  {
-   "id": "206027184563",
-   "company": "manus",
-   "kind": "blog",
-   "title": "Manus Joins the Godot Foundation as a Platinum Sponsor",
-   "summary": "Manus is joining the Godot Foundation as a Platinum Sponsor to help fund Godot, the free, open-source engine for making 2D and 3D games.",
-   "url": "https://manus.im/blog/manus-joins-godot-foundation",
-   "image": "https://files.manuscdn.com/assets/dashboard/materials/2026/11/17/757de752f8a9ddec5fd8cbdc29566209ab31dc56ef3f119857fceae7e47cd5e9.webp",
-   "published": "2026-11-18T02:39:32Z",
-   "found": "2026-11-18T02:39:32Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "Manus تنضم إلى مؤسسة Godot كراعٍ بلاتيني",
-   "ar_summary": "أعلنت Manus انضمامها إلى مؤسسة Godot كراعٍ بلاتيني لدعم محرك الألعاب المفتوح المصدر ثنائي وثلاثي الأبعاد.",
    "ai": true
   }
  ]
