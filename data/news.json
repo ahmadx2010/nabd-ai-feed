@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T05:06:36Z",
+ "updated": "2026-12-18T05:07:39Z",
  "categories": [
   {
    "key": "big",
@@ -395,10 +395,14 @@
    "image": "https://cdn-uploads.huggingface.co/production/uploads/69d3b8f1ff3dcb003329920a/b7s-be0ljn8ThuMAeMc-f.jpeg",
    "published": "2026-12-18T05:00:13Z",
    "found": "2026-12-18T05:06:36Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "لغة التعليمات تهم: كيف يحسّن الأمر بالعربية دقة نموذج NVIDIA Nemotron 3.5 Transcribe في التفريغ الصوتي العربي",
+   "ar_summary": "اختبار على مجموعة SADA أظهر أن كتابة تعليمات النموذج بالعربية بدلاً من الإنجليزية خفّضت نسبة الخطأ في الكلمات بنحو 19.9%. وتبيّن النتائج أن لغة التعليمات وصياغتها جزء من إعداد التفريغ.",
+   "ai": true
   },
   {
    "id": "9e50b3e29ff1",
