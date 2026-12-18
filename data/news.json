@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T01:17:46Z",
+ "updated": "2026-12-18T01:26:16Z",
  "categories": [
   {
    "key": "big",
@@ -385,6 +385,50 @@
   }
  },
  "items": [
+  {
+   "id": "fd432dd0d375",
+   "company": "langchain",
+   "kind": "blog",
+   "title": "Building A Cli For Coding Agents",
+   "summary": "",
+   "url": "https://blog.langchain.com/blog/building-a-cli-for-coding-agents",
+   "image": null,
+   "published": "2026-12-18T01:26:16Z",
+   "found": "2026-12-18T01:26:16Z",
+   "importance": 0,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
+   "id": "e386b4ec283e",
+   "company": "openai",
+   "kind": "video",
+   "title": "What’s new for ChatGPT plugin developers",
+   "summary": "Developers have built over 25,000 plugins for ChatGPT and Codex. In this video, Corey Ching from OpenAI walks through the latest updates to building, publishing, and growing your plugins. See how plugin extensions can access device capabilities like the camera and microphone, how to catch and resolve issues before submitting your plugin for review, and how to use the new analytics dashboard to…",
+   "url": "https://www.youtube.com/watch?v=bu_S9DR5cjs",
+   "image": "https://i3.ytimg.com/vi/bu_S9DR5cjs/hqdefault.jpg",
+   "published": "2026-12-18T01:18:17Z",
+   "found": "2026-12-18T01:26:16Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
+   "id": "8952ea8fcc03",
+   "company": "characterai",
+   "kind": "blog",
+   "title": "Character.ai Receives Court Approval for Sales to Smirks and Pangs and Disney",
+   "summary": "Today, we are sharing that Character Technologies, Inc. (“Character.ai” or the “Company”) has received approval from the United States Bankruptcy Court for the District of Delaware (the “Court”) for the sale of Character.ai’s consumer platform, including the Character.ai brand,",
+   "url": "https://blog.character.ai/character-ai-receives-court-approval-for-sales-to-smirks-and-pangs-and-disney/",
+   "image": "https://storage.ghost.io/c/ad/34/ad34888f-5b63-4d5f-a358-18cf16489b83/content/images/2026/12/oct-blog-header-1.jpg",
+   "published": "2026-12-18T01:17:30Z",
+   "found": "2026-12-18T01:26:16Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
   {
    "id": "9f28c0960a3d",
    "company": "copilot",
@@ -15487,63 +15531,6 @@
    "ar_detail": true,
    "ar_title": "تتبّع نتائج مراجعة كود Copilot في Repository insights",
    "ar_summary": "صفحة جديدة تعرض مدى الاستجابة لتعليقات مراجعة Copilot في كل مستودع.",
-   "ai": true
-  },
-  {
-   "id": "2b90807377a9",
-   "company": "copilot",
-   "kind": "blog",
-   "title": "GitHub Copilot Evals is now in public preview",
-   "summary": "You can now use GitHub Copilot Evals to optimize GitHub Copilot for yourself. As your prompts, models, skills, and tools change, are you still getting the most out of Copilot?… The post GitHub Copilot Evals is now in public preview appeared first on The GitHub Blog .",
-   "url": "https://github.blog/changelog/2026-11-17-github-copilot-evals-is-now-in-public-preview",
-   "image": "https://github.blog/wp-content/uploads/2026/11/708227288-e807f2f1-a3ba-420e-9ce4-fe51b3053550.png",
-   "published": "2026-11-17T18:00:33Z",
-   "found": "2026-11-17T18:43:06Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "GitHub Copilot Evals بمعاينة عامة",
-   "ar_summary": "أداة تتيح إنشاء اختبارات متكررة لقياس أداء المهارات والوكلاء وأدوات MCP في إعداد Copilot.",
-   "ai": true
-  },
-  {
-   "id": "9ab9f5272f52",
-   "company": "meta",
-   "kind": "blog",
-   "title": "Muse Is Now Available in Australia: The World’s First Personal AI Agent Built for Everyone",
-   "summary": "Muse is available in Australia from today, with local connector experiences across creativity, shopping, property, fitness and entertainment rolling out progressively. The post Muse Is Now Available in Australia: The World’s First Personal AI Agent Built for Everyone appeared first on Meta Newsroom .",
-   "url": "https://about.fb.com/news/2026/11/muse-is-now-available-in-australia/",
-   "image": "https://about.fb.com/wp-content/uploads/2026/11/AU_Jolly_Surfer_Horizontal.png?fit=3840%2C2160",
-   "published": "2026-11-17T18:00:31Z",
-   "found": "2026-11-17T18:33:59Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "Muse، وكيل الذكاء الاصطناعي الشخصي من Meta، يصل إلى أستراليا",
-   "ar_summary": "أعلنت Meta توفر Muse في أستراليا مع موصّلات محلية للتسوق والعقارات واللياقة والترفيه تُطرح تدريجياً.",
-   "ai": true
-  },
-  {
-   "id": "58cb20e7f3ed",
-   "company": "copilot",
-   "kind": "blog",
-   "title": "Secret scanning on demand for developers and agents",
-   "summary": "Copilot's security review specialist now runs GitHub secret scanning, so developers and agents can catch secrets in code changes before they're merged. The post Secret scanning on demand for developers and agents appeared first on The GitHub Blog .",
-   "url": "https://github.blog/changelog/2026-11-17-secret-scanning-on-demand-for-developers-and-agents",
-   "image": "https://github.blog/wp-content/themes/github-2021-child/dist/img/social-v3-new-releases.jpg",
-   "published": "2026-11-17T18:00:30Z",
-   "found": "2026-11-17T18:52:17Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "فحص الأسرار عند الطلب للمطورين والوكلاء في Copilot",
-   "ar_summary": "أصبح مختص مراجعة الأمان في Copilot يشغّل فحص الأسرار من GitHub لاكتشاف الأسرار قبل الدمج.",
    "ai": true
   }
  ]
