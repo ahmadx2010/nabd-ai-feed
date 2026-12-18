@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T17:48:45Z",
+ "updated": "2026-12-18T18:08:19Z",
  "categories": [
   {
    "key": "big",
@@ -622,10 +622,14 @@
    "image": "https://images.ctfassets.net/kftzwdyauwt9/6bhvTXKW1JPm2mO2KzI88c/44a3409e56c69f6f31ed69781b376c3c/how-we-built-intelligent-ui-social.png?w=1600&h=900&fit=fill",
    "published": "2026-12-18T08:00:00Z",
    "found": "2026-12-18T17:30:28Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "كيف بنت OpenAI «الواجهة الذكية» داخل ChatGPT",
+   "ar_summary": "تشرح OpenAI كيف بنت نظام Intelligent UI في ChatGPT، وهو صيغة ردود جديدة تتيح للنموذج الإجابة بواجهة مصممة خصيصاً للإجابة، بدلاً من النص وحده.",
+   "ai": true
   },
   {
    "id": "e86c773126ef",
@@ -807,10 +811,14 @@
    "image": "https://images.ctfassets.net/kftzwdyauwt9/3WH0xhxTLHe9R5qTr13FMG/66c303f19f922b7b237923a75b5a2fe0/market-beyond-your-means-social.png?w=1600&h=900&fit=fill",
    "published": "2026-12-18T00:00:00Z",
    "found": "2026-12-18T17:30:28Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "ChatGPT للتسويق: إضافة Marketing لتحويل الفكرة إلى حملة كاملة",
+   "ar_summary": "تقدم OpenAI إضافة Marketing في ChatGPT التي تربط أدوات التسويق وأبحاث العملاء وإرشادات العلامة التجارية لمساعدة الفرق على التخطيط للحملات وإنشائها وقياسها.",
+   "ai": true
   },
   {
    "id": "b88407352950",
@@ -825,7 +833,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "Together AI: لماذا تبدأ خدمة الضبط الدقيق متعددة العناقيد من اليوم الأول",
+   "ar_summary": "تشرح Together AI كيف تدير خدمة الضبط الدقيق عبر عدة عناقيد GPU، بطبقة بيانات قابلة للنقل وعنقود لكل مهمة وتوسيع للـ GPU حسب طابور المهام.",
+   "ai": true
   },
   {
    "id": "60eecbf2d5b0",
