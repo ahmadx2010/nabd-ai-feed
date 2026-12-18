@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T16:35:13Z",
+ "updated": "2026-12-18T16:35:48Z",
  "categories": [
   {
    "key": "big",
@@ -427,7 +427,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "كيفية إضافة استعلامات CodeQL مخصصة إلى فحص الشيفرة في GitHub",
+   "ar_summary": "يشرح GitHub كيفية ضبط الإعداد المتقدم لفحص الشيفرة وإضافة استعلامات CodeQL مخصصة لاكتشاف أنماط ثغرات خاصة بالمشروع.",
+   "ai": true
   },
   {
    "id": "30be574f6391",
@@ -442,7 +446,11 @@
    "importance": 2,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "غوغل تطلق Gemini Helium: نموذج أسرع وأقل تكلفة للمهام الكثيفة",
+   "ar_summary": "أعلنت غوغل عن Gemini Helium، نموذجها الجديد المصمم للسرعة والكفاءة والمهام عالية الحجم. يقدم أداءً أقوى بزمن استجابة وتكلفة أقل ويتوفر في Gemini API وGoogle AI Studio وتطبيق Gemini وبحث غوغل.",
+   "ai": true
   },
   {
    "id": "6002eb6a2238",
@@ -511,10 +519,14 @@
    "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/earhy7qf21d-dubbing-translation-model-espera.webp",
    "published": "2026-12-18T12:00:00Z",
    "found": "2026-12-18T16:07:07Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "ElevenLabs تشرح كيف يضبط نموذج الدبلجة طول كل جملة",
+   "ar_summary": "تكشف ElevenLabs عن نموذج ترجمة مخصص للدبلجة ضمن Eleven Dubbing v2.5، يوازن بين المعنى والصياغة الطبيعية وتوقيت الكلام. فضّل متحدثون أصليون ترجماته في اختبارات عمياء بتسع لغات.",
+   "ai": true
   },
   {
    "id": "3aeade938fba",
@@ -529,7 +541,11 @@
    "importance": 2,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "OpenAI تقدم GPT-Live-1.2 مع الفيديو ثنائي الاتجاه الكامل",
+   "ar_summary": "أطلقت OpenAI نموذج الصوت GPT-Live-1.2 القادر على الاستماع والتحدث والرؤية في آن واحد عبر الفيديو المباشر ومشاركة الشاشة. أصبح النموذج الافتراضي للصوت في ChatGPT ومتاحًا للمطورين عبر واجهة API.",
+   "ai": true
   },
   {
    "id": "e86c773126ef",
@@ -695,7 +711,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "أبحاث Apple: قوانين التوسع لنماذج اللغة الكلامية فقط",
+   "ar_summary": "تدرس ورقة بحثية كيف تتوسع نماذج اللغة الكلامية المدرَّبة على الصوت دون نص مع زيادة الحوسبة، وتقارنها بنماذج النص. تبين أن هذه النماذج تحتاج حوسبة أكبر بكثير لبلوغ دقة لغوية مماثلة.",
+   "ai": true
   },
   {
    "id": "60eecbf2d5b0",
