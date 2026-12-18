@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T16:44:21Z",
+ "updated": "2026-12-18T17:02:34Z",
  "categories": [
   {
    "key": "big",
@@ -385,6 +385,36 @@
   }
  },
  "items": [
+  {
+   "id": "9c03d34ece59",
+   "company": "suno",
+   "kind": "blog",
+   "title": "A look back at the Spark program",
+   "summary": "An early look at how Spark’s class of 79 artists is releasing new music, growing audiences and connecting with fans.",
+   "url": "https://suno.com/blog/a-look-back-at-the-spark-program",
+   "image": "https://cdn.sanity.io/images/cl7b1q1i/production/1dd2e0ad8e49ca691a9b54debd1d8fb9417ded15-2048x1152.webp?rect=0,39,2048,1075&w=1200&h=630&fit=crop&auto=format",
+   "published": "2026-12-18T20:57:00Z",
+   "found": "2026-12-18T17:02:34Z",
+   "importance": 1,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
+   "id": "b14cd55ce923",
+   "company": "google",
+   "kind": "blog",
+   "title": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer",
+   "summary": "Health & Bioscience",
+   "url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
+   "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/ModelSpecializer1-PrototypeWalkthrough.gif",
+   "published": "2026-12-18T16:53:57Z",
+   "found": "2026-12-18T17:02:34Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
   {
    "id": "63b9fcb70722",
    "company": "openai",
@@ -15493,44 +15523,6 @@
    "ar_detail": true,
    "ar_title": "Cohere تضيف موصّل Crunchbase إلى منصة North لوكلاء الذكاء الاصطناعي",
    "ar_summary": "أطلقت Cohere موصّل Crunchbase داخل منصة North، ما يتيح لوكلاء المؤسسات الوصول إلى بيانات أكثر من 5 ملايين شركة وتاريخ التمويل والمؤشرات التنبؤية.",
-   "ai": true
-  },
-  {
-   "id": "bd91f8351850",
-   "company": "openai",
-   "kind": "video",
-   "title": "Building 3D video sets with GPT-6.2 Astra",
-   "summary": "GPT-6.2 Astra is our new flagship model, delivering a step up in capability with cleaner code, better frontends and 3D models, and more efficient tool use. Recreate a room from just two video frames with GPT-6.2 Astra in Codex. See how it builds the set in Blender, changes the decor and lighting, and turns the scene into an interactive space and a virtual webcam background.",
-   "url": "https://www.youtube.com/watch?v=tKoDPOrLMX0",
-   "image": "https://i1.ytimg.com/vi/tKoDPOrLMX0/hqdefault.jpg",
-   "published": "2026-11-17T18:41:32Z",
-   "found": "2026-11-17T18:52:46Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "بناء مواقع تصوير ثلاثية الأبعاد باستخدام GPT-6.2 Astra",
-   "ar_summary": "تعرض OpenAI في فيديو جديد كيف يعيد نموذج GPT-6.2 Astra الرائد بناء غرفة كاملة انطلاقاً من إطارين فقط من فيديو، عبر Codex وBlender. يوضح الفيديو تغيير الديكور والإضاءة وتحويل المشهد إلى مساحة تفاعلية.",
-   "ai": true
-  },
-  {
-   "id": "f73f4dd962a9",
-   "company": "copilot",
-   "kind": "blog",
-   "title": "Maintainers don’t need more AI bug reports. They need fixes.",
-   "summary": "In the Codename MDASH pilot, GitHub and Microsoft turned thousands of raw AI findings into 99 checked, private reports with suggested fixes for six widely used open source projects. Maintainers have already fixed more than half. The post Maintainers don’t need more AI bug reports. They need fixes. appeared first on The GitHub Blog .",
-   "url": "https://blog.github.com/open-source/maintainers/maintainers-dont-need-more-ai-bug-reports-they-need-fixes/",
-   "image": "https://blog.github.com/wp-content/uploads/2026/11/image-17.png",
-   "published": "2026-11-17T18:29:29Z",
-   "found": "2026-12-01T17:40:35Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "المشرفون لا يحتاجون مزيدًا من بلاغات الذكاء الاصطناعي بل إصلاحات",
-   "ar_summary": "في تجربة Codename MDASH حوّلت GitHub ومايكروسوفت آلاف النتائج الخام إلى 99 بلاغًا خاصًا موثقًا مع إصلاحات مقترحة لستة مشاريع مفتوحة، أصلح المشرفون أكثر من نصفها.",
    "ai": true
   }
  ]
