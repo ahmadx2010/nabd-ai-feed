@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T20:26:18Z",
+ "updated": "2026-12-18T22:07:09Z",
  "categories": [
   {
    "key": "big",
@@ -385,6 +385,21 @@
   }
  },
  "items": [
+  {
+   "id": "7adb1b2fe86a",
+   "company": "google",
+   "kind": "blog",
+   "title": "Why Europe’s search data sharing mandate puts users’ privacy at risk",
+   "summary": "Machine Intelligence",
+   "url": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/",
+   "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/Open_Graph.jpg",
+   "published": "2026-12-18T22:05:00Z",
+   "found": "2026-12-18T22:07:09Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
   {
    "id": "9c03d34ece59",
    "company": "suno",
@@ -15529,24 +15544,6 @@
    "ar_detail": true,
    "ar_title": "تسريع البحث العلمي: «الحدود المتعرجة» لوكلاء البرمجة",
    "ar_summary": "تقيس OpenAI مدى تسريع وكلاء البرمجة لأبحاث الذكاء الاصطناعي، وأين يبقى أداؤهم غير متكافئ، وما تعنيه النتائج بشأن التحسين الذاتي المتكرر.",
-   "ai": true
-  },
-  {
-   "id": "b527b6f0ddce",
-   "company": "openai",
-   "kind": "blog",
-   "title": "How Sumitomo Life’s leaders helped teams adopt ChatGPT Enterprise",
-   "summary": "Sumitomo Life uses ChatGPT Enterprise to research insurers, prepare proposals, and draft code for investment analysis. Early use by executives helped drive adoption.",
-   "url": "https://openai.com/business/customer-stories/sumitomo-life",
-   "image": null,
-   "published": "2026-11-18T08:00:00Z",
-   "found": "2026-11-18T23:53:12Z",
-   "importance": 0,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "كيف ساعد قادة «سوميتومو لايف» فرقهم على تبني ChatGPT Enterprise",
-   "ar_summary": "تستخدم شركة سوميتومو لايف ChatGPT Enterprise لبحث شركات التأمين وإعداد العروض وكتابة شيفرات لتحليل الاستثمار، وقد ساهم الاستخدام المبكر من التنفيذيين في دفع التبني.",
    "ai": true
   }
  ]
