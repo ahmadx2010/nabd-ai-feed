@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T01:26:16Z",
+ "updated": "2026-12-18T02:03:38Z",
  "categories": [
   {
    "key": "big",
@@ -397,7 +397,11 @@
    "found": "2026-12-18T01:26:16Z",
    "importance": 0,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "LangChain تشرح بناء واجهة سطر أوامر لوكلاء البرمجة",
+   "ar_summary": "نشرت LangChain مقالاً تقنياً عن بناء واجهة سطر أوامر (CLI) مخصصة لوكلاء البرمجة.",
+   "ai": true
   },
   {
    "id": "e386b4ec283e",
@@ -409,10 +413,14 @@
    "image": "https://i3.ytimg.com/vi/bu_S9DR5cjs/hqdefault.jpg",
    "published": "2026-12-18T01:18:17Z",
    "found": "2026-12-18T01:26:16Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "جديد مطوري إضافات ChatGPT: صلاحيات الجهاز وتحليلات الاستخدام",
+   "ar_summary": "فيديو من OpenAI يستعرض تحديثات بناء ونشر إضافات ChatGPT وCodex، ومنها الوصول إلى الكاميرا والميكروفون ولوحة تحليلات جديدة.",
+   "ai": true
   },
   {
    "id": "8952ea8fcc03",
@@ -424,10 +432,14 @@
    "image": "https://storage.ghost.io/c/ad/34/ad34888f-5b63-4d5f-a358-18cf16489b83/content/images/2026/12/oct-blog-header-1.jpg",
    "published": "2026-12-18T01:17:30Z",
    "found": "2026-12-18T01:26:16Z",
-   "importance": 0,
+   "importance": 2,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "Character.ai تحصل على موافقة المحكمة لبيع منصتها إلى Smirks and Pangs وترخيص لـ Disney",
+   "ar_summary": "وافقت محكمة الإفلاس الأمريكية على بيع منصة Character.ai للمستهلكين إلى Smirks and Pangs مقابل أكثر من 32 مليون دولار، كما اشترت Disney ترخيصاً غير حصري بـ 20 مليون دولار.",
+   "ai": true
   },
   {
    "id": "9f28c0960a3d",
