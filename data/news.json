@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T14:18:03Z",
+ "updated": "2026-12-18T15:30:20Z",
  "categories": [
   {
    "key": "big",
@@ -422,6 +422,21 @@
    "ar_title": "سياسة مستقلة للتحكم في Copilot داخل GitHub Mobile",
    "ar_summary": "صار بإمكان المؤسسات التحكم عبر إعداد خاص بالمؤسسة في إتاحة GitHub Copilot داخل تطبيق GitHub Mobile. السياسة متاحة بشكل عام.",
    "ai": true
+  },
+  {
+   "id": "413187d1ef8c",
+   "company": "elevenlabs",
+   "kind": "blog",
+   "title": "Practice a new language out loud before the client call",
+   "summary": "MyConnecting is partnering with ElevenLabs to power MyCoach IA, a voice coach that helps employees practice a foreign language on the job.",
+   "url": "https://elevenlabs.io/blog/myconnecting-mycoach-ia",
+   "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/pmygaaegw88-Logo_MyConnecting_Orange_Violet-01-9.webp",
+   "published": "2026-12-18T12:00:00Z",
+   "found": "2026-12-18T15:30:20Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "e86c773126ef",
@@ -15524,25 +15539,6 @@
    "ar_detail": true,
    "ar_title": "تطبيق GitHub Copilot يدعم Azure DevOps والمتصفح وGitHub Enterprise Server",
    "ar_summary": "توسّع GitHub تطبيق Copilot ليدعم مستودعات Azure DevOps (معاينة عامة) وميزة استخدام المتصفح، وأصبح دعم GitHub Enterprise Server متاحاً للجميع.",
-   "ai": true
-  },
-  {
-   "id": "d463ce808607",
-   "company": "copilot",
-   "kind": "blog",
-   "title": "Copilot code review: Adaptive effort, secret detection, and more",
-   "summary": "GitHub Copilot code review now helps you catch more issues earlier, with less effort. Adaptive matches review depth to each pull request, so routine changes get a quick pass and… The post Copilot code review: Adaptive effort, secret detection, and more appeared first on The GitHub Blog .",
-   "url": "https://github.blog/changelog/2026-11-17-copilot-code-review-adaptive-effort-secret-detection-and-more",
-   "image": "https://github.blog/wp-content/uploads/2026/11/708276078-755fdd57-5343-48b5-a592-ecf652d88e0a.jpg",
-   "published": "2026-11-17T18:02:05Z",
-   "found": "2026-11-17T18:43:06Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "مراجعة الكود في Copilot: جهد تكيفي وكشف الأسرار وسياق عبر المستودعات",
-   "ar_summary": "تضيف مراجعة الكود في Copilot وضع Adaptive لاختيار عمق المراجعة، وكشف الأسرار المكشوفة، وسياقاً من مستودعات مرتبطة.",
    "ai": true
   }
  ]
