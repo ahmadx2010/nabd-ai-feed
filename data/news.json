@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T23:47:40Z",
+ "updated": "2026-12-18T23:56:47Z",
  "categories": [
   {
    "key": "big",
@@ -1137,6 +1137,21 @@
    "ar_title": "OpenAI وEtched: نماذج الذكاء الاصطناعي تسرّع الاستدلال على شرائح جديدة",
    "ar_summary": "تعاونت OpenAI مع Etched لإظهار قدرة نماذجها على تطوير برمجيات استدلال لعتاد غير مألوف لها. بنت النماذج نواة Kimi-K3 وحسّنتها إلى 97% من الحد الأقصى النظري خلال 28 ساعة.",
    "ai": true
+  },
+  {
+   "id": "d0c14dbf5a76",
+   "company": "openai",
+   "kind": "blog",
+   "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+   "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+   "url": "https://openai.com/business/customer-stories/qodo",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/2Hz4amuk028jg4cnFhNZuP/efe6eeeac598935cbcb1abbf765078bd/Qodo-Halftone-Social.png?w=1600&h=900&fit=fill",
+   "published": "2026-12-18T00:00:00Z",
+   "found": "2026-12-18T23:56:47Z",
+   "importance": 1,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "60eecbf2d5b0",
@@ -15528,25 +15543,6 @@
    "ai": true,
    "fetched": true,
    "img_tried": true
-  },
-  {
-   "id": "26cc43aabbbf",
-   "company": "lovable",
-   "kind": "blog",
-   "title": "Two years of Lovable: more people with ideas, more power to act on them | Lovable",
-   "summary": "New research, customer stories, and perspectives on how people are creating businesses, changing companies, and shaping the future with Lovable.",
-   "url": "https://lovable.dev/blog/two-years-of-lovable",
-   "image": "https://assets.lovable.dev/content/news/covers/two-years-of-lovable.jpg",
-   "published": "2026-11-18T10:00:00Z",
-   "found": "2026-11-18T10:16:44Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "عامان على Lovable: 70 مليون مشروع وخطط للمرحلة القادمة",
-   "ar_summary": "احتفلت Lovable بمرور عامين على إطلاقها، معلنة أن مستخدميها أنشأوا 70 مليون مشروع. ونشرت أبحاثًا جديدة وقصص عملاء ورسالة من مديرها التنفيذي حول مستقبل المنتج.",
-   "ai": true
   }
  ]
 }
