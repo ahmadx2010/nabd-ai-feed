@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T13:31:50Z",
+ "updated": "2026-12-18T13:58:32Z",
  "categories": [
   {
    "key": "big",
@@ -385,6 +385,36 @@
   }
  },
  "items": [
+  {
+   "id": "6002eb6a2238",
+   "company": "copilot",
+   "kind": "blog",
+   "title": "AI Scan adds alerts for weak and classical cryptography",
+   "summary": "You can now use AI Scan for repositories in GitHub code scanning to spot weak cryptography and prepare for a move to post-quantum cryptography (PQC). The post AI Scan adds alerts for weak and classical cryptography appeared first on The GitHub Blog .",
+   "url": "https://blog.github.com/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ/",
+   "image": "https://blog.github.com/media/changelog/ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ/header.png",
+   "published": "2026-12-18T13:37:18Z",
+   "found": "2026-12-18T13:58:32Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
+   "id": "cb0b121f6b14",
+   "company": "copilot",
+   "kind": "blog",
+   "title": "Separate policy for Copilot in GitHub Mobile",
+   "summary": "You can now control whether your teams can use GitHub Copilot in GitHub Mobile from an enterprise setting. The policy is generally available. The post Separate policy for Copilot in GitHub Mobile appeared first on The GitHub Blog .",
+   "url": "https://blog.github.com/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga/",
+   "image": "https://blog.github.com/media/changelog/standalone-policy-for-copilot-in-github-mobile-ga/header.jpg",
+   "published": "2026-12-18T13:32:36Z",
+   "found": "2026-12-18T13:58:32Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
   {
    "id": "e86c773126ef",
    "company": "huggingface",
@@ -15505,44 +15535,6 @@
    "ar_detail": true,
    "ar_title": "مراجعة الكود في Copilot: جهد تكيفي وكشف الأسرار وسياق عبر المستودعات",
    "ar_summary": "تضيف مراجعة الكود في Copilot وضع Adaptive لاختيار عمق المراجعة، وكشف الأسرار المكشوفة، وسياقاً من مستودعات مرتبطة.",
-   "ai": true
-  },
-  {
-   "id": "1fae7e83ee21",
-   "company": "copilot",
-   "kind": "blog",
-   "title": "MAI Code 2 and MAI Code 2 Flash in GitHub Copilot",
-   "summary": "The next generation of Microsoft AI (MAI) coding models has arrived in GitHub Copilot. Introducing MAI Code 2 and MAI Code 2 Flash, two new models that represent a major… The post MAI Code 2 and MAI Code 2 Flash in GitHub Copilot appeared first on The GitHub Blog .",
-   "url": "https://github.blog/changelog/2026-11-17-mai-code-2-and-mai-code-2-flash-in-github-copilot",
-   "image": "https://github.blog/wp-content/uploads/2026/11/708477214-1cb51fc6-9621-41e7-b5bb-ae9007edc021.png",
-   "published": "2026-11-17T18:01:45Z",
-   "found": "2026-11-17T18:43:06Z",
-   "importance": 2,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "نموذجا MAI Code 2 وMAI Code 2 Flash من مايكروسوفت يصلان إلى GitHub Copilot",
-   "ar_summary": "وصل الجيل الجديد من نماذج البرمجة MAI Code 2 وMAI Code 2 Flash إلى GitHub Copilot للبرمجة الوكيلية.",
-   "ai": true
-  },
-  {
-   "id": "16585d72ac90",
-   "company": "copilot",
-   "kind": "blog",
-   "title": "GitHub Copilot in JetBrains, Ignite releases",
-   "summary": "This update brings remote access, on-device voice dictation, and browser use controls to GitHub Copilot for JetBrains. Copilot users in JetBrains IDEs also get context usage shortcuts, historical diffs, simpler… The post GitHub Copilot in JetBrains, Ignite releases appeared first on The GitHub Blog .",
-   "url": "https://github.blog/changelog/2026-11-17-github-copilot-in-jetbrains-ignite-releases",
-   "image": "https://github.blog/wp-content/uploads/2026/11/681948821-44afde3e-3c49-4c63-987d-71f01130280d_f9c37f.png",
-   "published": "2026-11-17T18:00:59Z",
-   "found": "2026-11-17T18:43:06Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "GitHub Copilot في JetBrains: وصول عن بُعد وإملاء صوتي واستخدام المتصفح",
-   "ar_summary": "يجلب التحديث إلى JetBrains ميزات الوصول عن بُعد وصندوق الرمل السحابي والإملاء الصوتي على الجهاز واستخدام المتصفح بمعاينة عامة.",
    "ai": true
   }
  ]
