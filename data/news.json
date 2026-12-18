@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T18:54:15Z",
+ "updated": "2026-12-18T19:02:41Z",
  "categories": [
   {
    "key": "big",
@@ -647,7 +647,9 @@
    "ar_detail": true,
    "ar_title": "Perplexity تطلق «زملاء الهندسة»: وكلاء ذكاء اصطناعي دائمون لمهام التطوير اليومية",
    "ar_summary": "أعلنت Perplexity عن Engineering Teammates، وكلاء ذكاء اصطناعي دائمون يتولون مهام هندسية متكررة مثل مراجعة الكود وأعطال CI وتغييرات الاعتماديات، ويأتون مع 12 وكيلاً جاهزاً.",
-   "ai": true
+   "ai": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "3aeade938fba",
