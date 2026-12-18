@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T05:07:39Z",
+ "updated": "2026-12-18T13:30:43Z",
  "categories": [
   {
    "key": "big",
@@ -516,6 +516,21 @@
    "ar_title": "إظهار إصدار تطبيق Copilot لكل مستخدم في واجهة مقاييس الاستخدام",
    "ar_summary": "أضافت GitHub إلى تقارير مقاييس استخدام Copilot لكل مستخدم حقل آخر إصدار معروف لتطبيق Copilot. يساعد ذلك المؤسسات على تتبع الإصدارات واكتشاف المستخدمين على نسخ قديمة.",
    "ai": true
+  },
+  {
+   "id": "2bce7c1a0227",
+   "company": "huggingface",
+   "kind": "blog",
+   "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+   "summary": "",
+   "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+   "image": "https://huggingface.co/blog/assets/qwen4-harness-adapters/thumbnail.png",
+   "published": "2026-12-18T00:00:00Z",
+   "found": "2026-12-18T13:30:43Z",
+   "importance": 2,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "60eecbf2d5b0",
@@ -15524,25 +15539,6 @@
    "ar_detail": true,
    "ar_title": "GitHub Copilot في JetBrains: وصول عن بُعد وإملاء صوتي واستخدام المتصفح",
    "ar_summary": "يجلب التحديث إلى JetBrains ميزات الوصول عن بُعد وصندوق الرمل السحابي والإملاء الصوتي على الجهاز واستخدام المتصفح بمعاينة عامة.",
-   "ai": true
-  },
-  {
-   "id": "f7d1e15580c3",
-   "company": "copilot",
-   "kind": "blog",
-   "title": "Monitor GitHub Copilot activity through Microsoft Agent 365",
-   "summary": "Enterprises can now stream GitHub Copilot agent activity directly into Microsoft Agent 365. This lets you bring audit data from across GitHub Copilot clients into Microsoft’s agent control plane, where… The post Monitor GitHub Copilot activity through Microsoft Agent 365 appeared first on The GitHub Blog .",
-   "url": "https://github.blog/changelog/2026-11-17-monitor-github-copilot-activity-through-microsoft-agent-365",
-   "image": "https://github.blog/wp-content/themes/github-2021-child/dist/img/social-v3-new-releases.jpg",
-   "published": "2026-11-17T18:00:59Z",
-   "found": "2026-11-17T18:43:06Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "مراقبة نشاط GitHub Copilot عبر Microsoft Agent 365",
-   "ar_summary": "يمكن للمؤسسات بث نشاط وكلاء Copilot إلى Microsoft Agent 365 لمراجعته مع أحمال الذكاء الاصطناعي الأخرى.",
    "ai": true
   }
  ]
