@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T00:58:31Z",
+ "updated": "2026-12-18T01:16:42Z",
  "categories": [
   {
    "key": "big",
@@ -385,6 +385,21 @@
   }
  },
  "items": [
+  {
+   "id": "9f28c0960a3d",
+   "company": "copilot",
+   "kind": "blog",
+   "title": "Corrected VS Code agent counts in Copilot usage metrics",
+   "summary": "We fixed a bug in Copilot usage metrics that counted Copilot agent activity in Visual Studio Code twice. Your developers' actual Copilot usage hasn't changed. Only how it's counted has. The post Corrected VS Code agent counts in Copilot usage metrics appeared first on The GitHub Blog .",
+   "url": "https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics/",
+   "image": "https://blog.github.com/changelog-social/improvements.jpg",
+   "published": "2026-12-18T00:58:37Z",
+   "found": "2026-12-18T01:16:42Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
   {
    "id": "7538f074915f",
    "company": "copilot",
@@ -15521,25 +15536,6 @@
    "ar_detail": true,
    "ar_title": "فحص الأسرار عند الطلب للمطورين والوكلاء في Copilot",
    "ar_summary": "أصبح مختص مراجعة الأمان في Copilot يشغّل فحص الأسرار من GitHub لاكتشاف الأسرار قبل الدمج.",
-   "ai": true
-  },
-  {
-   "id": "87dfb7832f01",
-   "company": "copilot",
-   "kind": "blog",
-   "title": "GitHub Copilot benchmarks site adds harness comparisons",
-   "summary": "GitHub Copilot benchmarks now includes Terminal-Bench-Science 0.1 and adds a new view that compares agent harnesses, both available in public preview. The site compares models in the GitHub Copilot agent… The post GitHub Copilot benchmarks site adds harness comparisons appeared first on The GitHub Blog .",
-   "url": "https://github.blog/changelog/2026-11-17-github-copilot-benchmarks-site-adds-harness-comparisons",
-   "image": "https://github.blog/wp-content/themes/github-2021-child/dist/img/social-v3-new-releases.jpg",
-   "published": "2026-11-17T18:00:22Z",
-   "found": "2026-11-17T18:43:06Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "موقع GitHub Copilot للمعايير يضيف مقارنات بين الأطر",
-   "ar_summary": "أضاف الموقع Terminal-Bench-Science 0.1 وعرضاً يقارن Copilot CLI مع Claude Code وCodex CLI بالنموذج نفسه.",
    "ai": true
   }
  ]
