@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T15:49:40Z",
+ "updated": "2026-12-18T16:07:07Z",
  "categories": [
   {
    "key": "big",
@@ -386,6 +386,21 @@
  },
  "items": [
   {
+   "id": "d5a31a414001",
+   "company": "copilot",
+   "kind": "blog",
+   "title": "Adding custom CodeQL queries to Code Scanning",
+   "summary": "Learn how to configure options in the advanced setup and add custom CodeQL queries. The post Adding custom CodeQL queries to Code Scanning appeared first on The GitHub Blog .",
+   "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/",
+   "image": "https://blog.github.com/media/blog/adding-custom-codeql-queries-to-code-scanning/header.png",
+   "published": "2026-12-18T16:00:00Z",
+   "found": "2026-12-18T16:07:07Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
    "id": "6002eb6a2238",
    "company": "copilot",
    "kind": "blog",
@@ -441,6 +456,21 @@
    "ar_title": "ElevenLabs وMyConnecting تطلقان «MyCoach IA» لتدريب الموظفين على التحدث بلغة أجنبية",
    "ar_summary": "تتعاون شركة التدريب الفرنسية MyConnecting مع ElevenLabs لتشغيل «MyCoach IA»، مدرّب صوتي يساعد الموظفين على ممارسة لغة أجنبية في سياق عملهم.",
    "ai": true
+  },
+  {
+   "id": "97af5022e83e",
+   "company": "elevenlabs",
+   "kind": "blog",
+   "title": "How a dub knows how long each line has to be",
+   "summary": "Eleven Dubbing v2.5 uses a translation model built for dubbing, balancing meaning, natural phrasing, and timing. Read how researchers built it.",
+   "url": "https://elevenlabs.io/blog/dubbing-translation",
+   "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/earhy7qf21d-dubbing-translation-model-espera.webp",
+   "published": "2026-12-18T12:00:00Z",
+   "found": "2026-12-18T16:07:07Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "e86c773126ef",
@@ -15505,44 +15535,6 @@
    "ar_detail": true,
    "ar_title": "LangSmith تضيف ضوابط جديدة لحماية البيانات الحساسة في سجلات التتبع",
    "ar_summary": "أعلنت LangChain عن ضوابط جديدة في LangSmith تساعد الفرق على حماية البيانات الحساسة الموجودة في سجلات تتبع الوكلاء.",
-   "ai": true
-  },
-  {
-   "id": "08a8dbd9f09a",
-   "company": "copilot",
-   "kind": "blog",
-   "title": "GitHub Copilot Fusion updates: more availability, benchmarks, and models",
-   "summary": "Today, we’re expanding GitHub Copilot Fusion with new models, available on more Copilot surfaces, and results on two public Terminal-Bench leaderboards, giving you more ways to use Fusion and compare… The post GitHub Copilot Fusion updates: more availability, benchmarks, and models appeared first on The GitHub Blog .",
-   "url": "https://github.blog/changelog/2026-11-17-github-copilot-fusion-updates-more-availability-benchmarks-and-models",
-   "image": "https://github.blog/wp-content/uploads/2026/11/707030498-32736842-e930-46d7-b653-5841bc626d76.png",
-   "published": "2026-11-17T18:04:48Z",
-   "found": "2026-11-17T18:43:06Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "تحديثات Copilot Fusion: توفر أوسع ونتائج اختبارات ونماذج جديدة",
-   "ar_summary": "يتوسع Copilot Fusion إلى الويب والجوال وVisual Studio، ويحقق 71.2% على Terminal-Bench 4.1 مع إضافة نماذج جديدة.",
-   "ai": true
-  },
-  {
-   "id": "0fb6d41b1c23",
-   "company": "copilot",
-   "kind": "blog",
-   "title": "GitHub Copilot app, Microsoft Ignite releases",
-   "summary": "Copilot is most useful when it can work where you do. The GitHub Copilot app now supports your Azure DevOps repositories, your GitHub Enterprise Server instance, and the browser you’re… The post GitHub Copilot app, Microsoft Ignite releases appeared first on The GitHub Blog .",
-   "url": "https://github.blog/changelog/2026-11-17-github-copilot-app-microsoft-ignite-releases",
-   "image": "https://github.blog/wp-content/uploads/2026/11/708079533-a11f9e38-ea9f-4f23-b5be-c392daacaf7e.jpg",
-   "published": "2026-11-17T18:03:42Z",
-   "found": "2026-11-17T18:43:06Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "تطبيق GitHub Copilot يدعم Azure DevOps والمتصفح وGitHub Enterprise Server",
-   "ar_summary": "توسّع GitHub تطبيق Copilot ليدعم مستودعات Azure DevOps (معاينة عامة) وميزة استخدام المتصفح، وأصبح دعم GitHub Enterprise Server متاحاً للجميع.",
    "ai": true
   }
  ]
