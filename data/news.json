@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T03:35:14Z",
+ "updated": "2026-12-18T05:06:36Z",
  "categories": [
   {
    "key": "big",
@@ -385,6 +385,21 @@
   }
  },
  "items": [
+  {
+   "id": "e86c773126ef",
+   "company": "huggingface",
+   "kind": "blog",
+   "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+   "summary": "",
+   "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+   "image": "https://cdn-uploads.huggingface.co/production/uploads/69d3b8f1ff3dcb003329920a/b7s-be0ljn8ThuMAeMc-f.jpeg",
+   "published": "2026-12-18T05:00:13Z",
+   "found": "2026-12-18T05:06:36Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
   {
    "id": "9e50b3e29ff1",
    "company": "openai",
@@ -15524,25 +15539,6 @@
    "ar_detail": true,
    "ar_title": "مراقبة نشاط GitHub Copilot عبر Microsoft Agent 365",
    "ar_summary": "يمكن للمؤسسات بث نشاط وكلاء Copilot إلى Microsoft Agent 365 لمراجعته مع أحمال الذكاء الاصطناعي الأخرى.",
-   "ai": true
-  },
-  {
-   "id": "2217122441a2",
-   "company": "copilot",
-   "kind": "blog",
-   "title": "GitHub Copilot CLI adds Microsoft Entra sign-in as a preview",
-   "summary": "GitHub Copilot CLI now supports Microsoft Entra authentication in public preview. You can sign in with your Microsoft Entra account to silently authenticate to a linked GitHub Enterprise Managed User… The post GitHub Copilot CLI adds Microsoft Entra sign-in as a preview appeared first on The GitHub Blog .",
-   "url": "https://github.blog/changelog/2026-11-17-github-copilot-cli-adds-microsoft-entra-sign-in-as-a-preview",
-   "image": "https://github.blog/wp-content/uploads/2026/11/705834303-8039e2bc-6a06-49ce-86ba-fb3f5c2d9604.png",
-   "published": "2026-11-17T18:00:35Z",
-   "found": "2026-11-17T18:43:06Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "GitHub Copilot CLI يضيف تسجيل الدخول عبر Microsoft Entra",
-   "ar_summary": "يدعم Copilot CLI مصادقة Microsoft Entra بمعاينة عامة لحسابات EMU أو ترخيص Microsoft 365 Copilot.",
    "ai": true
   }
  ]
