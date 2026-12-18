@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T19:30:08Z",
+ "updated": "2026-12-18T19:40:28Z",
  "categories": [
   {
    "key": "big",
@@ -414,10 +414,14 @@
    "image": "https://blog.github.com/changelog-social/deprecations.jpg",
    "published": "2026-12-18T19:18:01Z",
    "found": "2026-12-18T19:30:08Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "GitHub توقف عددًا من نماذج Copilot اعتبارًا من 18 ديسمبر 2026",
+   "ar_summary": "أوقفت GitHub اليوم عدة نماذج في جميع تجارب Copilot بما فيها الدردشة والتعديل المضمّن ووضعا ask وagent وإكمال الشيفرة. وعلى المستخدمين الانتقال إلى نماذج مدعومة.",
+   "ai": true
   },
   {
    "id": "951e473787e7",
@@ -432,7 +436,11 @@
    "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "تطبيقات GitHub تثق الآن بسير عمل Actions كوسيلة اعتماد",
+   "ar_summary": "أطلقت GitHub بنسخة تجريبية عامة دعم الاتحاد الهوياتي (workload federation) لتطبيقات GitHub، بحيث يستخدم سير عمل Actions رمز OIDC للمصادقة كتطبيق دون تخزين المفاتيح الخاصة. يقلل ذلك من إدارة الأسرار ويعزز أمان Actions.",
+   "ai": true
   },
   {
    "id": "55dc07f14276",
@@ -447,7 +455,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "خمس إضافات ChatGPT من هاكاثون OpenAI ليوم واحد",
+   "ar_summary": "استعرضت OpenAI خمسة مشاريع من هاكاثون «Built for ChatGPT» في مقرها بسان فرانسيسكو، حيث قُدّم 82 مشروعًا. فاز مشروع AskMRI الذي يحوّل صور الرنين المغناطيسي إلى نماذج ثلاثية الأبعاد للدماغ.",
+   "ai": true
   },
   {
    "id": "35e26314dba6",
@@ -459,10 +471,14 @@
    "image": "https://blog.github.com/media/changelog/gemini-helium-in-github-copilot/social.png",
    "published": "2026-12-18T18:58:43Z",
    "found": "2026-12-18T19:11:50Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "Gemini Helium متاح الآن بشكل عام في GitHub Copilot",
+   "ar_summary": "أصبح نموذج Gemini Helium من Google متاحًا للجميع في GitHub Copilot، ويستهدف البرمجة الوكيلية عبر سلسلة من استدعاءات الأدوات. يتوفر في تطبيق Copilot وسطر الأوامر وVisual Studio Code.",
+   "ai": true
   },
   {
    "id": "f6b4b9b5d898",
