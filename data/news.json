@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T22:52:53Z",
+ "updated": "2026-12-18T23:30:08Z",
  "categories": [
   {
    "key": "big",
@@ -1114,10 +1114,14 @@
    "image": "https://images.ctfassets.net/kftzwdyauwt9/1ENI32BV0qrNfiSrp86w5o/74562cc0a8457d110162782679d30b6d/from-better-models-to-faster-inference-with-etched-social.png?w=1600&h=900&fit=fill",
    "published": "2026-12-18T00:00:00Z",
    "found": "2026-12-18T22:52:53Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "OpenAI وEtched: نماذج الذكاء الاصطناعي تسرّع الاستدلال على شرائح جديدة",
+   "ar_summary": "تعاونت OpenAI مع Etched لإظهار قدرة نماذجها على تطوير برمجيات استدلال لعتاد غير مألوف لها. بنت النماذج نواة Kimi-K3 وحسّنتها إلى 97% من الحد الأقصى النظري خلال 28 ساعة.",
+   "ai": true
   },
   {
    "id": "60eecbf2d5b0",
