@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T19:48:44Z",
+ "updated": "2026-12-18T20:06:54Z",
  "categories": [
   {
    "key": "big",
@@ -405,6 +405,21 @@
    "ai": true
   },
   {
+   "id": "4a0e8d6fb275",
+   "company": "meta",
+   "kind": "blog",
+   "title": "Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future",
+   "summary": "This year, we launched Muse, the world’s first personal AI agent, introduced new AI glasses and capabilities, continued to advance our AI infrastructure, increased protections for teens, and so much more. Today, the power of personal superintelligence is available to everyone and embedded across our apps and products. The post Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI…",
+   "url": "https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being/",
+   "image": "https://about.fb.com/wp-content/uploads/2026/12/2027-EOY-Recap_Thumbnail.jpg?fit=890%2C501",
+   "published": "2026-12-18T20:00:47Z",
+   "found": "2026-12-18T20:06:54Z",
+   "importance": 1,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
    "id": "7ce5239169bd",
    "company": "gemini",
    "kind": "blog",
@@ -645,6 +660,21 @@
    "ar_title": "غوغل تطلق Gemini Helium: نموذج أسرع وأقل تكلفة للمهام الكثيفة",
    "ar_summary": "أعلنت غوغل عن Gemini Helium، نموذجها الجديد المصمم للسرعة والكفاءة والمهام عالية الحجم. يقدم أداءً أقوى بزمن استجابة وتكلفة أقل ويتوفر في Gemini API وGoogle AI Studio وتطبيق Gemini وبحث غوغل.",
    "ai": true
+  },
+  {
+   "id": "2311d667b147",
+   "company": "google",
+   "kind": "blog",
+   "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+   "summary": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/EOY_Wrap_up_hero.max-600x600.format-webp.webp",
+   "published": "2026-12-18T16:00:00Z",
+   "found": "2026-12-18T20:06:54Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "6002eb6a2238",
@@ -15506,42 +15536,6 @@
    "ar_detail": true,
    "ar_title": "Manus تنضم إلى مؤسسة Godot كراعٍ بلاتيني",
    "ar_summary": "أعلنت Manus انضمامها إلى مؤسسة Godot كراعٍ بلاتيني لدعم محرك الألعاب المفتوح المصدر ثنائي وثلاثي الأبعاد.",
-   "ai": true
-  },
-  {
-   "id": "373a6b7477c9",
-   "company": "openai",
-   "kind": "video",
-   "title": "An underrated way to use ChatGPT: Life admin",
-   "summary": "Even ChatGPT researchers need a little help with life admin. Isa F. shares an underrated way she uses ChatGPT: keeping track of the details and making time for her next haircut.",
-   "url": "https://www.youtube.com/shorts/2pdF52EVlbM",
-   "image": "https://i3.ytimg.com/vi/2pdF52EVlbM/hqdefault.jpg",
-   "published": "2026-11-18T00:06:39Z",
-   "found": "2026-11-18T00:12:57Z",
-   "importance": 0,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "استخدام غير متوقع لـ ChatGPT: تنظيم شؤون الحياة اليومية",
-   "ar_summary": "فيديو قصير من OpenAI تشارك فيه الباحثة Isa F. طريقتها في استخدام ChatGPT لتتبع تفاصيل المهام اليومية وحجز وقت لموعد الحلاقة القادم.",
-   "ai": true
-  },
-  {
-   "id": "6cab9c8cd383",
-   "company": "openai",
-   "kind": "blog",
-   "title": "Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT",
-   "summary": "Le Groupe Figaro and OpenAI partner to bring Le Figaro’s journalism to ChatGPT through summaries and excerpts, with links to original stories.",
-   "url": "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
-   "image": null,
-   "published": "2026-11-18T00:00:00Z",
-   "found": "2026-11-18T09:21:30Z",
-   "importance": 0,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "شراكة بين مجموعة لوفيغارو وOpenAI لعرض صحافة «لوفيغارو» داخل ChatGPT",
-   "ar_summary": "أعلنت مجموعة لوفيغارو وOpenAI شراكة تتيح عرض محتوى «لوفيغارو» الصحفي في ChatGPT عبر ملخصات ومقتطفات مع روابط إلى المقالات الأصلية.",
    "ai": true
   }
  ]
