@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T20:25:07Z",
+ "updated": "2026-12-18T20:26:18Z",
  "categories": [
   {
    "key": "big",
@@ -417,7 +417,11 @@
    "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "أبرز إنجازات Meta في 2026: Muse ونظارات الذكاء الاصطناعي وبناء مستقبل إيجابي للذكاء الاصطناعي",
+   "ar_summary": "استعرضت Meta أبرز ما حققته هذا العام، ومنه إطلاق Muse أول وكيل ذكاء اصطناعي شخصي في العالم، ونظارات ذكاء اصطناعي جديدة، وتوسيع البنية التحتية، وتعزيز حماية المراهقين.",
+   "ai": true
   },
   {
    "id": "a625c6d3164b",
@@ -431,7 +435,11 @@
    "found": "2026-12-18T20:25:07Z",
    "importance": 0,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "سجّل أغانيك الأفضل بنفسك مع ChatGPT Voice",
+   "ar_summary": "مقطع قصير من OpenAI يعرض استخدام ميزة الصوت في ChatGPT لتسجيل أغانٍ خاصة بالمستخدم.",
+   "ai": true
   },
   {
    "id": "c689b40ec2ef",
@@ -445,7 +453,11 @@
    "found": "2026-12-18T20:25:07Z",
    "importance": 0,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "خطط لرحلتك الجماعية القادمة مع ChatGPT Sites",
+   "ar_summary": "مقطع قصير من OpenAI يعرض استخدام ChatGPT Sites لتخطيط رحلة جماعية، والميزة متاحة ضمن اشتراكي Plus وPro.",
+   "ai": true
   },
   {
    "id": "7ce5239169bd",
@@ -457,10 +469,14 @@
    "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/Open_Graph.jpg",
    "published": "2026-12-18T19:40:25Z",
    "found": "2026-12-18T19:48:44Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "اكتشاف البراهين الرياضية باستخدام Gemini",
+   "ar_summary": "تعرض Google Research إنجازات جديدة في الرياضيات حققها نظام Cogentic متعدد الوكلاء المبني على Gemini، في نظرية الأعداد ونظرية الألعاب والتوافقيات والتعقيد الحسابي.",
+   "ai": true
   },
   {
    "id": "401c45935444",
@@ -699,10 +715,14 @@
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/EOY_Wrap_up_hero.max-600x600.format-webp.webp",
    "published": "2026-12-18T16:00:00Z",
    "found": "2026-12-18T20:06:54Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "حصاد Google لعام 2026: اختراقات بحثية لعصر الوكلاء الأذكياء",
+   "ar_summary": "تلخص Google أبرز إنجازاتها البحثية في 2026 عبر نماذج Gemini والعتاد المخصص والأدوات العلمية، مع التركيز على الطب والتنبيهات الكارثية وأدوات العمل اليومية الأكثر أماناً.",
+   "ai": true
   },
   {
    "id": "6002eb6a2238",
@@ -810,10 +830,14 @@
    "image": "https://images.ctfassets.net/kftzwdyauwt9/d6my0HGaLHZcSrLzN5sml/55b3a7267a1f00e9ed20f8e756e2474b/measuring-human-oversight-of-agent-mediated-ai-research-social.png?w=1600&h=900&fit=fill",
    "published": "2026-12-18T11:30:00Z",
    "found": "2026-12-18T20:16:01Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "البقاء في الحلقة: قياس الإشراف البشري على أبحاث الذكاء الاصطناعي التي تنفذها الوكلاء",
+   "ar_summary": "تقيس OpenAI مدى إشراف الباحثين على قرارات وكيل Codex أثناء تصميم التجارب، وتجد أن قراراته زادت 16 ضعفاً وأن الباحثين يحددون القرارات المهمة بدقة 51% فقط.",
+   "ai": true
   },
   {
    "id": "3aeade938fba",
