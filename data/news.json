@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T22:07:09Z",
+ "updated": "2026-12-18T22:44:23Z",
  "categories": [
   {
    "key": "big",
@@ -395,10 +395,14 @@
    "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/Open_Graph.jpg",
    "published": "2026-12-18T22:05:00Z",
    "found": "2026-12-18T22:07:09Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "غوغل: تفويض أوروبا لمشاركة بيانات البحث يعرّض خصوصية المستخدمين لخطر كبير",
+   "ar_summary": "يقول باحثو Google إن تقييمهم لإجراءات إخفاء الهوية التي فرضتها المفوضية الأوروبية على بيانات البحث يُظهر أنها غير كافية لحماية الخصوصية، خصوصاً مع قدرات أدوات الذكاء الاصطناعي الحديثة.",
+   "ai": true
   },
   {
    "id": "9c03d34ece59",
