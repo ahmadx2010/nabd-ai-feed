@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T18:25:37Z",
+ "updated": "2026-12-18T18:43:52Z",
  "categories": [
   {
    "key": "big",
@@ -403,6 +403,21 @@
    "ar_title": "Suno تستعرض حصيلة برنامج Spark لدعم الفنانين الصاعدين",
    "ar_summary": "نشرت Suno نظرة أولية على نتائج برنامج Spark الذي ضم 79 فناناً يصدرون موسيقى جديدة وينمّون جمهورهم. حقق البرنامج 270 أغنية على Suno و78 أغنية على منصات البث.",
    "ai": true
+  },
+  {
+   "id": "f6b4b9b5d898",
+   "company": "amazon",
+   "kind": "blog",
+   "title": "Finding communities in a token graph speeds up long-context LLM inference",
+   "summary": "Grouping tokens by how they attend to one another lets a model read only the relevant parts of its memory without retraining, speeding up long-context generation by as much as 71%.",
+   "url": "https://www.amazon.science/blog/finding-communities-in-a-token-graph-speeds-up-long-context-llm-inference",
+   "image": "https://cdn.amazon.science/dims4/default/6907f28/2147483647/strip/true/crop/1380x725+0+26/resize/1200x630!/quality/90/?url=https%3A%2F%2Famzn-science-production-science.s3.us-east-1.amazonaws.com%2Fscience%2Fde%2F33%2F121665964e9b8409d9c852322316%2Fkv-communities-16x9.png",
+   "published": "2026-12-18T18:31:31Z",
+   "found": "2026-12-18T18:43:52Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "c6611ab65763",
@@ -15520,25 +15535,6 @@
    "ar_detail": true,
    "ar_title": "Devin Security تطلق «Threats» لفحص ثغرات NGINX2Root وJava4Shell وإصلاحها",
    "ar_summary": "أطلقت Cognition ميزة Threats في Devin Security، وهي فهرس مُدار للثغرات المكتشفة حديثًا مع فحص وإصلاح بنقرة واحدة، وتدعم ثغرتي Java4Shell وNGINX2Root اللتين أُعلن عنهما هذا الأسبوع.",
-   "ai": true
-  },
-  {
-   "id": "116cb2c3eba8",
-   "company": "windsurf",
-   "kind": "blog",
-   "title": "Gemini 4 Neon is now available in Devin | Devin",
-   "summary": "Gemini 4 Neon is now live in Devin Desktop and Devin CLI. On FrontierCode 2.0 it scores 46.2%, the best result from a Google model, about a point behind Claude Opus 5.5 at about a third of the cost.",
-   "url": "https://windsurf.com/blog/gemini-4-neon",
-   "image": "https://devin.ai/images/blog/gemini-4-neon/cover.png",
-   "published": "2026-11-18T00:00:00Z",
-   "found": "2026-11-19T23:05:03Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "Gemini 4 Neon متاح الآن في Devin بأداء قريب من Claude Opus 5.5 وبثلث التكلفة",
-   "ar_summary": "أصبح Gemini 4 Neon متاحاً في Devin Desktop وDevin CLI، وحقق 46.2% في اختبار FrontierCode 2.0، وهو أفضل نتيجة لنموذج من غوغل.",
    "ai": true
   }
  ]
