@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T23:30:08Z",
+ "updated": "2026-12-18T23:47:40Z",
  "categories": [
   {
    "key": "big",
@@ -385,6 +385,21 @@
   }
  },
  "items": [
+  {
+   "id": "8d2fc86b720f",
+   "company": "openai",
+   "kind": "video",
+   "title": "What’s new with GPT-6.3 Astra?",
+   "summary": "GPT‑6.3 Astra is now available in ChatGPT, Codex, and the API. It follows your feedback more closely over long conversations, weighs conflicting evidence, and interprets sound and motion in video. GPT‑6.3 Astra is also better at designing interactive websites and coding advanced visualizations. We even used it to create the visuals and animations throughout this video. On Plus, Pro, and eligible…",
+   "url": "https://www.youtube.com/watch?v=2Lx_Bgd7ILo",
+   "image": "https://i3.ytimg.com/vi/2Lx_Bgd7ILo/hqdefault.jpg",
+   "published": "2026-12-18T23:37:19Z",
+   "found": "2026-12-18T23:47:40Z",
+   "importance": 2,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
   {
    "id": "7adb1b2fe86a",
    "company": "google",
@@ -15531,24 +15546,6 @@
    "ar_detail": true,
    "ar_title": "عامان على Lovable: 70 مليون مشروع وخطط للمرحلة القادمة",
    "ar_summary": "احتفلت Lovable بمرور عامين على إطلاقها، معلنة أن مستخدميها أنشأوا 70 مليون مشروع. ونشرت أبحاثًا جديدة وقصص عملاء ورسالة من مديرها التنفيذي حول مستقبل المنتج.",
-   "ai": true
-  },
-  {
-   "id": "53f2a14376dd",
-   "company": "openai",
-   "kind": "blog",
-   "title": "Inside the Codex sandbox",
-   "summary": "See how Codex runs commands on your machine while enforcing the filesystem and network limits you control across macOS, Linux, and Windows.",
-   "url": "https://openai.com/index/inside-the-codex-sandbox",
-   "image": null,
-   "published": "2026-11-18T08:00:00Z",
-   "found": "2026-11-18T18:13:46Z",
-   "importance": 1,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "داخل بيئة العزل في Codex",
-   "ar_summary": "تشرح OpenAI كيف ينفّذ Codex الأوامر على جهازك مع فرض حدود نظام الملفات والشبكة التي تتحكم بها، على macOS وLinux وWindows.",
    "ai": true
   }
  ]
