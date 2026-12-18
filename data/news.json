@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T19:20:58Z",
+ "updated": "2026-12-18T19:30:08Z",
  "categories": [
   {
    "key": "big",
@@ -403,6 +403,36 @@
    "ar_title": "Suno تستعرض حصيلة برنامج Spark لدعم الفنانين الصاعدين",
    "ar_summary": "نشرت Suno نظرة أولية على نتائج برنامج Spark الذي ضم 79 فناناً يصدرون موسيقى جديدة وينمّون جمهورهم. حقق البرنامج 270 أغنية على Suno و78 أغنية على منصات البث.",
    "ai": true
+  },
+  {
+   "id": "401c45935444",
+   "company": "copilot",
+   "kind": "blog",
+   "title": "GitHub Copilot models deprecated on December 18, 2026",
+   "summary": "As of today, December 18, 2026, we have deprecated the following models across all GitHub Copilot experiences (including Copilot Chat, inline edits, ask and agent modes, and code completions). The post GitHub Copilot models deprecated on December 18, 2026 appeared first on The GitHub Blog .",
+   "url": "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/",
+   "image": "https://blog.github.com/changelog-social/deprecations.jpg",
+   "published": "2026-12-18T19:18:01Z",
+   "found": "2026-12-18T19:30:08Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
+   "id": "951e473787e7",
+   "company": "copilot",
+   "kind": "blog",
+   "title": "GitHub Apps now trust Actions workflows as credentials",
+   "summary": "As part of our continued efforts to strengthen GitHub Actions security, GitHub Apps introduced workload federation support for GitHub Actions workflows, now in public preview. A trusted workflow can… The post GitHub Apps now trust Actions workflows as credentials appeared first on The GitHub Blog .",
+   "url": "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/",
+   "image": "https://blog.github.com/media/changelog/github-apps-now-trust-actions-workflows-as-credentials/hero.jpg",
+   "published": "2026-12-18T19:13:01Z",
+   "found": "2026-12-18T19:30:08Z",
+   "importance": 1,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "55dc07f14276",
@@ -15500,43 +15530,6 @@
    "ar_detail": true,
    "ar_title": "Rumble-2-Flash: نموذج مفتوح بحجم 0.5B للتعرف على الكلام بأكثر من 40 لغة",
    "ar_summary": "أتاحت Hugging Face نموذج Rumble-2-Flash مفتوح المصدر بترخيص Apache 2.0 للتعرف على الكلام بأكثر من 40 لغة، وبحجم 0.5 مليار معامل فقط، مع أداء ينافس نماذج أكبر منه بـ3 إلى 60 مرة.",
-   "ai": true
-  },
-  {
-   "id": "af1852b4c46d",
-   "company": "huggingface",
-   "kind": "blog",
-   "title": "180B Parameters, 32GB of RAM: Pushing MoE Inference to the Limit with Transformers",
-   "summary": "",
-   "url": "https://huggingface.co/blog/moe-expert-streaming",
-   "image": "https://huggingface.co/blog/assets/moe-expert-streaming/thumbnail.png",
-   "published": "2026-11-18T00:00:00Z",
-   "found": "2026-11-18T17:00:03Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "نموذج بـ180 مليار معامل على 32GB من الذاكرة: دفع استدلال MoE إلى أقصى حد مع Transformers",
-   "ar_summary": "تشرح Hugging Face كيف يمكن بث خبراء نماذج MoE مباشرة من SSD لتشغيل نماذج ضخمة على ذاكرة محدودة، مع أداء قريب من محرك Strata في توليد الرموز.",
-   "ai": true
-  },
-  {
-   "id": "c7d3ecb00643",
-   "company": "openai",
-   "kind": "blog",
-   "title": "Advancing chip design with OpenAI models",
-   "summary": "OpenAI models optimized circuits used in Jalapeño silicon and improved RISC‑V core designs, showing progress in AI-assisted chip design with GPT‑6 Astra.",
-   "url": "https://openai.com/index/advancing-chip-design-with-our-models",
-   "image": null,
-   "published": "2026-11-18T00:00:00Z",
-   "found": "2026-11-18T17:18:55Z",
-   "importance": 1,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "OpenAI تستخدم نماذجها لتطوير تصميم الرقائق",
-   "ar_summary": "أفادت OpenAI بأن نماذجها حسّنت دوائر مستخدمة في رقاقة Jalapeño وطوّرت تصاميم أنوية RISC-V، ما يُظهر تقدمًا في تصميم الرقائق بمساعدة الذكاء الاصطناعي عبر GPT-6 Astra.",
    "ai": true
   }
  ]
