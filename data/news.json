@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T02:03:38Z",
+ "updated": "2026-12-18T03:07:09Z",
  "categories": [
   {
    "key": "big",
@@ -385,6 +385,21 @@
   }
  },
  "items": [
+  {
+   "id": "9e50b3e29ff1",
+   "company": "openai",
+   "kind": "video",
+   "title": "Access your dot on Apple Watch",
+   "summary": "Your dot is now on Apple Watch. On his way to a demo, Romain Huet asks his dot to find a door code in Slack. By the time he reaches the door, the code is on his wrist. To get started, update the ChatGPT app on your iPhone and add a shortcut to your dot on your favorite watch face. Learn more at https://chatgpt.com/dots Chapters 00:00 Notifications from your dot 00:41 Three ways to reach your dot…",
+   "url": "https://www.youtube.com/watch?v=c0lNaI0BaUM",
+   "image": "https://i4.ytimg.com/vi/c0lNaI0BaUM/hqdefault.jpg",
+   "published": "2026-12-18T02:54:31Z",
+   "found": "2026-12-18T03:07:09Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
   {
    "id": "fd432dd0d375",
    "company": "langchain",
@@ -15524,25 +15539,6 @@
    "ar_detail": true,
    "ar_title": "GitHub Copilot CLI يضيف تسجيل الدخول عبر Microsoft Entra",
    "ar_summary": "يدعم Copilot CLI مصادقة Microsoft Entra بمعاينة عامة لحسابات EMU أو ترخيص Microsoft 365 Copilot.",
-   "ai": true
-  },
-  {
-   "id": "3549b02ad48b",
-   "company": "copilot",
-   "kind": "blog",
-   "title": "Track Copilot code review outcomes in Repository insights",
-   "summary": "You can now see how Copilot code review feedback lands in each repository. A new “Repository insights” page, the first item in a repository’s Insights tab, brings Copilot code review… The post Track Copilot code review outcomes in Repository insights appeared first on The GitHub Blog .",
-   "url": "https://github.blog/changelog/2026-11-17-track-copilot-code-review-outcomes-in-repository-insights",
-   "image": "https://github.blog/wp-content/uploads/2026/11/705687969-f765dd0f-4c47-46ad-86d5-574507ba0de3.jpg",
-   "published": "2026-11-17T18:00:35Z",
-   "found": "2026-11-17T18:43:06Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "تتبّع نتائج مراجعة كود Copilot في Repository insights",
-   "ar_summary": "صفحة جديدة تعرض مدى الاستجابة لتعليقات مراجعة Copilot في كل مستودع.",
    "ai": true
   }
  ]
