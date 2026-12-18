@@ -1,3 +1,4 @@
 {
- "body": "A seemingly harmless change in one file can break something in another. CodeRabbit co-founder and CEO Harjot Gill shares how GPT-6.3 Astra handled one of the hardest parts of AI code review, spotting connections across files that other models often miss."
+ "body": "A seemingly harmless change in one file can break something in another. CodeRabbit co-founder and CEO Harjot Gill shares how GPT-6.3 Astra handled one of the hardest parts of AI code review, spotting connections across files that other models often miss.",
+ "ar_body": "تغيير يبدو بسيطاً في ملف واحد قد يكسر شيئاً في ملف آخر. في هذا المقطع يتحدث هارجوت جيل، المؤسس المشارك والرئيس التنفيذي لـ CodeRabbit، عن تجربة GPT-6.3 Astra.\n\n• يتناول المقطع أحد أصعب جوانب مراجعة الكود بالذكاء الاصطناعي.\n• يرصد النموذج الروابط بين الملفات المختلفة، وهي روابط تفوّتها نماذج أخرى في كثير من الأحيان.\n\nتكمن أهمية ذلك في أن اكتشاف الأخطاء العابرة للملفات يرفع جودة مراجعة الكود."
 }

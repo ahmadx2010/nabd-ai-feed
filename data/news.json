@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T18:43:52Z",
+ "updated": "2026-12-18T18:54:15Z",
  "categories": [
   {
    "key": "big",
@@ -414,10 +414,14 @@
    "image": "https://cdn.amazon.science/dims4/default/6907f28/2147483647/strip/true/crop/1380x725+0+26/resize/1200x630!/quality/90/?url=https%3A%2F%2Famzn-science-production-science.s3.us-east-1.amazonaws.com%2Fscience%2Fde%2F33%2F121665964e9b8409d9c852322316%2Fkv-communities-16x9.png",
    "published": "2026-12-18T18:31:31Z",
    "found": "2026-12-18T18:43:52Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "اكتشاف المجتمعات في رسم الرموز البياني يسرّع استدلال النماذج ذات السياق الطويل",
+   "ar_summary": "قدّم باحثو أمازون طريقة CommunityKV التي تجمع الرموز حسب تفاعل الانتباه بينها، فيقرأ النموذج الأجزاء ذات الصلة فقط من ذاكرته دون إعادة تدريب، ما يسرّع التوليد حتى 71%.",
+   "ai": true
   },
   {
    "id": "c6611ab65763",
@@ -429,10 +433,14 @@
    "image": "https://i2.ytimg.com/vi/-R7LTOhCTrg/hqdefault.jpg",
    "published": "2026-12-18T18:00:34Z",
    "found": "2026-12-18T18:25:37Z",
-   "importance": 2,
+   "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "كيف يكتشف GPT-6.3 Astra الأخطاء عبر الملفات",
+   "ar_summary": "يشارك هارجوت جيل، المؤسس المشارك والرئيس التنفيذي لـ CodeRabbit، كيف تعامل GPT-6.3 Astra مع أصعب جوانب مراجعة الكود بالذكاء الاصطناعي، وهو رصد الروابط بين الملفات التي تفوتها نماذج أخرى.",
+   "ai": true
   },
   {
    "id": "a8267de170ff",
@@ -621,6 +629,24 @@
    "ar_detail": true,
    "ar_title": "ElevenLabs تشرح كيف يضبط نموذج الدبلجة طول كل جملة",
    "ar_summary": "تكشف ElevenLabs عن نموذج ترجمة مخصص للدبلجة ضمن Eleven Dubbing v2.5، يوازن بين المعنى والصياغة الطبيعية وتوقيت الكلام. فضّل متحدثون أصليون ترجماته في اختبارات عمياء بتسع لغات.",
+   "ai": true
+  },
+  {
+   "id": "ad03074c8c0a",
+   "company": "perplexity",
+   "kind": "blog",
+   "title": "Engineering Teammates take on everyday work",
+   "summary": "Perplexity announced Engineering Teammates, persistent AI agents that handle recurring engineering work such as code review, CI failures and dependency changes, launched with 12 pre-built Teammates.",
+   "url": "https://perplexity.ai/hub/blog/engineering-teammates-take-on-everyday-work",
+   "image": null,
+   "published": "2026-12-18T12:00:00Z",
+   "found": "2026-12-18T18:54:15Z",
+   "importance": 1,
+   "via": "claude",
+   "detail": true,
+   "ar_detail": true,
+   "ar_title": "Perplexity تطلق «زملاء الهندسة»: وكلاء ذكاء اصطناعي دائمون لمهام التطوير اليومية",
+   "ar_summary": "أعلنت Perplexity عن Engineering Teammates، وكلاء ذكاء اصطناعي دائمون يتولون مهام هندسية متكررة مثل مراجعة الكود وأعطال CI وتغييرات الاعتماديات، ويأتون مع 12 وكيلاً جاهزاً.",
    "ai": true
   },
   {
@@ -15516,25 +15542,6 @@
    "ar_detail": true,
    "ar_title": "Anthropic تحدد سعر طرحها العام الأولي عند 83 دولارًا للسهم",
    "ar_summary": "أعلنت Anthropic تسعير طرحها العام الأولي لأسهم الفئة A بسعر 83 دولارًا للسهم، على أن يبدأ التداول في ناسداك في 19 نوفمبر 2026 تحت الرمز ANT.",
-   "ai": true
-  },
-  {
-   "id": "994d36ea7d85",
-   "company": "windsurf",
-   "kind": "blog",
-   "title": "Checking for NGINX2Root and Java4Shell with Threats in Devin Security | Devin",
-   "summary": "Helping customers scan for and patch the recently disclosed NGINX2Root and Java4Shell vulnerabilities with Threats in Devin Security.",
-   "url": "https://windsurf.com/blog/nginx2root-java4shell-threats",
-   "image": "https://devin.ai/images/blog/nginx2root-java4shell-threats/og.jpg",
-   "published": "2026-11-18T00:00:00Z",
-   "found": "2026-11-19T21:14:24Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "Devin Security تطلق «Threats» لفحص ثغرات NGINX2Root وJava4Shell وإصلاحها",
-   "ar_summary": "أطلقت Cognition ميزة Threats في Devin Security، وهي فهرس مُدار للثغرات المكتشفة حديثًا مع فحص وإصلاح بنقرة واحدة، وتدعم ثغرتي Java4Shell وNGINX2Root اللتين أُعلن عنهما هذا الأسبوع.",
    "ai": true
   }
  ]
