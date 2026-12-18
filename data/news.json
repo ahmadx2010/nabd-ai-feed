@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T13:30:43Z",
+ "updated": "2026-12-18T13:31:50Z",
  "categories": [
   {
    "key": "big",
@@ -527,10 +527,14 @@
    "image": "https://huggingface.co/blog/assets/qwen4-harness-adapters/thumbnail.png",
    "published": "2026-12-18T00:00:00Z",
    "found": "2026-12-18T13:30:43Z",
-   "importance": 2,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "Hugging Face تطلق محولات Harness لنموذج Qwen4 للبرمجة الوكيلية بكفاءة أعلى",
+   "ar_summary": "قدمت Hugging Face محوّل LoRA واحد لنموذج Qwen4-35B-A3B يحسّن البرمجة الوكيلية على كل مستويات الاستدلال. عند المستوى high يستخدم المحوّل رموز إخراج أقل بنسبة 21% من النموذج الأساسي عند المستوى low مع نفس نسبة الحل.",
+   "ai": true
   },
   {
    "id": "60eecbf2d5b0",
