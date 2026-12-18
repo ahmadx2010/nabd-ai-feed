@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T16:34:31Z",
+ "updated": "2026-12-18T16:35:13Z",
  "categories": [
   {
    "key": "big",
@@ -385,6 +385,35 @@
   }
  },
  "items": [
+  {
+   "id": "63b9fcb70722",
+   "company": "openai",
+   "kind": "video",
+   "title": "Meet Live Video in ChatGPT Voice",
+   "summary": "ChatGPT can now see, listen, and speak all at the same time. With live video in ChatGPT Voice, powered by GPT-Live-1.2, you can show ChatGPT what’s around you, ask questions, and tell it when to chime in. Start a voice conversation in the ChatGPT app on iOS or Android, then tap the live video icon in the top right. Try Live Video in ChatGPT Voice: https://chatgpt.com/voice",
+   "url": "https://www.youtube.com/watch?v=WRarB-E3Yyw",
+   "image": "https://i4.ytimg.com/vi/WRarB-E3Yyw/hqdefault.jpg",
+   "published": "2026-12-18T16:24:12Z",
+   "found": "2026-12-18T16:35:13Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
+   "id": "0db37e210935",
+   "company": "openai",
+   "kind": "video",
+   "title": "GPT-Live 1.2 is here",
+   "summary": "The API now supports live video input, so you can build voice agents that see, listen, and speak at the same time. Also now powering voice in ChatGPT and Codex.",
+   "url": "https://www.youtube.com/watch?v=gTyzGrtjL8Y",
+   "image": "https://i4.ytimg.com/vi/gTyzGrtjL8Y/hqdefault.jpg",
+   "published": "2026-12-18T16:24:05Z",
+   "found": "2026-12-18T16:35:13Z",
+   "importance": 0,
+   "fetched": true,
+   "img_tried": true
+  },
   {
    "id": "d5a31a414001",
    "company": "copilot",
@@ -15486,44 +15515,6 @@
    "ar_detail": true,
    "ar_title": "بناء بروتوكول Agent Host لاستمرار جلسات الوكلاء عبر الأجهزة",
    "ar_summary": "شرحت GitHub كيف بنت بروتوكول Agent Host Protocol المفتوح ليتمكن المستخدم من بدء جلسة وكيل في مكان ومتابعتها في آخر، من المحرر إلى الهاتف والسحابة.",
-   "ai": true
-  },
-  {
-   "id": "24090026a0c1",
-   "company": "microsoft",
-   "kind": "blog",
-   "title": "Microsoft and organizations across industries launch AI Transparency Initiative to strengthen enterprise trust in AI models and agents",
-   "summary": "The post Microsoft and organizations across industries launch AI Transparency Initiative to strengthen enterprise trust in AI models and agents appeared first on Source .",
-   "url": "https://news.microsoft.com/source/2026/11/17/microsoft-and-organizations-across-industries-launch-ai-transparency-initiative-to-strengthen-enterprise-trust-in-ai-models-and-agents/",
-   "image": null,
-   "published": "2026-11-17T18:20:14Z",
-   "found": "2026-11-17T18:24:52Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "مايكروسوفت وشركاء من قطاعات مختلفة يطلقون «مبادرة شفافية الذكاء الاصطناعي» لتعزيز ثقة المؤسسات",
-   "ar_summary": "أعلن ساتيا ناديلا خلال Microsoft Ignite مبادرة شفافية الذكاء الاصطناعي، وهي جهد تعاوني لوضع نهج مفتوح ومشترك للأمان والحوكمة عبر النماذج والمزوّدين.",
-   "ai": true
-  },
-  {
-   "id": "32a8bc53e2b0",
-   "company": "microsoft",
-   "kind": "blog",
-   "title": "Windows security at Ignite 2026: Start secure, protect what matters, prepare for AI",
-   "summary": "AI is changing the threat landscape as fast as it is changing the way we work. Attackers are using AI to find vulnerabilities, build exploits and scale their campaigns faster than ever, shrinking the time between a weakness being dis The post Windows security at Ignite 2026: Start secure, protect what matters, prepare for AI appeared first on Windows Blog .",
-   "url": "https://blogs.windows.com/windowsexperience/2026/11/17/windows-security-at-ignite-2026-start-secure-protect-what-matters-prepare-for-ai/",
-   "image": "https://blogs.windows.com/wp-content/uploads/sites/2/2026/11/Windows-FY25-COMMR-LENOVO-TEAM-02-330-RGB.jpg",
-   "published": "2026-11-17T18:15:58Z",
-   "found": "2026-11-17T18:24:52Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "أمن ويندوز في Ignite 2026: البدء بأمان وحماية الأهم والاستعداد للذكاء الاصطناعي",
-   "ar_summary": "تستعرض مايكروسوفت تحديثات أمن ويندوز في ظل استخدام المهاجمين الذكاء الاصطناعي، مع التركيز على إدارة الوكلاء بأمان.",
    "ai": true
   }
  ]
