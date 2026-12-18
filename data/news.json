@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T13:58:32Z",
+ "updated": "2026-12-18T14:18:03Z",
  "categories": [
   {
    "key": "big",
@@ -395,10 +395,14 @@
    "image": "https://blog.github.com/media/changelog/ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ/header.png",
    "published": "2026-12-18T13:37:18Z",
    "found": "2026-12-18T13:58:32Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "AI Scan من GitHub يضيف تنبيهات للتشفير الضعيف والكلاسيكي استعدادًا للتشفير ما بعد الكم",
+   "ar_summary": "أصبح بإمكان مستخدمي GitHub استخدام AI Scan في فحص الشيفرة لاكتشاف التشفير الضعيف والتحضير للانتقال إلى التشفير المقاوم للحوسبة الكمية (PQC). الميزة في المعاينة العامة.",
+   "ai": true
   },
   {
    "id": "cb0b121f6b14",
@@ -413,7 +417,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "سياسة مستقلة للتحكم في Copilot داخل GitHub Mobile",
+   "ar_summary": "صار بإمكان المؤسسات التحكم عبر إعداد خاص بالمؤسسة في إتاحة GitHub Copilot داخل تطبيق GitHub Mobile. السياسة متاحة بشكل عام.",
+   "ai": true
   },
   {
    "id": "e86c773126ef",
