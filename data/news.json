@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T17:30:28Z",
+ "updated": "2026-12-18T17:48:45Z",
  "categories": [
   {
    "key": "big",
@@ -807,6 +807,21 @@
    "image": "https://images.ctfassets.net/kftzwdyauwt9/3WH0xhxTLHe9R5qTr13FMG/66c303f19f922b7b237923a75b5a2fe0/market-beyond-your-means-social.png?w=1600&h=900&fit=fill",
    "published": "2026-12-18T00:00:00Z",
    "found": "2026-12-18T17:30:28Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
+   "id": "b88407352950",
+   "company": "together",
+   "kind": "blog",
+   "title": "Multi-cluster is where you start, not where you end up",
+   "summary": "Why a fine-tuning service is multi-cluster from day one, and how we run ours: a portable dataplane, a cluster per workload, and GPUs that scale with the job queue.",
+   "url": "https://www.together.ai/blog/multi-cluster-fine-tuning",
+   "image": "https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/6b00ccf9827f1200cda581f5_og-multi-cluster-fine-tuning.png",
+   "published": "2026-12-18T00:00:00Z",
+   "found": "2026-12-18T17:48:45Z",
    "importance": 0,
    "detail": true,
    "fetched": true,
@@ -15516,25 +15531,6 @@
    "ar_detail": true,
    "ar_title": "NVIDIA توسّع التزاماتها مع شركاء سلسلة التوريد لدعم بناء البنية التحتية للذكاء الاصطناعي",
    "ar_summary": "أعلنت NVIDIA اتفاقيات جديدة مع Kinsus وSamsung Electro-Mechanics وAmkor وSPIL وFoxconn وTSMC لزيادة الطاقة الإنتاجية في الركائز والتغليف المتقدم والتصنيع. تهدف الخطوة إلى مواكبة الطلب على منصات الحوسبة المتسارعة.",
-   "ai": true
-  },
-  {
-   "id": "4faa980a3027",
-   "company": "nvidia",
-   "kind": "blog",
-   "title": "NVIDIA Announces Financial Results for Third Quarter Fiscal 2027",
-   "summary": "Revenue of $115.8 billion, up 103% from a year agoData Center revenue of $107.6 billion, up 110% from a year agoVera Rubin NVL72, the most versatile and advanced computing platform ever built, ...",
-   "url": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027",
-   "image": "https://iprsoftwaremedia.com/219/files/202609/808e2a365dfc634a953afe10755a5580/6aba49193d63324837dde89f_39454f98-f1a6-4f6a-b3ab-43fe63dad6e/39454f98-f1a6-4f6a-b3ab-43fe63dad6e_thmb.jpg?v=2b3fbe3e-f530-4ae8-9266-5c51bd3e83c5",
-   "published": "2026-11-17T21:20:00Z",
-   "found": "2026-11-17T21:28:15Z",
-   "importance": 2,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "NVIDIA تعلن نتائج الربع الثالث من العام المالي 2027: إيرادات 115.8 مليار دولار",
-   "ar_summary": "سجلت NVIDIA إيرادات قياسية بلغت 115.8 مليار دولار في الربع الثالث، بارتفاع 103% عن العام الماضي، مدفوعة بمبيعات مراكز البيانات وبدء شحن منصة Vera Rubin NVL72.",
    "ai": true
   }
  ]
