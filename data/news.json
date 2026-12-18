@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T16:16:16Z",
+ "updated": "2026-12-18T16:34:31Z",
  "categories": [
   {
    "key": "big",
@@ -396,6 +396,21 @@
    "published": "2026-12-18T16:00:00Z",
    "found": "2026-12-18T16:07:07Z",
    "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
+   "id": "30be574f6391",
+   "company": "gemini",
+   "kind": "blog",
+   "title": "Introducing Gemini Helium",
+   "summary": "a hero image that reads Gemini Helium",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-helium__blog-cover.max-600x600.format-webp.webp",
+   "published": "2026-12-18T16:00:00Z",
+   "found": "2026-12-18T16:34:31Z",
+   "importance": 2,
    "detail": true,
    "fetched": true,
    "img_tried": true
@@ -15509,25 +15524,6 @@
    "ar_detail": true,
    "ar_title": "أمن ويندوز في Ignite 2026: البدء بأمان وحماية الأهم والاستعداد للذكاء الاصطناعي",
    "ar_summary": "تستعرض مايكروسوفت تحديثات أمن ويندوز في ظل استخدام المهاجمين الذكاء الاصطناعي، مع التركيز على إدارة الوكلاء بأمان.",
-   "ai": true
-  },
-  {
-   "id": "5ada6de585c7",
-   "company": "microsoft",
-   "kind": "blog",
-   "title": "Enterprise Deployment of Governed Agents on Windows",
-   "summary": "As AI agents become more capable, they promise substantial productivity gains across enterprise workflows. At the same time, they can collapse familiar execution boundaries and introduce new risk paths—from agent to human, agent to agent, agent to The post Enterprise Deployment of Governed Agents on Windows appeared first on Windows Blog .",
-   "url": "https://blogs.windows.com/windowsdeveloper/2026/11/17/enterprise-deployment-of-governed-agents-on-windows/",
-   "image": null,
-   "published": "2026-11-17T18:15:01Z",
-   "found": "2026-11-17T18:15:43Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "نشر وكلاء الذكاء الاصطناعي المحكومين في ويندوز للمؤسسات",
-   "ar_summary": "تشرح مايكروسوفت كيفية حوكمة وكلاء الذكاء الاصطناعي على ويندوز عبر الهوية والاحتواء والإدارة باستخدام Entra وIntune وDefender.",
    "ai": true
   }
  ]
