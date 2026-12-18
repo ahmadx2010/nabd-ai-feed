@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T23:54:38Z",
+ "updated": "2026-12-18T00:32:14Z",
  "categories": [
   {
    "key": "big",
@@ -395,10 +395,14 @@
    "image": "https://blog.github.com/media/blog/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/header.png",
    "published": "2026-12-17T23:34:10Z",
    "found": "2026-12-17T23:54:38Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "كيف يختار GitHub Copilot Fusion النموذج المناسب: أبرز ما جاء في يوم GitHub Copilot",
+   "ar_summary": "نشر GitHub ملخصًا لأبرز الأسئلة والإعلانات من فعالية «يوم GitHub Copilot»، ومنها آلية اختيار Copilot Fusion للنماذج، ومراجعة الشيفرة، والأتمتة، وضبط تكاليف الذكاء الاصطناعي.",
+   "ai": true
   },
   {
    "id": "59f1bf3e6f68",
