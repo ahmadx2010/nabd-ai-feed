@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T19:40:28Z",
+ "updated": "2026-12-18T19:48:44Z",
  "categories": [
   {
    "key": "big",
@@ -403,6 +403,21 @@
    "ar_title": "Suno تستعرض حصيلة برنامج Spark لدعم الفنانين الصاعدين",
    "ar_summary": "نشرت Suno نظرة أولية على نتائج برنامج Spark الذي ضم 79 فناناً يصدرون موسيقى جديدة وينمّون جمهورهم. حقق البرنامج 270 أغنية على Suno و78 أغنية على منصات البث.",
    "ai": true
+  },
+  {
+   "id": "7ce5239169bd",
+   "company": "gemini",
+   "kind": "blog",
+   "title": "Mathematical proof discovery with Gemini",
+   "summary": "Algorithms & Theory",
+   "url": "https://research.google/blog/mathematical-proof-discovery-with-gemini/",
+   "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/Open_Graph.jpg",
+   "published": "2026-12-18T19:40:25Z",
+   "found": "2026-12-18T19:48:44Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "401c45935444",
@@ -15527,25 +15542,6 @@
    "ar_detail": true,
    "ar_title": "شراكة بين مجموعة لوفيغارو وOpenAI لعرض صحافة «لوفيغارو» داخل ChatGPT",
    "ar_summary": "أعلنت مجموعة لوفيغارو وOpenAI شراكة تتيح عرض محتوى «لوفيغارو» الصحفي في ChatGPT عبر ملخصات ومقتطفات مع روابط إلى المقالات الأصلية.",
-   "ai": true
-  },
-  {
-   "id": "679cee5ea146",
-   "company": "huggingface",
-   "kind": "blog",
-   "title": "Rumble-2-Flash: an open 0.5B speech model for 40+ languages",
-   "summary": "",
-   "url": "https://huggingface.co/blog/rumble-2-flash",
-   "image": "https://huggingface.co/blog/assets/rumble-2-flash/thumbnail.png",
-   "published": "2026-11-18T00:00:00Z",
-   "found": "2026-11-18T14:41:50Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "Rumble-2-Flash: نموذج مفتوح بحجم 0.5B للتعرف على الكلام بأكثر من 40 لغة",
-   "ar_summary": "أتاحت Hugging Face نموذج Rumble-2-Flash مفتوح المصدر بترخيص Apache 2.0 للتعرف على الكلام بأكثر من 40 لغة، وبحجم 0.5 مليار معامل فقط، مع أداء ينافس نماذج أكبر منه بـ3 إلى 60 مرة.",
    "ai": true
   }
  ]
