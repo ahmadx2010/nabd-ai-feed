@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T18:08:19Z",
+ "updated": "2026-12-18T18:25:37Z",
  "categories": [
   {
    "key": "big",
@@ -403,6 +403,21 @@
    "ar_title": "Suno تستعرض حصيلة برنامج Spark لدعم الفنانين الصاعدين",
    "ar_summary": "نشرت Suno نظرة أولية على نتائج برنامج Spark الذي ضم 79 فناناً يصدرون موسيقى جديدة وينمّون جمهورهم. حقق البرنامج 270 أغنية على Suno و78 أغنية على منصات البث.",
    "ai": true
+  },
+  {
+   "id": "c6611ab65763",
+   "company": "openai",
+   "kind": "video",
+   "title": "How GPT-6.3 Astra catches bugs across files",
+   "summary": "A seemingly harmless change in one file can break something in another. CodeRabbit co-founder and CEO Harjot Gill shares how GPT-6.3 Astra handled one of the hardest parts of AI code review, spotting connections across files that other models often miss.",
+   "url": "https://www.youtube.com/shorts/-R7LTOhCTrg",
+   "image": "https://i2.ytimg.com/vi/-R7LTOhCTrg/hqdefault.jpg",
+   "published": "2026-12-18T18:00:34Z",
+   "found": "2026-12-18T18:25:37Z",
+   "importance": 2,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "a8267de170ff",
@@ -15524,25 +15539,6 @@
    "ar_detail": true,
    "ar_title": "Gemini 4 Neon متاح الآن في Devin بأداء قريب من Claude Opus 5.5 وبثلث التكلفة",
    "ar_summary": "أصبح Gemini 4 Neon متاحاً في Devin Desktop وDevin CLI، وحقق 46.2% في اختبار FrontierCode 2.0، وهو أفضل نتيجة لنموذج من غوغل.",
-   "ai": true
-  },
-  {
-   "id": "e65aea8e9b4d",
-   "company": "nvidia",
-   "kind": "blog",
-   "title": "NVIDIA Expands Commitments With Supply Chain Partners to Support AI Infrastructure Buildout",
-   "summary": "News Summary: New agreements with Kinsus and Samsung Electro-Mechanics support additional substrate capacity and expanded production capabilities at existing factories. NVIDIA's work with ...",
-   "url": "https://nvidianews.nvidia.com/news/nvidia-expands-commitments-with-supply-chain-partners-to-support-ai-infrastructure-buildout",
-   "image": "https://iprsoftwaremedia.com/219/files/202611/84535693a1e9e3e78bc4527fb059d368/6afcc4ea3d6332640221300a_nvidia-supply-chain-partners/nvidia-supply-chain-partners_thmb.jpg?v=0254b9a9-6c2c-455b-9cfa-df7b2323fa95",
-   "published": "2026-11-17T22:18:00Z",
-   "found": "2026-11-17T22:32:12Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "NVIDIA توسّع التزاماتها مع شركاء سلسلة التوريد لدعم بناء البنية التحتية للذكاء الاصطناعي",
-   "ar_summary": "أعلنت NVIDIA اتفاقيات جديدة مع Kinsus وSamsung Electro-Mechanics وAmkor وSPIL وFoxconn وTSMC لزيادة الطاقة الإنتاجية في الركائز والتغليف المتقدم والتصنيع. تهدف الخطوة إلى مواكبة الطلب على منصات الحوسبة المتسارعة.",
    "ai": true
   }
  ]
