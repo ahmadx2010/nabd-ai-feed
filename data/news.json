@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T16:07:07Z",
+ "updated": "2026-12-18T16:16:16Z",
  "categories": [
   {
    "key": "big",
@@ -473,6 +473,21 @@
    "img_tried": true
   },
   {
+   "id": "3aeade938fba",
+   "company": "openai",
+   "kind": "blog",
+   "title": "Introducing GPT-Live-1.2 with full-duplex video",
+   "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+   "url": "https://openai.com/index/introducing-gpt-live-1-2",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/6ovMGFKAgBbIuf1Mm3ScD0/1df26d1f3c8dad304b3451ec3dee6e3f/chatgpt-voice-cup-social.png?w=1600&h=900&fit=fill",
+   "published": "2026-12-18T08:00:00Z",
+   "found": "2026-12-18T16:16:16Z",
+   "importance": 2,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
    "id": "e86c773126ef",
    "company": "huggingface",
    "kind": "blog",
@@ -622,6 +637,21 @@
    "ar_title": "Hugging Face تطلق محولات Harness لنموذج Qwen4 للبرمجة الوكيلية بكفاءة أعلى",
    "ar_summary": "قدمت Hugging Face محوّل LoRA واحد لنموذج Qwen4-35B-A3B يحسّن البرمجة الوكيلية على كل مستويات الاستدلال. عند المستوى high يستخدم المحوّل رموز إخراج أقل بنسبة 21% من النموذج الأساسي عند المستوى low مع نفس نسبة الحل.",
    "ai": true
+  },
+  {
+   "id": "d0dae09765d6",
+   "company": "apple",
+   "kind": "blog",
+   "title": "Scaling Laws for Speech-Only Language Models",
+   "summary": "Recent unified speech tokenisers are designed to capture paralinguistic and acoustic cues alongside linguistic content, allowing speech-only language models (spoken LMs) to model not only what is said but also how it is spoken, without text supervision. Yet when one next-token objective must jointly model multiple scales of abstraction, from local acoustics to global linguistic structure, it…",
+   "url": "https://machinelearning.apple.com/research/scaling-laws-speech-models",
+   "image": "https://mlr.cdn-apple.com/media/Home_1200x630_48225d82e9.png",
+   "published": "2026-12-18T00:00:00Z",
+   "found": "2026-12-18T16:16:16Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "60eecbf2d5b0",
@@ -15498,43 +15528,6 @@
    "ar_detail": true,
    "ar_title": "نشر وكلاء الذكاء الاصطناعي المحكومين في ويندوز للمؤسسات",
    "ar_summary": "تشرح مايكروسوفت كيفية حوكمة وكلاء الذكاء الاصطناعي على ويندوز عبر الهوية والاحتواء والإدارة باستخدام Entra وIntune وDefender.",
-   "ai": true
-  },
-  {
-   "id": "6776907116d8",
-   "company": "microsoft",
-   "kind": "blog",
-   "title": "Microsoft and Salesforce Announce Copilotforce, Bringing Trusted Customer Context and Action into Microsoft AI Experiences",
-   "summary": "The post Microsoft and Salesforce Announce Copilotforce, Bringing Trusted Customer Context and Action into Microsoft AI Experiences appeared first on Source .",
-   "url": "https://news.microsoft.com/source/2026/11/17/microsoft-and-salesforce-announce-copilotforce-bringing-trusted-customer-context-and-action-into-microsoft-ai-experiences/",
-   "image": "https://news.microsoft.com/source/wp-content/uploads/2026/11/Microsoft_salesforce_grey.png",
-   "published": "2026-11-17T18:10:16Z",
-   "found": "2026-11-17T18:15:43Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "مايكروسوفت وSalesforce تعلنان Copilotforce لدمج سياق العملاء في تجارب Copilot",
-   "ar_summary": "أعلنت الشركتان شراكة جديدة تدمج بيانات Salesforce وإجراءاتها داخل Microsoft Copilot وTeams وFabric مع الحفاظ على الأذونات الأمنية الحالية.",
-   "ai": true
-  },
-  {
-   "id": "d931638318d8",
-   "company": "langchain",
-   "kind": "blog",
-   "title": "Protect Sensitive Data In Your Traces New Controls In Langsmith",
-   "summary": "",
-   "url": "https://blog.langchain.com/blog/protect-sensitive-data-in-your-traces-new-controls-in-langsmith",
-   "image": null,
-   "published": "2026-11-17T18:06:10Z",
-   "found": "2026-11-17T18:06:10Z",
-   "importance": 0,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "LangSmith تضيف ضوابط جديدة لحماية البيانات الحساسة في سجلات التتبع",
-   "ar_summary": "أعلنت LangChain عن ضوابط جديدة في LangSmith تساعد الفرق على حماية البيانات الحساسة الموجودة في سجلات تتبع الوكلاء.",
    "ai": true
   }
  ]
