@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T03:07:09Z",
+ "updated": "2026-12-18T03:35:14Z",
  "categories": [
   {
    "key": "big",
@@ -395,10 +395,14 @@
    "image": "https://i4.ytimg.com/vi/c0lNaI0BaUM/hqdefault.jpg",
    "published": "2026-12-18T02:54:31Z",
    "found": "2026-12-18T03:07:09Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "الوصول إلى «dot» الخاص بك عبر Apple Watch",
+   "ar_summary": "أصبح «dot» من ChatGPT متاحاً على Apple Watch. في العرض، يطلب Romain Huet من dot العثور على رمز باب في Slack، ويصله الرمز على معصمه قبل أن يصل إلى الباب.",
+   "ai": true
   },
   {
    "id": "fd432dd0d375",
