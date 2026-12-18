@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T15:30:20Z",
+ "updated": "2026-12-18T15:49:40Z",
  "categories": [
   {
    "key": "big",
@@ -436,7 +436,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "ElevenLabs وMyConnecting تطلقان «MyCoach IA» لتدريب الموظفين على التحدث بلغة أجنبية",
+   "ar_summary": "تتعاون شركة التدريب الفرنسية MyConnecting مع ElevenLabs لتشغيل «MyCoach IA»، مدرّب صوتي يساعد الموظفين على ممارسة لغة أجنبية في سياق عملهم.",
+   "ai": true
   },
   {
    "id": "e86c773126ef",
