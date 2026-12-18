@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T19:11:50Z",
+ "updated": "2026-12-18T19:20:58Z",
  "categories": [
   {
    "key": "big",
@@ -403,6 +403,21 @@
    "ar_title": "Suno تستعرض حصيلة برنامج Spark لدعم الفنانين الصاعدين",
    "ar_summary": "نشرت Suno نظرة أولية على نتائج برنامج Spark الذي ضم 79 فناناً يصدرون موسيقى جديدة وينمّون جمهورهم. حقق البرنامج 270 أغنية على Suno و78 أغنية على منصات البث.",
    "ai": true
+  },
+  {
+   "id": "55dc07f14276",
+   "company": "openai",
+   "kind": "video",
+   "title": "5 ChatGPT plugins from OpenAI’s one-day hackathon",
+   "summary": "What would you build if your product could live inside ChatGPT? We brought founders and developers together at OpenAI HQ in San Francisco for the Built for ChatGPT Hackathon. By the end of the day, teams had submitted 82 projects. Meet five of the builders and see what they created 👇 🏆 AskMRI — Xiya Tang of Moya Health took first place with a plugin that turns MRI scans into interactive 3D models…",
+   "url": "https://www.youtube.com/watch?v=QPYTYjiotXQ",
+   "image": "https://i2.ytimg.com/vi/QPYTYjiotXQ/hqdefault.jpg",
+   "published": "2026-12-18T19:00:27Z",
+   "found": "2026-12-18T19:20:58Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "35e26314dba6",
@@ -15522,24 +15537,6 @@
    "ar_detail": true,
    "ar_title": "OpenAI تستخدم نماذجها لتطوير تصميم الرقائق",
    "ar_summary": "أفادت OpenAI بأن نماذجها حسّنت دوائر مستخدمة في رقاقة Jalapeño وطوّرت تصاميم أنوية RISC-V، ما يُظهر تقدمًا في تصميم الرقائق بمساعدة الذكاء الاصطناعي عبر GPT-6 Astra.",
-   "ai": true
-  },
-  {
-   "id": "e683d40fba10",
-   "company": "openai",
-   "kind": "blog",
-   "title": "The Silent Consensus",
-   "summary": "Dean Ball, Head of Strategic Futures at OpenAI, examines how more capable AI could reshape society and how people can retain control of their institutions.",
-   "url": "https://openai.com/index/the-silent-consensus",
-   "image": null,
-   "published": "2026-11-18T00:00:00Z",
-   "found": "2026-11-18T18:13:46Z",
-   "importance": 0,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "«الإجماع الصامت»: كيف يحافظ الناس على السيطرة على مؤسساتهم",
-   "ar_summary": "يتناول دين بول، رئيس المستقبليات الاستراتيجية في OpenAI، كيف قد يعيد الذكاء الاصطناعي الأكثر قدرة تشكيل المجتمع وكيف يمكن للناس الاحتفاظ بالسيطرة على مؤسساتهم.",
    "ai": true
   }
  ]
