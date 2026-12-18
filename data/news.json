@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T17:20:50Z",
+ "updated": "2026-12-18T17:22:20Z",
  "categories": [
   {
    "key": "big",
@@ -395,10 +395,14 @@
    "image": "https://cdn.sanity.io/images/cl7b1q1i/production/1dd2e0ad8e49ca691a9b54debd1d8fb9417ded15-2048x1152.webp?rect=0,39,2048,1075&w=1200&h=630&fit=crop&auto=format",
    "published": "2026-12-18T20:57:00Z",
    "found": "2026-12-18T17:02:34Z",
-   "importance": 1,
+   "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "Suno تستعرض حصيلة برنامج Spark لدعم الفنانين الصاعدين",
+   "ar_summary": "نشرت Suno نظرة أولية على نتائج برنامج Spark الذي ضم 79 فناناً يصدرون موسيقى جديدة وينمّون جمهورهم. حقق البرنامج 270 أغنية على Suno و78 أغنية على منصات البث.",
+   "ai": true
   },
   {
    "id": "a8267de170ff",
@@ -410,10 +414,14 @@
    "image": "https://i4.ytimg.com/vi/3ZQbp3FMCyA/hqdefault.jpg",
    "published": "2026-12-18T17:11:39Z",
    "found": "2026-12-18T17:20:50Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "ChatGPT for Marketing: حملة تسويقية كاملة من فكرة واحدة",
+   "ar_summary": "قدمت OpenAI ChatGPT for Marketing الذي يتيح للفرق من أي حجم تحويل فكرة واحدة إلى حملة كاملة. يعتمد على إضافة Marketing التي تستفيد من أبحاث العملاء وإرشادات العلامة، مع إضافات شركاء لإنشاء الإعلانات والبريد وقياس النتائج.",
+   "ai": true
   },
   {
    "id": "b14cd55ce923",
@@ -425,10 +433,14 @@
    "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/ModelSpecializer1-PrototypeWalkthrough.gif",
    "published": "2026-12-18T16:53:57Z",
    "found": "2026-12-18T17:02:34Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "Model Specializer: وكيل بحثي من جوجل يساعد الخبراء على تخصيص النماذج بسرعة",
+   "ar_summary": "قدمت جوجل للأبحاث Model Specializer، نظاماً وكيلاً تجريبياً يمكّن خبراء المجالات من تكييف النماذج اللغوية على بياناتهم عبر فحص البيانات وتحسين الأوامر والضبط الدقيق تلقائياً.",
+   "ai": true
   },
   {
    "id": "63b9fcb70722",
@@ -440,10 +452,14 @@
    "image": "https://i4.ytimg.com/vi/WRarB-E3Yyw/hqdefault.jpg",
    "published": "2026-12-18T16:24:12Z",
    "found": "2026-12-18T16:35:13Z",
-   "importance": 0,
+   "importance": 2,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "الفيديو المباشر في ChatGPT Voice: يرى ويسمع ويتحدث في آن واحد",
+   "ar_summary": "أطلقت OpenAI ميزة الفيديو المباشر في ChatGPT Voice بدعم GPT-Live-1.2، فيستطيع ChatGPT رؤية ما حولك والإجابة عن أسئلتك. تتوفر في تطبيق iOS وأندرويد عبر أيقونة الفيديو في أعلى الشاشة.",
+   "ai": true
   },
   {
    "id": "0db37e210935",
@@ -455,9 +471,13 @@
    "image": "https://i4.ytimg.com/vi/gTyzGrtjL8Y/hqdefault.jpg",
    "published": "2026-12-18T16:24:05Z",
    "found": "2026-12-18T16:35:13Z",
-   "importance": 0,
+   "importance": 1,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "GPT-Live 1.2: دعم إدخال الفيديو المباشر في واجهة البرمجة",
+   "ar_summary": "تدعم واجهة OpenAI البرمجية الآن إدخال الفيديو المباشر، ما يتيح بناء وكلاء صوتيين يرون ويسمعون ويتحدثون في الوقت نفسه. ويعمل النموذج أيضاً على تشغيل الصوت في ChatGPT وCodex.",
+   "ai": true
   },
   {
    "id": "d5a31a414001",
@@ -7059,7 +7079,11 @@
    "importance": 2,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "جوجل تطلق Gemini Helium: نموذج أسرع وأرخص للمهام المعقدة واسعة النطاق",
+   "ar_summary": "أعلنت جوجل ديب مايند عن Gemini Helium، نموذجها الجديد المصمم للسرعة والكفاءة والمهام كثيرة الحجم. يقدم أداءً أقوى بزمن استجابة وتكلفة أقل من Gemini Hydrogen، ومتاح الآن في Gemini API وGoogle AI Studio وتطبيق Gemini وبحث جوجل.",
+   "ai": true
   },
   {
    "id": "217e5f8f1b67",
