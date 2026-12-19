@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T16:07:58Z",
+ "updated": "2026-12-19T16:18:10Z",
  "categories": [
   {
    "key": "big",
@@ -397,7 +397,11 @@
    "found": "2026-12-19T16:07:58Z",
    "importance": 0,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "أنماط لبناء وكلاء ذكاء اصطناعي مستمرين",
+   "ar_summary": "تنشر LangChain مقالاً على مدونتها يستعرض أنماطاً عملية لبناء وكلاء ذكاء اصطناعي مستمرين (Persistent Agents) يحتفظون بحالتهم وسياقهم عبر الجلسات.",
+   "ai": true
   },
   {
    "id": "4a66925a0253",
