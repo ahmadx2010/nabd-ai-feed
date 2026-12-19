@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T16:18:10Z",
+ "updated": "2026-12-19T17:21:49Z",
  "categories": [
   {
    "key": "big",
@@ -385,6 +385,21 @@
   }
  },
  "items": [
+  {
+   "id": "423b64b12c4e",
+   "company": "openai",
+   "kind": "video",
+   "title": "GPT-6.3 Astra for Developers",
+   "summary": "Romain Huet, Head of Developer Experience at OpenAI, walks you through what’s new in GPT-6.3 Astra and how to use it in Codex and the OpenAI API. See Astra’s frontier coding capabilities in action and learn how the new Persistent mode in Codex helps you tackle ambitious projects like 3D modeling. Explore the model’s sharper eye for frontend design before Romain picks up his guitar to put Astra’s…",
+   "url": "https://www.youtube.com/watch?v=rULRmRt6UT0",
+   "image": "https://i3.ytimg.com/vi/rULRmRt6UT0/hqdefault.jpg",
+   "published": "2026-12-19T17:04:35Z",
+   "found": "2026-12-19T17:21:49Z",
+   "importance": 2,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
   {
    "id": "d28e7e619753",
    "company": "langchain",
@@ -15528,26 +15543,6 @@
    "ar_title": "حواسيب NVIDIA RTX Spark المكتبية المدمجة متاحة الآن للذكاء الاصطناعي المحلي",
    "ar_summary": "أعلنت NVIDIA توفر حواسيب RTX Spark المكتبية المدمجة من ASUS وDell وMSI، وهي تتيح تشغيل وكلاء الذكاء الاصطناعي وتوليد الصور والفيديو وضبط النماذج محليًا على جهاز Windows مخصص بذاكرة موحدة تصل إلى 128GB.",
    "ai": true
-  },
-  {
-   "id": "2c87e235cd46",
-   "company": "perplexity",
-   "kind": "blog",
-   "title": "Context rot in AI agents: why long tasks lose accuracy and how to prevent it",
-   "summary": "Perplexity explains context rot, the gradual drop in AI agent accuracy as working context grows, and how to mitigate it.",
-   "url": "https://www.perplexity.ai/hub/blog/context-rot",
-   "image": null,
-   "published": "2026-11-18T12:00:00Z",
-   "found": "2026-11-18T18:33:22Z",
-   "importance": 0,
-   "via": "claude",
-   "detail": true,
-   "ar_detail": true,
-   "ar_title": "Perplexity تشرح «تعفّن السياق» في وكلاء الذكاء الاصطناعي وكيفية تفاديه",
-   "ar_summary": "تشرح Perplexity ظاهرة تراجع دقة وكلاء الذكاء الاصطناعي تدريجياً مع تضخم السياق في المهام الطويلة، وتقدم طرقاً للحد منها.",
-   "ai": true,
-   "fetched": true,
-   "img_tried": true
   }
  ]
 }
