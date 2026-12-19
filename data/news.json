@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T23:56:47Z",
+ "updated": "2026-12-19T00:16:23Z",
  "categories": [
   {
    "key": "big",
@@ -395,10 +395,14 @@
    "image": "https://i3.ytimg.com/vi/2Lx_Bgd7ILo/hqdefault.jpg",
    "published": "2026-12-18T23:37:19Z",
    "found": "2026-12-18T23:47:40Z",
-   "importance": 2,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "ما الجديد في GPT-6.3 Astra؟",
+   "ar_summary": "أطلقت OpenAI نموذج GPT-6.3 Astra في ChatGPT وCodex وواجهة API. يتبع التعليمات بدقة أكبر في المحادثات الطويلة، ويوازن بين الأدلة المتعارضة، ويفهم الصوت والحركة في الفيديو.",
+   "ai": true
   },
   {
    "id": "7adb1b2fe86a",
@@ -1148,10 +1152,14 @@
    "image": "https://images.ctfassets.net/kftzwdyauwt9/2Hz4amuk028jg4cnFhNZuP/efe6eeeac598935cbcb1abbf765078bd/Qodo-Halftone-Social.png?w=1600&h=900&fit=fill",
    "published": "2026-12-18T00:00:00Z",
    "found": "2026-12-18T23:56:47Z",
-   "importance": 1,
+   "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "Qodo تراجع الشيفرة أسرع 1.5 مرة وبرموز أقل 50%",
+   "ar_summary": "قصة عميل توضح أن GPT-5.6 يسرّع مراجعة الشيفرة في Qodo ويقلل استهلاك الرموز مقارنة بـ GPT-5.5، بينما يرفع GPT-6 نسبة الأخطاء التي يعمل بها المستخدمون بنحو 20%.",
+   "ai": true
   },
   {
    "id": "60eecbf2d5b0",
