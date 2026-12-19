@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T00:16:23Z",
+ "updated": "2026-12-19T00:33:47Z",
  "categories": [
   {
    "key": "big",
@@ -1160,6 +1160,21 @@
    "ar_title": "Qodo تراجع الشيفرة أسرع 1.5 مرة وبرموز أقل 50%",
    "ar_summary": "قصة عميل توضح أن GPT-5.6 يسرّع مراجعة الشيفرة في Qodo ويقلل استهلاك الرموز مقارنة بـ GPT-5.5، بينما يرفع GPT-6 نسبة الأخطاء التي يعمل بها المستخدمون بنحو 20%.",
    "ai": true
+  },
+  {
+   "id": "82e2ef08ecd1",
+   "company": "openai",
+   "kind": "blog",
+   "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+   "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+   "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/1U7bMVn916hsPSjDZG1Ia7/60d0ebcd583362b6212ce63671e5729d/abundance-wealth-counselors-social.png?w=1600&h=900&fit=fill",
+   "published": "2026-12-18T00:00:00Z",
+   "found": "2026-12-19T00:33:47Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "60eecbf2d5b0",
@@ -15531,26 +15546,6 @@
    "ar_title": "ما هي قاعدة البيانات المتجهية؟ كيف يجد البحث بالذكاء الاصطناعي المعنى",
    "ar_summary": "دليل من ElevenLabs يشرح قواعد البيانات المتجهية وطريقة عملها واستخداماتها وأنواعها ومقارنتها بقواعد البيانات العلائقية وقواعد بيانات الرسم البياني.",
    "ai": true
-  },
-  {
-   "id": "82d64c5bdc1c",
-   "company": "perplexity",
-   "kind": "blog",
-   "title": "Work with teammates on mobile with voice mode",
-   "summary": "Perplexity added voice mode for Computer teammates on iOS and Android, letting users assign tasks, get updates and change priorities by calling the agent.",
-   "url": "https://www.perplexity.ai/hub/blog/work-with-teammates-on-mobile-with-voice-mode",
-   "image": null,
-   "published": "2026-11-18T12:00:00Z",
-   "found": "2026-11-19T01:25:51Z",
-   "importance": 1,
-   "via": "claude",
-   "detail": true,
-   "ar_detail": true,
-   "ar_title": "Perplexity تضيف الوضع الصوتي لزملاء الفريق الذكيين على الجوال",
-   "ar_summary": "أضافت Perplexity وضعًا صوتيًا لوكلاء «Teammates» في Perplexity Computer على iOS وأندرويد، ليتمكن المستخدم من إسناد المهام ومتابعة التقدم وتغيير الأولويات عبر مكالمة صوتية.",
-   "ai": true,
-   "fetched": true,
-   "img_tried": true
   }
  ]
 }
