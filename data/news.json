@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T01:46:52Z",
+ "updated": "2026-12-19T01:47:50Z",
  "categories": [
   {
    "key": "big",
@@ -1190,10 +1190,14 @@
    "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop",
    "published": "2026-12-18T00:00:00Z",
    "found": "2026-12-19T01:46:52Z",
-   "importance": 0,
+   "importance": 2,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "Anthropic توسّع ضمانات الحماية على استخدام Claude في أبحاث الذكاء الاصطناعي",
+   "ar_summary": "أعلن سام ماكاندليش، مسؤول السياسة المسؤولة للتوسع في Anthropic، أن الشركة ستحظر أبحاث ما قبل التدريب (pretraining) بدءًا من نموذج Opus القادم، وستبطّئ وتيرة تحسّن Claude في البحث والتطوير الخاص بالنماذج اللغوية الكبيرة.",
+   "ai": true
   },
   {
    "id": "60eecbf2d5b0",
