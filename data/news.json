@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T00:33:47Z",
+ "updated": "2026-12-19T01:02:00Z",
  "categories": [
   {
    "key": "big",
@@ -1174,7 +1174,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "كيف تستخدم شركة صغيرة لإدارة الثروات ChatGPT وCodex في عملها اليومي",
+   "ar_summary": "تستعين شركة Abundance Wealth Counselors بالذكاء الاصطناعي لأتمتة الأعمال الورقية وبناء أدوات مخصصة واكتشاف المشكلات قبل تفاقمها.",
+   "ai": true
   },
   {
    "id": "60eecbf2d5b0",
