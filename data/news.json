@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T01:47:50Z",
+ "updated": "2026-12-19T15:13:04Z",
  "categories": [
   {
    "key": "big",
@@ -385,6 +385,21 @@
   }
  },
  "items": [
+  {
+   "id": "4a66925a0253",
+   "company": "openai",
+   "kind": "video",
+   "title": "What would you build inside ChatGPT in one day?",
+   "summary": "82 projects. One day at OpenAI HQ. Developers built ChatGPT plugins that can compare the cost of owning two cars, figure out whether a desk fits in your apartment and even turn MRI scans into interactive 3D models of the brain. Meet the builders behind the Built for ChatGPT Hackathon. #ChatGPT #Codex #Hackathon",
+   "url": "https://www.youtube.com/shorts/EwzbLgHGjj8",
+   "image": "https://i2.ytimg.com/vi/EwzbLgHGjj8/hqdefault.jpg",
+   "published": "2026-12-19T15:00:35Z",
+   "found": "2026-12-19T15:13:04Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
   {
    "id": "8d2fc86b720f",
    "company": "openai",
@@ -15531,25 +15546,6 @@
    "ai": true,
    "fetched": true,
    "img_tried": true
-  },
-  {
-   "id": "f3cfa8572ac8",
-   "company": "elevenlabs",
-   "kind": "blog",
-   "title": "ElevenAgents for Healthcare: agents patients and medical teams trust in clinical settings",
-   "summary": "Build healthcare voice agents that patients trust, with Scribe v3 Live Medical, EHR integrations, custom guardrails, and HIPAA-eligible deployments.",
-   "url": "https://elevenlabs.io/blog/elevenagents-for-healthcare",
-   "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/4i33poppacg-Scribe-v3-Live-Medical-Cover.webp",
-   "published": "2026-11-18T12:00:00Z",
-   "found": "2026-11-18T21:08:24Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "ElevenLabs تطلق ElevenAgents للرعاية الصحية: وكلاء صوتيون يثق بهم المرضى",
-   "ar_summary": "أطلقت ElevenLabs حلّ ElevenAgents للرعاية الصحية مع Scribe v3 Live Medical للنسخ الطبي الفوري، وتكاملات مع السجلات الصحية الإلكترونية وضوابط مخصصة ونشر متوافق مع HIPAA.",
-   "ai": true
   }
  ]
 }
