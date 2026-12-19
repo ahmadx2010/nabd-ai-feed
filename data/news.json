@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T17:21:49Z",
+ "updated": "2026-12-19T17:49:56Z",
  "categories": [
   {
    "key": "big",
@@ -395,10 +395,14 @@
    "image": "https://i3.ytimg.com/vi/rULRmRt6UT0/hqdefault.jpg",
    "published": "2026-12-19T17:04:35Z",
    "found": "2026-12-19T17:21:49Z",
-   "importance": 2,
+   "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "GPT-6.3 Astra للمطورين: جولة في Codex وواجهة OpenAI البرمجية",
+   "ar_summary": "يستعرض رومان هويه، رئيس تجربة المطورين في OpenAI، الجديد في GPT-6.3 Astra وطريقة استخدامه في Codex وواجهة OpenAI البرمجية، مع أمثلة على البرمجة والوضع المستمر وفهم الصوت والفيديو.",
+   "ai": true
   },
   {
    "id": "d28e7e619753",
