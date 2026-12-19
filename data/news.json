@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T15:13:04Z",
+ "updated": "2026-12-19T15:32:36Z",
  "categories": [
   {
    "key": "big",
@@ -398,7 +398,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "ماذا لو بنيت تطبيقاً داخل ChatGPT خلال يوم واحد؟",
+   "ar_summary": "عرضت OpenAI حصيلة هاكاثون «Built for ChatGPT» الذي شهد 82 مشروعاً بُنيت خلال يوم واحد في مقرها، من إضافات تقارن تكلفة امتلاك سيارتين إلى تحويل صور الرنين المغناطيسي إلى نماذج ثلاثية الأبعاد للدماغ.",
+   "ai": true
   },
   {
    "id": "8d2fc86b720f",
