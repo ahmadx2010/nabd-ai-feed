@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T01:02:00Z",
+ "updated": "2026-12-19T01:46:52Z",
  "categories": [
   {
    "key": "big",
@@ -1179,6 +1179,21 @@
    "ar_title": "كيف تستخدم شركة صغيرة لإدارة الثروات ChatGPT وCodex في عملها اليومي",
    "ar_summary": "تستعين شركة Abundance Wealth Counselors بالذكاء الاصطناعي لأتمتة الأعمال الورقية وبناء أدوات مخصصة واكتشاف المشكلات قبل تفاقمها.",
    "ai": true
+  },
+  {
+   "id": "1e81f7a864f1",
+   "company": "anthropic",
+   "kind": "blog",
+   "title": "Expanding our safeguards on AI research",
+   "summary": "Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.",
+   "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+   "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop",
+   "published": "2026-12-18T00:00:00Z",
+   "found": "2026-12-19T01:46:52Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "60eecbf2d5b0",
@@ -15530,25 +15545,6 @@
    "ar_detail": true,
    "ar_title": "ElevenLabs تطلق ElevenAgents للرعاية الصحية: وكلاء صوتيون يثق بهم المرضى",
    "ar_summary": "أطلقت ElevenLabs حلّ ElevenAgents للرعاية الصحية مع Scribe v3 Live Medical للنسخ الطبي الفوري، وتكاملات مع السجلات الصحية الإلكترونية وضوابط مخصصة ونشر متوافق مع HIPAA.",
-   "ai": true
-  },
-  {
-   "id": "62e894a99da0",
-   "company": "elevenlabs",
-   "kind": "blog",
-   "title": "What is a vector database? How AI search finds meaning",
-   "summary": "Learn what a vector database is, how it works, and where it’s used. See examples, types, and how it compares to relational and graph databases.",
-   "url": "https://elevenlabs.io/blog/vector-database",
-   "image": null,
-   "published": "2026-11-18T12:00:00Z",
-   "found": "2026-11-18T23:25:55Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "ما هي قاعدة البيانات المتجهية؟ كيف يجد البحث بالذكاء الاصطناعي المعنى",
-   "ar_summary": "دليل من ElevenLabs يشرح قواعد البيانات المتجهية وطريقة عملها واستخداماتها وأنواعها ومقارنتها بقواعد البيانات العلائقية وقواعد بيانات الرسم البياني.",
    "ai": true
   }
  ]
