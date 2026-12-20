@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T20:04:25Z",
+ "updated": "2026-12-20T20:32:48Z",
  "categories": [
   {
    "key": "big",
@@ -395,10 +395,14 @@
    "image": "https://i4.ytimg.com/vi/OA4coY6IbQ4/hqdefault.jpg",
    "published": "2026-12-20T19:55:19Z",
    "found": "2026-12-20T20:04:25Z",
-   "importance": 2,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "OpenAI تقدّم Skydive: العمل مع ChatGPT على حاسوبك في الوقت الفعلي",
+   "ar_summary": "يتيح Skydive لك ولـ ChatGPT العمل معًا على حاسوبك في الوقت الفعلي، إذ يبدأ ChatGPT بالتنفيذ وأنت لا تزال تتحدث، ويمكنك تغيير الاتجاه في أي لحظة. يعرض الفيديو أمثلة مثل كتابة تعليقات للغة الإشارة ولعب الألعاب وتحرير الفيديو.",
+   "ai": true
   },
   {
    "id": "423b64b12c4e",
