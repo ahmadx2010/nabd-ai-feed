@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T20:32:48Z",
+ "updated": "2026-12-20T21:54:31Z",
  "categories": [
   {
    "key": "big",
@@ -385,6 +385,20 @@
   }
  },
  "items": [
+  {
+   "id": "e3a763f70263",
+   "company": "langchain",
+   "kind": "blog",
+   "title": "How Current Models Misbehave",
+   "summary": "",
+   "url": "https://blog.langchain.com/blog/how-current-models-misbehave",
+   "image": null,
+   "published": "2026-12-20T21:54:31Z",
+   "found": "2026-12-20T21:54:31Z",
+   "importance": 0,
+   "fetched": true,
+   "img_tried": true
+  },
   {
    "id": "11c191c78914",
    "company": "openai",
@@ -15527,25 +15541,6 @@
    "ar_detail": true,
    "ar_title": "تخصيص GitHub Copilot للفرق: الإضافات المشتركة متاحة للجميع",
    "ar_summary": "أعلنت GitHub إتاحة «تخصيصات الفريق» لفرق المؤسسات، بحيث يختار المشرفون إضافات Copilot المعتمدة كإعدادات افتراضية للفريق دون أن يكرر كل عضو الإعداد نفسه.",
-   "ai": true
-  },
-  {
-   "id": "bf1424b145e4",
-   "company": "huggingface",
-   "kind": "blog",
-   "title": "Time-Series Models in the Streamhouse: A New Frontier and Use Cases",
-   "summary": "",
-   "url": "https://huggingface.co/blog/ibm-research/time-series-powered-streamhouse",
-   "image": "https://cdn-uploads.huggingface.co/production/uploads/64e8143f6de557454220921e/yf6E9vJHIkGHG_toGSasb.gif",
-   "published": "2026-11-18T15:00:23Z",
-   "found": "2026-11-18T15:00:44Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "نماذج السلاسل الزمنية من IBM تعمل الآن داخل Confluent لتحليل البيانات المتدفقة",
-   "ar_summary": "أعلنت IBM وConfluent أن نماذج السلاسل الزمنية الأساسية من IBM، التي تجاوزت 50 مليون تنزيل، صارت متاحة كدوال مدمجة في Confluent لإجراء التنبؤ وكشف الشذوذ على البيانات المتدفقة باستخدام SQL.",
    "ai": true
   }
  ]
