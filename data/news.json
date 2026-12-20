@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T21:54:31Z",
+ "updated": "2026-12-20T22:05:02Z",
  "categories": [
   {
    "key": "big",
@@ -397,7 +397,11 @@
    "found": "2026-12-20T21:54:31Z",
    "importance": 0,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "كيف تُسيء النماذج الحالية التصرف",
+   "ar_summary": "تدوينة جديدة من LangChain بعنوان «How Current Models Misbehave» تتناول أنماط السلوك غير المرغوب الذي تظهره النماذج اللغوية الحالية عند تشغيلها كوكلاء.",
+   "ai": true
   },
   {
    "id": "11c191c78914",
