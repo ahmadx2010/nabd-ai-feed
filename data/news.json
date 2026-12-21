@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T19:27:00Z",
+ "updated": "2026-12-21T19:28:06Z",
  "categories": [
   {
    "key": "big",
@@ -395,10 +395,14 @@
    "image": "https://cdn.amazon.science/dims4/default/a4c56f5/2147483647/strip/true/crop/1224x643+0+23/resize/1200x630!/quality/90/?url=https%3A%2F%2Famzn-science-production-science.s3.us-east-1.amazonaws.com%2Fscience%2Fbc%2Fe6%2Fca7573a3486c83ca05f4789e482c%2Fextremely-sparse-supervision-16x9.png",
    "published": "2026-12-21T19:08:37Z",
    "found": "2026-12-21T19:27:00Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "الإشراف الشحيح للغاية في ما بعد تدريب النماذج اللغوية الكبيرة",
+   "ar_summary": "تبيّن دراسة من أمازون أن الإبقاء على تقييم المعلّم لرمز أو رمزين فقط في كل مخرجات أثناء التقطير قد يضاهي أو يتفوق على تقييم كل الرموز، مع توفير كبير في الذاكرة.",
+   "ai": true
   },
   {
    "id": "df100e94766c",
@@ -410,10 +414,14 @@
    "image": "https://i2.ytimg.com/vi/Q1ZCj4CJ8-o/hqdefault.jpg",
    "published": "2026-12-21T19:00:34Z",
    "found": "2026-12-21T19:08:47Z",
-   "importance": 2,
+   "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "كيف تستخدم Qodo نموذج GPT-6 لتحسين مراجعة الشيفرة بالذكاء الاصطناعي",
+   "ar_summary": "تراجع Qodo ملايين طلبات الدمج شهريًا، وبعد الانتقال من GPT-5.6 Sol إلى GPT-6 Sol ارتفعت نسبة الأخطاء المُبلَّغ عنها التي يعالجها المطورون بنحو 20%. يشرح المؤسس المشارك ديدي كريدو كيف يستخدم فريقه نماذج OpenAI ووكلاء متعددين.",
+   "ai": true
   },
   {
    "id": "0cbf1d2505bb",
