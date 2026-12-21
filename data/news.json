@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T19:08:47Z",
+ "updated": "2026-12-21T19:27:00Z",
  "categories": [
   {
    "key": "big",
@@ -385,6 +385,21 @@
   }
  },
  "items": [
+  {
+   "id": "8662fae1a917",
+   "company": "amazon",
+   "kind": "blog",
+   "title": "Extremely sparse supervision in LLM post-training",
+   "summary": "In on-policy distillation of reasoning models, keeping the teacher's feedback on just one or two tokens per trajectory can match or beat feedback on every token.",
+   "url": "https://www.amazon.science/blog/extremely-sparse-supervision-in-llm-post-training",
+   "image": "https://cdn.amazon.science/dims4/default/a4c56f5/2147483647/strip/true/crop/1224x643+0+23/resize/1200x630!/quality/90/?url=https%3A%2F%2Famzn-science-production-science.s3.us-east-1.amazonaws.com%2Fscience%2Fbc%2Fe6%2Fca7573a3486c83ca05f4789e482c%2Fextremely-sparse-supervision-16x9.png",
+   "published": "2026-12-21T19:08:37Z",
+   "found": "2026-12-21T19:27:00Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
   {
    "id": "df100e94766c",
    "company": "openai",
@@ -15523,25 +15538,6 @@
    "ar_detail": true,
    "ar_title": "نشر Daybreak Red: بنية مرجعية للتحقيقات الأمنية تحت الإشراف",
    "ar_summary": "تستعرض OpenAI بنية مرجعية لإجراء تحقيقات أمنية خاضعة للإشراف باستخدام Daybreak Red، وتشمل ضوابط السلامة وخطوات الإعداد والمراقبة.",
-   "ai": true
-  },
-  {
-   "id": "cc5d7f4c6c4c",
-   "company": "together",
-   "kind": "blog",
-   "title": "Tencent Hy4 is live on Together AI",
-   "summary": "Tencent Hy4 is live on Together AI. We tested its image input by extracting and rebuilding a chart, then tried its coding with a browser game generated from one prompt.",
-   "url": "https://www.together.ai/blog/tencent-hy4",
-   "image": "https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/6aff92a073f09431cc1d2ec2_tencent-hy4-og-image.png",
-   "published": "2026-11-19T00:00:00Z",
-   "found": "2026-11-20T00:37:08Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "نموذج Tencent Hy4 متاح الآن على Together AI",
-   "ar_summary": "أعلنت Together AI عن إتاحة نموذج Hy4 من Tencent عبر نقاط نهاية serverless وdedicated، وهو أول نموذج في عائلة Hy يقبل الصور مع النص. اختبرت الشركة قدرته على استخراج بيانات مخطط وإعادة بنائه وعلى كتابة لعبة متصفح من تعليمة واحدة.",
    "ai": true
   }
  ]
