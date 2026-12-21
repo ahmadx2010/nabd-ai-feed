@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T17:09:17Z",
+ "updated": "2026-12-21T17:10:40Z",
  "categories": [
   {
    "key": "big",
@@ -414,10 +414,14 @@
    "image": "https://cdn-uploads.huggingface.co/production/uploads/6847ab8c06094fa4afb6ee38/7fdlWO5mq3dQ8OxnoVmNu.png",
    "published": "2026-12-21T17:08:49Z",
    "found": "2026-12-21T17:09:17Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "من الأمر النصي إلى الفعل: تحكم وكيلي بالروبوت Microduck في Isaac Sim وJetson Orin Nano",
+   "ar_summary": "تدعم منصة NVIDIA Isaac Sim الآن واجهات Microduck الأصلية، ما يتيح بناء تطبيقات الروبوت واختبارها في المحاكاة ثم تشغيلها على الروبوت الحقيقي بالواجهة نفسها. يشرح الدليل بناء وكيل يفهم المشهد ويتنقل ويجيب عن أسئلة عنه.",
+   "ai": true
   },
   {
    "id": "ea65f29e8f91",
@@ -534,6 +538,24 @@
    "ai": true
   },
   {
+   "id": "7f704432eca5",
+   "company": "perplexity",
+   "kind": "blog",
+   "title": "Improving the Perplexity Search API",
+   "summary": "Perplexity updated its Search API, improving quality, latency and efficiency at an unchanged price of $1 per 1,000 requests for the fast tier.",
+   "url": "https://www.perplexity.ai/hub/blog/improving-perplexity-search-api",
+   "image": null,
+   "published": "2026-12-21T12:00:00Z",
+   "found": "2026-12-21T17:10:40Z",
+   "importance": 1,
+   "via": "claude",
+   "detail": true,
+   "ar_detail": true,
+   "ar_title": "Perplexity تحدّث واجهة Search API بجودة وسرعة أعلى وبنفس السعر",
+   "ar_summary": "أعلنت Perplexity تحديثًا لواجهة البحث Search API يحسّن الجودة وزمن الاستجابة والكفاءة معًا، مع بقاء السعر عند دولار واحد لكل 1000 طلب للفئة السريعة.",
+   "ai": true
+  },
+  {
    "id": "161319e6b534",
    "company": "openai",
    "kind": "blog",
@@ -581,10 +603,14 @@
    "image": "https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/6b295ae55cb91a678bd73b4f_OG-image_20261221-zero-data-retention-v2.png",
    "published": "2026-12-21T00:00:00Z",
    "found": "2026-12-21T17:09:17Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "عدم الاحتفاظ بالبيانات في Together AI: ما الذي نخزّنه ولمدة كم",
+   "ar_summary": "توضح Together AI سياسة عدم الاحتفاظ بالبيانات (ZDR) في نقاط الاستدلال، وهي مفعّلة افتراضيًا، وتشمل الطلبات والاستجابات وما يشتق منها كالتمثيلات الرمزية وذاكرة KV.",
+   "ai": true
   },
   {
    "id": "e3a763f70263",
@@ -15519,25 +15545,6 @@
    "ar_detail": true,
    "ar_title": "Google تطلق Gemini 4 Neon: ذكاء متقدم وإنجاز سريع للمهام",
    "ar_summary": "قدمت Google نموذج Gemini 4 Neon الذي يجمع بين ذكاء متقدم وسرعة في المهام البرمجية والمعرفية والعلمية. يبدأ طرحه اليوم في Gemini API وتطبيق Gemini لمشتركي Pro وUltra.",
-   "ai": true
-  },
-  {
-   "id": "208b7ebb3cea",
-   "company": "microsoft",
-   "kind": "blog",
-   "title": "Microsoft unveils 7 AI models for coding, image editing, voice and more",
-   "summary": "The post Microsoft unveils 7 AI models for coding, image editing, voice and more appeared first on Source .",
-   "url": "https://microsoft.ai/news/microsoft-ignite-2026/",
-   "image": "https://microsoft.ai/wp-content/uploads/2026/11/All-Up-Blog.jpg",
-   "published": "2026-11-18T20:47:44Z",
-   "found": "2026-11-18T20:49:44Z",
-   "importance": 2,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "مايكروسوفت تكشف عن 7 نماذج ذكاء اصطناعي للبرمجة وتحرير الصور والصوت وغيرها",
-   "ar_summary": "أعلنت مايكروسوفت عن عائلة من سبعة نماذج جديدة من MAI تركّز على الأداء العالي بسعر منخفض، تشمل نماذج للأمن السيبراني والبرمجة والصور والصوت والنسخ الصوتي، إضافة إلى شريحة Maia 200.",
    "ai": true
   }
  ]
