@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T22:05:02Z",
+ "updated": "2026-12-21T14:05:22Z",
  "categories": [
   {
    "key": "big",
@@ -385,6 +385,51 @@
   }
  },
  "items": [
+  {
+   "id": "6c6bf9729b70",
+   "company": "openai",
+   "kind": "blog",
+   "title": "Introducing OpenAI Voyager",
+   "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+   "url": "https://openai.com/index/voyager",
+   "image": "https://cdn.openai.com/mdx-assets/9d62293a-2c41-4545-882c-e572feccec50/1fc7a522-16a3-106a-7d46-4c62bd198b36.332806e3.png",
+   "published": "2026-12-21T14:00:00Z",
+   "found": "2026-12-21T14:05:22Z",
+   "importance": 2,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
+   "id": "161319e6b534",
+   "company": "openai",
+   "kind": "blog",
+   "title": "GPT-Ada helps physicists make progress on decades-old problems",
+   "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+   "url": "https://openai.com/index/gpt-ada-physics",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/40wYLXg7dbuWhmEG2LOvmS/b550ff57f9add47eb109352129400191/gpt-ada-physics-surface-social.jpg?w=1600&h=900&fit=fill",
+   "published": "2026-12-21T06:00:00Z",
+   "found": "2026-12-21T14:05:22Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
+   "id": "f63c4d8b71c5",
+   "company": "openai",
+   "kind": "blog",
+   "title": "The next generation of game development",
+   "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+   "url": "https://openai.com/index/next-generation-game-development",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/5gUYmbRL63L1rg0yTMaaS3/8e0c41df6661f49aa6bf3475dbbc2595/f39aa83f7f4f43e29e9637ef10bdc9fe.png?w=1600&h=900&fit=fill",
+   "published": "2026-12-21T05:44:00Z",
+   "found": "2026-12-21T14:05:22Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
   {
    "id": "e3a763f70263",
    "company": "langchain",
@@ -15489,62 +15534,6 @@
    "ar_detail": true,
    "ar_title": "جوجل تطلق Stitch Loop: وكيل منتجات يحسّن برمجياتك باستمرار",
    "ar_summary": "قدّمت Google Labs تجربة Stitch Loop، وهي وكيل طويل الأمد يرتبط بالشيفرة والمقاييس الحية لاكتشاف المشكلات واقتراح إصلاحات وفتح طلبات دمج. التسجيل في قائمة الانتظار متاح الآن.",
-   "ai": true
-  },
-  {
-   "id": "6850eb9ed704",
-   "company": "replit",
-   "kind": "blog",
-   "title": "Build where your business works: Replit at Microsoft Ignite",
-   "summary": "The people closest to a business problem often know what needs to change, but haven’t always had the tools to change it themselves. AI is giving more of them the ability to turn that knowledge into working software, shortening the distance between identifying a problem and solving it. Making that possible across a company means connecting AI to the data, tools, and systems people already use. In…",
-   "url": "https://replit.com/blog/build-where-your-business-works-replit-at-microsoft-ignite",
-   "image": "https://replit.com/cdn-cgi/imagedelivery/3caXs657xcWBvFz04GwEnw/marketing-astro-blog-f515fb3085bd/width=3840,quality=80,fit=scale-down,format=jpeg",
-   "published": "2026-11-18T17:00:00Z",
-   "found": "2026-12-15T21:12:24Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "Replit في Microsoft Ignite: بناء التطبيقات حيث تعمل الأعمال",
-   "ar_summary": "أعلنت Replit توسيع تعاونها مع Microsoft بثلاثة تكاملات: Microsoft Fabric وLocal Work على Windows وTeams، مع وصول مبكر لخيارات النشر على Azure.",
-   "ai": true
-  },
-  {
-   "id": "2fb1a32b0a32",
-   "company": "langchain",
-   "kind": "blog",
-   "title": "Langsmith Coding Agents Roi",
-   "summary": "",
-   "url": "https://blog.langchain.com/blog/langsmith-coding-agents-roi",
-   "image": null,
-   "published": "2026-11-18T16:23:39Z",
-   "found": "2026-11-18T16:23:39Z",
-   "importance": 0,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "LangSmith: كيف تقيس العائد على الاستثمار من وكلاء البرمجة",
-   "ar_summary": "تنشر LangChain مقالة جديدة على مدونتها حول استخدام LangSmith لقياس العائد على الاستثمار من وكلاء البرمجة.",
-   "ai": true
-  },
-  {
-   "id": "f9b17ed5db16",
-   "company": "copilot",
-   "kind": "blog",
-   "title": "Customize GitHub Copilot for your team",
-   "summary": "You can now share the GitHub Copilot plugins your team relies on without asking every member to repeat the same setup. Team customizations are generally available for organization teams. Team… The post Customize GitHub Copilot for your team appeared first on The GitHub Blog .",
-   "url": "https://github.blog/changelog/2026-11-18-customize-github-copilot-for-your-team",
-   "image": "https://github.blog/wp-content/uploads/2026/11/682125868-f1b8f266-b7af-45d3-9337-bee8b85ea55a.png",
-   "published": "2026-11-18T16:00:13Z",
-   "found": "2026-11-18T19:08:54Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "تخصيص GitHub Copilot للفرق: الإضافات المشتركة متاحة للجميع",
-   "ar_summary": "أعلنت GitHub إتاحة «تخصيصات الفريق» لفرق المؤسسات، بحيث يختار المشرفون إضافات Copilot المعتمدة كإعدادات افتراضية للفريق دون أن يكرر كل عضو الإعداد نفسه.",
    "ai": true
   }
  ]
