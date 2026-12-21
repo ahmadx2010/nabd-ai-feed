@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T14:05:22Z",
+ "updated": "2026-12-21T14:06:23Z",
  "categories": [
   {
    "key": "big",
@@ -398,7 +398,11 @@
    "importance": 2,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "OpenAI تطلق برنامج Voyager لمنح الشركات والباحثين وصولاً مبكراً إلى أحدث قدرات الذكاء الاصطناعي",
+   "ar_summary": "أعلنت OpenAI عن برنامج Voyager الذي يتيح لشركات ومؤسسات بحثية مختارة الوصول إلى قدرات ذكاء اصطناعي متقدمة قبل طرحها للجميع، وأول نموذج متاح عبره هو GPT-Ada.",
+   "ai": true
   },
   {
    "id": "161319e6b534",
@@ -410,10 +414,14 @@
    "image": "https://images.ctfassets.net/kftzwdyauwt9/40wYLXg7dbuWhmEG2LOvmS/b550ff57f9add47eb109352129400191/gpt-ada-physics-surface-social.jpg?w=1600&h=900&fit=fill",
    "published": "2026-12-21T06:00:00Z",
    "found": "2026-12-21T14:05:22Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "GPT-Ada يساعد الفيزيائيين على إحراز تقدم في مسائل عمرها عقود",
+   "ar_summary": "في ورقتين بحثيتين أولييتين، يصف فيزيائيون كيف ساعدهم GPT-Ada في نمذجة كون متسارع التمدد والاقتراب من محاكاة النموذج القياسي في الزمن الحقيقي.",
+   "ai": true
   },
   {
    "id": "f63c4d8b71c5",
@@ -425,10 +433,14 @@
    "image": "https://images.ctfassets.net/kftzwdyauwt9/5gUYmbRL63L1rg0yTMaaS3/8e0c41df6661f49aa6bf3475dbbc2595/f39aa83f7f4f43e29e9637ef10bdc9fe.png?w=1600&h=900&fit=fill",
    "published": "2026-12-21T05:44:00Z",
    "found": "2026-12-21T14:05:22Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "الجيل القادم من تطوير الألعاب: OpenAI تبني لعبتين في أسبوعين بواسطة GPT-Ada",
+   "ar_summary": "استخدمت OpenAI نموذج GPT-Ada لبناء لعبتين خلال أسبوعين: تحويل عالم فيلم CRITTERZ إلى لعبة بالتعاون مع صنّاعه، وبناء لعبة Bite Size Town من الصفر.",
+   "ai": true
   },
   {
    "id": "e3a763f70263",
