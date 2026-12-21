@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T21:08:31Z",
+ "updated": "2026-12-21T21:47:22Z",
  "categories": [
   {
    "key": "big",
@@ -917,7 +917,11 @@
    "importance": 2,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "OpenAI تطلق GPT-6.2 Cyber، أقوى نماذجها للبحث في الأمن السيبراني",
+   "ar_summary": "كشفت OpenAI عن GPT-6.2 Cyber، نموذجها الأحدث لاكتشاف الثغرات وإصلاحها وتحليل الملفات التنفيذية دون الحاجة إلى الشيفرة المصدرية. يتاح لعملاء مختارين عبر برنامج Daybreak Red، مع توسيع الوصول إلى نماذج أخرى بقيود رفض أقل لمهام الدفاع السيبراني.",
+   "ai": true
   },
   {
    "id": "e3a763f70263",
