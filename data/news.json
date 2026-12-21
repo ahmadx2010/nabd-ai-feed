@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T15:10:17Z",
+ "updated": "2026-12-21T15:38:42Z",
  "categories": [
   {
    "key": "big",
@@ -395,10 +395,14 @@
    "image": "https://cdn.sanity.io/images/cl7b1q1i/production/14f9ed56056e336a1bd864b37f839bc2077ba999-1920x1080.png?rect=0,36,1920,1008&w=1200&h=630&fit=crop&auto=format",
    "published": "2026-12-21T18:30:00Z",
    "found": "2026-12-21T15:10:17Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "Suno تطلق Studio 2.1 بميزات ضبط الصوت والإجراءات ومسارات الفيديو",
+   "ar_summary": "أطلقت Suno الإصدار Studio 2.1 الذي يضيف Vocal Tune وActions ومسارات الفيديو. التحديث متاح اليوم لمشتركي Premier وPlatinum.",
+   "ai": true
   },
   {
    "id": "1dd042953d05",
@@ -413,7 +417,11 @@
    "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "نموذج GPT-Ada من OpenAI متاح بمعاينة خاصة في GitHub Copilot",
+   "ar_summary": "أعلنت GitHub إتاحة نموذج GPT-Ada من OpenAI في معاينة خاصة لمجموعة محدودة من عملاء Copilot. النموذج مصمم لمهام البرمجة المعقدة وطويلة الأمد.",
+   "ai": true
   },
   {
    "id": "cf418f10f2c0",
