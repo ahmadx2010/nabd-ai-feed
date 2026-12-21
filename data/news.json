@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T15:38:42Z",
+ "updated": "2026-12-21T15:56:17Z",
  "categories": [
   {
    "key": "big",
@@ -479,6 +479,21 @@
    "ar_title": "OpenAI تطلق برنامج Voyager لمنح الشركات والباحثين وصولاً مبكراً إلى أحدث قدرات الذكاء الاصطناعي",
    "ar_summary": "أعلنت OpenAI عن برنامج Voyager الذي يتيح لشركات ومؤسسات بحثية مختارة الوصول إلى قدرات ذكاء اصطناعي متقدمة قبل طرحها للجميع، وأول نموذج متاح عبره هو GPT-Ada.",
    "ai": true
+  },
+  {
+   "id": "effc273a97cd",
+   "company": "elevenlabs",
+   "kind": "blog",
+   "title": "ElevenLabs Academy is now open to everyone",
+   "summary": "Free training on how to design, build, and deploy conversational agents with ElevenLabs Agents. Start with ElevenAgents 101.",
+   "url": "https://elevenlabs.io/blog/elevenlabs-academy",
+   "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/ewq79ss096n-elevenlabs-academy-learn-to-build-elevenlabs-agents-share.webp",
+   "published": "2026-12-21T12:00:00Z",
+   "found": "2026-12-21T15:56:17Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "161319e6b534",
@@ -15527,25 +15542,6 @@
    "ar_detail": true,
    "ar_title": "Genie 4 متاح الآن عبر Project Genie",
    "ar_summary": "أطلقت Google DeepMind نموذج Genie 4 لمشتركي Google AI Ultra المؤهلين، مع وكيل Project Genie ومعرض مجتمعي لمشاركة العوالم التفاعلية. يتيح النموذج تعديل البيئات لحظياً بالأوامر النصية مع صوت أصلي.",
-   "ai": true
-  },
-  {
-   "id": "265a9d6476f1",
-   "company": "deepmind",
-   "kind": "video",
-   "title": "Behind the scenes with Genie 4",
-   "summary": "Go behind the scenes of our recent Genie 4 film as we explore our most realistic and interactive world model yet. Instead of generating static video, Genie 4 simulates dynamic worlds in real time. Watch how our team used Genie 4 and Project Genie to turn text prompts into explorable environments in seconds, navigate scenes with keyboard controls, and direct action on the fly with live prompts.…",
-   "url": "https://www.youtube.com/watch?v=pVc6KkjeCfU",
-   "image": "https://i1.ytimg.com/vi/pVc6KkjeCfU/hqdefault.jpg",
-   "published": "2026-11-18T18:12:24Z",
-   "found": "2026-11-18T18:22:54Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "كواليس Genie 4: نموذج العوالم الأكثر واقعية وتفاعلاً",
-   "ar_summary": "فيديو من Google DeepMind يستعرض كواليس فيلم Genie 4، حيث يحاكي النموذج عوالم ديناميكية لحظياً بدل توليد فيديو ثابت.",
    "ai": true
   }
  ]
