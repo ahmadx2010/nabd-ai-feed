@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T16:05:24Z",
+ "updated": "2026-12-21T16:24:31Z",
  "categories": [
   {
    "key": "big",
@@ -417,7 +417,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "مهارات Copilot التي يستخدمها موظفو GitHub يوميًا",
+   "ar_summary": "خمسة من موظفي GitHub يشاركون كيف يعملون وما الذي يؤتمتونه، وكيف يمكنك بناء «مهارة» خاصة بك في Copilot.",
+   "ai": true
   },
   {
    "id": "1dd042953d05",
@@ -505,10 +509,14 @@
    "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/ewq79ss096n-elevenlabs-academy-learn-to-build-elevenlabs-agents-share.webp",
    "published": "2026-12-21T12:00:00Z",
    "found": "2026-12-21T15:56:17Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "أكاديمية ElevenLabs متاحة مجانًا للجميع",
+   "ar_summary": "أطلقت ElevenLabs بوابة تعليمية مجانية تقدم دورات حول تصميم وبناء ونشر وكلاء المحادثة باستخدام ElevenLabs Agents، بدءًا بدورة ElevenAgents 101.",
+   "ai": true
   },
   {
    "id": "161319e6b534",
