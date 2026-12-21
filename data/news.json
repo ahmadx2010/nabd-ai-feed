@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T17:10:40Z",
+ "updated": "2026-12-21T17:18:50Z",
  "categories": [
   {
    "key": "big",
@@ -553,7 +553,9 @@
    "ar_detail": true,
    "ar_title": "Perplexity تحدّث واجهة Search API بجودة وسرعة أعلى وبنفس السعر",
    "ar_summary": "أعلنت Perplexity تحديثًا لواجهة البحث Search API يحسّن الجودة وزمن الاستجابة والكفاءة معًا، مع بقاء السعر عند دولار واحد لكل 1000 طلب للفئة السريعة.",
-   "ai": true
+   "ai": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "161319e6b534",
