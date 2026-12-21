@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T22:12:59Z",
+ "updated": "2026-12-21T22:33:09Z",
  "categories": [
   {
    "key": "big",
@@ -395,10 +395,14 @@
    "image": "https://blog.github.com/media/changelog/claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/header.png",
    "published": "2026-12-21T22:00:36Z",
    "found": "2026-12-21T22:12:59Z",
-   "importance": 2,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "Claude Opus 5.6 وClaude Sonnet 5.6 متاحان الآن في GitHub Copilot",
+   "ar_summary": "أصبح أحدث نموذجين من Anthropic، وهما Claude Opus 5.6 وClaude Sonnet 5.6، متاحين بشكل عام في GitHub Copilot. ويستهدفان البرمجة المعتمدة على الوكلاء والمهام المعرفية.",
+   "ai": true
   },
   {
    "id": "8662fae1a917",
@@ -823,6 +827,24 @@
    "ai": true,
    "fetched": true,
    "img_tried": true
+  },
+  {
+   "id": "dea8bbf232b5",
+   "company": "perplexity",
+   "kind": "blog",
+   "title": "Give the Executive Assistant Teammate the holiday shift",
+   "summary": "Perplexity describes how its Executive Assistant Teammate can triage email and Slack, track commitments, draft replies and prepare a return briefing while users are away.",
+   "url": "https://www.perplexity.ai/hub/blog/give-the-executive-assistant-teammate-the-holiday-shift",
+   "image": null,
+   "published": "2026-12-21T12:00:00Z",
+   "found": "2026-12-21T22:33:09Z",
+   "importance": 0,
+   "via": "claude",
+   "detail": true,
+   "ar_detail": true,
+   "ar_title": "Perplexity تقترح إسناد مهام الإجازة إلى وكيلها Executive Assistant Teammate",
+   "ar_summary": "شرحت Perplexity كيف يستطيع وكيلها Executive Assistant Teammate فرز البريد ورسائل Slack ومتابعة الالتزامات وصياغة الردود أثناء غياب المستخدم. ولا يُرسَل أي رد دون موافقته.",
+   "ai": true
   },
   {
    "id": "161319e6b534",
@@ -15533,25 +15555,6 @@
    "ar_detail": true,
    "ar_title": "عروض الجمعة السوداء على GeForce NOW وإطلاق الخدمة على أجهزة Fire TV Stick",
    "ar_summary": "أطلقت NVIDIA عروض الجمعة السوداء على GeForce NOW بخصم 30% على أول ستة أشهر من اشتراكي Performance وUltimate، كما وصلت الخدمة إلى أجهزة Amazon Fire TV Stick العاملة بنظام Vega OS.",
-   "ai": true
-  },
-  {
-   "id": "b94a8ee76ae3",
-   "company": "elevenlabs",
-   "kind": "blog",
-   "title": "How Candid Health automates payer calls with ElevenAgents",
-   "summary": "Candid Health uses ElevenAgents to investigate claim denials and verify eligibility on payer calls, saving 850+ staff hours in a one-month pilot.",
-   "url": "https://elevenlabs.io/blog/candid-health",
-   "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/r5tv7yo7ss-Blog_Candid.webp",
-   "published": "2026-11-19T12:00:00Z",
-   "found": "2026-11-19T18:11:23Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "Candid Health توفر أكثر من 850 ساعة عمل بمكالمات المطالبات الآلية عبر ElevenAgents",
-   "ar_summary": "تستخدم Candid Health منصة ElevenAgents من ElevenLabs للتحقيق في رفض المطالبات الطبية والتحقق من أهلية المرضى في مكالمات شركات التأمين، ووفّرت أكثر من 850 ساعة عمل خلال تجربة استمرت شهرًا.",
    "ai": true
   }
  ]
