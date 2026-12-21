@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T20:58:56Z",
+ "updated": "2026-12-21T21:00:58Z",
  "categories": [
   {
    "key": "big",
@@ -568,7 +568,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "Google تجمع 70 من أفيد النصائح والأوامر لعام 2026",
+   "ar_summary": "نشرت Google خلاصة لأبرز 70 نصيحة وأمراً جاهزاً قدمتها خلال العام لاستخدام Gemini وSearch وMaps وأدوات أخرى، في مهام مثل تنظيم البريد وتخطيط الرحلات وكشف محاولات الاحتيال.",
+   "ai": true
   },
   {
    "id": "1dd042953d05",
@@ -744,6 +748,60 @@
    "ai": true,
    "fetched": true,
    "img_tried": true
+  },
+  {
+   "id": "b29dcdc5813f",
+   "company": "openai",
+   "kind": "news",
+   "title": "Introducing GPT-6.2 Cyber",
+   "summary": "OpenAI introduced GPT-6.2 Cyber, a model for finding exploits, patching bugs and testing patches, and expanded access to general-purpose models with fewer refusals for cybersecurity work.",
+   "url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+   "image": null,
+   "published": "2026-12-21T12:00:00Z",
+   "found": "2026-12-21T21:00:58Z",
+   "importance": 2,
+   "via": "claude",
+   "detail": true,
+   "ar_detail": true,
+   "ar_title": "OpenAI تطلق GPT-6.2 Cyber المتخصص في الأمن السيبراني",
+   "ar_summary": "أعلنت OpenAI عن نموذج GPT-6.2 Cyber لاكتشاف طرق استغلال الثغرات وإصلاحها واختبار متانة الإصلاحات، ووسّعت الوصول إلى نماذج عامة برفض أقل لمهام الأمن السيبراني.",
+   "ai": true
+  },
+  {
+   "id": "f4d9062c3260",
+   "company": "luma",
+   "kind": "news",
+   "title": "Introducing Luma Build: the app store for creatives",
+   "summary": "Luma launched Luma Build, an app store inside Luma where creatives find, remix, build and share tools that open on their canvas.",
+   "url": "https://lumalabs.ai/news/introducing-luma-build",
+   "image": null,
+   "published": "2026-12-21T12:00:00Z",
+   "found": "2026-12-21T21:00:58Z",
+   "importance": 1,
+   "via": "claude",
+   "detail": true,
+   "ar_detail": true,
+   "ar_title": "Luma تطلق Luma Build: متجر تطبيقات للمبدعين",
+   "ar_summary": "أطلقت Luma متجر تطبيقات داخل منصتها يتيح للمبدعين العثور على أدوات وتعديلها وبنائها ومشاركتها، مع فتحها مباشرة على مساحة العمل بجانب مشاريعهم.",
+   "ai": true
+  },
+  {
+   "id": "7d40e351968e",
+   "company": "meta",
+   "kind": "news",
+   "title": "Muse Network: Connect Your Muses and Get More Done Together",
+   "summary": "Meta introduced Muse Network, which connects a user's Muse agent with the Muses of trusted people to coordinate plans, and made spaces shareable.",
+   "url": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
+   "image": null,
+   "published": "2026-12-21T12:00:00Z",
+   "found": "2026-12-21T21:00:58Z",
+   "importance": 2,
+   "via": "claude",
+   "detail": true,
+   "ar_detail": true,
+   "ar_title": "Meta تطلق Muse Network لربط وكلاء Muse ببعضها",
+   "ar_summary": "أعلنت Meta عن Muse Network التي تربط وكيل Muse الخاص بك بوكلاء من تثق بهم لتنسيق المواعيد والخطط والمتابعات، وأتاحت مشاركة المساحات مع الآخرين.",
+   "ai": true
   },
   {
    "id": "161319e6b534",
@@ -15494,62 +15552,6 @@
    "ai": true,
    "fetched": true,
    "img_tried": true
-  },
-  {
-   "id": "5712ac5365ff",
-   "company": "openai",
-   "kind": "video",
-   "title": "Meet Brian and Beast, the dots at work at Holiday Extras",
-   "summary": "David Lee, Director of Innovation & Growth at Holiday Extras, calls his dot, Brian, on his morning commute. They talk through the meetings ahead, and Brian can have a report ready by the time David gets to his desk. His colleague Liam Thompson, VP of AI Innovation, calls his dot Beast. The day after Holiday Extras launched a new app feature, Beast checked how it was performing and brought Liam…",
-   "url": "https://www.youtube.com/watch?v=ikNf7eW8CHk",
-   "image": "https://i2.ytimg.com/vi/ikNf7eW8CHk/hqdefault.jpg",
-   "published": "2026-11-19T11:38:57Z",
-   "found": "2026-11-19T11:55:48Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "تعرّف على «براين» و«بيست»: مساعدا dots في شركة Holiday Extras",
-   "ar_summary": "فيديو من OpenAI يعرض كيف يستخدم مديرو Holiday Extras مساعدين أذكياء يسمّونهما «براين» و«بيست» لتحضير التقارير ومتابعة أداء ميزات التطبيق الجديدة.",
-   "ai": true
-  },
-  {
-   "id": "6687f7be62c3",
-   "company": "openai",
-   "kind": "blog",
-   "title": "How OpenAI’s Performance Factory keeps ChatGPT fast",
-   "summary": "Learn how OpenAI built the Performance Factory, a system of Codex-powered workflows that finds and fixes performance issues to help keep ChatGPT fast.",
-   "url": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast",
-   "image": null,
-   "published": "2026-11-19T08:00:00Z",
-   "found": "2026-11-19T17:44:11Z",
-   "importance": 1,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "كيف يحافظ «Performance Factory» من OpenAI على سرعة ChatGPT",
-   "ar_summary": "تشرح OpenAI نظام Performance Factory، وهو مجموعة سير عمل تعمل بـ Codex تكتشف مشكلات الأداء وتصلحها للحفاظ على سرعة ChatGPT.",
-   "ai": true
-  },
-  {
-   "id": "bb3d6b44a215",
-   "company": "windsurf",
-   "kind": "blog",
-   "title": "Devin for Databricks Migrations: Less time migrating, more time building | Devin",
-   "summary": "We're partnering with Databricks to help enterprises move off legacy data platforms faster, so engineering teams can spend more time building with their data.",
-   "url": "https://windsurf.com/blog/devin-for-databricks-migrations",
-   "image": "https://devin.ai/images/blog/devin-for-databricks-migrations/cover.jpg",
-   "published": "2026-11-19T00:00:00Z",
-   "found": "2026-11-19T14:49:48Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "Devin لترحيل البيانات إلى Databricks: وقت أقل في الترحيل ووقت أكثر في البناء",
-   "ar_summary": "أطلقت Cognition بالشراكة مع Databricks خدمة Devin for Databricks Migrations لمساعدة الشركات على الانتقال من منصات البيانات القديمة إلى منصة Databricks بشكل أسرع.",
-   "ai": true
   }
  ]
 }
