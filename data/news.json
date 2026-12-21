@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T17:46:06Z",
+ "updated": "2026-12-21T17:56:17Z",
  "categories": [
   {
    "key": "big",
@@ -414,10 +414,14 @@
    "image": "https://blog.github.com/media/blog/highlights-from-git-2-98/header.png",
    "published": "2026-12-21T17:30:16Z",
    "found": "2026-12-21T17:46:06Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "أبرز ميزات Git 2.98: دفع أسرع إلى المستودعات الكبيرة والاستعداد لـ Git 3.0",
+   "ar_summary": "أصدر مشروع Git النسخة 2.98 التي تسرّع عمليات الدفع إلى المستودعات الكبيرة وتحسّن الأداء للمستودعات التي تتشارك الكائنات. الإصدار يمهّد أيضًا للانتقال إلى Git 3.0.",
+   "ai": true
   },
   {
    "id": "6a53c733a710",
@@ -431,7 +435,11 @@
    "found": "2026-12-21T17:46:06Z",
    "importance": 0,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "«آخر من يغادر»: فيلم قصير احتفالي من OpenAI عن Skydive",
+   "ar_summary": "نشرت OpenAI فيديو قصيرًا بمناسبة الأعياد بعنوان «Last One Out» يقدّم Skydive ويستقبل عام 2027.",
+   "ai": true
   },
   {
    "id": "d7185ea5b9e1",
