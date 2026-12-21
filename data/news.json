@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T20:15:03Z",
+ "updated": "2026-12-21T20:22:35Z",
  "categories": [
   {
    "key": "big",
@@ -677,7 +677,7 @@
    "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
    "summary": "Anthropic launched Claude Opus 5.6 and Claude Sonnet 5.6, two much more intelligent models for coding, analysis, and design, at the same prices as their predecessors.",
    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-   "image": null,
+   "image": "https://assets.claude.com/a39e96880e09f416deea71dc0fb832b6be3aab3a.jpg",
    "published": "2026-12-21T12:00:00Z",
    "found": "2026-12-21T20:15:03Z",
    "importance": 2,
@@ -686,7 +686,9 @@
    "ar_detail": true,
    "ar_title": "Anthropic تطلق Claude Opus 5.6 و Claude Sonnet 5.6",
    "ar_summary": "أطلقت Anthropic نموذجي Claude Opus 5.6 و Claude Sonnet 5.6 بقدرات أعلى في البرمجة والتحليل والتصميم. وبقيت أسعارهما مماثلة للإصدارين السابقين، ويحصل المستخدمون المجانيون على Sonnet 5.6 افتراضياً.",
-   "ai": true
+   "ai": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "4b2b099dde59",
@@ -695,7 +697,7 @@
    "title": "Sharing our current approach to aligning Claude",
    "summary": "Anthropic published two technical reports on how it trains Claude to be safe and honest, and how it evaluates that alignment.",
    "url": "https://www.anthropic.com/research/aligning-claude",
-   "image": null,
+   "image": "https://assets.claude.com/bcaa4caef7560368cafe3252c551fc1718bad475.jpg",
    "published": "2026-12-21T12:00:00Z",
    "found": "2026-12-21T20:15:03Z",
    "importance": 1,
@@ -704,7 +706,9 @@
    "ar_detail": true,
    "ar_title": "Anthropic تشرح نهجها الحالي في ضبط سلوك Claude",
    "ar_summary": "نشرت Anthropic تقريرين تقنيين عن كيفية تدريب نماذج Claude على السلوك الآمن والصادق، وكيفية اختبار ذلك.",
-   "ai": true
+   "ai": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "dbf625a1a710",
@@ -713,7 +717,7 @@
    "title": "Addendum to GPT-6.3 Astra System Card: GPT-Ada",
    "summary": "OpenAI published the GPT-Ada system card: a limited, invitation-only enterprise preview that meets the Critical threshold for cybersecurity capability.",
    "url": "https://deploymentsafety.openai.com/gpt-ada",
-   "image": null,
+   "image": "https://deploymentsafety.openai.com/assets/deploymentsafety-social.png",
    "published": "2026-12-21T12:00:00Z",
    "found": "2026-12-21T20:15:03Z",
    "importance": 1,
@@ -722,7 +726,9 @@
    "ar_detail": true,
    "ar_title": "OpenAI تنشر بطاقة السلامة لنموذج GPT-Ada",
    "ar_summary": "كشفت بطاقة السلامة أن GPT-Ada يبلغ المستوى «الحرج» في قدرات الأمن السيبراني. ويتاح حالياً في معاينة محدودة بدعوات لمؤسسات موثوقة.",
-   "ai": true
+   "ai": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "161319e6b534",
