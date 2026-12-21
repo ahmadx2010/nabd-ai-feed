@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T18:13:48Z",
+ "updated": "2026-12-21T18:22:55Z",
  "categories": [
   {
    "key": "big",
@@ -414,6 +414,21 @@
    "image": "https://cdn-uploads.huggingface.co/production/uploads/644249b08443bce4c9890a0f/zL80fmYMJe1WkOzclSjco.gif",
    "published": "2026-12-21T18:12:39Z",
    "found": "2026-12-21T18:13:48Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
+   "id": "a006bc77bbff",
+   "company": "copilot",
+   "kind": "blog",
+   "title": "Issue timeline preview on by default and draft issue status",
+   "summary": "The focused issue timeline public preview will be enabled by default on github.com across all plans, with the change rolling out to all users over the coming week. It loads more comments and key upda… The post Issue timeline preview on by default and draft issue status appeared first on The GitHub Blog .",
+   "url": "https://blog.github.com/changelog/2026-12-21-issue-timeline-preview-on-by-default-and-draft-issue-status/",
+   "image": "https://blog.github.com/media/changelog/issue-timeline-preview-on-by-default-and-draft-issue-status/header_image.png",
+   "published": "2026-12-21T18:07:50Z",
+   "found": "2026-12-21T18:22:55Z",
    "importance": 0,
    "detail": true,
    "fetched": true,
@@ -15519,25 +15534,6 @@
    "ar_detail": true,
    "ar_title": "ربط Supabase وBox وCalendly وخدمات أخرى بـ Copilot",
    "ar_summary": "أضافت GitHub ثماني خدمات جديدة يمكن ربطها بـ Copilot عبر خوادم MCP موثّقة من GitHub، في معاينة عامة.",
-   "ai": true
-  },
-  {
-   "id": "f6cf8ded0e75",
-   "company": "copilot",
-   "kind": "blog",
-   "title": "Gemini 4 Neon in GitHub Copilot",
-   "summary": "Gemini 4 Neon is now generally available in GitHub Copilot. It is designed for agentic coding, multistep tool use, and knowledge work. According to Google, Gemini 4 Neon delivers quality… The post Gemini 4 Neon in GitHub Copilot appeared first on The GitHub Blog .",
-   "url": "https://github.blog/changelog/2026-11-18-gemini-4-neon-in-github-copilot",
-   "image": "https://github.blog/wp-content/uploads/2026/11/710810976-7eb80d08-78b7-4fbe-b584-0995e1de504f.png",
-   "published": "2026-11-18T21:49:21Z",
-   "found": "2026-11-18T22:31:03Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "Gemini 4 Neon متاح الآن في GitHub Copilot",
-   "ar_summary": "أعلنت GitHub إتاحة نموذج Gemini 4 Neon بشكل عام في Copilot، وهو مصمم للبرمجة الوكيلية واستخدام الأدوات متعددة الخطوات. بحسب Google يقدم جودة قريبة من Gemini 4 Carbon بتكلفة أقل.",
    "ai": true
   }
  ]
