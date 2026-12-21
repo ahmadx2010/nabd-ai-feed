@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T15:01:09Z",
+ "updated": "2026-12-21T15:10:17Z",
  "categories": [
   {
    "key": "big",
@@ -385,6 +385,21 @@
   }
  },
  "items": [
+  {
+   "id": "0cbf1d2505bb",
+   "company": "suno",
+   "kind": "blog",
+   "title": "Studio 2.1: Vocal Tune, Actions and Video Tracks",
+   "summary": "New features for more power and more control in Studio",
+   "url": "https://suno.com/blog/studio-2-1",
+   "image": "https://cdn.sanity.io/images/cl7b1q1i/production/14f9ed56056e336a1bd864b37f839bc2077ba999-1920x1080.png?rect=0,36,1920,1008&w=1200&h=630&fit=crop&auto=format",
+   "published": "2026-12-21T18:30:00Z",
+   "found": "2026-12-21T15:10:17Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
   {
    "id": "1dd042953d05",
    "company": "copilot",
@@ -15523,25 +15538,6 @@
    "ar_detail": true,
    "ar_title": "كواليس Genie 4: نموذج العوالم الأكثر واقعية وتفاعلاً",
    "ar_summary": "فيديو من Google DeepMind يستعرض كواليس فيلم Genie 4، حيث يحاكي النموذج عوالم ديناميكية لحظياً بدل توليد فيديو ثابت.",
-   "ai": true
-  },
-  {
-   "id": "b53b872a0923",
-   "company": "deepmind",
-   "kind": "video",
-   "title": "Project Genie: Create and explore interactive worlds with Genie 4",
-   "summary": "Step inside your imagination with Project Genie, now powered by Google DeepMind’s most realistic and interactive world model yet, Genie 4. Project Genie brings our most advanced world and multimodal models together with Gemini so you can turn ideas into explorable, shareable worlds right in your browser: • Shape worlds in real time with Genie 4: Trigger dynamic events using natural language—like…",
-   "url": "https://www.youtube.com/watch?v=EDp4IoAUsXY",
-   "image": "https://i2.ytimg.com/vi/EDp4IoAUsXY/hqdefault.jpg",
-   "published": "2026-11-18T18:12:21Z",
-   "found": "2026-11-18T18:22:54Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "Project Genie: أنشئ واستكشف عوالم تفاعلية بفضل Genie 4",
-   "ar_summary": "فيديو تعريفي بتجربة Project Genie الجديدة المعتمدة على Genie 4 مع Gemini، لإنشاء عوالم قابلة للاستكشاف والمشاركة من المتصفح.",
    "ai": true
   }
  ]
