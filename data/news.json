@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T22:33:09Z",
+ "updated": "2026-12-21T22:41:16Z",
  "categories": [
   {
    "key": "big",
@@ -385,6 +385,21 @@
   }
  },
  "items": [
+  {
+   "id": "1df8e7d16c05",
+   "company": "copilot",
+   "kind": "blog",
+   "title": "Email notification fixes on github.com",
+   "summary": "We’ve fixed several issues affecting notification emails on github.com, including updating email headers and the \"Pull Request pushes\" email setting. The post Email notification fixes on github.com appeared first on The GitHub Blog .",
+   "url": "https://blog.github.com/changelog/2026-12-21-email-notification-fixes-on-github-com/",
+   "image": "https://blog.github.com/changelog-social/improvements.jpg",
+   "published": "2026-12-21T22:29:48Z",
+   "found": "2026-12-21T22:41:16Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
   {
    "id": "bfedcd551ec8",
    "company": "copilot",
@@ -844,7 +859,9 @@
    "ar_detail": true,
    "ar_title": "Perplexity تقترح إسناد مهام الإجازة إلى وكيلها Executive Assistant Teammate",
    "ar_summary": "شرحت Perplexity كيف يستطيع وكيلها Executive Assistant Teammate فرز البريد ورسائل Slack ومتابعة الالتزامات وصياغة الردود أثناء غياب المستخدم. ولا يُرسَل أي رد دون موافقته.",
-   "ai": true
+   "ai": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "161319e6b534",
@@ -15536,25 +15553,6 @@
    "ar_detail": true,
    "ar_title": "Anthropic: ما نصنعه في هذه اللحظة هو ما سيصنع هذه اللحظة",
    "ar_summary": "فيديو جديد من Anthropic يعرض قصصًا لأشخاص حول العالم يستخدمون Claude في مشاريعهم، من بنك طعام في تكساس إلى باحث في طوكيو ومطوّر في سلوفينيا.",
-   "ai": true
-  },
-  {
-   "id": "b6fd64654869",
-   "company": "nvidia",
-   "kind": "blog",
-   "title": "Season’s Streamings and Savings: Black Friday Deals Come to GeForce NOW",
-   "summary": "GeForce NOW is kicking off Black Friday with more reasons to make time for gaming. Six-month memberships are back for a limited time. Save 30% on the first six-month term of a Performance or Ultimate membership. Big gaming plans, smaller price tag. Keep the holiday savings going: Check out more NVIDIA holiday deals for gamers, […]",
-   "url": "https://blogs.nvidia.com/blog/geforce-now-thursday-black-friday-2026/",
-   "image": "https://blogs.nvidia.com/wp-content/uploads/2026/11/GFN_Thursday_November_19.jpg",
-   "published": "2026-11-19T14:00:12Z",
-   "found": "2026-11-19T14:04:03Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "عروض الجمعة السوداء على GeForce NOW وإطلاق الخدمة على أجهزة Fire TV Stick",
-   "ar_summary": "أطلقت NVIDIA عروض الجمعة السوداء على GeForce NOW بخصم 30% على أول ستة أشهر من اشتراكي Performance وUltimate، كما وصلت الخدمة إلى أجهزة Amazon Fire TV Stick العاملة بنظام Vega OS.",
    "ai": true
   }
  ]
