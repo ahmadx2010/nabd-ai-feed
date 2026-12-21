@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T16:24:31Z",
+ "updated": "2026-12-21T17:09:17Z",
  "categories": [
   {
    "key": "big",
@@ -405,6 +405,21 @@
    "ai": true
   },
   {
+   "id": "d7185ea5b9e1",
+   "company": "huggingface",
+   "kind": "blog",
+   "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+   "summary": "",
+   "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+   "image": "https://cdn-uploads.huggingface.co/production/uploads/6847ab8c06094fa4afb6ee38/7fdlWO5mq3dQ8OxnoVmNu.png",
+   "published": "2026-12-21T17:08:49Z",
+   "found": "2026-12-21T17:09:17Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
    "id": "ea65f29e8f91",
    "company": "copilot",
    "kind": "blog",
@@ -555,6 +570,21 @@
    "ar_title": "الجيل القادم من تطوير الألعاب: OpenAI تبني لعبتين في أسبوعين بواسطة GPT-Ada",
    "ar_summary": "استخدمت OpenAI نموذج GPT-Ada لبناء لعبتين خلال أسبوعين: تحويل عالم فيلم CRITTERZ إلى لعبة بالتعاون مع صنّاعه، وبناء لعبة Bite Size Town من الصفر.",
    "ai": true
+  },
+  {
+   "id": "09dfbe8c99ff",
+   "company": "together",
+   "kind": "blog",
+   "title": "Zero Data Retention at Together AI: What we store, and for how long",
+   "summary": "We believe an inference platform should offer control over the data that is sent to and from the models. For this reason, we offer Zero Data Retention support with our inference endpoints.",
+   "url": "https://www.together.ai/blog/zero-data-retention",
+   "image": "https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/6b295ae55cb91a678bd73b4f_OG-image_20261221-zero-data-retention-v2.png",
+   "published": "2026-12-21T00:00:00Z",
+   "found": "2026-12-21T17:09:17Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "e3a763f70263",
@@ -15508,44 +15538,6 @@
    "ar_detail": true,
    "ar_title": "مايكروسوفت تكشف عن 7 نماذج ذكاء اصطناعي للبرمجة وتحرير الصور والصوت وغيرها",
    "ar_summary": "أعلنت مايكروسوفت عن عائلة من سبعة نماذج جديدة من MAI تركّز على الأداء العالي بسعر منخفض، تشمل نماذج للأمن السيبراني والبرمجة والصور والصوت والنسخ الصوتي، إضافة إلى شريحة Maia 200.",
-   "ai": true
-  },
-  {
-   "id": "f689168723dc",
-   "company": "huggingface",
-   "kind": "blog",
-   "title": "DaisyRose-27B: Pushing the Frontier of Post-Training Efficiency",
-   "summary": "",
-   "url": "https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin",
-   "image": "https://cdn-uploads.huggingface.co/production/uploads/6aeabf9f2efd990530425e58/faP4Su889q_DIgN3wmU9M.png",
-   "published": "2026-11-18T19:54:56Z",
-   "found": "2026-11-18T20:03:47Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "RadixArk تطلق DaisyRose-27B: نموذج مفتوح يرفع كفاءة التدريب اللاحق",
-   "ar_summary": "أعلنت RadixArk عن أول نماذجها DaisyRose-27B المبني على Qwen3.8-27B والمدرَّب بالتعلم المعزز على مهام وكلاء طويلة الأمد. ارتفعت نتيجته في Terminal-Bench 4.1 من 5.6% إلى 12.0% باستخدام 1,200 مهمة فقط.",
-   "ai": true
-  },
-  {
-   "id": "75623b38e68b",
-   "company": "huggingface",
-   "kind": "blog",
-   "title": "Why your fine-tuning job takes longer than the FLOPs say",
-   "summary": "",
-   "url": "https://huggingface.co/blog/Dharma-AI/predicting-fine-tuning-time",
-   "image": "https://cdn-uploads.huggingface.co/production/uploads/6a725daa5ca641a21ab61956/J6DIf4Len_31Tj-CQlQXY.png",
-   "published": "2026-11-18T18:53:43Z",
-   "found": "2026-11-18T18:59:46Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "لماذا يستغرق ضبط النموذج وقتاً أطول مما تقوله حسابات FLOPs؟",
-   "ar_summary": "تعرض مدونة Dharma-AI على Hugging Face دراسة على 272 مهمة ضبط دقيق حقيقية على معالجات NVIDIA H200، وتبيّن أن التقدير التقليدي المعتمد على FLOPs ضعيف الدقة، بينما يتنبأ نموذج CatBoost بزمن التنفيذ بدقة أعلى بكثير.",
    "ai": true
   }
  ]
