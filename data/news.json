@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T18:22:55Z",
+ "updated": "2026-12-21T18:42:23Z",
  "categories": [
   {
    "key": "big",
@@ -414,10 +414,14 @@
    "image": "https://cdn-uploads.huggingface.co/production/uploads/644249b08443bce4c9890a0f/zL80fmYMJe1WkOzclSjco.gif",
    "published": "2026-12-21T18:12:39Z",
    "found": "2026-12-21T18:13:48Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "Liquid AI تطلق مسودات DFlash2 لتسريع LFM3 حتى 4.5 أضعاف على الحواسيب والهواتف",
+   "ar_summary": "أطلقت Liquid AI عائلة LFM3-DFlash2 من نماذج المسودة للفك التخميني، وهي تسرّع نموذجي LFM3-1.7B وLFM3-VL-2B على الأجهزة الطرفية بمخرجات مطابقة للنموذج الأصلي.",
+   "ai": true
   },
   {
    "id": "a006bc77bbff",
@@ -432,7 +436,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "GitHub تفعّل المعاينة الجديدة للخط الزمني للمشكلات افتراضياً وتضيف حالة المسودة",
+   "ar_summary": "ستُفعَّل معاينة الخط الزمني المركّز للمشكلات (Issues) افتراضياً على github.com لجميع الخطط خلال الأسبوع القادم، مع إضافة حالة «مسودة» وحقل «حالة الدمج».",
+   "ai": true
   },
   {
    "id": "67bc54ac341a",
@@ -691,10 +699,14 @@
    "image": "https://assets.claude.com/8d2ed45ca265617f847e53f1cd421209bec8a8fc.jpg",
    "published": "2026-12-21T00:00:00Z",
    "found": "2026-12-21T18:04:41Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "Anthropic تنشر نسخة محدّثة من دستور Claude",
+   "ar_summary": "نشرت Anthropic الإصدار الثاني من دستور Claude الذي يصف الشخصية والسلوك المستهدفين في تدريبه، مع توضيحات أكثر حول العمل مع وكلاء ذكاء اصطناعي آخرين. التحديثات لا تعني تغييراً كبيراً في سلوك Claude اليومي.",
+   "ai": true
   },
   {
    "id": "e3a763f70263",
