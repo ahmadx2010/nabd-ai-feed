@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T22:41:16Z",
+ "updated": "2026-12-21T23:17:40Z",
  "categories": [
   {
    "key": "big",
@@ -976,6 +976,21 @@
    "ar_title": "OpenAI تطلق GPT-6.2 Cyber، أقوى نماذجها للبحث في الأمن السيبراني",
    "ar_summary": "كشفت OpenAI عن GPT-6.2 Cyber، نموذجها الأحدث لاكتشاف الثغرات وإصلاحها وتحليل الملفات التنفيذية دون الحاجة إلى الشيفرة المصدرية. يتاح لعملاء مختارين عبر برنامج Daybreak Red، مع توسيع الوصول إلى نماذج أخرى بقيود رفض أقل لمهام الدفاع السيبراني.",
    "ai": true
+  },
+  {
+   "id": "ef4b572b2be5",
+   "company": "together",
+   "kind": "blog",
+   "title": "Together AI adds native SkyPilot support for GPU Clusters",
+   "summary": "We're excited to announce native SkyPilot support on Together GPU Clusters. Frontier AI teams can now connect a Together cluster to SkyPilot with one command and run training, RL, batch inference, and serving on it in minutes.",
+   "url": "https://www.together.ai/blog/skypilot-gpu-clusters",
+   "image": "https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/6b29b308dc60a32aa3d1da5a_og-image.png",
+   "published": "2026-12-21T00:00:00Z",
+   "found": "2026-12-21T23:17:40Z",
+   "importance": 1,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "e3a763f70263",
@@ -3119,6 +3134,21 @@
    "ar_title": "غوغل تطلق EmbeddingGemma for Biomedicine: نموذج تضمين مفتوح للذكاء الاصطناعي الصحي",
    "ar_summary": "أصدرت غوغل نموذج تضمين مفتوحًا وخفيفًا متعدد الوسائط للمطورين في المجال الصحي، يربط الصور الطبية والنصوص السريرية وبيانات الخلية الواحدة في فضاء تضمين مشترك ويعمل محليًا دون اتصال.",
    "ai": true
+  },
+  {
+   "id": "0554f19aaafd",
+   "company": "elevenlabs",
+   "kind": "blog",
+   "title": "ElevenAPI 2026 Year in Review",
+   "summary": "See what your products said, heard and did with ElevenLabs in 2026, and where you rank among active ElevenAPI workspaces.",
+   "url": "https://elevenlabs.io/blog/elevenapi-2026-year-in-review",
+   "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/h75otdpps64-ElevenAPI-Wrapped---Blog-and-link-preview-1200x630.webp",
+   "published": "2026-12-16T17:00:00Z",
+   "found": "2026-12-21T23:17:40Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "f9197c944974",
@@ -15516,43 +15546,6 @@
    "ar_detail": true,
    "ar_title": "GitHub تطلق Replica وإطار إتاحة المصادر المفتوحة",
    "ar_summary": "أعلنت GitHub مشروعين مفتوحي المصدر جديدين: Replica وهو أداة تصميم مفتوحة، وإطار Open Source Accessibility Framework لتعزيز الشمول والتعاون.",
-   "ai": true
-  },
-  {
-   "id": "4a1d3fe3c3dd",
-   "company": "langchain",
-   "kind": "blog",
-   "title": "Langsmith Tool Gateway",
-   "summary": "",
-   "url": "https://blog.langchain.com/blog/langsmith-tool-gateway",
-   "image": null,
-   "published": "2026-11-19T15:08:03Z",
-   "found": "2026-11-19T15:08:03Z",
-   "importance": 0,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "LangChain تطلق LangSmith Tool Gateway",
-   "ar_summary": "أعلنت LangChain عن أداة جديدة باسم LangSmith Tool Gateway ضمن منصة LangSmith، وهي بوابة مخصصة لإدارة الأدوات التي تستخدمها وكلاء الذكاء الاصطناعي.",
-   "ai": true
-  },
-  {
-   "id": "f9730375d00b",
-   "company": "anthropic",
-   "kind": "video",
-   "title": "What we make of this moment, will make this moment.",
-   "summary": "What we* make of this moment, will make this moment. *a food bank in Texas, a PhD student in Tokyo with a floating cuttlefish robot, a first-time builder mapping 800 years of Indian history, a developer tracking potholes in Slovenia, and millions more.",
-   "url": "https://www.youtube.com/watch?v=JDsFHmq9hlA",
-   "image": "https://i3.ytimg.com/vi/JDsFHmq9hlA/hqdefault.jpg",
-   "published": "2026-11-19T15:02:49Z",
-   "found": "2026-11-19T15:26:46Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "Anthropic: ما نصنعه في هذه اللحظة هو ما سيصنع هذه اللحظة",
-   "ar_summary": "فيديو جديد من Anthropic يعرض قصصًا لأشخاص حول العالم يستخدمون Claude في مشاريعهم، من بنك طعام في تكساس إلى باحث في طوكيو ومطوّر في سلوفينيا.",
    "ai": true
   }
  ]
