@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T17:18:50Z",
+ "updated": "2026-12-21T17:46:06Z",
  "categories": [
   {
    "key": "big",
@@ -403,6 +403,35 @@
    "ar_title": "Suno تطلق Studio 2.1 بميزات ضبط الصوت والإجراءات ومسارات الفيديو",
    "ar_summary": "أطلقت Suno الإصدار Studio 2.1 الذي يضيف Vocal Tune وActions ومسارات الفيديو. التحديث متاح اليوم لمشتركي Premier وPlatinum.",
    "ai": true
+  },
+  {
+   "id": "67bc54ac341a",
+   "company": "copilot",
+   "kind": "blog",
+   "title": "Highlights from Git 2.98",
+   "summary": "Git 2.98 speeds up pushes into large repositories and improves performance for repositories sharing objects through alternates, while the project prepares for Git 3.0. The post Highlights from Git 2.98 appeared first on The GitHub Blog .",
+   "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
+   "image": "https://blog.github.com/media/blog/highlights-from-git-2-98/header.png",
+   "published": "2026-12-21T17:30:16Z",
+   "found": "2026-12-21T17:46:06Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
+   "id": "6a53c733a710",
+   "company": "openai",
+   "kind": "video",
+   "title": "Last One Out | A Skydive Holiday Short",
+   "summary": "Everyone’s ready to dive into 2027. Almost everyone. Happy holidays from OpenAI. Meet Skydive: https://openai.com/index/meet-skydive/",
+   "url": "https://www.youtube.com/watch?v=xEXg5UPsouw",
+   "image": "https://i1.ytimg.com/vi/xEXg5UPsouw/hqdefault.jpg",
+   "published": "2026-12-21T17:25:22Z",
+   "found": "2026-12-21T17:46:06Z",
+   "importance": 0,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "d7185ea5b9e1",
@@ -15509,44 +15538,6 @@
    "ar_detail": true,
    "ar_title": "تعرّف على Gemini 4 Live وGemini 4 Live Translate",
    "ar_summary": "نموذجان جديدان من جوجل ديب مايند للصوت الفوري والترجمة الحية بأكثر من 70 لغة وبزمن استجابة أقل بكثير.",
-   "ai": true
-  },
-  {
-   "id": "8ed788e42054",
-   "company": "openai",
-   "kind": "video",
-   "title": "Introducing ChatGPT for Accounting",
-   "summary": "ChatGPT for Accounting helps take the busywork out of your month-end close. Watch how ChatGPT finds completed jobs in your email and drafts QuickBooks invoices for your review, flagging anything unclear along the way. The Accounting plugin also helps you reconcile transactions, process invoices and receipts, and prepare monthly reports using your existing spreadsheets and connected accounting…",
-   "url": "https://www.youtube.com/watch?v=AhmCKHNqhB8",
-   "image": "https://i2.ytimg.com/vi/AhmCKHNqhB8/hqdefault.jpg",
-   "published": "2026-11-18T21:01:26Z",
-   "found": "2026-11-18T21:26:35Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "OpenAI تطلق ChatGPT للمحاسبة",
-   "ar_summary": "قدمت OpenAI إضافة ChatGPT للمحاسبة التي تخفف أعباء إقفال الشهر المالي، فتجد الأعمال المنجزة في البريد وتصيغ فواتير QuickBooks للمراجعة وتنبّه إلى أي بند غير واضح.",
-   "ai": true
-  },
-  {
-   "id": "e2b6407cfa68",
-   "company": "gemini",
-   "kind": "blog",
-   "title": "Introducing Gemini 4 Neon",
-   "summary": "hero image for Gemini 4 Neon",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
-   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-4-neon__blog-header__sm.max-600x600.format-webp.webp",
-   "published": "2026-11-18T21:00:00Z",
-   "found": "2026-11-18T21:36:08Z",
-   "importance": 2,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "Google تطلق Gemini 4 Neon: ذكاء متقدم وإنجاز سريع للمهام",
-   "ar_summary": "قدمت Google نموذج Gemini 4 Neon الذي يجمع بين ذكاء متقدم وسرعة في المهام البرمجية والمعرفية والعلمية. يبدأ طرحه اليوم في Gemini API وتطبيق Gemini لمشتركي Pro وUltra.",
    "ai": true
   }
  ]
