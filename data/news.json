@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T21:00:58Z",
+ "updated": "2026-12-21T21:08:31Z",
  "categories": [
   {
    "key": "big",
@@ -756,7 +756,7 @@
    "title": "Introducing GPT-6.2 Cyber",
    "summary": "OpenAI introduced GPT-6.2 Cyber, a model for finding exploits, patching bugs and testing patches, and expanded access to general-purpose models with fewer refusals for cybersecurity work.",
    "url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
-   "image": null,
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/5C62B5WttiYAEpHKVDuw3C/f6a54e387803ef737a81d1465a9a0cbd/gpt-6-2-cyber-open-graph.png?w=1600&h=900&fit=fill",
    "published": "2026-12-21T12:00:00Z",
    "found": "2026-12-21T21:00:58Z",
    "importance": 2,
@@ -765,7 +765,9 @@
    "ar_detail": true,
    "ar_title": "OpenAI تطلق GPT-6.2 Cyber المتخصص في الأمن السيبراني",
    "ar_summary": "أعلنت OpenAI عن نموذج GPT-6.2 Cyber لاكتشاف طرق استغلال الثغرات وإصلاحها واختبار متانة الإصلاحات، ووسّعت الوصول إلى نماذج عامة برفض أقل لمهام الأمن السيبراني.",
-   "ai": true
+   "ai": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "f4d9062c3260",
@@ -774,7 +776,7 @@
    "title": "Introducing Luma Build: the app store for creatives",
    "summary": "Luma launched Luma Build, an app store inside Luma where creatives find, remix, build and share tools that open on their canvas.",
    "url": "https://lumalabs.ai/news/introducing-luma-build",
-   "image": null,
+   "image": "https://static.cdn-luma.com/files/sanity/09525937-0074-435b-a9c7-b4503b1bf0b8.jpg",
    "published": "2026-12-21T12:00:00Z",
    "found": "2026-12-21T21:00:58Z",
    "importance": 1,
@@ -783,7 +785,9 @@
    "ar_detail": true,
    "ar_title": "Luma تطلق Luma Build: متجر تطبيقات للمبدعين",
    "ar_summary": "أطلقت Luma متجر تطبيقات داخل منصتها يتيح للمبدعين العثور على أدوات وتعديلها وبنائها ومشاركتها، مع فتحها مباشرة على مساحة العمل بجانب مشاريعهم.",
-   "ai": true
+   "ai": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "7d40e351968e",
@@ -792,7 +796,7 @@
    "title": "Muse Network: Connect Your Muses and Get More Done Together",
    "summary": "Meta introduced Muse Network, which connects a user's Muse agent with the Muses of trusted people to coordinate plans, and made spaces shareable.",
    "url": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
-   "image": null,
+   "image": "https://about.fb.com/wp-content/uploads/2026/12/Muse-Network-x-Shared-Spaces_Social-Share.jpg?w=1200",
    "published": "2026-12-21T12:00:00Z",
    "found": "2026-12-21T21:00:58Z",
    "importance": 2,
@@ -801,7 +805,9 @@
    "ar_detail": true,
    "ar_title": "Meta تطلق Muse Network لربط وكلاء Muse ببعضها",
    "ar_summary": "أعلنت Meta عن Muse Network التي تربط وكيل Muse الخاص بك بوكلاء من تثق بهم لتنسيق المواعيد والخطط والمتابعات، وأتاحت مشاركة المساحات مع الآخرين.",
-   "ai": true
+   "ai": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "161319e6b534",
@@ -897,6 +903,21 @@
    "ar_title": "Claude Opus 5.6 و Claude Sonnet 5.6 متاحان الآن في Devin",
    "ar_summary": "أصبح النموذجان متاحين في Devin Desktop و Devin CLI، مع معاينة على Devin Cloud. وقد تصدّرا المركزين الأول والثاني في معيار FrontierCode 2.0 بتكلفة أقل بكثير من نماذج سابقة.",
    "ai": true
+  },
+  {
+   "id": "996a2b0ffaad",
+   "company": "openai",
+   "kind": "blog",
+   "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+   "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+   "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/5C62B5WttiYAEpHKVDuw3C/f6a54e387803ef737a81d1465a9a0cbd/gpt-6-2-cyber-open-graph.png?w=1600&h=900&fit=fill",
+   "published": "2026-12-21T00:00:00Z",
+   "found": "2026-12-21T21:08:31Z",
+   "importance": 2,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "e3a763f70263",
@@ -15532,26 +15553,6 @@
    "ar_title": "كم مكالمة يستطيع وكيل صوتي بالذكاء الاصطناعي التعامل معها على نطاق واسع؟",
    "ar_summary": "تشرح ElevenLabs أن سعة المكالمات المتزامنة لوكيل الصوت تعتمد على خطة الاشتراك وسعة الاتصال الهاتفي وسرعة استجابة النموذج.",
    "ai": true
-  },
-  {
-   "id": "b6df59bd6d33",
-   "company": "perplexity",
-   "kind": "blog",
-   "title": "What Is RAG as a Service (RaaS)? Definition, Use Cases, and Top Providers",
-   "summary": "A Perplexity guide explaining RAG as a service, where a vendor manages indexing, storage and retrieval, compared with local and hybrid RAG setups.",
-   "url": "https://www.perplexity.ai/hub/blog/rag-as-a-service",
-   "image": null,
-   "published": "2026-11-19T12:00:00Z",
-   "found": "2026-11-20T02:24:43Z",
-   "importance": 0,
-   "via": "claude",
-   "detail": true,
-   "ar_detail": true,
-   "ar_title": "ما هو RAG كخدمة (RaaS)؟ دليل Perplexity للتعريف والاستخدامات وأبرز المزوّدين",
-   "ar_summary": "نشرت Perplexity دليلاً يشرح خدمة RAG التي يتولى فيها المزوّد الفهرسة والتخزين والاسترجاع بدلاً من الشركة نفسها، ويقارنها بالحلول المحلية والهجينة.",
-   "ai": true,
-   "fetched": true,
-   "img_tried": true
   }
  ]
 }
