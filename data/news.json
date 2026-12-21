@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T23:17:40Z",
+ "updated": "2026-12-21T23:19:29Z",
  "categories": [
   {
    "key": "big",
@@ -398,7 +398,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "إصلاحات لإشعارات البريد الإلكتروني على github.com",
+   "ar_summary": "أصلحت GitHub عدة مشكلات في رسائل الإشعارات، منها ترويسات البريد وإعداد إشعارات الدفع إلى طلبات السحب.",
+   "ai": true
   },
   {
    "id": "bfedcd551ec8",
@@ -990,7 +994,11 @@
    "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "Together AI تضيف دعماً أصلياً لـ SkyPilot في عناقيد GPU",
+   "ar_summary": "أعلنت Together AI دعماً أصلياً لمنصة SkyPilot على Together GPU Clusters، بحيث تربط فرق الذكاء الاصطناعي العنقود بأمر واحد. وتستطيع بعدها تشغيل التدريب والاستدلال والخدمة عليه خلال دقائق.",
+   "ai": true
   },
   {
    "id": "e3a763f70263",
@@ -3148,7 +3156,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "ElevenLabs تطلق ملخص عام 2026 لمستخدمي ElevenAPI",
+   "ar_summary": "أتاحت ElevenLabs ملخصاً سنوياً يعرض استخدام كل مساحة عمل لواجهة ElevenAPI خلال 2026 وترتيبها بين المستخدمين النشطين.",
+   "ai": true
   },
   {
    "id": "f9197c944974",
