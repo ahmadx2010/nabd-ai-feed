@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T14:06:23Z",
+ "updated": "2026-12-21T14:42:31Z",
  "categories": [
   {
    "key": "big",
@@ -385,6 +385,36 @@
   }
  },
  "items": [
+  {
+   "id": "cf418f10f2c0",
+   "company": "openai",
+   "kind": "video",
+   "title": "The future of game development",
+   "summary": "Learn more about how we built two games in two weeks with GPT-Ada, the first model in OpenAI Voyager. We worked with filmmakers at Native Foreign and Amersia to turn footage and concept art from CRITTERZ into a playable 3D world while the film was still in production. We also built Bite Size Town from scratch in Unreal Engine, drawing on what we learned from experts at Epic Games. Read the full…",
+   "url": "https://www.youtube.com/watch?v=Fe1KhJWR-UI",
+   "image": "https://i3.ytimg.com/vi/Fe1KhJWR-UI/hqdefault.jpg",
+   "published": "2026-12-21T14:12:43Z",
+   "found": "2026-12-21T14:42:31Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
+   "id": "9cae56e037da",
+   "company": "openai",
+   "kind": "video",
+   "title": "How physicists are using GPT-Ada",
+   "summary": "GPT-Ada is the first AI model available through OpenAI Voyager. In two new preprints, physicists describe how they used it to make progress on decades-old problems in cosmology and particle physics. Eva Silverstein and her collaborators explain how GPT-Ada helped them develop a simpler model of an accelerating universe. Nathaniel Craig shares how he used it to explore a new way to simulate the…",
+   "url": "https://www.youtube.com/watch?v=X4SyCMN4P8Y",
+   "image": "https://i1.ytimg.com/vi/X4SyCMN4P8Y/hqdefault.jpg",
+   "published": "2026-12-21T14:12:19Z",
+   "found": "2026-12-21T14:42:31Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
   {
    "id": "6c6bf9729b70",
    "company": "openai",
@@ -15508,44 +15538,6 @@
    "ar_detail": true,
    "ar_title": "Genie 4 متاح الآن في Project Genie",
    "ar_summary": "تطرح Google تجربة Project Genie جديدة لمشتركي AI Ultra تشمل Genie 4 ووكيلاً إبداعياً ومعرضاً مجتمعياً لمشاركة العوالم التفاعلية وإعادة مزجها.",
-   "ai": true
-  },
-  {
-   "id": "03ca256a4adf",
-   "company": "gemini",
-   "kind": "blog",
-   "title": "The Gemini app is now available on lower-memory Android devices.",
-   "summary": "The Google Gemini app now supports lower-memory Android devices. Access Gemini Live and custom image creation on your phone. Download the app today.",
-   "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/",
-   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_app_Android_social_share.max-600x600.format-webp.webp",
-   "published": "2026-11-18T17:00:00Z",
-   "found": "2026-11-18T17:00:38Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "تطبيق Gemini متاح الآن على أجهزة أندرويد منخفضة الذاكرة",
-   "ar_summary": "أعلنت جوجل عن إتاحة تطبيق Gemini على أجهزة أندرويد (إصدار Go) ذات الذاكرة المحدودة، مع Gemini Live وإنشاء الصور المخصصة. يوسّع ذلك الوصول إلى المساعد الذكي لمئات الملايين من المستخدمين.",
-   "ai": true
-  },
-  {
-   "id": "6ca988ce6eed",
-   "company": "googlelabs",
-   "kind": "blog",
-   "title": "Introducing Stitch Loop: A new way to build and evolve products",
-   "summary": "Arrow, reload, and message icons. At the bottom are the text \"Security\", \"Latency\", \"Accessibility\", \"Stitch Loop\"",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/stitch-loop/",
-   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/frame_zjQlth4.max-600x600.format-webp.webp",
-   "published": "2026-11-18T17:00:00Z",
-   "found": "2026-11-18T17:09:47Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "جوجل تطلق Stitch Loop: وكيل منتجات يحسّن برمجياتك باستمرار",
-   "ar_summary": "قدّمت Google Labs تجربة Stitch Loop، وهي وكيل طويل الأمد يرتبط بالشيفرة والمقاييس الحية لاكتشاف المشكلات واقتراح إصلاحات وفتح طلبات دمج. التسجيل في قائمة الانتظار متاح الآن.",
    "ai": true
   }
  ]
