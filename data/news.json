@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T18:42:23Z",
+ "updated": "2026-12-21T19:08:47Z",
  "categories": [
   {
    "key": "big",
@@ -385,6 +385,21 @@
   }
  },
  "items": [
+  {
+   "id": "df100e94766c",
+   "company": "openai",
+   "kind": "video",
+   "title": "How Qodo uses GPT-6 to improve AI code review",
+   "summary": "Qodo reviews millions of pull requests a month. One way the team measures success is by tracking the share of flagged bugs developers act on. When the team moved from GPT-5.6 Sol to GPT-6 Sol, the share of flagged bugs that developers acted on rose by about 20%. In this Startup Spotlight, Qodo co-founder and CPO Dedy Kredo explains how his team uses OpenAI models and multiple AI agents to…",
+   "url": "https://www.youtube.com/watch?v=Q1ZCj4CJ8-o",
+   "image": "https://i2.ytimg.com/vi/Q1ZCj4CJ8-o/hqdefault.jpg",
+   "published": "2026-12-21T19:00:34Z",
+   "found": "2026-12-21T19:08:47Z",
+   "importance": 2,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
   {
    "id": "0cbf1d2505bb",
    "company": "suno",
@@ -15527,25 +15542,6 @@
    "ar_detail": true,
    "ar_title": "نموذج Tencent Hy4 متاح الآن على Together AI",
    "ar_summary": "أعلنت Together AI عن إتاحة نموذج Hy4 من Tencent عبر نقاط نهاية serverless وdedicated، وهو أول نموذج في عائلة Hy يقبل الصور مع النص. اختبرت الشركة قدرته على استخراج بيانات مخطط وإعادة بنائه وعلى كتابة لعبة متصفح من تعليمة واحدة.",
-   "ai": true
-  },
-  {
-   "id": "335c8fb068c7",
-   "company": "copilot",
-   "kind": "blog",
-   "title": "Connect Supabase, Box, Calendly, and more to Copilot",
-   "summary": "You can now connect eight more services to Copilot using GitHub-verified MCP servers, or connectors, available in public preview. New services you can connect Box: Search and manage content, and… The post Connect Supabase, Box, Calendly, and more to Copilot appeared first on The GitHub Blog .",
-   "url": "https://github.blog/changelog/2026-11-18-connect-supabase-clickup-buildkite-and-more-to-copilot",
-   "image": "https://github.blog/wp-content/themes/github-2021-child/dist/img/social-v3-improvements.jpg",
-   "published": "2026-11-18T22:04:50Z",
-   "found": "2026-11-18T22:31:03Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "ربط Supabase وBox وCalendly وخدمات أخرى بـ Copilot",
-   "ar_summary": "أضافت GitHub ثماني خدمات جديدة يمكن ربطها بـ Copilot عبر خوادم MCP موثّقة من GitHub، في معاينة عامة.",
    "ai": true
   }
  ]
