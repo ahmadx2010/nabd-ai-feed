@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T14:42:31Z",
+ "updated": "2026-12-21T14:52:49Z",
  "categories": [
   {
    "key": "big",
@@ -395,10 +395,14 @@
    "image": "https://i3.ytimg.com/vi/Fe1KhJWR-UI/hqdefault.jpg",
    "published": "2026-12-21T14:12:43Z",
    "found": "2026-12-21T14:42:31Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "مستقبل تطوير الألعاب مع GPT-Ada من OpenAI",
+   "ar_summary": "تستعرض OpenAI كيف بنت لعبتين خلال أسبوعين باستخدام GPT-Ada، أول نموذج في OpenAI Voyager. شملت التجربة تحويل لقطات وتصاميم فيلم CRITTERZ إلى عالم ثلاثي الأبعاد قابل للعب، وبناء لعبة Bite Size Town في Unreal Engine.",
+   "ai": true
   },
   {
    "id": "9cae56e037da",
@@ -410,10 +414,14 @@
    "image": "https://i1.ytimg.com/vi/X4SyCMN4P8Y/hqdefault.jpg",
    "published": "2026-12-21T14:12:19Z",
    "found": "2026-12-21T14:42:31Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "كيف يستخدم الفيزيائيون نموذج GPT-Ada",
+   "ar_summary": "GPT-Ada هو أول نموذج متاح عبر OpenAI Voyager. في ورقتين بحثيتين جديدتين، يصف فيزيائيون كيف استخدموه لإحراز تقدم في مسائل قديمة في الكوزمولوجيا وفيزياء الجسيمات.",
+   "ai": true
   },
   {
    "id": "6c6bf9729b70",
