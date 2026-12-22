@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T16:00:00Z",
+ "updated": "2026-12-22T16:09:08Z",
  "categories": [
   {
    "key": "big",
@@ -441,6 +441,36 @@
    "ar_title": "Samsung تكشف عن أجهزة Bespoke AI المنزلية الجديدة في معرض CES 2027",
    "ar_summary": "أعلنت Samsung أنها ستعرض أحدث أجهزتها المنزلية Bespoke AI في معرض CES 2027، ومنها ثلاجة بسعة أكبر وغسالة مجففة وفرن مدمج يتعرف على المكونات. وتهدف هذه الأجهزة إلى استغلال المساحة والوقت في المنزل بصورة أفضل.",
    "ai": true
+  },
+  {
+   "id": "1e960c35a766",
+   "company": "copilot",
+   "kind": "blog",
+   "title": "What if your data analytics agent can learn in between requests?",
+   "summary": "This is a first step toward a self-improving analytics agent. The post What if your data analytics agent can learn in between requests? appeared first on The GitHub Blog .",
+   "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
+   "image": "https://blog.github.com/media/blog/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/header.png",
+   "published": "2026-12-22T16:00:00Z",
+   "found": "2026-12-22T16:09:08Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
+   "id": "f3895e62a6bb",
+   "company": "google",
+   "kind": "blog",
+   "title": "Embedding-free topic discovery in Google Shopping",
+   "summary": "Machine Intelligence",
+   "url": "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/",
+   "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/EmbeddingFreeTopicDisc1_Overview.png",
+   "published": "2026-12-22T15:57:40Z",
+   "found": "2026-12-22T16:09:08Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "f3e7113f70ed",
@@ -15520,43 +15550,6 @@
    "ar_detail": true,
    "ar_title": "تعرّف على وكيل البيانات في ChatGPT",
    "ar_summary": "جولة سريعة في إضافة Data داخل ChatGPT: طرح أسئلة عن البيانات وإنشاء الرسوم ولوحات المعلومات ومشاركة التقارير.",
-   "ai": true
-  },
-  {
-   "id": "27db4f2d4b5e",
-   "company": "openai",
-   "kind": "video",
-   "title": "Create and Share a Report in ChatGPT Space",
-   "summary": "Give your team a report they can read, discuss, and work on together. In this walkthrough, turn the fictional Acme sales analysis into a Page in Space, with the highlights, quarterly comparisons, and charts in one place. See how to choose who can access the report, copy a link for your meeting, edit a heading directly, ask ChatGPT questions about the report, and leave comments beside the findings…",
-   "url": "https://www.youtube.com/watch?v=3_fayTbZrW8",
-   "image": "https://i4.ytimg.com/vi/3_fayTbZrW8/hqdefault.jpg",
-   "published": "2026-11-20T05:32:52Z",
-   "found": "2026-11-20T05:48:22Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "إنشاء تقرير ومشاركته في ChatGPT Space",
-   "ar_summary": "فيديو من OpenAI يشرح تحويل تحليل المبيعات إلى صفحة في Space يمكن للفريق قراءتها ومناقشتها والتعاون عليها.",
-   "ai": true
-  },
-  {
-   "id": "6ea18585bfd4",
-   "company": "langchain",
-   "kind": "blog",
-   "title": "Agent Governance Observability",
-   "summary": "",
-   "url": "https://blog.langchain.com/blog/agent-governance-observability",
-   "image": null,
-   "published": "2026-11-20T00:55:23Z",
-   "found": "2026-11-20T00:55:23Z",
-   "importance": 0,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "حوكمة الوكلاء ومراقبتهم: مقال جديد من LangChain",
-   "ar_summary": "نشرت LangChain مقالاً جديداً حول حوكمة وكلاء الذكاء الاصطناعي ومراقبة سلوكهم أثناء التشغيل.",
    "ai": true
   }
  ]
