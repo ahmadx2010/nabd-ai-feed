@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T15:25:52Z",
+ "updated": "2026-12-22T15:32:42Z",
  "categories": [
   {
    "key": "big",
@@ -461,6 +461,21 @@
    "ai": true
   },
   {
+   "id": "5ac4b853eee3",
+   "company": "mistral",
+   "kind": "blog",
+   "title": "Mistral Discovery: Open Science Research Team | Mistral",
+   "summary": "Mistral Discovery is our new research team for science. Open models, datasets and tools built with scientists in physics, chemistry and mathematics.",
+   "url": "https://mistral.ai/news/mistral-discovery/",
+   "image": "https://mistral.ai/cms-media/api/media/file/Social%20post.png",
+   "published": "2026-12-22T12:00:42Z",
+   "found": "2026-12-22T15:32:42Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
    "id": "3c5a7f975da6",
    "company": "elevenlabs",
    "kind": "blog",
@@ -848,7 +863,7 @@
    "title": "Amazon and Instinct partner to make agentic shopping easier",
    "summary": "Instinct, a personal AI assistant, can now recommend products from Amazon's store using Alexa for Shopping in the U.S.",
    "url": "https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping",
-   "image": null,
+   "image": "https://assets.aboutamazon.com/dims4/default/5e55445/2147483647/strip/true/crop/2000x1000+0+2/resize/1200x600!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2Fa0%2F0d%2F2f250bd64c88a747ab7986a4780b%2Flifestyle-01.jpg",
    "published": "2026-12-21T16:00:00Z",
    "found": "2026-12-22T15:25:52Z",
    "importance": 1,
@@ -857,7 +872,9 @@
    "ar_detail": true,
    "ar_title": "أمازون وInstinct تتعاونان لتسهيل التسوق عبر الوكلاء الأذكياء",
    "ar_summary": "أطلقت أمازون مع المساعد الشخصي Instinct تجربة تسوق في الولايات المتحدة، يوصي فيها المساعد بمنتجات من متجر أمازون عبر Alexa for Shopping داخل تطبيقات المراسلة.",
-   "ai": true
+   "ai": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "dc309467f4cb",
@@ -875,7 +892,9 @@
    "ar_detail": true,
    "ar_title": "كيف تستخدم Prime Video واستوديوهات Amazon MGM الذكاء الاصطناعي في المشاهدة والإنتاج",
    "ar_summary": "استعرضت أمازون استخدامها للذكاء الاصطناعي في البث الرياضي المباشر ومزامنة الشفاه للدبلجة واكتشاف المحتوى وأدوات الإنتاج في الاستوديو.",
-   "ai": true
+   "ai": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "1dd042953d05",
@@ -15543,25 +15562,6 @@
    "ar_detail": true,
    "ar_title": "Anthropic تعلن إتمام اكتتابها العام بقيمة 93.5 مليار دولار",
    "ar_summary": "أعلنت Anthropic إغلاق طرحها العام الأولي بسعر 83 دولارًا للسهم، مع ممارسة المكتتبين الضامنين حقهم الكامل في شراء أسهم إضافية. بدأ تداول السهم في ناسداك تحت الرمز ANT يوم 19 نوفمبر 2026.",
-   "ai": true
-  },
-  {
-   "id": "211fbe8009a4",
-   "company": "huggingface",
-   "kind": "blog",
-   "title": "Introducing harness adapters: adapt your favorite model to your harness to improve performance and cost",
-   "summary": "",
-   "url": "https://huggingface.co/blog/harness-adapters-at-scale",
-   "image": "https://huggingface.co/blog/assets/harness-adapters-at-scale/thumbnail.png",
-   "published": "2026-11-20T00:00:00Z",
-   "found": "2026-11-20T13:44:08Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "Hugging Face تقدّم «محوّلات الأداة»: تكييف النموذج المفضل مع بيئة عملك لتحسين الأداء والتكلفة",
-   "ar_summary": "تعرض Hugging Face طريقة تدريب محوّل LoRA بالتعلم المعزز داخل بيئة الوكيل نفسها، فيرتفع أداء Qwen3.8-27B في Terminal-Bench 2.1 من 39% إلى 55% مع استهلاك رموز أقل.",
    "ai": true
   }
  ]
