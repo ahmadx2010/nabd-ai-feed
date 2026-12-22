@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T23:04:32Z",
+ "updated": "2026-12-22T23:21:37Z",
  "categories": [
   {
    "key": "big",
@@ -385,6 +385,21 @@
   }
  },
  "items": [
+  {
+   "id": "1f21497c30a6",
+   "company": "samsung",
+   "kind": "blog",
+   "title": "[Infographic] From Smart TV to AI Screens: Samsung Opens a New Chapter for Television",
+   "summary": "Samsung Electronics helped pioneer the smart TV category, transforming the television from a screen for watching content into a platform for enjoying content, apps and services. Over the past decade, TVs have evolved rapidly in both hardware and software. As display technology has advanced from QLED to Neo QLED and Micro RGB, software innovations, from […]",
+   "url": "https://news.samsung.com/global/infographic-from-smart-tv-to-ai-screens-samsung-opens-a-new-chapter-for-television",
+   "image": "https://img.global.news.samsung.com/global/wp-content/uploads/2026/12/22160336/Samsung-TVs-and-Displays-CES-2027-The-First-Look-2027-Samsung-Smart-TVs-Infographic_Thumb932-728x410.jpg",
+   "published": "2026-12-23T08:00:00Z",
+   "found": "2026-12-22T23:21:37Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
   {
    "id": "7a279fc38ba7",
    "company": "cohere",
@@ -15546,24 +15561,6 @@
    "ar_detail": true,
    "ar_title": "Replit تتيح الاتصال الآمن بشبكتك الخاصة عبر Tunnels",
    "ar_summary": "تقدم Replit ميزة Tunnels التي تربط بيئاتها بالخدمات داخل الشبكة الخاصة مثل قواعد البيانات وواجهات API الداخلية بأمان.",
-   "ai": true
-  },
-  {
-   "id": "e56c8a71f46f",
-   "company": "openai",
-   "kind": "video",
-   "title": "An underrated way to use ChatGPT: Finding a doctor",
-   "summary": "Your yearly checkups start with finding the right doctor. Magan Chin shares how she uses ChatGPT to find highly rated doctors nearby. Tip by 💡: Instagram @genzbestie · TikTok @genzbestie_",
-   "url": "https://www.youtube.com/shorts/X19Q12hmRjY",
-   "image": "https://i1.ytimg.com/vi/X19Q12hmRjY/hqdefault.jpg",
-   "published": "2026-11-20T17:22:23Z",
-   "found": "2026-11-20T17:33:37Z",
-   "importance": 0,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "طريقة غير متوقعة لاستخدام ChatGPT: العثور على طبيب",
-   "ar_summary": "تشارك ماغان تشين كيف تستخدم ChatGPT للعثور على أطباء ذوي تقييمات عالية بالقرب منها، كنصيحة لبدء الفحوصات السنوية.",
    "ai": true
   }
  ]
