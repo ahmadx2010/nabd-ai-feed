@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T08:32:45Z",
+ "updated": "2026-12-22T08:39:59Z",
  "categories": [
   {
    "key": "big",
@@ -449,7 +449,7 @@
    "title": "MiniMax Forms Strategic Partnerships with Four Leading EDA Companies to Advance AI-Powered Chip Design",
    "summary": "MiniMax announced strategic partnerships with Empyrean, Primarius, Giga Design Automation and Xpeedic to advance AI-powered chip design.",
    "url": "https://www.minimax.io/blog/eda-chip-design",
-   "image": null,
+   "image": "https://filecdn.minimax.chat/public/minimax-eda-chip-design-cover-00-1797914438386-1797916560986.jpg",
    "published": "2026-12-22T00:00:00Z",
    "found": "2026-12-22T08:32:45Z",
    "importance": 1,
@@ -458,7 +458,9 @@
    "ar_detail": true,
    "ar_title": "MiniMax تعقد شراكات مع أربع شركات EDA لتطوير تصميم الرقائق بالذكاء الاصطناعي",
    "ar_summary": "أعلنت MiniMax شراكات استراتيجية مع أربع شركات لبرمجيات أتمتة التصميم الإلكتروني (EDA). وتهدف إلى دفع استخدام الذكاء الاصطناعي، ومنه نموذجها M4، في تصميم الرقائق.",
-   "ai": true
+   "ai": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "1df8e7d16c05",
