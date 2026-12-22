@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T11:33:50Z",
+ "updated": "2026-12-22T11:35:38Z",
  "categories": [
   {
    "key": "big",
@@ -414,10 +414,14 @@
    "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/qdjxpywjpc-B2-%C2%B7-Blue--no-subtext-%C2%B7-Landscape-16-9@2x.webp",
    "published": "2026-12-22T12:00:00Z",
    "found": "2026-12-22T11:33:50Z",
-   "importance": 2,
+   "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "ElevenLabs تخصص 52,200 دولار لدعم 14 مشروعاً مفتوح المصدر",
+   "ar_summary": "أعلنت ElevenLabs الدورة الثانية من صندوق مهندسيها لدعم البرمجيات مفتوحة المصدر، وتشمل 14 مشروعاً رشّحها مهندسو الشركة، منها FFmpeg وNode.js. والمبلغ يزيد على ضعف إجمالي الدورة الأولى.",
+   "ai": true
   },
   {
    "id": "f4e66df77a73",
