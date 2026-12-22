@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T01:56:16Z",
+ "updated": "2026-12-22T02:25:17Z",
  "categories": [
   {
    "key": "big",
@@ -398,7 +398,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "مقال رأي من سامسونج: الثقة أساس رفيق الذكاء الاصطناعي الحقيقي",
+   "ar_summary": "نشرت سامسونج مقال رأي يرى أن الذكاء الاصطناعي ينبغي أن يعمل بهدوء في الخلفية، وأن يبقى القرار الأخير بيد المستخدم. وتقول إنها ستوسّع الذكاء الاصطناعي الوكيل (Agentic AI) عبر أجهزتها، من التلفزيونات إلى الأجهزة المنزلية والمحمولة.",
+   "ai": true
   },
   {
    "id": "1df8e7d16c05",
@@ -901,6 +905,24 @@
    "ai": true,
    "fetched": true,
    "img_tried": true
+  },
+  {
+   "id": "091dc9175e13",
+   "company": "moonshot",
+   "kind": "blog",
+   "title": "Meet Kimi K3.2 Flash, Our First Flash Model for Everyday Work",
+   "summary": "Moonshot AI introduces Kimi K3.2 Flash, a fast, low-cost model with a 1M context window and image and video input; API access and open weights are coming in the coming weeks.",
+   "url": "https://www.kimi.com/en/blog/kimi-k3-2-flash",
+   "image": null,
+   "published": "2026-12-21T12:00:00Z",
+   "found": "2026-12-22T02:25:17Z",
+   "importance": 2,
+   "via": "claude",
+   "detail": true,
+   "ar_detail": true,
+   "ar_title": "Moonshot تطلق Kimi K3.2 Flash، أول نماذجها السريعة للأعمال اليومية",
+   "ar_summary": "أطلقت Moonshot AI نموذج Kimi K3.2 Flash، وهو أول نموذج صغير لديها يركز على السرعة وخفض التكلفة، بنافذة سياق تبلغ مليون رمز ودعم للصور والفيديو. ويتوفر الآن في منتجات Kimi، على أن يصل API والأوزان المفتوحة خلال الأسابيع المقبلة.",
+   "ai": true
   },
   {
    "id": "161319e6b534",
@@ -15536,25 +15558,6 @@
    "ar_detail": true,
    "ar_title": "جوجل تطلق «استرجاع الأدوات» في Gemini API لتقليل التوكنات وتحسين دقة الوكلاء",
    "ar_summary": "أعلنت جوجل عن ميزة Tool Retrieval بنسخة تجريبية في Interactions API ضمن Gemini API، وهي تحمّل مخططات معاملات الأدوات عند الحاجة فقط بدل إرسالها كاملة في كل طلب، مما يقلل الاستهلاك ويحافظ على دقة اختيار الأدوات.",
-   "ai": true
-  },
-  {
-   "id": "7bc91eb31e2a",
-   "company": "gemini",
-   "kind": "blog",
-   "title": "Let Gemini tackle repetitive chores on your Mac",
-   "summary": "Prompting Gemini to take a kid's butterfly sketch, model it, and rig it in Blender",
-   "url": "https://blog.google/innovation-and-ai/products/gemini-app/computer-use-mac/",
-   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_header_CU_copy.max-600x600.format-webp.webp",
-   "published": "2026-11-19T17:00:00Z",
-   "found": "2026-11-19T17:16:31Z",
-   "importance": 2,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "Gemini على Mac ينجز مهامك المتكررة بنفسه عبر «استخدام الحاسوب»",
-   "ar_summary": "أطلقت Google ميزة «استخدام الحاسوب» في تطبيق Gemini لنظام Mac، وهي تتنقل بين التطبيقات والمواقع والملفات المحلية لإنجاز مهام متعددة الخطوات في نافذة معزولة مع بقاء المستخدم متحكماً بالأذونات والموافقات.",
    "ai": true
   }
  ]
