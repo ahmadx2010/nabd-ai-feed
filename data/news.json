@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T16:09:08Z",
+ "updated": "2026-12-22T16:10:49Z",
  "categories": [
   {
    "key": "big",
@@ -452,10 +452,14 @@
    "image": "https://blog.github.com/media/blog/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/header.png",
    "published": "2026-12-22T16:00:00Z",
    "found": "2026-12-22T16:09:08Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "GitHub تعلّم وكيل التحليلات Qubot التحسّن بين طلبات المستخدمين",
+   "ar_summary": "شرحت GitHub كيف أضافت إلى وكيلها الداخلي لتحليل البيانات Qubot، المبني على Copilot، حلقتَي تعلّم آليتين تعملان بين الطلبات. وتصف الخطوة بأنها بداية الطريق نحو وكيل يحسّن نفسه.",
+   "ai": true
   },
   {
    "id": "f3895e62a6bb",
@@ -467,10 +471,14 @@
    "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/EmbeddingFreeTopicDisc1_Overview.png",
    "published": "2026-12-22T15:57:40Z",
    "found": "2026-12-22T16:09:08Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "Google تكتشف موضوعات البحث في Google Shopping دون تمثيلات متجهية",
+   "ar_summary": "قدّم باحثو Google إطاراً لاكتشاف الموضوعات يعتمد على النماذج اللغوية الكبيرة وحدها دون التمثيلات المتجهية (embeddings). ويُستخدم لفهم نوايا المتسوقين عبر ملايين الاستعلامات مع حماية خصوصيتهم.",
+   "ai": true
   },
   {
    "id": "f3e7113f70ed",
@@ -500,10 +508,14 @@
    "image": "https://mistral.ai/cms-media/api/media/file/Social%20post.png",
    "published": "2026-12-22T12:00:42Z",
    "found": "2026-12-22T15:32:42Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "Mistral AI تطلق فريق Mistral Discovery للبحث العلمي المفتوح",
+   "ar_summary": "أعلنت Mistral AI عن فريق بحثي جديد باسم Mistral Discovery لدفع الاكتشاف العلمي عبر نماذج وأدوات مفتوحة. ويجمع الفريق علماء متخصصين وباحثين في الذكاء الاصطناعي ومهندسين.",
+   "ai": true
   },
   {
    "id": "3c5a7f975da6",
@@ -936,9 +948,13 @@
    "image": "https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/12/GPT-Ada_GPT-6.3_Astra_Blog_Header_3840x2160-1024x576.png",
    "published": "2026-12-21T15:55:46Z",
    "found": "2026-12-22T16:00:00Z",
-   "importance": 0,
+   "importance": 1,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "GPT-Ada ينضم إلى Microsoft Foundry بمعاينة خاصة لحل المسائل الصعبة",
+   "ar_summary": "أعلنت Microsoft توفر نموذج GPT-Ada من OpenAI في Microsoft Foundry ضمن معاينة خاصة لعملاء مختارين، إلى جانب GPT-6.3 Astra المتاح للجميع. والنموذج موجّه للمسائل المعقدة متعددة الخطوات.",
+   "ai": true
   },
   {
    "id": "1dd042953d05",
