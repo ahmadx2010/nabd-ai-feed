@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T19:14:56Z",
+ "updated": "2026-12-22T19:31:41Z",
  "categories": [
   {
    "key": "big",
@@ -403,6 +403,21 @@
    "ar_title": "Cohere: أربعة اتجاهات لمتابعة أثر وكلاء الذكاء الاصطناعي على العمل في 2027",
    "ar_summary": "نشرت Cohere مقالاً يطرح أربعة اتجاهات ينبغي لصنّاع القرار متابعتها في 2027 لفهم أثر وكلاء الذكاء الاصطناعي على العمل وعلى قدرة الإنسان على الاختيار والتأثير.",
    "ai": true
+  },
+  {
+   "id": "5bc965fbf3e5",
+   "company": "gemini",
+   "kind": "blog",
+   "title": "How we got Gemini back to the frontier",
+   "summary": "Portrait of Melvin Johnson smiling, surrounded by Gemini model cards including Helium and Neon against a dark blue nebula.",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Thought_Leadership_Roundtable_O.max-600x600.format-webp.webp",
+   "published": "2026-12-22T19:20:00Z",
+   "found": "2026-12-22T19:31:41Z",
+   "importance": 2,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "75f3e8c313dc",
@@ -15547,25 +15562,6 @@
    "ar_detail": true,
    "ar_title": "OpenAI تكافح «التقطير العدائي» لحماية قدرات نماذجها",
    "ar_summary": "تعرض OpenAI نهجاً متعدد الطبقات لمواجهة التقطير العدائي، يجمع بين تدريب النماذج وإجراءات الحماية وأنظمة الكشف والإنفاذ. الهدف منع استخراج قدرات النماذج المتقدمة بطرق غير مصرح بها.",
-   "ai": true
-  },
-  {
-   "id": "6d1ae60134f3",
-   "company": "manus",
-   "kind": "blog",
-   "title": "How to Make a Multiplayer Game in Manus (No Coding)",
-   "summary": "Build a three-lap racing game your friends can join online, without coding. Set up a room, test with a second player and publish in 7 steps.",
-   "url": "https://manus.im/blog/how-make-a-multiplayer-game",
-   "image": "https://files.manuscdn.com/assets/dashboard/materials/2026/11/19/1201a69117e5ad87ce9d8b6999b102f4e8d7acb0db9ccaaf4e8b931696025833.webp",
-   "published": "2026-11-20T09:36:57Z",
-   "found": "2026-11-20T09:36:57Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "كيف تصنع لعبة جماعية عبر الإنترنت في Manus دون برمجة",
-   "ar_summary": "دليل من Manus لبناء لعبة سباق من ثلاث لفات يمكن للأصدقاء الانضمام إليها عبر الإنترنت دون كتابة كود، في سبع خطوات من الإعداد حتى النشر.",
    "ai": true
   }
  ]
