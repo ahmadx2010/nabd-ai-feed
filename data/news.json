@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T12:21:31Z",
+ "updated": "2026-12-22T14:10:06Z",
  "categories": [
   {
    "key": "big",
@@ -422,6 +422,20 @@
    "ar_title": "Samsung تكشف عن أجهزة Bespoke AI المنزلية الجديدة في معرض CES 2027",
    "ar_summary": "أعلنت Samsung أنها ستعرض أحدث أجهزتها المنزلية Bespoke AI في معرض CES 2027، ومنها ثلاجة بسعة أكبر وغسالة مجففة وفرن مدمج يتعرف على المكونات. وتهدف هذه الأجهزة إلى استغلال المساحة والوقت في المنزل بصورة أفضل.",
    "ai": true
+  },
+  {
+   "id": "f3e7113f70ed",
+   "company": "deepmind",
+   "kind": "blog",
+   "title": "Bringing real-time security oversight to AI agents",
+   "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+   "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+   "image": "https://lh3.googleusercontent.com/ZhM8IQLqznSEvNgPz5cIS2Y8XdnM8v8VvXVpNyuyVQPm0uEnw4t1nJL6CN2Z2lkL4lRbnvCu7PaHQ789CKLIU87IINwXApI9c25vTQCgracm9nPIrw=w528-h297-n-nu-rw-lo",
+   "published": "2026-12-22T14:02:46Z",
+   "found": "2026-12-22T14:10:06Z",
+   "importance": 0,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "3c5a7f975da6",
@@ -15545,25 +15559,6 @@
    "ar_detail": true,
    "ar_title": "تعرّف على Inkling 2 Mini: أداء متقدم لإعداداتك المحلية",
    "ar_summary": "Inkling 2 Mini نموذج متعدد الوسائط من نوع خليط الخبراء بنحو 26 مليار معامل إجمالي و3 مليارات نشطة لكل رمز، صُمم للتشغيل المحلي ويدعم سياقاً بطول مليون رمز.",
-   "ai": true
-  },
-  {
-   "id": "d15c45643214",
-   "company": "openai",
-   "kind": "blog",
-   "title": "Hebbia sees improvements in financial research with GPT-6 Astra",
-   "summary": "Hebbia tested GPT-6 Astra for financial research. Its prerelease evaluations found gains in source coverage, citation relevance, and presentation quality.",
-   "url": "https://openai.com/business/customer-stories/hebbia",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/70gWqYyqb096it9EoD7OqI/5df8cad1c7fdf2a4e942c3183a10f405/hebbia-smoked-depth-social.png?w=1600&h=900&fit=fill",
-   "published": "2026-11-20T00:00:00Z",
-   "found": "2026-11-20T20:46:52Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "Hebbia تحقق تحسناً في البحث المالي باستخدام GPT-6 Astra",
-   "ar_summary": "اختبرت شركة Hebbia نموذج GPT-6 Astra في البحث المالي، وأظهرت تقييماتها الأولية تحسناً في تغطية المصادر وصلة الاقتباسات بالسؤال وجودة العروض التقديمية.",
    "ai": true
   }
  ]
