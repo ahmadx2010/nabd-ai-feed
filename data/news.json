@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T17:22:58Z",
+ "updated": "2026-12-22T17:42:51Z",
  "categories": [
   {
    "key": "big",
@@ -436,7 +436,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "GitHub تضيف كاشفًا لأسرار Confluent إلى فحص الأسرار",
+   "ar_summary": "أصبح فحص الأسرار في GitHub ينبّه عند اكتشاف مفاتيح واجهة Confluent Cloud البرمجية داخل المستودعات، ويحجب افتراضيًا عمليات الإيداع التي تحتوي عليها.",
+   "ai": true
   },
   {
    "id": "e02707005a81",
@@ -451,7 +455,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "المراقبة العامة في GitHub تنبّه الآن إلى الأنماط العامة للأسرار",
+   "ar_summary": "صارت واجهة «المراقبة العامة» للمؤسسات في GitHub تعرض تنبيهات لأسرار غير مرتبطة بمزود محدد، مثل المفاتيح الخاصة وسلاسل الاتصال بقواعد البيانات.",
+   "ai": true
   },
   {
    "id": "39468250a312",
@@ -598,7 +606,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "ElevenLabs تشرح تحدّي التبديل اللغوي في تحويل الكلام إلى نص",
+   "ar_summary": "مقال من ElevenLabs يشرح ظاهرة التنقل بين اللغات في الحديث الواحد، وسبب صعوبتها على أنظمة التعرف على الكلام، وكيف يتعامل معها نموذج Scribe في التسجيلات والبث المباشر.",
+   "ai": true
   },
   {
    "id": "f4e66df77a73",
@@ -670,7 +682,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "صاحبة استوديو فخار تبني موقعها ونظام الحجز باستخدام Lovable",
+   "ar_summary": "تروي Olivia، التي تدير استوديو الفخار Bumii في بالي، كيف بنت موقعها ونظام الحجز والإدارة عبر Lovable، وتشارك نصائح لأصحاب المشاريع الصغيرة.",
+   "ai": true
   },
   {
    "id": "6c35cb37794d",
