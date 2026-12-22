@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T08:39:59Z",
+ "updated": "2026-12-22T08:49:07Z",
  "categories": [
   {
    "key": "big",
@@ -385,6 +385,21 @@
   }
  },
  "items": [
+  {
+   "id": "39468250a312",
+   "company": "samsung",
+   "kind": "blog",
+   "title": "Samsung To Unveil New Bespoke AI Appliances Designed To Make Better Use of Space and Time at CES 2027",
+   "summary": "Samsung Electronics today announced that it will showcase its latest Bespoke AI appliances at CES® 2027, introducing innovations designed to help users make better use of space and time at home. The new lineup will be on display from Jan. 5–7 in the Exhibition Zone of “The First Look,” Samsung’s dedicated space at CES in […]",
+   "url": "https://news.samsung.com/global/samsung-to-unveil-new-bespoke-ai-appliances-designed-to-make-better-use-of-space-and-time-at-ces-2027",
+   "image": "https://img.global.news.samsung.com/global/wp-content/uploads/2026/12/22154856/Samsung-Digital-Appliances-CES-2027-The-First-Look-2027-New-Bespoke-AI-Appliances_Thumb932-728x410.jpg",
+   "published": "2026-12-22T17:00:00Z",
+   "found": "2026-12-22T08:49:07Z",
+   "importance": 2,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
   {
    "id": "f4e66df77a73",
    "company": "samsung",
@@ -15543,25 +15558,6 @@
    "ar_detail": true,
    "ar_title": "لماذا أسسنا Anthropic: المؤسسون يروون القصة",
    "ar_summary": "فيديو يروي فيه مؤسسو Anthropic، ومنهم Dario Amodei وDaniela Amodei وChris Olah، لماذا أسسوا الشركة وما تعلموه والعمل المتبقي.",
-   "ai": true
-  },
-  {
-   "id": "63715c934641",
-   "company": "gemini",
-   "kind": "blog",
-   "title": "ICYMI: Transfer your history from other AI apps into Gemini.",
-   "summary": "Transfer your chat history into Gemini. Import your ZIP files and AI summaries to continue conversations seamlessly. Get the details.",
-   "url": "https://blog.google/innovation-and-ai/products/gemini-app/switch-ai-assistants-transfer-history/",
-   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Transfer_socialshare.max-600x600.format-webp.webp",
-   "published": "2026-11-19T20:30:00Z",
-   "found": "2026-11-19T20:47:06Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "انقل سجل محادثاتك من تطبيقات الذكاء الاصطناعي الأخرى إلى Gemini",
-   "ar_summary": "أعلنت Google عن إمكانية استيراد تفضيلاتك وسجل محادثاتك من مساعدات ذكاء اصطناعي أخرى إلى Gemini عبر ملف ZIP وملخص يُولَّد من الأداة السابقة، لتكمل محادثاتك دون البدء من الصفر.",
    "ai": true
   }
  ]
