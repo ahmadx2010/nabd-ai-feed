@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T14:39:36Z",
+ "updated": "2026-12-22T14:46:46Z",
  "categories": [
   {
    "key": "big",
@@ -553,6 +553,21 @@
    "ar_title": "MiniMax تعقد شراكات مع أربع شركات EDA لتطوير تصميم الرقائق بالذكاء الاصطناعي",
    "ar_summary": "أعلنت MiniMax شراكات استراتيجية مع أربع شركات لبرمجيات أتمتة التصميم الإلكتروني (EDA). وتهدف إلى دفع استخدام الذكاء الاصطناعي، ومنه نموذجها M4، في تصميم الرقائق.",
    "ai": true,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
+   "id": "28d968d7b7b0",
+   "company": "openai",
+   "kind": "blog",
+   "title": "Opening an OpenAI Office in Canada",
+   "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+   "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/5ji75NZ735JMfLrwVB0NE6/bad88d6bd802f6ddcbd2ab011268cef3/canada-office-social.png?w=1600&h=900&fit=fill",
+   "published": "2026-12-22T00:00:00Z",
+   "found": "2026-12-22T14:46:46Z",
+   "importance": 0,
+   "detail": true,
    "fetched": true,
    "img_tried": true
   },
@@ -15544,25 +15559,6 @@
    "ar_detail": true,
    "ar_title": "Depth Pro 2: تقدير عمق أحادي دقيق وحاد ومتسق زمنيًا",
    "ar_summary": "تقدم Apple نموذج Depth Pro 2 لتقدير العمق المترّي للصور والفيديو بدقة كاملة، ويجمع بين الدقة والحدّة والاتساق الزمني في شبكة واحدة.",
-   "ai": true
-  },
-  {
-   "id": "80d31a6dee29",
-   "company": "huggingface",
-   "kind": "blog",
-   "title": "Welcome Inkling 2 Mini, Cutting-edge Performance for your Local Setup",
-   "summary": "",
-   "url": "https://huggingface.co/blog/inkling2mini",
-   "image": "https://huggingface.co/blog/assets/inkling2mini/thumbnail.png",
-   "published": "2026-11-20T00:00:00Z",
-   "found": "2026-11-20T20:19:32Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "تعرّف على Inkling 2 Mini: أداء متقدم لإعداداتك المحلية",
-   "ar_summary": "Inkling 2 Mini نموذج متعدد الوسائط من نوع خليط الخبراء بنحو 26 مليار معامل إجمالي و3 مليارات نشطة لكل رمز، صُمم للتشغيل المحلي ويدعم سياقاً بطول مليون رمز.",
    "ai": true
   }
  ]
