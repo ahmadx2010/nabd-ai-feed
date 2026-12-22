@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T15:32:42Z",
+ "updated": "2026-12-22T16:00:00Z",
  "categories": [
   {
    "key": "big",
@@ -893,6 +893,20 @@
    "ar_title": "كيف تستخدم Prime Video واستوديوهات Amazon MGM الذكاء الاصطناعي في المشاهدة والإنتاج",
    "ar_summary": "استعرضت أمازون استخدامها للذكاء الاصطناعي في البث الرياضي المباشر ومزامنة الشفاه للدبلجة واكتشاف المحتوى وأدوات الإنتاج في الاستوديو.",
    "ai": true,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
+   "id": "e43805a7216a",
+   "company": "microsoft",
+   "kind": "blog",
+   "title": "Meet GPT-Ada, an AI model designed to keep working on tough problems",
+   "summary": "The post Meet GPT-Ada, an AI model designed to keep working on tough problems appeared first on Source .",
+   "url": "https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/",
+   "image": "https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/12/GPT-Ada_GPT-6.3_Astra_Blog_Header_3840x2160-1024x576.png",
+   "published": "2026-12-21T15:55:46Z",
+   "found": "2026-12-22T16:00:00Z",
+   "importance": 0,
    "fetched": true,
    "img_tried": true
   },
@@ -15543,25 +15557,6 @@
    "ar_detail": true,
    "ar_title": "حوكمة الوكلاء ومراقبتهم: مقال جديد من LangChain",
    "ar_summary": "نشرت LangChain مقالاً جديداً حول حوكمة وكلاء الذكاء الاصطناعي ومراقبة سلوكهم أثناء التشغيل.",
-   "ai": true
-  },
-  {
-   "id": "9afed0143cc7",
-   "company": "anthropic",
-   "kind": "blog",
-   "title": "Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement",
-   "summary": "Today Anthropic, PBC announced the closing of its initial public offering of an aggregate of 1,127,000,000 shares of its Class A common stock at a public offering price of $83.00 per share, including the full exercise by the underwriters of their option to purchase an additional 147,000,000 shares of Class A common stock from Anthropic at the initial public offering price.",
-   "url": "https://www.anthropic.com/news/ipo-close",
-   "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
-   "published": "2026-11-20T00:00:00Z",
-   "found": "2026-11-20T12:49:11Z",
-   "importance": 2,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "Anthropic تعلن إتمام اكتتابها العام بقيمة 93.5 مليار دولار",
-   "ar_summary": "أعلنت Anthropic إغلاق طرحها العام الأولي بسعر 83 دولارًا للسهم، مع ممارسة المكتتبين الضامنين حقهم الكامل في شراء أسهم إضافية. بدأ تداول السهم في ناسداك تحت الرمز ANT يوم 19 نوفمبر 2026.",
    "ai": true
   }
  ]
