@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T20:00:38Z",
+ "updated": "2026-12-22T20:08:33Z",
  "categories": [
   {
    "key": "big",
@@ -860,6 +860,21 @@
    "ar_title": "OpenAI تفتتح مكتباً في تورنتو بكندا",
    "ar_summary": "أعلنت OpenAI افتتاح مكتب جديد في تورنتو والتوظيف محلياً، في خطوة تعزز حضورها في كندا التي باتت ضمن أكبر 10 أسواق لمطوري واجهتها البرمجية.",
    "ai": true
+  },
+  {
+   "id": "b7ba8f403d58",
+   "company": "apple",
+   "kind": "blog",
+   "title": "It Takes Two to Match: Co-Evolving Generative Retriever with Reinforcement Learning",
+   "summary": "Retrieval is the first stage of modern search and advertising systems, selecting a candidate set from a large item universe for downstream ranking and auction. Recent work increasingly leverages LLMs to improve retrieval through query expansion, data synthesis, and retrieval-feedback training. However, the generative component is typically used for query-side augmentation, while final matching is…",
+   "url": "https://machinelearning.apple.com/research/co-evolving-generative-retriever",
+   "image": "https://mlr.cdn-apple.com/media/Home_1200x630_48225d82e9.png",
+   "published": "2026-12-22T00:00:00Z",
+   "found": "2026-12-22T20:08:33Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "1df8e7d16c05",
@@ -15548,25 +15563,6 @@
    "ar_detail": true,
    "ar_title": "ElevenAgents للرعاية الصحية: بناء وكيل صوتي لتذكير المرضى بالمواعيد باستخدام Architect",
    "ar_summary": "تشرح ElevenLabs كيفية بناء وكيل صوتي يتصل بالمرضى قبل مواعيدهم، فيتحقق من هويتهم ويؤكد الموعد أو يعيد جدولته أو يلغيه في السجل الصحي الإلكتروني أثناء المكالمة.",
-   "ai": true
-  },
-  {
-   "id": "d0d32febab12",
-   "company": "elevenlabs",
-   "kind": "blog",
-   "title": "How to fix text to speech accuracy problems",
-   "summary": "Text to speech not working? Learn how to fix text to speech accuracy problems like mispronounced words, robotic delivery, and API errors with these tips.",
-   "url": "https://elevenlabs.io/blog/fix-text-to-speech-accuracy-problems",
-   "image": null,
-   "published": "2026-11-20T12:00:00Z",
-   "found": "2026-11-20T22:00:26Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "كيف تعالج مشكلات دقة تحويل النص إلى كلام",
-   "ar_summary": "دليل من ElevenLabs لمعالجة مشكلات تحويل النص إلى كلام مثل أخطاء النطق والأداء الآلي وأخطاء واجهة البرمجة، مع نصائح عملية لكل حالة.",
    "ai": true
   }
  ]
