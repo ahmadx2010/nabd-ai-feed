@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T02:25:17Z",
+ "updated": "2026-12-22T02:33:02Z",
  "categories": [
   {
    "key": "big",
@@ -913,7 +913,7 @@
    "title": "Meet Kimi K3.2 Flash, Our First Flash Model for Everyday Work",
    "summary": "Moonshot AI introduces Kimi K3.2 Flash, a fast, low-cost model with a 1M context window and image and video input; API access and open weights are coming in the coming weeks.",
    "url": "https://www.kimi.com/en/blog/kimi-k3-2-flash",
-   "image": null,
+   "image": "https://kimi-img.kimi.ai/pub/slides/kimi-fs/managed-assets/3ef3e780-1564-4652-bc42-698e775fc476.webp?x-tos-process=image%2Fresize%2Cm_fill%2Cw_1200%2Ch_630",
    "published": "2026-12-21T12:00:00Z",
    "found": "2026-12-22T02:25:17Z",
    "importance": 2,
@@ -922,7 +922,9 @@
    "ar_detail": true,
    "ar_title": "Moonshot تطلق Kimi K3.2 Flash، أول نماذجها السريعة للأعمال اليومية",
    "ar_summary": "أطلقت Moonshot AI نموذج Kimi K3.2 Flash، وهو أول نموذج صغير لديها يركز على السرعة وخفض التكلفة، بنافذة سياق تبلغ مليون رمز ودعم للصور والفيديو. ويتوفر الآن في منتجات Kimi، على أن يصل API والأوزان المفتوحة خلال الأسابيع المقبلة.",
-   "ai": true
+   "ai": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "161319e6b534",
