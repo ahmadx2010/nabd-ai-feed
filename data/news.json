@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T01:35:47Z",
+ "updated": "2026-12-22T01:37:02Z",
  "categories": [
   {
    "key": "big",
@@ -883,6 +883,24 @@
    "img_tried": true
   },
   {
+   "id": "1614cbb1c170",
+   "company": "google",
+   "kind": "blog",
+   "title": "Spot market shifts faster with Google Trends in Ask Advisor",
+   "summary": "Ask Advisor in Google Analytics now brings Google Trends Search interest metrics into its chat, helping users check whether traffic changes reflect broader market movement. It is in beta for English-language properties.",
+   "url": "https://blog.google/products/marketingplatform/analytics/google-trends-ask-advisor/",
+   "image": null,
+   "published": "2026-12-21T12:00:00Z",
+   "found": "2026-12-22T01:37:02Z",
+   "importance": 0,
+   "via": "claude",
+   "detail": true,
+   "ar_detail": true,
+   "ar_title": "Google تضيف بيانات Google Trends إلى Ask Advisor في Google Analytics",
+   "ar_summary": "أعلنت Google أن أداة Ask Advisor في Google Analytics باتت تعرض مؤشرات اهتمام البحث من Google Trends داخل المحادثة. يساعد ذلك على معرفة ما إذا كانت تغيرات الزيارات تعكس تحولاً أوسع في السوق.",
+   "ai": true
+  },
+  {
    "id": "161319e6b534",
    "company": "openai",
    "kind": "blog",
@@ -1044,10 +1062,14 @@
    "image": "https://images.ctfassets.net/kftzwdyauwt9/4KWglTj4tY6ZTMDypIM73z/3f16bfb24dd5db7fddddbe44763201b4/hebbia-headroom-seo.png?w=1600&h=900&fit=fill",
    "published": "2026-12-21T00:00:00Z",
    "found": "2026-12-22T01:25:58Z",
-   "importance": 2,
+   "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "Hebbia تصل إلى الإجابة الصحيحة بخطوات أقل بنسبة 40% باستخدام GPT-6.3",
+   "ar_summary": "تقول OpenAI إن شركة Hebbia تستخدم GPT-6.3 Astra لمساعدة فرق الصفقات على قضاء وقت أقل في تجميع الأرقام ووقت أكبر في فهم دلالاتها. وفي اختباراتها احتاج النموذج إلى نحو خمس خطوات في تحليلات مالية كانت تتطلب تسعاً.",
+   "ai": true
   },
   {
    "id": "e3a763f70263",
@@ -15531,25 +15553,6 @@
    "ar_detail": true,
    "ar_title": "Gemini على Mac ينجز مهامك المتكررة بنفسه عبر «استخدام الحاسوب»",
    "ar_summary": "أطلقت Google ميزة «استخدام الحاسوب» في تطبيق Gemini لنظام Mac، وهي تتنقل بين التطبيقات والمواقع والملفات المحلية لإنجاز مهام متعددة الخطوات في نافذة معزولة مع بقاء المستخدم متحكماً بالأذونات والموافقات.",
-   "ai": true
-  },
-  {
-   "id": "c3e7758a2373",
-   "company": "google",
-   "kind": "blog",
-   "title": "Walter Isaacson on curiosity and creativity in the AI age.",
-   "summary": "Walter Isaacson joins Google to discuss how history’s greatest innovators inspire creativity and human judgment in the AI age. Watch the episode.",
-   "url": "https://blog.google/innovation-and-ai/technology/ai/dialogues-walter-isaacson/",
-   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Dialogues.max-600x600.format-webp.webp",
-   "published": "2026-11-19T17:00:00Z",
-   "found": "2026-11-19T17:16:31Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "والتر آيزاكسون يتحدث عن الفضول والإبداع في عصر الذكاء الاصطناعي",
-   "ar_summary": "حلقة جديدة من «حوارات حول التقنية والمجتمع» يستضيف فيها كينت ووكر المؤرخ والتر آيزاكسون لمناقشة دروس مبتكري التاريخ عن الإبداع والحكم البشري في زمن الذكاء الاصطناعي.",
    "ai": true
   }
  ]
