@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T09:25:53Z",
+ "updated": "2026-12-22T11:33:50Z",
  "categories": [
   {
    "key": "big",
@@ -403,6 +403,21 @@
    "ar_title": "Samsung تكشف عن أجهزة Bespoke AI المنزلية الجديدة في معرض CES 2027",
    "ar_summary": "أعلنت Samsung أنها ستعرض أحدث أجهزتها المنزلية Bespoke AI في معرض CES 2027، ومنها ثلاجة بسعة أكبر وغسالة مجففة وفرن مدمج يتعرف على المكونات. وتهدف هذه الأجهزة إلى استغلال المساحة والوقت في المنزل بصورة أفضل.",
    "ai": true
+  },
+  {
+   "id": "3c5a7f975da6",
+   "company": "elevenlabs",
+   "kind": "blog",
+   "title": "ElevenLabs Engineers OSS Fund: $52,200 for open source",
+   "summary": "The second cycle of our Engineers OSS Fund sponsors 14 open-source projects our engineers nominated, from FFmpeg and Node.js to iced and Loro.",
+   "url": "https://elevenlabs.io/blog/elevenlabs-engineers-oss-fund-cycle-2",
+   "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/qdjxpywjpc-B2-%C2%B7-Blue--no-subtext-%C2%B7-Landscape-16-9@2x.webp",
+   "published": "2026-12-22T12:00:00Z",
+   "found": "2026-12-22T11:33:50Z",
+   "importance": 2,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "f4e66df77a73",
@@ -15544,25 +15559,6 @@
    "ar_detail": true,
    "ar_title": "مستقبل الطب: هل يستطيع الذكاء الاصطناعي التنبؤ بالأمراض والوقاية منها؟",
    "ar_summary": "مقال من مايكروسوفت يناقش دور الذكاء الاصطناعي في التنبؤ بالأمراض والوقاية منها في مستقبل الطب.",
-   "ai": true
-  },
-  {
-   "id": "0e0fed824d81",
-   "company": "nvidia",
-   "kind": "blog",
-   "title": "NVIDIA Announces Upcoming Event for Financial Community",
-   "summary": "NVIDIA will present at the following event for the financial community",
-   "url": "https://nvidianews.nvidia.com/news/nvidia-announces-upcoming-event-for-financial-community-6929322",
-   "image": null,
-   "published": "2026-11-19T22:00:00Z",
-   "found": "2026-11-19T22:10:03Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "إنفيديا تعلن مشاركتها في مؤتمر UBS للتكنولوجيا والذكاء الاصطناعي",
-   "ar_summary": "أعلنت إنفيديا أنها ستقدم عرضاً أمام المجتمع المالي في مؤتمر UBS العالمي للتكنولوجيا والذكاء الاصطناعي في الأول من ديسمبر.",
    "ai": true
   }
  ]
