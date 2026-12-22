@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T19:58:58Z",
+ "updated": "2026-12-22T20:00:38Z",
  "categories": [
   {
    "key": "big",
@@ -414,10 +414,14 @@
    "image": "https://i1.ytimg.com/vi/LTjFyjJPhA0/hqdefault.jpg",
    "published": "2026-12-22T19:48:07Z",
    "found": "2026-12-22T19:58:58Z",
-   "importance": 2,
+   "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "Hebbia تصل إلى الإجابة نفسها بخطوات أقل بنحو 40% مع GPT-6.3 Astra",
+   "ar_summary": "تعرض OpenAI تجربة شركة Hebbia التي تختبر وكلاء ذكاء اصطناعي لمساعدة فرق الصفقات. وفي مهام التحليل المالي المختبَرة، وصل GPT-6.3 Astra إلى الإجابات نفسها بنحو خمس خطوات مقارنة بتسع لنماذج OpenAI السابقة.",
+   "ai": true
   },
   {
    "id": "1d9fa19a60a1",
@@ -429,10 +433,14 @@
    "image": "https://i4.ytimg.com/vi/3Zat8CbqKqw/hqdefault.jpg",
    "published": "2026-12-22T19:47:14Z",
    "found": "2026-12-22T19:58:58Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "ما الجديد في ChatGPT للخدمات المالية",
+   "ar_summary": "تستعرض OpenAI في فيديو الجيل التالي من ChatGPT للخدمات المالية المدعوم بنموذج GPT-6.3 Astra. ويقدّم استدلالًا ماليًا أقوى وبحثًا أدق وبيانات مالية أوسع.",
+   "ai": true
   },
   {
    "id": "5bc965fbf3e5",
@@ -444,10 +452,14 @@
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Thought_Leadership_Roundtable_O.max-600x600.format-webp.webp",
    "published": "2026-12-22T19:20:00Z",
    "found": "2026-12-22T19:31:41Z",
-   "importance": 2,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "كيف أعادت Google نماذج Gemini إلى الصدارة؟ مقابلة مع Melvin Johnson",
+   "ar_summary": "يتحدث Melvin Johnson، نائب الرئيس المسؤول عن مرحلة ما بعد التدريب في Gemini بـ Google DeepMind، عن بناء النماذج الأحدث مثل Gemini Neon وHelium. ويوضح كيف أعاد الفريق بناء بيانات البرمجة ووكلاء الذكاء الاصطناعي ومنظومة التقييم.",
+   "ai": true
   },
   {
    "id": "75f3e8c313dc",
@@ -725,10 +737,14 @@
    "image": "https://images.ctfassets.net/kftzwdyauwt9/7v0moGx7kByo8Yp7Huwmbm/37b1e951d2900a2f4ee865d0e97c2325/openai-safety-cases-update-social.png?w=1600&h=900&fit=fill",
    "published": "2026-12-22T12:00:00Z",
    "found": "2026-12-22T19:40:49Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "OpenAI تشرح كيف تستخدم «ملفات السلامة» قبل تشغيل أبحاثها",
+   "ar_summary": "تقول OpenAI إن كل مهمة بحثية تتضمن استدلالًا بالنماذج يجب أن يغطيها ملف سلامة معتمد قبل تشغيلها. وتُستخدم هذه الملفات أيضًا لتقرير بدء عمليات التدريب أو إيقافها مؤقتًا.",
+   "ai": true
   },
   {
    "id": "f4e66df77a73",
