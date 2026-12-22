@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T12:10:47Z",
+ "updated": "2026-12-22T12:21:31Z",
  "categories": [
   {
    "key": "big",
@@ -398,7 +398,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "Cohere: أربعة اتجاهات لمتابعة أثر وكلاء الذكاء الاصطناعي على العمل في 2027",
+   "ar_summary": "نشرت Cohere مقالاً يطرح أربعة اتجاهات ينبغي لصنّاع القرار متابعتها في 2027 لفهم أثر وكلاء الذكاء الاصطناعي على العمل وعلى قدرة الإنسان على الاختيار والتأثير.",
+   "ai": true
   },
   {
    "id": "39468250a312",
@@ -448,10 +452,14 @@
    "image": "https://assets.lovable.dev/content/news/covers/every-preview-runs-on-oj-tech-blog-2026-v2.png",
    "published": "2026-12-22T12:00:00Z",
    "found": "2026-12-22T12:10:47Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "Lovable تنقل جميع معاينات التطبيقات إلى خادم التطوير OJ المكتوب بلغة Rust",
+   "ar_summary": "أكملت Lovable الانتقال من Vite إلى OJ، وهو خادم تطوير مكتوب بلغة Rust، وأصبح يشغّل جميع معاينات التطبيقات على منصتها، كما تُبنى المنصة نفسها به.",
+   "ai": true
   },
   {
    "id": "f4e66df77a73",
