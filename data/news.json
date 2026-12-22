@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T16:10:49Z",
+ "updated": "2026-12-22T17:13:45Z",
  "categories": [
   {
    "key": "big",
@@ -556,6 +556,21 @@
    "ai": true
   },
   {
+   "id": "a09cd57067c4",
+   "company": "elevenlabs",
+   "kind": "blog",
+   "title": "What is code-switching? Transcribing mixed-language speech",
+   "summary": "Learn what code-switching is, its main types, and why it trips up speech recognition. See how Scribe transcribes mixed-language audio in batch and live.",
+   "url": "https://elevenlabs.io/blog/code-switching-for-mixed-language-speech",
+   "image": null,
+   "published": "2026-12-22T12:00:00Z",
+   "found": "2026-12-22T17:13:45Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
    "id": "f4e66df77a73",
    "company": "samsung",
    "kind": "blog",
@@ -611,6 +626,21 @@
    "ar_title": "مقال رأي من سامسونج: الثقة أساس رفيق الذكاء الاصطناعي الحقيقي",
    "ar_summary": "نشرت سامسونج مقال رأي يرى أن الذكاء الاصطناعي ينبغي أن يعمل بهدوء في الخلفية، وأن يبقى القرار الأخير بيد المستخدم. وتقول إنها ستوسّع الذكاء الاصطناعي الوكيل (Agentic AI) عبر أجهزتها، من التلفزيونات إلى الأجهزة المنزلية والمحمولة.",
    "ai": true
+  },
+  {
+   "id": "cf7b5c2aca3e",
+   "company": "lovable",
+   "kind": "blog",
+   "title": "How I built my pottery studio's booking system and website with Lovable | Lovable",
+   "summary": "Olivia runs Bumii, a pottery studio in Bali. Here's how she built her own pottery studio booking system and website with Lovable, with the prompts she'd share with other small businesses.",
+   "url": "https://lovable.dev/blog/pottery-studio-booking-system",
+   "image": "https://assets.lovable.dev/content/news/covers/pottery-studio-booking-system-bumii-cover.jpg",
+   "published": "2026-12-22T08:00:00Z",
+   "found": "2026-12-22T17:13:45Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "6c35cb37794d",
@@ -15528,44 +15558,6 @@
    "ar_detail": true,
    "ar_title": "اسأل ChatGPT عن بياناتك: ما الذي تغيّر وأي العملاء يحتاجون اهتماماً",
    "ar_summary": "فيديو من OpenAI يوضح كيفية استخدام ChatGPT لمقارنة المبيعات الفصلية وتصوير الشرائح واستكشاف طلبات العملاء، ثم تحويل النتائج إلى عرض من ثلاث شرائح.",
-   "ai": true
-  },
-  {
-   "id": "1b891055417b",
-   "company": "openai",
-   "kind": "video",
-   "title": "Connect Your Team’s Data to ChatGPT",
-   "summary": "Connect the data tools your team already uses to ChatGPT. This walkthrough is for workspace admins: enable the Data plugin, choose how teammates can install it, and explore the setup for a Snowflake connection. You’ll also see how to add a custom plugin or MCP server and why connecting your team’s messages, email, and files gives ChatGPT more context for its answers. Workspace setup and access:…",
-   "url": "https://www.youtube.com/watch?v=oJIuz3AFfEQ",
-   "image": "https://i4.ytimg.com/vi/oJIuz3AFfEQ/hqdefault.jpg",
-   "published": "2026-11-20T06:02:57Z",
-   "found": "2026-11-20T06:24:40Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "اربط بيانات فريقك بـ ChatGPT",
-   "ar_summary": "فيديو موجّه لمسؤولي مساحات العمل يشرح تفعيل إضافة Data، وإعداد الاتصال بـ Snowflake، وإضافة خوادم MCP مخصصة.",
-   "ai": true
-  },
-  {
-   "id": "da62636c1c52",
-   "company": "openai",
-   "kind": "video",
-   "title": "Meet the Data Agent in ChatGPT",
-   "summary": "Get started with the Data plugin in ChatGPT. Take a quick tour of how to ask questions about your data, create visualizations, build dashboards, and share reports with your team. See where to find Data in the plugin marketplace, how it works with your files and connected tools, and the skills available for tasks like checking data quality, defining KPIs, and business analysis. Explore the Data…",
-   "url": "https://www.youtube.com/watch?v=KrlfehIapEA",
-   "image": "https://i4.ytimg.com/vi/KrlfehIapEA/hqdefault.jpg",
-   "published": "2026-11-20T05:35:32Z",
-   "found": "2026-11-20T05:48:22Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "تعرّف على وكيل البيانات في ChatGPT",
-   "ar_summary": "جولة سريعة في إضافة Data داخل ChatGPT: طرح أسئلة عن البيانات وإنشاء الرسوم ولوحات المعلومات ومشاركة التقارير.",
    "ai": true
   }
  ]
