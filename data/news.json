@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T22:18:25Z",
+ "updated": "2026-12-22T23:04:32Z",
  "categories": [
   {
    "key": "big",
@@ -552,6 +552,24 @@
    "ar_detail": true,
    "ar_title": "المنتج الموسيقي Gabry Ponte يتحدث عن التقنية وقوة الريمكس وتعاونه مع Suno",
    "ar_summary": "نشرت Suno حواراً مع Gabry Ponte الذي يرى أن أفضل الأدوات، ومنها الذكاء الاصطناعي، توسّع ما يمكن للفنانين فعله. وقد أنتج المستخدمون قرابة 40 ألف ريمكس لأغنيته الأخيرة على المنصة.",
+   "ai": true
+  },
+  {
+   "id": "dc5e4a706da7",
+   "company": "xai",
+   "kind": "x",
+   "title": "Grok Bot is now in iMessage",
+   "summary": "Grok Bot is now in iMessage: users can text their Bot directly or have it join group chats with friends.",
+   "url": "https://x.com/bot/status/2135437161763844393",
+   "image": null,
+   "published": "2026-12-22T18:07:48Z",
+   "found": "2026-12-22T23:04:32Z",
+   "importance": 1,
+   "via": "claude",
+   "detail": true,
+   "ar_detail": true,
+   "ar_title": "Grok Bot يصل إلى iMessage ويشارك في المحادثات الجماعية",
+   "ar_summary": "أعلن الحساب الرسمي لـ Grok Bot أن المساعد أصبح متاحاً في iMessage. يمكن للمستخدم مراسلته مباشرة أو إضافته إلى محادثات جماعية مع أصدقائه.",
    "ai": true
   },
   {
@@ -15546,25 +15564,6 @@
    "ar_detail": true,
    "ar_title": "طريقة غير متوقعة لاستخدام ChatGPT: العثور على طبيب",
    "ar_summary": "تشارك ماغان تشين كيف تستخدم ChatGPT للعثور على أطباء ذوي تقييمات عالية بالقرب منها، كنصيحة لبدء الفحوصات السنوية.",
-   "ai": true
-  },
-  {
-   "id": "ba750ffcc2fd",
-   "company": "openai",
-   "kind": "video",
-   "title": "3 ChatGPT Tips to Save Money",
-   "summary": "ChatGPT can help you find ways to save, whether you’re shopping for a desk chair or wondering what you’re still paying for after a free trial ends. Learn three ways to save money with ChatGPT. Use a product screenshot to compare prices before you buy, spot subscriptions you no longer use, and build a monthly budget that leaves room for things you enjoy. Looking for a better deal? Try ChatGPT…",
-   "url": "https://www.youtube.com/watch?v=WGvsk0LIveU",
-   "image": "https://i4.ytimg.com/vi/WGvsk0LIveU/hqdefault.jpg",
-   "published": "2026-11-20T16:00:17Z",
-   "found": "2026-11-20T16:20:04Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "٣ نصائح لتوفير المال باستخدام ChatGPT",
-   "ar_summary": "فيديو من OpenAI يشرح ثلاث طرق لاستخدام ChatGPT في توفير المال، منها مقارنة الأسعار بلقطة شاشة للمنتج وكشف الاشتراكات غير المستخدمة وإعداد ميزانية شهرية.",
    "ai": true
   }
  ]
