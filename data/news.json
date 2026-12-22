@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T14:10:06Z",
+ "updated": "2026-12-22T14:39:36Z",
  "categories": [
   {
    "key": "big",
@@ -433,9 +433,13 @@
    "image": "https://lh3.googleusercontent.com/ZhM8IQLqznSEvNgPz5cIS2Y8XdnM8v8VvXVpNyuyVQPm0uEnw4t1nJL6CN2Z2lkL4lRbnvCu7PaHQ789CKLIU87IINwXApI9c25vTQCgracm9nPIrw=w528-h297-n-nu-rw-lo",
    "published": "2026-12-22T14:02:46Z",
    "found": "2026-12-22T14:10:06Z",
-   "importance": 0,
+   "importance": 1,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "Google DeepMind تضيف رقابة أمنية فورية على وكلاء الذكاء الاصطناعي",
+   "ar_summary": "كشفت Google DeepMind عن وكيل رقابة أمنية يفحص تصرفات وكلاء الذكاء الاصطناعي قبل تنفيذها، فيمرّر الإجراءات المعتادة ويتدخل عند الخطر. ويهدف إلى الحد من هجمات حقن الأوامر والأخطاء التي يصعب التراجع عنها.",
+   "ai": true
   },
   {
    "id": "3c5a7f975da6",
