@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T18:36:43Z",
+ "updated": "2026-12-22T19:13:02Z",
  "categories": [
   {
    "key": "big",
@@ -403,6 +403,36 @@
    "ar_title": "Cohere: أربعة اتجاهات لمتابعة أثر وكلاء الذكاء الاصطناعي على العمل في 2027",
    "ar_summary": "نشرت Cohere مقالاً يطرح أربعة اتجاهات ينبغي لصنّاع القرار متابعتها في 2027 لفهم أثر وكلاء الذكاء الاصطناعي على العمل وعلى قدرة الإنسان على الاختيار والتأثير.",
    "ai": true
+  },
+  {
+   "id": "75f3e8c313dc",
+   "company": "openai",
+   "kind": "video",
+   "title": "What happens when writing code gets easy?",
+   "summary": "Before ChatGPT launched, the founders of Qodo were already asking what would happen when AI wrote most of our software. Co-founder and CPO Dedy Kredo shares why they bet on code quality becoming one of the biggest challenges in software development.",
+   "url": "https://www.youtube.com/shorts/XBz1yGo2NH4",
+   "image": "https://i1.ytimg.com/vi/XBz1yGo2NH4/hqdefault.jpg",
+   "published": "2026-12-22T19:00:30Z",
+   "found": "2026-12-22T19:13:02Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
+   "id": "aeb6ccc70b9b",
+   "company": "openai",
+   "kind": "blog",
+   "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+   "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+   "url": "https://openai.com/index/chatgpt-financial-services-updates",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/7grEDs8TbEn0oohKk5BL6v/557f45a869cbd24edbaeea72e960d4c0/chatgpt-financial-services-updates-social.png?w=1600&h=900&fit=fill",
+   "published": "2026-12-22T19:00:00Z",
+   "found": "2026-12-22T19:13:02Z",
+   "importance": 2,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "7c87835c942f",
@@ -15528,44 +15558,6 @@
    "ar_detail": true,
    "ar_title": "كيف تصنع لعبة جماعية عبر الإنترنت في Manus دون برمجة",
    "ar_summary": "دليل من Manus لبناء لعبة سباق من ثلاث لفات يمكن للأصدقاء الانضمام إليها عبر الإنترنت دون كتابة كود، في سبع خطوات من الإعداد حتى النشر.",
-   "ai": true
-  },
-  {
-   "id": "7138170c7daf",
-   "company": "manus",
-   "kind": "blog",
-   "title": "How to Build a 3D Game for Beginners",
-   "summary": "Learn how to make a 3D game without coding. Plan your idea, pick a free 3D game maker, get 3D models, and publish a playable link, step by step.",
-   "url": "https://manus.im/blog/how-to-make-a-3d-game",
-   "image": "https://files.manuscdn.com/assets/dashboard/materials/2026/11/19/f04bea06fe31d1dab1ae52fa7148b5003a44b65f7dd14b07d808c730b18e373e.webp",
-   "published": "2026-11-20T09:36:57Z",
-   "found": "2026-11-20T09:36:57Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "كيف تبني لعبة ثلاثية الأبعاد للمبتدئين مع Manus",
-   "ar_summary": "دليل للمبتدئين لصنع لعبة ثلاثية الأبعاد دون برمجة: تخطيط الفكرة، اختيار أداة مجانية، الحصول على النماذج ثم نشر رابط قابل للعب.",
-   "ai": true
-  },
-  {
-   "id": "e9dc397177d8",
-   "company": "manus",
-   "kind": "blog",
-   "title": "11 Best AI Character Generators in 2026 (Free & Paid)",
-   "summary": "Find an AI character generator that fits your game. Compare 11 free and paid tools for 2026, with prices, reference features and prompts to try.",
-   "url": "https://manus.im/blog/best-ai-character-generators",
-   "image": "https://files.manuscdn.com/assets/dashboard/materials/2026/11/20/6116d6e59aa572ba5abfab7f008c81d3ed867fbaf755c98ca29ad74ddec9d746.webp",
-   "published": "2026-11-20T09:36:57Z",
-   "found": "2026-11-20T09:36:57Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "أفضل 11 مولّد شخصيات بالذكاء الاصطناعي في 2026",
-   "ar_summary": "مقارنة من Manus بين 11 أداة مجانية ومدفوعة لتوليد الشخصيات بالذكاء الاصطناعي، مع الأسعار وميزات المرجع وأمثلة للأوامر.",
    "ai": true
   }
  ]
