@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T19:13:02Z",
+ "updated": "2026-12-22T19:14:56Z",
  "categories": [
   {
    "key": "big",
@@ -417,7 +417,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "ماذا يحدث حين تصبح كتابة الشيفرة سهلة؟",
+   "ar_summary": "في مقطع قصير من OpenAI، يشرح Dedy Kredo، الشريك المؤسس في Qodo، لماذا راهنت الشركة على أن جودة الشيفرة ستصبح من أكبر تحديات تطوير البرمجيات.",
+   "ai": true
   },
   {
    "id": "aeb6ccc70b9b",
@@ -429,10 +433,14 @@
    "image": "https://images.ctfassets.net/kftzwdyauwt9/7grEDs8TbEn0oohKk5BL6v/557f45a869cbd24edbaeea72e960d4c0/chatgpt-financial-services-updates-social.png?w=1600&h=900&fit=fill",
    "published": "2026-12-22T19:00:00Z",
    "found": "2026-12-22T19:13:02Z",
-   "importance": 2,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "OpenAI تطوّر ChatGPT للخدمات المالية بنموذج GPT-6.3 Astra",
+   "ar_summary": "أعلنت OpenAI تحديثاً لخدمة ChatGPT للخدمات المالية يعتمد على GPT-6.3 Astra، مع استدلال مالي أقوى وبحث أدق وأداة لفرز الشركات وبيانات مالية موسعة. ويهدف التحديث إلى مساعدة المحترفين الماليين على تقييم فرص أكثر وبعمق أكبر.",
+   "ai": true
   },
   {
    "id": "7c87835c942f",
