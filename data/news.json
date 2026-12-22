@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T23:30:44Z",
+ "updated": "2026-12-22T23:50:48Z",
  "categories": [
   {
    "key": "big",
@@ -398,7 +398,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "Samsung تستعرض رحلة التلفزيون من الشاشة الذكية إلى شاشات AI",
+   "ar_summary": "نشرت Samsung رسماً معلوماتياً يوثّق تطور تلفزيوناتها من التلفزيون الذكي إلى تلفزيونات الذكاء الاصطناعي القادرة على محاورة المستخدم. وتمهّد بذلك للكشف عن فصلها التالي في حدث The First Look 2027.",
+   "ai": true
   },
   {
    "id": "b29e3cc7402c",
@@ -410,10 +414,14 @@
    "image": "https://storage.ghost.io/c/ad/34/ad34888f-5b63-4d5f-a358-18cf16489b83/content/images/2026/12/oct-blog-header-2.jpg",
    "published": "2026-12-22T23:21:46Z",
    "found": "2026-12-22T23:30:44Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "Character.AI: المنصة مستمرة وتغييرات قادمة تشمل إنهاء وصول من هم دون 18 عاماً",
+   "ar_summary": "أجابت Smirks وPangs عن أبرز أسئلة مجتمع Character.AI، وأكدتا أن المنصة لن تُغلق. وتشمل التغييرات القادمة سياسة للشخصيات التي تقدّم نفسها كمهنيين مرخّصين، والتحقق من العمر، وإنهاء وصول من هم دون 18 عاماً إلى التطبيق.",
+   "ai": true
   },
   {
    "id": "7a279fc38ba7",
