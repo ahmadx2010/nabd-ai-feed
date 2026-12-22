@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T17:13:45Z",
+ "updated": "2026-12-22T17:22:58Z",
  "categories": [
   {
    "key": "big",
@@ -422,6 +422,36 @@
    "ar_title": "المنتج الموسيقي Gabry Ponte يتحدث عن التقنية وقوة الريمكس وتعاونه مع Suno",
    "ar_summary": "نشرت Suno حواراً مع Gabry Ponte الذي يرى أن أفضل الأدوات، ومنها الذكاء الاصطناعي، توسّع ما يمكن للفنانين فعله. وقد أنتج المستخدمون قرابة 40 ألف ريمكس لأغنيته الأخيرة على المنصة.",
    "ai": true
+  },
+  {
+   "id": "3dc2e7220df5",
+   "company": "copilot",
+   "kind": "blog",
+   "title": "Secret scanning adds a detector for Confluent",
+   "summary": "This update expands secret scanning's detection coverage: The post Secret scanning adds a detector for Confluent appeared first on The GitHub Blog .",
+   "url": "https://blog.github.com/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent/",
+   "image": "https://blog.github.com/changelog-social/improvements.jpg",
+   "published": "2026-12-22T17:07:53Z",
+   "found": "2026-12-22T17:22:58Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
+   "id": "e02707005a81",
+   "company": "copilot",
+   "kind": "blog",
+   "title": "Public monitoring adds alerts for generic patterns",
+   "summary": "In your enterprise’s \"Public monitoring\" view, you can now see alerts for secrets that aren’t tied to a specific provider, such as private keys and database connection strings. The post Public monitoring adds alerts for generic patterns appeared first on The GitHub Blog .",
+   "url": "https://blog.github.com/changelog/2026-12-22-public-monitoring-adds-alerts-for-generic-patterns/",
+   "image": "https://blog.github.com/changelog-social/improvements.jpg",
+   "published": "2026-12-22T17:03:34Z",
+   "found": "2026-12-22T17:22:58Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "39468250a312",
@@ -15521,44 +15551,6 @@
    "ai": true,
    "fetched": true,
    "img_tried": true
-  },
-  {
-   "id": "b4606f809401",
-   "company": "openai",
-   "kind": "video",
-   "title": "Create and Share a Dashboard in ChatGPT",
-   "summary": "Turn your analysis into a dashboard your team can use. Building on the fictional Acme sales example, this walkthrough brings quarterly metrics and customer follow-ups into one view. See how to inspect the data behind a chart, edit its appearance, ask questions about the numbers, and refine the dashboard with annotations. The video also covers refreshes, matching your branding, and sharing through…",
-   "url": "https://www.youtube.com/watch?v=OSHSopaYjTw",
-   "image": "https://i4.ytimg.com/vi/OSHSopaYjTw/hqdefault.jpg",
-   "published": "2026-11-20T06:07:50Z",
-   "found": "2026-11-20T06:24:40Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "كيف تنشئ لوحة معلومات وتشاركها في ChatGPT",
-   "ar_summary": "فيديو تعليمي من OpenAI يشرح تحويل التحليل إلى لوحة معلومات يستخدمها الفريق، مع تعديل الرسوم وإضافة الملاحظات ومشاركتها عبر Sites.",
-   "ai": true
-  },
-  {
-   "id": "540cdc8b57cf",
-   "company": "openai",
-   "kind": "video",
-   "title": "Ask Questions About Your Data in ChatGPT",
-   "summary": "Prepare for a sales meeting by asking ChatGPT what changed in your data and which customers need attention. Using sample data from the fictional company Acme, this walkthrough compares quarterly sales, visualizes the segments behind the change, and explores customer orders alongside account notes. See how to ask follow-up questions, check which sources ChatGPT is using, and turn the findings into…",
-   "url": "https://www.youtube.com/watch?v=JEgTn37Sk50",
-   "image": "https://i3.ytimg.com/vi/JEgTn37Sk50/hqdefault.jpg",
-   "published": "2026-11-20T06:05:59Z",
-   "found": "2026-11-20T06:24:40Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "اسأل ChatGPT عن بياناتك: ما الذي تغيّر وأي العملاء يحتاجون اهتماماً",
-   "ar_summary": "فيديو من OpenAI يوضح كيفية استخدام ChatGPT لمقارنة المبيعات الفصلية وتصوير الشرائح واستكشاف طلبات العملاء، ثم تحويل النتائج إلى عرض من ثلاث شرائح.",
-   "ai": true
   }
  ]
 }

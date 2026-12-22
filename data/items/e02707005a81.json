@@ -1,0 +1,3 @@
+{
+ "body": "In your enterprise’s \"Public monitoring\" view, you can now see alerts for secrets that aren’t tied to a specific provider, such as private keys and database connection strings.\n\nIf you already use public monitoring, you may see more alerts even if there haven’t been any new leaks. These alerts can include secrets detected as far back as when you enabled public monitoring.\n\nPublic monitoring is available at no additional cost to GitHub Enterprise Cloud customers with GitHub Secret Protection or GitHub Advanced Security.\n\nLearn more about viewing and managing public monitoring alerts .\n\nThe post Public monitoring adds alerts for generic patterns appeared first on The GitHub Blog ."
+}
