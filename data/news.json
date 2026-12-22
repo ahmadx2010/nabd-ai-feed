@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T22:16:51Z",
+ "updated": "2026-12-22T22:18:25Z",
  "categories": [
   {
    "key": "big",
@@ -416,7 +416,11 @@
    "found": "2026-12-22T22:16:51Z",
    "importance": 0,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "LangChain تشرح كيفية بناء وكيل برمجة مشترك للشركة باستخدام LangSmith",
+   "ar_summary": "نشرت LangChain دليلاً لبناء وكيل برمجة يتشارك فيه الفريق كله ويعمل على مستودعات الشركة باستخدام LangSmith Managed Agents. يوضح الدليل كيفية ضبط الصلاحيات والموافقات البشرية وتتبع أفعال الوكيل.",
+   "ai": true
   },
   {
    "id": "67118c98804b",
