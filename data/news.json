@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T19:40:49Z",
+ "updated": "2026-12-22T19:58:58Z",
  "categories": [
   {
    "key": "big",
@@ -403,6 +403,36 @@
    "ar_title": "Cohere: أربعة اتجاهات لمتابعة أثر وكلاء الذكاء الاصطناعي على العمل في 2027",
    "ar_summary": "نشرت Cohere مقالاً يطرح أربعة اتجاهات ينبغي لصنّاع القرار متابعتها في 2027 لفهم أثر وكلاء الذكاء الاصطناعي على العمل وعلى قدرة الإنسان على الاختيار والتأثير.",
    "ai": true
+  },
+  {
+   "id": "7aadc31d67a4",
+   "company": "openai",
+   "kind": "video",
+   "title": "Hebbia gets the same answer in 40% fewer steps with GPT-6.3 Astra",
+   "summary": "Andoni Tsougarakis, Head of GTM Strategy at Hebbia, shares how his team tests AI agents that help deal teams work across financial filings, credit agreements, and data rooms. On the financial analysis tasks Hebbia tested, GPT-6.3 Astra reached the same answers in about five steps, compared with nine for earlier OpenAI models. Read the full story:…",
+   "url": "https://www.youtube.com/watch?v=LTjFyjJPhA0",
+   "image": "https://i1.ytimg.com/vi/LTjFyjJPhA0/hqdefault.jpg",
+   "published": "2026-12-22T19:48:07Z",
+   "found": "2026-12-22T19:58:58Z",
+   "importance": 2,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
+   "id": "1d9fa19a60a1",
+   "company": "openai",
+   "kind": "video",
+   "title": "What's new in ChatGPT for Financial Services",
+   "summary": "The next generation of ChatGPT for Financial Services is here, powered by GPT-6.3 Astra. With stronger financial reasoning, more precise search, and expanded financial data, investment teams can discover opportunities, understand what’s driving performance, and bring their analysis into Excel and PowerPoint. Learn more at https://openai.com/index/chatgpt-financial-services-updates/",
+   "url": "https://www.youtube.com/watch?v=3Zat8CbqKqw",
+   "image": "https://i4.ytimg.com/vi/3Zat8CbqKqw/hqdefault.jpg",
+   "published": "2026-12-22T19:47:14Z",
+   "found": "2026-12-22T19:58:58Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "5bc965fbf3e5",
@@ -15521,44 +15551,6 @@
    "ar_detail": true,
    "ar_title": "كيف تعالج مشكلات دقة تحويل النص إلى كلام",
    "ar_summary": "دليل من ElevenLabs لمعالجة مشكلات تحويل النص إلى كلام مثل أخطاء النطق والأداء الآلي وأخطاء واجهة البرمجة، مع نصائح عملية لكل حالة.",
-   "ai": true
-  },
-  {
-   "id": "e8758b64c9e8",
-   "company": "elevenlabs",
-   "kind": "blog",
-   "title": "How Fundación Televisa interviewed more than 1,000 entrepreneurs with voice AI",
-   "summary": "Fundación Televisa used ElevenAgents to interview more than 1,000 entrepreneurs for POSiBLE, Mexico’s largest entrepreneurship accelerator.",
-   "url": "https://elevenlabs.io/blog/fundacion-televisa-posible",
-   "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/5yo3m77h6p-44.webp",
-   "published": "2026-11-20T12:00:00Z",
-   "found": "2026-11-20T23:04:42Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "كيف أجرت مؤسسة Televisa أكثر من 1000 مقابلة مع رواد أعمال بالذكاء الاصطناعي الصوتي",
-   "ar_summary": "استخدمت مؤسسة Fundación Televisa منصة ElevenAgents لإجراء أكثر من ألف مقابلة مع رواد أعمال تقدموا إلى POSiBLE، أكبر مسرّعة أعمال في المكسيك.",
-   "ai": true
-  },
-  {
-   "id": "d4ff4fecb54e",
-   "company": "lovable",
-   "kind": "blog",
-   "title": "Your ideas are in store at Lovable’s App Studio, opening soon in Atlanta | Lovable",
-   "summary": "On December 2, Lovable App Studio opens for one day at Ponce City Market in Atlanta. Turn your idea into a working app with a Lovable expert, free and open to the public.",
-   "url": "https://lovable.dev/blog/lovable-app-studio-atlanta",
-   "image": "https://assets.lovable.dev/content/news/covers/lovable-app-studio-atlanta.jpg",
-   "published": "2026-11-20T11:00:00Z",
-   "found": "2026-11-20T11:17:53Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "Lovable تفتح «App Studio» في أتلانتا لمدة يوم واحد",
-   "ar_summary": "تفتح Lovable أول استوديو تطبيقات لها في مدينة أتلانتا الأمريكية في 2 ديسمبر ليوم واحد مجاناً وللعامة، ليحوّل الزوار أفكارهم إلى تطبيقات عاملة بمساعدة خبراء الشركة.",
    "ai": true
   }
  ]
