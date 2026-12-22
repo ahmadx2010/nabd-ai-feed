@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T04:04:52Z",
+ "updated": "2026-12-22T08:32:45Z",
  "categories": [
   {
    "key": "big",
@@ -440,6 +440,24 @@
    "ar_detail": true,
    "ar_title": "مقال رأي من سامسونج: الثقة أساس رفيق الذكاء الاصطناعي الحقيقي",
    "ar_summary": "نشرت سامسونج مقال رأي يرى أن الذكاء الاصطناعي ينبغي أن يعمل بهدوء في الخلفية، وأن يبقى القرار الأخير بيد المستخدم. وتقول إنها ستوسّع الذكاء الاصطناعي الوكيل (Agentic AI) عبر أجهزتها، من التلفزيونات إلى الأجهزة المنزلية والمحمولة.",
+   "ai": true
+  },
+  {
+   "id": "6c35cb37794d",
+   "company": "minimax",
+   "kind": "blog",
+   "title": "MiniMax Forms Strategic Partnerships with Four Leading EDA Companies to Advance AI-Powered Chip Design",
+   "summary": "MiniMax announced strategic partnerships with Empyrean, Primarius, Giga Design Automation and Xpeedic to advance AI-powered chip design.",
+   "url": "https://www.minimax.io/blog/eda-chip-design",
+   "image": null,
+   "published": "2026-12-22T00:00:00Z",
+   "found": "2026-12-22T08:32:45Z",
+   "importance": 1,
+   "via": "claude",
+   "detail": true,
+   "ar_detail": true,
+   "ar_title": "MiniMax تعقد شراكات مع أربع شركات EDA لتطوير تصميم الرقائق بالذكاء الاصطناعي",
+   "ar_summary": "أعلنت MiniMax شراكات استراتيجية مع أربع شركات لبرمجيات أتمتة التصميم الإلكتروني (EDA). وتهدف إلى دفع استخدام الذكاء الاصطناعي، ومنه نموذجها M4، في تصميم الرقائق.",
    "ai": true
   },
   {
@@ -15542,25 +15560,6 @@
    "ar_detail": true,
    "ar_title": "انقل سجل محادثاتك من تطبيقات الذكاء الاصطناعي الأخرى إلى Gemini",
    "ar_summary": "أعلنت Google عن إمكانية استيراد تفضيلاتك وسجل محادثاتك من مساعدات ذكاء اصطناعي أخرى إلى Gemini عبر ملف ZIP وملخص يُولَّد من الأداة السابقة، لتكمل محادثاتك دون البدء من الصفر.",
-   "ai": true
-  },
-  {
-   "id": "a3b183c1cf42",
-   "company": "google",
-   "kind": "blog",
-   "title": "A game you cannot win unless you have a quantum computer",
-   "summary": "Quantum",
-   "url": "https://research.google/blog/a-game-you-cannot-win-unless-you-have-a-quantum-computer/",
-   "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/QuantumContextuality1-MagicSquareGame.png",
-   "published": "2026-11-19T20:03:00Z",
-   "found": "2026-11-19T20:10:23Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "لعبة لا يمكن الفوز بها دون حاسوب كمّي: أبحاث Google Quantum AI",
-   "ar_summary": "فريق Google Quantum AI حوّل ظاهرة «السياقية الكمّية» إلى لعبة قابلة للقياس على معالج فائق التوصيل، وطبّقها على أنظمة بحجم يصل إلى 105 كيوبت.",
    "ai": true
   }
  ]
