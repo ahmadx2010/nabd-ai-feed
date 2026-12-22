@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T21:21:41Z",
+ "updated": "2026-12-22T21:32:30Z",
  "categories": [
   {
    "key": "big",
@@ -416,7 +416,11 @@
    "found": "2026-12-22T21:21:41Z",
    "importance": 0,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "إنشاء فيديوهات موسيقية حيّة باستخدام Skydive في ChatGPT",
+   "ar_summary": "تعرض OpenAI في فيديو جديد أداة عرض مرئي حي للموسيقى يمكن تعديلها لحظياً باستخدام Skydive في ChatGPT.",
+   "ai": true
   },
   {
    "id": "7aadc31d67a4",
