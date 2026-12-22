@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T23:19:29Z",
+ "updated": "2026-12-22T00:03:28Z",
  "categories": [
   {
    "key": "big",
@@ -999,6 +999,21 @@
    "ar_title": "Together AI تضيف دعماً أصلياً لـ SkyPilot في عناقيد GPU",
    "ar_summary": "أعلنت Together AI دعماً أصلياً لمنصة SkyPilot على Together GPU Clusters، بحيث تربط فرق الذكاء الاصطناعي العنقود بأمر واحد. وتستطيع بعدها تشغيل التدريب والاستدلال والخدمة عليه خلال دقائق.",
    "ai": true
+  },
+  {
+   "id": "02568edd5c6a",
+   "company": "anthropic",
+   "kind": "blog",
+   "title": "Piloting a speed limit on AI self-improvement",
+   "summary": "What we learned from holding a new frontier model back from capabilities research for 14 days.",
+   "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+   "image": "https://assets.claude.com/8071af690b0b53f9a4e61c0aedd036d206934608.jpg",
+   "published": "2026-12-21T00:00:00Z",
+   "found": "2026-12-22T00:03:28Z",
+   "importance": 1,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "e3a763f70263",
@@ -15539,25 +15554,6 @@
    "ar_detail": true,
    "ar_title": "أعمال فنانين من جلسات Google Flow وFlow Music",
    "ar_summary": "استعرضت جوجل مشاريع بصرية وأدوات صوتية أنشأها فنانون وموسيقيون خلال جلسات Google Flow الأخيرة، من أفلام رسوم متحركة قصيرة إلى إضافات موسيقية مخصصة.",
-   "ai": true
-  },
-  {
-   "id": "c7dfc2eda088",
-   "company": "copilot",
-   "kind": "blog",
-   "title": "The best things in open source are built together",
-   "summary": "Introducing Replica and the Open Source Accessibility Framework, new open source projects for collaboration and inclusion. The post The best things in open source are built together appeared first on The GitHub Blog .",
-   "url": "https://blog.github.com/open-source/maintainers/the-best-things-in-open-source-are-built-together/",
-   "image": "https://blog.github.com/wp-content/uploads/2026/11/67977d9dac0cf6bc4f8b12cd3a64c4867b87c2f1a9fffa39fc77255b7c0247c3-1920x1080-1.png",
-   "published": "2026-11-19T16:00:00Z",
-   "found": "2026-12-01T17:40:35Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "GitHub تطلق Replica وإطار إتاحة المصادر المفتوحة",
-   "ar_summary": "أعلنت GitHub مشروعين مفتوحي المصدر جديدين: Replica وهو أداة تصميم مفتوحة، وإطار Open Source Accessibility Framework لتعزيز الشمول والتعاون.",
    "ai": true
   }
  ]
