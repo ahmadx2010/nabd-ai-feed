@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T03:09:56Z",
+ "updated": "2026-12-22T03:57:37Z",
  "categories": [
   {
    "key": "big",
@@ -395,10 +395,14 @@
    "image": "https://img.global.news.samsung.com/global/wp-content/uploads/2026/12/21180756/Samsung-Digital-Appliances-CES-2027-The-First-Look-2027_Thumb932-728x410.jpg",
    "published": "2026-12-22T11:00:00Z",
    "found": "2026-12-22T03:09:56Z",
-   "importance": 2,
+   "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "سامسونج تمهّد للكشف عن الفصل التالي من Bespoke AI في CES 2027",
+   "ar_summary": "نشرت سامسونج فيديو تشويقياً للجيل القادم من أجهزتها المنزلية الذكية Bespoke AI، التي تقول إنها ستأخذ زمام المبادرة في إدارة المنزل. وسيُكشف عنه في 4 يناير في لاس فيغاس.",
+   "ai": true
   },
   {
    "id": "1a43ac549e80",
@@ -413,7 +417,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "LPDDR5X SOCAMM2 من سامسونج: ذاكرة موفرة للطاقة لخوادم الذكاء الاصطناعي",
+   "ar_summary": "تستعرض سامسونج وحدة الذاكرة LPDDR5X SOCAMM2 المكرَّمة ضمن جوائز الابتكار في CES 2027. تنقل الوحدة كفاءة ذاكرة الأجهزة المحمولة إلى خوادم الذكاء الاصطناعي بعرض نطاق يصل إلى 153.6 GB/s.",
+   "ai": true
   },
   {
    "id": "4a635915045f",
@@ -955,6 +963,24 @@
    "ai": true,
    "fetched": true,
    "img_tried": true
+  },
+  {
+   "id": "629de02dce00",
+   "company": "mistral",
+   "kind": "news",
+   "title": "Voxtral 3.1 audio model family in Public Preview",
+   "summary": "Four Voxtral 3.1 audio models for speech-to-text and text-to-speech are now available in Public Preview on the Mistral API and AI Studio.",
+   "url": "https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family",
+   "image": null,
+   "published": "2026-12-21T12:00:00Z",
+   "found": "2026-12-22T03:57:37Z",
+   "importance": 1,
+   "via": "claude",
+   "detail": true,
+   "ar_detail": true,
+   "ar_title": "Mistral تطلق عائلة النماذج الصوتية Voxtral 3.1",
+   "ar_summary": "أتاحت Mistral أربعة نماذج صوتية جديدة من Voxtral 3.1 في معاينة عامة، تشمل تحويل الكلام إلى نص وتحويل النص إلى كلام. وهي متاحة عبر Mistral API وAI Studio.",
+   "ai": true
   },
   {
    "id": "161319e6b534",
@@ -15533,25 +15559,6 @@
    "ar_detail": true,
    "ar_title": "لعبة لا يمكن الفوز بها دون حاسوب كمّي: أبحاث Google Quantum AI",
    "ar_summary": "فريق Google Quantum AI حوّل ظاهرة «السياقية الكمّية» إلى لعبة قابلة للقياس على معالج فائق التوصيل، وطبّقها على أنظمة بحجم يصل إلى 105 كيوبت.",
-   "ai": true
-  },
-  {
-   "id": "fe6303fbf7c4",
-   "company": "nvidia",
-   "kind": "blog",
-   "title": "NVIDIA and Microsoft Expand Accelerated Computing From Azure to Windows PCs",
-   "summary": "NVIDIA and Microsoft are extending their full-stack collaboration to help organizations build, customize and deploy intelligent applications — from next-generation infrastructure on Azure to industrial systems and Windows PCs. At Microsoft Ignite, the companies are expanding access to Azure virtual machines powered by NVIDIA Vera Rubin NVL72 systems, as well as adding customer availability to […]",
-   "url": "https://blogs.nvidia.com/blog/microsoft-ignite-accelerated-computing-azure-windows-pcs/",
-   "image": "https://blogs.nvidia.com/wp-content/uploads/2026/11/nvidia-microsoft.png",
-   "published": "2026-11-19T20:00:15Z",
-   "found": "2026-11-19T20:19:30Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "NVIDIA وMicrosoft توسّعان الحوسبة المتسارعة من Azure إلى حواسيب Windows",
-   "ar_summary": "في مؤتمر Microsoft Ignite أعلنت الشركتان توسيع إتاحة أجهزة Azure الافتراضية المعتمدة على أنظمة NVIDIA Vera Rubin NVL72، إضافة إلى نماذج NVIDIA المفتوحة عبر Microsoft Foundry وخيارات جديدة للذكاء الاصطناعي على الحافة.",
    "ai": true
   }
  ]
