@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T19:31:41Z",
+ "updated": "2026-12-22T19:40:49Z",
  "categories": [
   {
    "key": "big",
@@ -684,6 +684,21 @@
    "ar_title": "ElevenLabs تشرح تحدّي التبديل اللغوي في تحويل الكلام إلى نص",
    "ar_summary": "مقال من ElevenLabs يشرح ظاهرة التنقل بين اللغات في الحديث الواحد، وسبب صعوبتها على أنظمة التعرف على الكلام، وكيف يتعامل معها نموذج Scribe في التسجيلات والبث المباشر.",
    "ai": true
+  },
+  {
+   "id": "c0efd3bb69fc",
+   "company": "openai",
+   "kind": "blog",
+   "title": "An update on OpenAI’s approach to safety cases",
+   "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+   "url": "https://openai.com/index/openai-safety-cases-update",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/7v0moGx7kByo8Yp7Huwmbm/37b1e951d2900a2f4ee865d0e97c2325/openai-safety-cases-update-social.png?w=1600&h=900&fit=fill",
+   "published": "2026-12-22T12:00:00Z",
+   "found": "2026-12-22T19:40:49Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "f4e66df77a73",
@@ -15544,24 +15559,6 @@
    "ar_detail": true,
    "ar_title": "Lovable تفتح «App Studio» في أتلانتا لمدة يوم واحد",
    "ar_summary": "تفتح Lovable أول استوديو تطبيقات لها في مدينة أتلانتا الأمريكية في 2 ديسمبر ليوم واحد مجاناً وللعامة، ليحوّل الزوار أفكارهم إلى تطبيقات عاملة بمساعدة خبراء الشركة.",
-   "ai": true
-  },
-  {
-   "id": "3ea993db7e3c",
-   "company": "openai",
-   "kind": "blog",
-   "title": "Combatting adversarial distillation",
-   "summary": "OpenAI’s layered approach to adversarial distillation combines model training, safeguards, detection, and enforcement to protect against capability extraction.",
-   "url": "https://openai.com/index/combatting-adversarial-distillation",
-   "image": null,
-   "published": "2026-11-20T10:00:00Z",
-   "found": "2026-11-20T19:42:44Z",
-   "importance": 1,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "OpenAI تكافح «التقطير العدائي» لحماية قدرات نماذجها",
-   "ar_summary": "تعرض OpenAI نهجاً متعدد الطبقات لمواجهة التقطير العدائي، يجمع بين تدريب النماذج وإجراءات الحماية وأنظمة الكشف والإنفاذ. الهدف منع استخراج قدرات النماذج المتقدمة بطرق غير مصرح بها.",
    "ai": true
   }
  ]
