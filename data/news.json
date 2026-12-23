@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T18:19:22Z",
+ "updated": "2026-12-23T18:37:31Z",
  "categories": [
   {
    "key": "big",
@@ -385,6 +385,35 @@
   }
  },
  "items": [
+  {
+   "id": "975640df4b3d",
+   "company": "langchain",
+   "kind": "blog",
+   "title": "Everything You Need To Take An Agent To Production",
+   "summary": "",
+   "url": "https://blog.langchain.com/blog/everything-you-need-to-take-an-agent-to-production",
+   "image": null,
+   "published": "2026-12-23T18:37:31Z",
+   "found": "2026-12-23T18:37:31Z",
+   "importance": 0,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
+   "id": "87c7c9e58766",
+   "company": "elevenlabs",
+   "kind": "blog",
+   "title": "How to transcribe long audio and video files with an API",
+   "summary": "File limits, async jobs, webhooks and batching: how to transcribe long audio files and video clips with a speech to text API. Options for very large files.",
+   "url": "https://elevenlabs.io/blog/transcribe-long-audio-video-files",
+   "image": null,
+   "published": "2026-12-23T18:30:00Z",
+   "found": "2026-12-23T18:37:31Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
   {
    "id": "8b5e49cb90e1",
    "company": "replit",
@@ -15536,44 +15565,6 @@
    "ar_detail": true,
    "ar_title": "كيف تستخدم Franklin Templeton الذكاء الاصطناعي في أبحاث الاستثمار",
    "ar_summary": "تشرح كاترينا دودلي من Franklin Templeton كيف تساعد OpenAI الشركة على ربط بيانات الامتثال والمخاطر والتداول وتحويلها إلى رؤى لمديري المحافظ. يمنح ذلك المحللين وقتاً أكبر للتواصل مع الشركات الخاصة وتطوير أفكار استثمارية جديدة.",
-   "ai": true
-  },
-  {
-   "id": "be9c8fb91e88",
-   "company": "nvidia",
-   "kind": "blog",
-   "title": "NVIDIA Board Reinstates Jensen Huang as President, CEO and Board Director",
-   "summary": "NVIDIA (NASDAQ: NVDA) today announced that effective immediately, Jensen Huang has been reinstated as President and Chief Executive Officer and as a member of the Board.",
-   "url": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director",
-   "image": null,
-   "published": "2026-11-23T13:55:00Z",
-   "found": "2026-11-23T14:08:39Z",
-   "importance": 2,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "مجلس إدارة NVIDIA يعيد جنسن هوانغ رئيساً ومديراً تنفيذياً وعضواً في المجلس",
-   "ar_summary": "أعلنت NVIDIA إعادة جنسن هوانغ فوراً إلى منصبي الرئيس والمدير التنفيذي وعضوية مجلس الإدارة. جاء القرار بالإجماع بعد مناقشات ومدخلات من مستويات عليا في الحكومة الأمريكية.",
-   "ai": true
-  },
-  {
-   "id": "0dd0b35c7b54",
-   "company": "elevenlabs",
-   "kind": "blog",
-   "title": "ElevenMusic vs. music in ElevenCreative: which do I need?",
-   "summary": "Compare ElevenMusic and ElevenCreative music generation. See what each does, how pricing differs, and which fits your song or project.",
-   "url": "https://elevenlabs.io/blog/elevenmusic-vs-elevencreative",
-   "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/ElevenMusic_1920.webp",
-   "published": "2026-11-23T12:00:00Z",
-   "found": "2026-11-23T17:58:56Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "ElevenMusic مقابل الموسيقى في ElevenCreative: أيهما تحتاج؟",
-   "ar_summary": "توضح ElevenLabs الفرق بين تطبيق ElevenMusic الموجّه للمستهلكين ولإنشاء الأغاني، وأداة الموسيقى في منصة ElevenCreative الموجّهة للمبدعين والشركات، من حيث الاستخدام والتسعير.",
    "ai": true
   }
  ]
