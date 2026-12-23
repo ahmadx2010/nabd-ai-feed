@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T03:01:59Z",
+ "updated": "2026-12-23T03:40:20Z",
  "categories": [
   {
    "key": "big",
@@ -421,6 +421,24 @@
    "ar_detail": true,
    "ar_title": "Samsung تستعرض رحلة التلفزيون من الشاشة الذكية إلى شاشات AI",
    "ar_summary": "نشرت Samsung رسماً معلوماتياً يوثّق تطور تلفزيوناتها من التلفزيون الذكي إلى تلفزيونات الذكاء الاصطناعي القادرة على محاورة المستخدم. وتمهّد بذلك للكشف عن فصلها التالي في حدث The First Look 2027.",
+   "ai": true
+  },
+  {
+   "id": "c5e78067fca8",
+   "company": "google",
+   "kind": "blog",
+   "title": "How we're partnering with Japan's creative community to build AI responsibly",
+   "summary": "Google reviews its 2026 work with Japanese creators in TV, art, academia and gaming to explore generative AI responsibly.",
+   "url": "https://blog.google/company-news/inside-google/around-the-globe/google-asia/japan-creative-community-ai-responsible-2026/",
+   "image": null,
+   "published": "2026-12-23T02:00:00Z",
+   "found": "2026-12-23T03:40:20Z",
+   "importance": 0,
+   "via": "claude",
+   "detail": true,
+   "ar_detail": true,
+   "ar_title": "Google تستعرض تعاونها مع المبدعين في اليابان لتطوير الذكاء الاصطناعي بمسؤولية",
+   "ar_summary": "استعرضت Google شراكاتها خلال 2026 مع مبدعين يابانيين في التلفزيون والفن والتعليم والألعاب لاستكشاف الذكاء الاصطناعي التوليدي، مع التأكيد على التطوير المسؤول واحترام المبدعين.",
    "ai": true
   },
   {
@@ -15548,25 +15566,6 @@
    "ar_detail": true,
    "ar_title": "كيف تطوّر Google Duplex ليتصل بالأنشطة التجارية نيابةً عنك في Gemini",
    "ar_summary": "تستعرض Google رحلة تطور Duplex منذ 2018 حتى أصبح يعمل ضمن «المهام» في تطبيق Gemini، حيث يتصل بالمتاجر والمطاعم لإنجاز أمور واقعية نيابةً عن المستخدم.",
-   "ai": true
-  },
-  {
-   "id": "774b05fa8bf3",
-   "company": "openai",
-   "kind": "video",
-   "title": "How to claim your business in ChatGPT with Shopify",
-   "summary": "Claim your business in ChatGPT by connecting your Shopify store. This demo shows how to start in Business Hub or the Shopify App Store, then connect your store directly to ChatGPT. After that, you can manage your business information to shape how you show up in ChatGPT. Claim your business in Business Hub https://chatgpt.com/business-hub Connect through the Shopify App Store…",
-   "url": "https://www.youtube.com/watch?v=mX7wHNnsghs",
-   "image": "https://i2.ytimg.com/vi/mX7wHNnsghs/hqdefault.jpg",
-   "published": "2026-11-20T20:48:27Z",
-   "found": "2026-11-20T21:05:36Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "كيف تطالب بملكية نشاطك التجاري في ChatGPT عبر Shopify",
-   "ar_summary": "فيديو توضيحي من OpenAI يشرح كيفية ربط متجر Shopify بـ ChatGPT والمطالبة بملكية النشاط التجاري، لإدارة معلوماته والتحكم في طريقة ظهوره داخل ChatGPT.",
    "ai": true
   }
  ]
