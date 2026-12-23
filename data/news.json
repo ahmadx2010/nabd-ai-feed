@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T09:01:43Z",
+ "updated": "2026-12-23T09:08:59Z",
  "categories": [
   {
    "key": "big",
@@ -924,7 +924,7 @@
    "title": "OSS Scanner: Early results and updates",
    "summary": "Anthropic reports early results of OSS Scanner, its free opt-in vulnerability scanner for open-source projects: 594 projects enrolled and 21,337 scanner-reported issues patched.",
    "url": "https://www.anthropic.com/research/oss-scanner-dec-2026",
-   "image": null,
+   "image": "https://assets.claude.com/c5b018f5421023150e06f4540c948dd349da0e8f.jpg",
    "published": "2026-12-22T12:00:00Z",
    "found": "2026-12-23T09:01:43Z",
    "importance": 1,
@@ -933,7 +933,9 @@
    "ar_detail": true,
    "ar_title": "Anthropic تعرض النتائج الأولى لأداة OSS Scanner لفحص ثغرات المشاريع مفتوحة المصدر",
    "ar_summary": "نشرت Anthropic نتائج أولية لأداة OSS Scanner المجانية لاكتشاف الثغرات في المشاريع مفتوحة المصدر، إذ انضم إليها 594 مشروعاً وأصلح القائمون عليها 21,337 مشكلة أبلغت عنها الأداة.",
-   "ai": true
+   "ai": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "cb6abc3bd12f",
@@ -942,7 +944,7 @@
    "title": "ChatGPT release notes: Your dot can follow along in meetings",
    "summary": "With everyone's permission, a ChatGPT dot can now transcribe meetings through the computer's audio and produce notes and action items, rolling out to Business and Enterprise users on macOS.",
    "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
-   "image": null,
+   "image": "/og-image.png",
    "published": "2026-12-22T12:00:00Z",
    "found": "2026-12-23T09:01:43Z",
    "importance": 1,
@@ -951,7 +953,9 @@
    "ar_detail": true,
    "ar_title": "ميزة جديدة في ChatGPT: مساعد dot يتابع اجتماعاتك ويدوّن المهام",
    "ar_summary": "أصبح بإمكان dot في ChatGPT متابعة الاجتماعات بموافقة جميع المشاركين وتفريغها نصياً، ثم تقديم ملاحظات وقائمة بالمهام المطلوبة. الميزة تصل تدريجياً لمستخدمي Business وEnterprise على macOS.",
-   "ai": true
+   "ai": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "f4e66df77a73",
