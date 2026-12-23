@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T15:25:04Z",
+ "updated": "2026-12-23T15:54:45Z",
  "categories": [
   {
    "key": "big",
@@ -414,10 +414,14 @@
    "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/NMR1_Banner.gif",
    "published": "2026-12-23T15:21:10Z",
    "found": "2026-12-23T15:25:04Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "Google Research تقدّم نظام AI يحوّل أطياف NMR الخام إلى بنى جزيئية دقيقة",
+   "ar_summary": "قدّمت Google Research نظام ذكاء اصطناعي يوجّهه العلماء لاستنتاج البنية الجزيئية من بيانات الرنين المغناطيسي النووي (NMR) الخام. يهم ذلك مجالات مثل تطوير الأدوية والتخليق الكيميائي وعلوم المواد.",
+   "ai": true
   },
   {
    "id": "f01b73e9788c",
