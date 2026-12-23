@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T03:48:23Z",
+ "updated": "2026-12-23T09:01:43Z",
  "categories": [
   {
    "key": "big",
@@ -916,6 +916,42 @@
    "ai": true,
    "fetched": true,
    "img_tried": true
+  },
+  {
+   "id": "2bed31aabf7a",
+   "company": "anthropic",
+   "kind": "blog",
+   "title": "OSS Scanner: Early results and updates",
+   "summary": "Anthropic reports early results of OSS Scanner, its free opt-in vulnerability scanner for open-source projects: 594 projects enrolled and 21,337 scanner-reported issues patched.",
+   "url": "https://www.anthropic.com/research/oss-scanner-dec-2026",
+   "image": null,
+   "published": "2026-12-22T12:00:00Z",
+   "found": "2026-12-23T09:01:43Z",
+   "importance": 1,
+   "via": "claude",
+   "detail": true,
+   "ar_detail": true,
+   "ar_title": "Anthropic تعرض النتائج الأولى لأداة OSS Scanner لفحص ثغرات المشاريع مفتوحة المصدر",
+   "ar_summary": "نشرت Anthropic نتائج أولية لأداة OSS Scanner المجانية لاكتشاف الثغرات في المشاريع مفتوحة المصدر، إذ انضم إليها 594 مشروعاً وأصلح القائمون عليها 21,337 مشكلة أبلغت عنها الأداة.",
+   "ai": true
+  },
+  {
+   "id": "cb6abc3bd12f",
+   "company": "openai",
+   "kind": "news",
+   "title": "ChatGPT release notes: Your dot can follow along in meetings",
+   "summary": "With everyone's permission, a ChatGPT dot can now transcribe meetings through the computer's audio and produce notes and action items, rolling out to Business and Enterprise users on macOS.",
+   "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+   "image": null,
+   "published": "2026-12-22T12:00:00Z",
+   "found": "2026-12-23T09:01:43Z",
+   "importance": 1,
+   "via": "claude",
+   "detail": true,
+   "ar_detail": true,
+   "ar_title": "ميزة جديدة في ChatGPT: مساعد dot يتابع اجتماعاتك ويدوّن المهام",
+   "ar_summary": "أصبح بإمكان dot في ChatGPT متابعة الاجتماعات بموافقة جميع المشاركين وتفريغها نصياً، ثم تقديم ملاحظات وقائمة بالمهام المطلوبة. الميزة تصل تدريجياً لمستخدمي Business وEnterprise على macOS.",
+   "ai": true
   },
   {
    "id": "f4e66df77a73",
@@ -15531,43 +15567,6 @@
    "ar_detail": true,
    "ar_title": "Together AI تُبلغ عملاءها بحادث أمني: تسرّب عيّنات من الطلبات في يونيو ويوليو 2026",
    "ar_summary": "أعلنت Together AI عن حادث أمني تضمّن تحميل جهة غير مصرّح لها عيّنات من الطلبات المرسلة إلى خدمة الاستدلال دون خادم (serverless) خلال يونيو ويوليو 2026، بعد انكشاف بيانات اعتماد في مستودع عام.",
-   "ai": true
-  },
-  {
-   "id": "57d71cfca45f",
-   "company": "microsoft",
-   "kind": "blog",
-   "title": "4 cybersecurity steps every organization should take in the age of AI",
-   "summary": "The post 4 cybersecurity steps every organization should take in the age of AI appeared first on Source .",
-   "url": "https://news.microsoft.com/source/2026/11/20/4-cybersecurity-steps-every-organization-should-take-in-the-age-of-ai/",
-   "image": null,
-   "published": "2026-11-20T23:57:00Z",
-   "found": "2026-11-23T19:12:26Z",
-   "importance": 0,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "٤ خطوات للأمن السيبراني يجب أن تتخذها كل مؤسسة في عصر الذكاء الاصطناعي",
-   "ar_summary": "مقال من Microsoft يعرض أربع خطوات أساسية تساعد المؤسسات على تعزيز أمنها السيبراني في ظل انتشار الذكاء الاصطناعي.",
-   "ai": true
-  },
-  {
-   "id": "064d8fb5049e",
-   "company": "gemini",
-   "kind": "blog",
-   "title": "How Google Duplex evolved to also call businesses for you in Gemini",
-   "summary": "Generative AI",
-   "url": "https://research.google/blog/how-google-duplex-evolved-to-also-call-businesses-for-you-in-gemini/",
-   "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/Duplex1-TasksInGeminiHero.png",
-   "published": "2026-11-20T23:30:30Z",
-   "found": "2026-11-20T23:32:16Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "كيف تطوّر Google Duplex ليتصل بالأنشطة التجارية نيابةً عنك في Gemini",
-   "ar_summary": "تستعرض Google رحلة تطور Duplex منذ 2018 حتى أصبح يعمل ضمن «المهام» في تطبيق Gemini، حيث يتصل بالمتاجر والمطاعم لإنجاز أمور واقعية نيابةً عن المستخدم.",
    "ai": true
   }
  ]
