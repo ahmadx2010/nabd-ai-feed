@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T18:46:37Z",
+ "updated": "2026-12-23T18:57:29Z",
  "categories": [
   {
    "key": "big",
@@ -397,7 +397,11 @@
    "found": "2026-12-23T18:37:31Z",
    "importance": 0,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "LangChain: كل ما تحتاجه لنقل وكيل الذكاء الاصطناعي إلى بيئة الإنتاج",
+   "ar_summary": "نشرت LangChain دليلاً يوضح أن بناء وكيل ذكاء اصطناعي صار سهلاً، لكن تشغيله بموثوقية لمستخدمين حقيقيين هو التحدي. ويقدّم قائمة أسئلة ينبغي حسمها قبل البناء.",
+   "ai": true
   },
   {
    "id": "a9eac28fbfb8",
@@ -412,7 +416,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "GitHub توسّع فحص الأسرار بكواشف جديدة لـ CrowdStrike وGoDaddy",
+   "ar_summary": "أضافت GitHub إلى خدمة فحص الأسرار كواشف لمعرّفات ورموز CrowdStrike ورموز GoDaddy، ووسّعت الحماية التلقائية عند الدفع لتشمل أنواعاً أخرى من الأسرار.",
+   "ai": true
   },
   {
    "id": "87c7c9e58766",
@@ -427,7 +435,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "ElevenLabs تشرح كيفية تفريغ الملفات الصوتية والمرئية الطويلة عبر API",
+   "ar_summary": "نشرت ElevenLabs دليلاً عملياً لتحويل التسجيلات الطويلة إلى نص باستخدام Scribe v3، مع المعالجة غير المتزامنة وإشعارات webhook والمعالجة على دفعات.",
+   "ai": true
   },
   {
    "id": "8b5e49cb90e1",
