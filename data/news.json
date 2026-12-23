@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T23:33:14Z",
+ "updated": "2026-12-23T23:40:36Z",
  "categories": [
   {
    "key": "big",
@@ -561,7 +561,7 @@
    "title": "Tools for building a golden library for all of mathematics",
    "summary": "Guest author David Jordan describes working with Anthropic engineers to formalize quantum topology in Lean, and the four-part toolkit built to check that definitions stay faithful to their sources.",
    "url": "https://www.anthropic.com/research/tools-for-a-golden-library",
-   "image": null,
+   "image": "https://assets.claude.com/6f1fe9e147a704ba9678586955c90b04af7c297e.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop",
    "published": "2026-12-23T12:00:00Z",
    "found": "2026-12-23T23:33:14Z",
    "importance": 1,
@@ -570,7 +570,9 @@
    "ar_detail": true,
    "ar_title": "Anthropic تعرض أدوات لبناء «مكتبة ذهبية» للرياضيات بلغة Lean",
    "ar_summary": "نشرت Anthropic مقالاً لعالم الرياضيات David Jordan عن تحويل أحدث ما في الطوبولوجيا الكمومية إلى صيغة قابلة للتحقق الآلي بلغة Lean. ويقدم أدوات للتأكد من أن التعريفات التي يكتبها الذكاء الاصطناعي تطابق مصادرها.",
-   "ai": true
+   "ai": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "8d83c6f157ba",
