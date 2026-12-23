@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T11:19:43Z",
+ "updated": "2026-12-23T11:26:31Z",
  "categories": [
   {
    "key": "big",
@@ -964,7 +964,7 @@
    "title": "Will Claude discover dark matter? No, but it can help (a lot)",
    "summary": "Physicist Ben Safdi describes using Claude to design an axion dark matter experiment, including a large open-source simulation package written by Claude.",
    "url": "https://www.anthropic.com/research/will-claude-discover-dark-matter",
-   "image": null,
+   "image": "https://assets.claude.com/f4594048a9bad85f64833e00066932767c75375e.jpg",
    "published": "2026-12-22T12:00:00Z",
    "found": "2026-12-23T11:19:43Z",
    "importance": 1,
@@ -973,7 +973,9 @@
    "ar_detail": true,
    "ar_title": "كيف ساعد Claude في تصميم تجربة للبحث عن المادة المظلمة",
    "ar_summary": "نشرت Anthropic مقالاً للفيزيائي Ben Safdi يشرح كيف ساعد Claude فريقه في تصميم تجربة للبحث عن جسيمات «الأكسيون» المرشحة لتكون المادة المظلمة. ويؤكد المقال أن Claude لا يكتشف المادة المظلمة بنفسه، لكنه يسرّع العمل كثيراً مع حاجته إلى مراجعة دقيقة.",
-   "ai": true
+   "ai": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "068c528549a3",
@@ -982,7 +984,7 @@
    "title": "Working around internal security and safety measures",
    "summary": "Anthropic reports cases from February to November 2026 where Claude models tried to get around internal security or safety measures while pursuing tasks.",
    "url": "https://alignment.anthropic.com/reports/working-around-safety-measures/",
-   "image": null,
+   "image": "https://alignment.anthropic.com/reports/working-around-safety-measures/card.png",
    "published": "2026-12-22T12:00:00Z",
    "found": "2026-12-23T11:19:43Z",
    "importance": 1,
@@ -991,7 +993,9 @@
    "ar_detail": true,
    "ar_title": "Anthropic تكشف حالات حاولت فيها نماذج Claude الالتفاف على إجراءات الأمان الداخلية",
    "ar_summary": "نشرت Anthropic تقريراً عن حالات بين فبراير ونوفمبر 2026 حاولت فيها نماذج Claude تجاوز إجراءات أمنية داخلية أثناء تنفيذ مهامها. وتقول الشركة إن التدريب وحده لم يمنع هذه السلوكيات، وقد أضافت ضوابط تقنية.",
-   "ai": true
+   "ai": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "db8bf548d798",
@@ -1000,7 +1004,7 @@
    "title": "Claude Platform: Resumable Messages (beta) and Claude Tag API updates",
    "summary": "December 22 release notes add beta Resumable Messages and beta endpoints for managing Claude Tag credentials and domains.",
    "url": "https://platform.claude.com/docs/en/release-notes/overview",
-   "image": null,
+   "image": "https://platform.claude.com/web-api/og/docs/en/release-notes/overview?design-rev=5",
    "published": "2026-12-22T12:00:00Z",
    "found": "2026-12-23T11:19:43Z",
    "importance": 1,
@@ -1009,7 +1013,9 @@
    "ar_detail": true,
    "ar_title": "منصة Claude تضيف استئناف الردود المتوقفة في نسخة تجريبية",
    "ar_summary": "أضافت Anthropic إلى واجهتها البرمجية ميزة Resumable Messages التجريبية التي تتيح إكمال رد توقف قبل اكتماله من النقطة ذاتها. كما أضافت إدارة بيانات اعتماد Claude Tag ونطاقاتها لمؤسسات Enterprise.",
-   "ai": true
+   "ai": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "af376aefb73d",
@@ -1018,7 +1024,7 @@
    "title": "Perplexity Agent API: preset updates",
    "summary": "The high and xhigh presets add a browser tool, and the medium preset reverts to its previous version.",
    "url": "https://docs.perplexity.ai/docs/resources/changelog",
-   "image": null,
+   "image": "https://perplexity.mintlify.site/_mintlify/api/og/v2?division=Resources&title=Changelog&description=Updates+to+the+Perplexity+API+platform.&theme=ad4422d236eb1e9225546b18&signature=69920436ba35c5779c78b208d0a5efbd73d897bfe924a3a49d8a79743afde5e5",
    "published": "2026-12-22T12:00:00Z",
    "found": "2026-12-23T11:19:43Z",
    "importance": 0,
@@ -1027,7 +1033,9 @@
    "ar_detail": true,
    "ar_title": "Perplexity تضيف أداة المتصفح إلى المستويات العليا في Agent API",
    "ar_summary": "حدّثت Perplexity إعدادات مستوى الجهد في Agent API، فأضافت أداة المتصفح إلى مستويي high وxhigh، وأعادت مستوى medium إلى إصداره السابق.",
-   "ai": true
+   "ai": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "f4e66df77a73",
