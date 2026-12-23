@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T14:22:47Z",
+ "updated": "2026-12-23T15:25:04Z",
  "categories": [
   {
    "key": "big",
@@ -403,6 +403,21 @@
    "ar_title": "Replit: استعادة أفضلية المدافعين في الأمن السيبراني بمحاكاة يقودها وكلاء الذكاء الاصطناعي",
    "ar_summary": "ترى Replit في مقال على مدونتها أن كلفة اكتشاف الثغرات وإصلاحها بدأت تتحسن أسرع من كلفة استغلالها. وتقترح تدريبات دفاعية مستمرة يقودها وكلاء الذكاء الاصطناعي على نسخ رقمية من أنظمة المؤسسات، خصوصًا لحماية البنية التحتية العامة.",
    "ai": true
+  },
+  {
+   "id": "e9e50463739e",
+   "company": "google",
+   "kind": "blog",
+   "title": "Transforming raw NMR spectra into precise molecular structures",
+   "summary": "General Science",
+   "url": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/",
+   "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/NMR1_Banner.gif",
+   "published": "2026-12-23T15:21:10Z",
+   "found": "2026-12-23T15:25:04Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "f01b73e9788c",
@@ -15556,25 +15571,6 @@
    "ai": true,
    "fetched": true,
    "img_tried": true
-  },
-  {
-   "id": "f8a4e02f4212",
-   "company": "openai",
-   "kind": "blog",
-   "title": "Connected intelligence for in-house legal",
-   "summary": "Watch OpenAI’s Stacey Wang and Craig Bruney, Mary O’Carroll of LECG, and Cooley’s Richard Segal explore how AI can help in-house legal teams connect business context, build reusable workflows and get more from outside counsel.",
-   "url": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal",
-   "image": null,
-   "published": "2026-11-23T08:00:00Z",
-   "found": "2026-11-23T19:39:38Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "الذكاء المترابط للإدارات القانونية الداخلية في الشركات",
-   "ar_summary": "حلقة نقاش من OpenAI تجمع ستايسي وانغ وكريغ برونيي من OpenAI مع ماري أوكارول من LECG وريتشارد سيغال من Cooley، تتناول كيف يساعد الذكاء الاصطناعي الفرق القانونية الداخلية على ربط سياق العمل وبناء مسارات عمل قابلة لإعادة الاستخدام والاستفادة أكثر من المحامين الخارجيين.",
-   "ai": true
   }
  ]
 }
