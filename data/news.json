@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T19:51:23Z",
+ "updated": "2026-12-23T20:46:28Z",
  "categories": [
   {
    "key": "big",
@@ -385,6 +385,20 @@
   }
  },
  "items": [
+  {
+   "id": "54c66e3af436",
+   "company": "openai",
+   "kind": "video",
+   "title": "Holiday Fireplace with dots",
+   "summary": "A little company for your last few tasks of the year. Meet your dot in ChatGPT. https://chatgpt.com/get-dot/",
+   "url": "https://www.youtube.com/watch?v=wEkJ3qe5adM",
+   "image": "https://i4.ytimg.com/vi/wEkJ3qe5adM/hqdefault.jpg",
+   "published": "2026-12-23T20:25:21Z",
+   "found": "2026-12-23T20:46:28Z",
+   "importance": 0,
+   "fetched": true,
+   "img_tried": true
+  },
   {
    "id": "37c42e0072e6",
    "company": "openai",
@@ -15556,24 +15570,6 @@
    "ar_detail": true,
    "ar_title": "بحث Google أكثر تخصيصًا: ربط Wallet وDrive بـ Personal Intelligence",
    "ar_summary": "تضيف Google خدمتي Wallet وDrive إلى Personal Intelligence في وضع AI Mode ليقدم البحث إجابات مبنية على إنفاقك ومستنداتك ومحادثاتك، بشرط موافقة المستخدم.",
-   "ai": true
-  },
-  {
-   "id": "9dddeb89e408",
-   "company": "deepmind",
-   "kind": "blog",
-   "title": "Finding faster quantum algorithms with agents and formal verification",
-   "summary": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
-   "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
-   "image": "https://lh3.googleusercontent.com/jIoM2lo98EDqLMQjIaXBlXPmXgPbUPpM2GgtXcDsGekZBOPUY41IjBsnuZIhLac7MSOuRkklNBsp20a5M25oDz-xTIY0BIqoBxUqmmXvEHwlM3MJJw=w528-h297-n-nu-rw-lo",
-   "published": "2026-11-23T16:59:40Z",
-   "found": "2026-11-23T17:03:48Z",
-   "importance": 1,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "إيجاد خوارزميات كمّية أسرع بالوكلاء والتحقق الصوري",
-   "ar_summary": "تستخدم Google DeepMind فرق وكلاء ذكاء اصطناعي مع التحقق الصوري لتحسين الخوارزميات الكمّية المستخدمة في مجالي الاندماج النووي والكيمياء.",
    "ai": true
   }
  ]
