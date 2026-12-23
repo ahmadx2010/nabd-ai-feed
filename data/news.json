@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T15:54:45Z",
+ "updated": "2026-12-23T17:06:01Z",
  "categories": [
   {
    "key": "big",
@@ -497,6 +497,21 @@
    "ar_title": "HeyGen تطلق HeyGen Computer لصناعة الفيديو عبر وكلاء الذكاء الاصطناعي",
    "ar_summary": "تقدّم HeyGen أداة HeyGen Computer التي تربط وكلاء مثل ChatGPT وClaude وCursor وGemini بنماذج الفيديو والأصوات وأدوات المونتاج لديها. وبذلك يمكن للمستخدم إنتاج الفيديو من داخل المحادثة.",
    "ai": true,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
+   "id": "47c8b3394061",
+   "company": "openai",
+   "kind": "blog",
+   "title": "Animating worlds",
+   "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+   "url": "https://openai.com/index/animating-worlds",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/4fkgI8MlzFFryqVQCCAc1A/af99f0ac925586101e0e5c5b899cbf85/animating-worlds-social.jpg?w=1600&h=900&fit=fill",
+   "published": "2026-12-23T00:00:00Z",
+   "found": "2026-12-23T17:06:01Z",
+   "importance": 0,
+   "detail": true,
    "fetched": true,
    "img_tried": true
   },
@@ -15555,26 +15570,6 @@
    "ar_title": "كيف تختار أفضل واجهة برمجية لتحويل الكلام إلى نص لحالتك",
    "ar_summary": "دليل من ElevenLabs لاختيار واجهة تحويل الكلام إلى نص مناسبة، بمقارنة الدقة وزمن الاستجابة والتسعير ودعم اللغات.",
    "ai": true
-  },
-  {
-   "id": "608b8cf80eca",
-   "company": "perplexity",
-   "kind": "blog",
-   "title": "An AI orchestration layer for enterprises: a clear explanation and use cases",
-   "summary": "Perplexity explains what an AI orchestration layer is, when enterprises need one, its core components and implementation tradeoffs.",
-   "url": "https://www.perplexity.ai/hub/blog/orchestration-layer",
-   "image": null,
-   "published": "2026-11-23T09:00:00Z",
-   "found": "2026-11-23T23:39:02Z",
-   "importance": 0,
-   "via": "claude",
-   "detail": true,
-   "ar_detail": true,
-   "ar_title": "طبقة تنسيق الذكاء الاصطناعي للمؤسسات: شرح واضح وحالات استخدام",
-   "ar_summary": "تشرح Perplexity ما هي طبقة تنسيق الذكاء الاصطناعي، ومتى تحتاجها الشركات، ومكوناتها الأساسية وكيفية تطبيقها.",
-   "ai": true,
-   "fetched": true,
-   "img_tried": true
   }
  ]
 }
