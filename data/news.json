@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T11:26:31Z",
+ "updated": "2026-12-23T14:11:20Z",
  "categories": [
   {
    "key": "big",
@@ -403,6 +403,20 @@
    "ar_title": "Replit: استعادة أفضلية المدافعين في الأمن السيبراني بمحاكاة يقودها وكلاء الذكاء الاصطناعي",
    "ar_summary": "ترى Replit في مقال على مدونتها أن كلفة اكتشاف الثغرات وإصلاحها بدأت تتحسن أسرع من كلفة استغلالها. وتقترح تدريبات دفاعية مستمرة يقودها وكلاء الذكاء الاصطناعي على نسخ رقمية من أنظمة المؤسسات، خصوصًا لحماية البنية التحتية العامة.",
    "ai": true
+  },
+  {
+   "id": "f01b73e9788c",
+   "company": "langchain",
+   "kind": "blog",
+   "title": "Machine Learning Eval Scores",
+   "summary": "",
+   "url": "https://blog.langchain.com/blog/machine-learning-eval-scores",
+   "image": null,
+   "published": "2026-12-23T14:11:20Z",
+   "found": "2026-12-23T14:11:20Z",
+   "importance": 0,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "1f21497c30a6",
@@ -15556,25 +15570,6 @@
    "ar_detail": true,
    "ar_title": "الذكاء المترابط للإدارات القانونية الداخلية في الشركات",
    "ar_summary": "حلقة نقاش من OpenAI تجمع ستايسي وانغ وكريغ برونيي من OpenAI مع ماري أوكارول من LECG وريتشارد سيغال من Cooley، تتناول كيف يساعد الذكاء الاصطناعي الفرق القانونية الداخلية على ربط سياق العمل وبناء مسارات عمل قابلة لإعادة الاستخدام والاستفادة أكثر من المحامين الخارجيين.",
-   "ai": true
-  },
-  {
-   "id": "680b35173b97",
-   "company": "openai",
-   "kind": "blog",
-   "title": "Richpanel helps companies automate 50% of support in 30 days",
-   "summary": "Richpanel uses GPT-6 Astra and GPT-6.1 Sol to equip its AI support agents with tools and procedures, and GPT-6 Luna for their conversations.",
-   "url": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/4aVhQ1EicxWg7i6lIkBrLQ/cdabc180f7e5f780dbb43c302e7163d8/richpanel-social.png?w=1600&h=900&fit=fill",
-   "published": "2026-11-23T08:00:00Z",
-   "found": "2026-11-23T21:20:21Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "Richpanel تؤتمت 50% من الدعم الفني خلال 30 يومًا بنماذج OpenAI",
-   "ar_summary": "تستخدم Richpanel نماذج GPT-6 Astra وGPT-6.1 Sol لإعداد أدوات وإجراءات وكلاء الدعم، وGPT-6 Luna لإدارة المحادثات مع العملاء بتكلفة معقولة.",
    "ai": true
   }
  ]
