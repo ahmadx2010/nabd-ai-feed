@@ -1,0 +1,4 @@
+{
+ "body": "Resumable Messages (beta): a response that stops at max_tokens, at the server timeout, or with pause_turn can return a resumption token; the client sends the complete blocks back with the token and Claude continues from where it stopped. Claude Tag API credentials and domains (beta): manage a bundle's service credentials and allowed or blocked domains for Claude Enterprise organizations. Enterprise cost and usage reports can now return null for model, product and context_window.",
+ "ar_body": "أعلنت Anthropic تحديثات على منصة Claude للمطورين بتاريخ 22 ديسمبر.\n\n• ميزة Resumable Messages (تجريبية): إذا توقف الرد بسبب max_tokens أو مهلة الخادم أو pause_turn، يمكن إرجاع رمز استئناف يكمل به Claude من حيث توقف.\n• واجهة تجريبية لإدارة بيانات اعتماد خدمات Claude Tag والنطاقات المسموحة والمحظورة لمؤسسات Claude Enterprise.\n• قد تُرجع تقارير التكلفة والاستخدام للمؤسسات قيمة null لبعض الحقول.\n\nتسهّل هذه الإضافات على المطورين التعامل مع الردود الطويلة."
+}

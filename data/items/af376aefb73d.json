@@ -1,0 +1,4 @@
+{
+ "body": "December 22, 2026: the Agent API medium effort again resolves to medium@2026-11-11.0, which uses openai/gpt-6-luna; the Hydra 1 Flash configuration stays available by passing effort medium@2026-12-17.0. The high and xhigh presets now resolve to 2026-12-10.0 versions and add a programmatic-only browser tool; pin the 2026-12-01.0 versions to keep the previous tool set.",
+ "ar_body": "أجرت Perplexity تحديثات على واجهة Agent API الموجهة للمطورين.\n\n• أصبح مستويا high وxhigh يتضمنان أداة browser، وتُستخدم برمجياً فقط.\n• يمكن تثبيت إصدار 2026-12-01.0 للاحتفاظ بمجموعة الأدوات السابقة.\n• عاد مستوى medium إلى إصدار 2026-11-11.0 الذي يستخدم openai/gpt-6-luna.\n• يبقى إعداد Hydra 1 Flash متاحاً عبر medium@2026-12-17.0.\n\nيهم هذا التغيير المطورين لأنه قد يغير سلوك تطبيقاتهم المعتمدة على الإعدادات الجاهزة."
+}
