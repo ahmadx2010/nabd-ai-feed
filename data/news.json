@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T02:54:41Z",
+ "updated": "2026-12-23T03:01:59Z",
  "categories": [
   {
    "key": "big",
@@ -430,7 +430,7 @@
    "title": "HeyGen Computer: a computer built for AI agents to make videos",
    "summary": "HeyGen Computer connects AI agents such as ChatGPT, Claude, Cursor and Gemini to HeyGen's video models, avatars, voices, files and editing tools, so users can make videos from a chat.",
    "url": "https://www.heygen.com/heygen-computer",
-   "image": null,
+   "image": "https://cdn.sanity.io/images/pdhqcmb1/production/f4ba27454f265efa6e171252fd6e05369d0325d0-1920x1080.png?fit=max&fm=png",
    "published": "2026-12-23T00:00:00Z",
    "found": "2026-12-23T02:54:41Z",
    "importance": 2,
@@ -439,7 +439,9 @@
    "ar_detail": true,
    "ar_title": "HeyGen تطلق HeyGen Computer لصناعة الفيديو عبر وكلاء الذكاء الاصطناعي",
    "ar_summary": "تقدّم HeyGen أداة HeyGen Computer التي تربط وكلاء مثل ChatGPT وClaude وCursor وGemini بنماذج الفيديو والأصوات وأدوات المونتاج لديها. وبذلك يمكن للمستخدم إنتاج الفيديو من داخل المحادثة.",
-   "ai": true
+   "ai": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "b29e3cc7402c",
