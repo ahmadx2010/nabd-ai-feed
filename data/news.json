@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T20:46:28Z",
+ "updated": "2026-12-23T21:15:32Z",
  "categories": [
   {
    "key": "big",
@@ -397,7 +397,11 @@
    "found": "2026-12-23T20:46:28Z",
    "importance": 0,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "OpenAI تنشر فيديو «مدفأة العيد» مع dots في ChatGPT",
+   "ar_summary": "نشرت OpenAI فيديو بأجواء العيد بعنوان «Holiday Fireplace with dots» ليرافقك أثناء إنهاء مهامك الأخيرة في العام. ويدعو الفيديو المشاهدين إلى التعرّف على dot داخل ChatGPT.",
+   "ai": true
   },
   {
    "id": "37c42e0072e6",
