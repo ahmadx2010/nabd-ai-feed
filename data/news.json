@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T00:36:57Z",
+ "updated": "2026-12-23T00:44:32Z",
  "categories": [
   {
    "key": "big",
@@ -385,6 +385,21 @@
   }
  },
  "items": [
+  {
+   "id": "8b5e49cb90e1",
+   "company": "replit",
+   "kind": "blog",
+   "title": "Reclaiming the Home-Field Advantage in Cyber Defense",
+   "summary": "For the first time in the history of cyber conflict, the unit economics of finding and fixing vulnerabilities are beginning to outpace the cost of exploiting them. In DARPA’s AI Cyber Challenge, autonomous defensive systems audited more than 54 million lines of code and uncovered 18 previously unknown real-world flaws, patching 11 of them in an average of 45 minutes at roughly $152 per task. That…",
+   "url": "https://replit.com/blog/reclaiming-home-field-advantage-cyber-defense",
+   "image": "https://replit.com/cdn-cgi/imagedelivery/3caXs657xcWBvFz04GwEnw/d7190f65-49df-4f98-c6b4-c98a59ea6e00/width=2400,quality=80,fit=scale-down,format=jpeg",
+   "published": "2026-12-23T16:00:00Z",
+   "found": "2026-12-23T00:44:32Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
   {
    "id": "1f21497c30a6",
    "company": "samsung",
@@ -845,7 +860,7 @@
    "title": "Projects can now message each other",
    "summary": "Claude projects can now send messages to one another, in beta on Pro, Max, and Ultra plans.",
    "url": "https://claude.com/changelog/projects-can-message-each-other",
-   "image": null,
+   "image": "https://assets.claude.com/86fb673695c23945967b834400b74648269f5996.png?rect=0%2C72%2C3840%2C2016&w=2400&h=1260&fit=crop",
    "published": "2026-12-22T12:00:00Z",
    "found": "2026-12-23T00:36:57Z",
    "importance": 1,
@@ -854,7 +869,9 @@
    "ar_detail": true,
    "ar_title": "Claude يتيح للمشاريع إرسال الرسائل إلى بعضها البعض",
    "ar_summary": "أصبح بإمكان مشاريع Claude أن ترسل رسائل إلى مشاريع أخرى، في ميزة تجريبية لمشتركي خطط Pro وMax وUltra. تفيد الميزة من يديرون عدة مشاريع في الوقت نفسه.",
-   "ai": true
+   "ai": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "f4e66df77a73",
@@ -15545,25 +15562,6 @@
    "ar_detail": true,
    "ar_title": "مع تزايد مهام وكلاء الذكاء الاصطناعي، مايكروسوفت تعزز أمان Windows",
    "ar_summary": "أعلنت مايكروسوفت في Ignite 2026 عن تعزيزات أمنية لنظام Windows وبيئة أكثر أماناً لتشغيل وكلاء الذكاء الاصطناعي، إضافة إلى توجيه GitHub Copilot Fusion للمهام إلى نماذج محلية.",
-   "ai": true
-  },
-  {
-   "id": "48d6b0c870b6",
-   "company": "meta",
-   "kind": "blog",
-   "title": "Advancing Science Together: Highlights From the Open Source AI For Science Summit",
-   "summary": "We brought researchers from universities, hospitals, and industry together for the Open Source AI for Science Summit, an event built around using open source AI to accelerate scientific discovery. The post Advancing Science Together: Highlights From the Open Source AI For Science Summit appeared first on Meta Newsroom .",
-   "url": "https://about.fb.com/news/2026/11/advancing-science-together-highlights-from-the-open-source-ai-for-science-summit/",
-   "image": "https://about.fb.com/wp-content/uploads/2026/11/Highlights-From-the-Open-Source-AI-For-Science-Summit_Thumbnail.jpg?fit=890%2C501",
-   "published": "2026-11-20T18:30:45Z",
-   "found": "2026-11-20T18:38:07Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "ميتا تستعرض أبرز ما جاء في قمة الذكاء الاصطناعي مفتوح المصدر للعلوم",
-   "ar_summary": "جمعت ميتا باحثين من الجامعات والمستشفيات والصناعة في قمة لبحث كيفية تسريع الاكتشاف العلمي عبر الذكاء الاصطناعي مفتوح المصدر. وأعلنت توسيع مشروع الدماغ الرقمي وإطلاق UMA Nitro.",
    "ai": true
   }
  ]
