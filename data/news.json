@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T17:25:58Z",
+ "updated": "2026-12-23T18:11:51Z",
  "categories": [
   {
    "key": "big",
@@ -439,6 +439,24 @@
    "ar_detail": true,
    "ar_title": "LangChain تشرح كيف يكشف التعلم الآلي التقليدي ما وراء درجات تقييم الوكلاء",
    "ar_summary": "نشرت LangChain طريقة لتدريب نموذج بسيط يتنبأ بأحكام المقيّمين من خصائص سجل عمل الوكيل، دون أي استدعاء لنماذج اللغة. تساعد الطريقة على فهم ما تعتمد عليه درجات التقييم فعلياً واكتشاف عيوب المقيّمين.",
+   "ai": true
+  },
+  {
+   "id": "8d83c6f157ba",
+   "company": "zhipu",
+   "kind": "blog",
+   "title": "GLM-5.4 open weights released on Hugging Face",
+   "summary": "Z.ai published the weights of GLM-5.4, a 754B-parameter flagship model built on a Loop Transformer architecture, on Hugging Face under the GLM-5.4 License.",
+   "url": "https://huggingface.co/zai-org/GLM-5.4",
+   "image": null,
+   "published": "2026-12-23T11:21:00Z",
+   "found": "2026-12-23T18:11:51Z",
+   "importance": 2,
+   "via": "claude",
+   "detail": true,
+   "ar_detail": true,
+   "ar_title": "Z.ai تنشر الأوزان المفتوحة لنموذجها الرائد GLM-5.4",
+   "ar_summary": "نشرت Z.ai أوزان نموذج GLM-5.4 على منصة Hugging Face، وهو نموذج بحجم 754 مليار معامل مبني على معمارية Loop Transformer. ويمكن للمطورين الآن تنزيله وتشغيله وضبطه على خوادمهم وفق شروط رخصة GLM-5.4.",
    "ai": true
   },
   {
@@ -15554,25 +15572,6 @@
    "ar_detail": true,
    "ar_title": "ElevenMusic مقابل الموسيقى في ElevenCreative: أيهما تحتاج؟",
    "ar_summary": "توضح ElevenLabs الفرق بين تطبيق ElevenMusic الموجّه للمستهلكين ولإنشاء الأغاني، وأداة الموسيقى في منصة ElevenCreative الموجّهة للمبدعين والشركات، من حيث الاستخدام والتسعير.",
-   "ai": true
-  },
-  {
-   "id": "bbe25ab304a4",
-   "company": "elevenlabs",
-   "kind": "blog",
-   "title": "How to choose the best speech to text API for your use case",
-   "summary": "How to choose the best speech to text API for your business? Compare accuracy, latency, pricing, and more to find the best fit for your use case.",
-   "url": "https://elevenlabs.io/blog/choose-the-best-speech-to-text-api",
-   "image": null,
-   "published": "2026-11-23T12:00:00Z",
-   "found": "2026-11-23T23:10:37Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "كيف تختار أفضل واجهة برمجية لتحويل الكلام إلى نص لحالتك",
-   "ar_summary": "دليل من ElevenLabs لاختيار واجهة تحويل الكلام إلى نص مناسبة، بمقارنة الدقة وزمن الاستجابة والتسعير ودعم اللغات.",
    "ai": true
   }
  ]
