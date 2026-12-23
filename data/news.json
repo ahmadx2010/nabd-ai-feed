@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T21:15:32Z",
+ "updated": "2026-12-23T23:33:14Z",
  "categories": [
   {
    "key": "big",
@@ -553,6 +553,24 @@
    "ai": true,
    "fetched": true,
    "img_tried": true
+  },
+  {
+   "id": "5152183af65d",
+   "company": "anthropic",
+   "kind": "blog",
+   "title": "Tools for building a golden library for all of mathematics",
+   "summary": "Guest author David Jordan describes working with Anthropic engineers to formalize quantum topology in Lean, and the four-part toolkit built to check that definitions stay faithful to their sources.",
+   "url": "https://www.anthropic.com/research/tools-for-a-golden-library",
+   "image": null,
+   "published": "2026-12-23T12:00:00Z",
+   "found": "2026-12-23T23:33:14Z",
+   "importance": 1,
+   "via": "claude",
+   "detail": true,
+   "ar_detail": true,
+   "ar_title": "Anthropic تعرض أدوات لبناء «مكتبة ذهبية» للرياضيات بلغة Lean",
+   "ar_summary": "نشرت Anthropic مقالاً لعالم الرياضيات David Jordan عن تحويل أحدث ما في الطوبولوجيا الكمومية إلى صيغة قابلة للتحقق الآلي بلغة Lean. ويقدم أدوات للتأكد من أن التعريفات التي يكتبها الذكاء الاصطناعي تطابق مصادرها.",
+   "ai": true
   },
   {
    "id": "8d83c6f157ba",
@@ -15555,25 +15573,6 @@
    "ar_detail": true,
    "ar_title": "NVIDIA تستعرض تقنياتها للألعاب والإبداع والبناء في موسم الأعياد",
    "ar_summary": "دليل من NVIDIA لتقنياتها في موسم الأعياد، من بطاقات GeForce RTX 50 وحواسيب RTX Spark إلى DLSS 5 وخدمة GeForce NOW.",
-   "ai": true
-  },
-  {
-   "id": "c5903c8754bb",
-   "company": "google",
-   "kind": "blog",
-   "title": "A more tailored Google Search that’s uniquely yours",
-   "summary": "Google Search bar with the text \"Personal Intelligence\" surrounded by the Google Wallet, Google Drive, GMail, Google Photos, Google Calendar, and Google G logo icons",
-   "url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
-   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_pContext_Drive_1118.max-600x600.format-webp.webp",
-   "published": "2026-11-23T17:00:00Z",
-   "found": "2026-11-23T17:03:48Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "بحث Google أكثر تخصيصًا: ربط Wallet وDrive بـ Personal Intelligence",
-   "ar_summary": "تضيف Google خدمتي Wallet وDrive إلى Personal Intelligence في وضع AI Mode ليقدم البحث إجابات مبنية على إنفاقك ومستنداتك ومحادثاتك، بشرط موافقة المستخدم.",
    "ai": true
   }
  ]
