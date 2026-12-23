@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T09:08:59Z",
+ "updated": "2026-12-23T10:58:49Z",
  "categories": [
   {
    "key": "big",
@@ -1299,6 +1299,21 @@
    "ar_title": "من الأمر النصي إلى الفعل: تحكم وكيلي بالروبوت Microduck في Isaac Sim وJetson Orin Nano",
    "ar_summary": "تدعم منصة NVIDIA Isaac Sim الآن واجهات Microduck الأصلية، ما يتيح بناء تطبيقات الروبوت واختبارها في المحاكاة ثم تشغيلها على الروبوت الحقيقي بالواجهة نفسها. يشرح الدليل بناء وكيل يفهم المشهد ويتنقل ويجيب عن أسئلة عنه.",
    "ai": true
+  },
+  {
+   "id": "db8881b34fa5",
+   "company": "cohere",
+   "kind": "blog",
+   "title": "Cohere & Aleph Alpha complete business combination | Cohere",
+   "summary": "The combined company brings together AI talent from Canada and Germany to accelerate the future of sovereign AI for enterprises and governments worldwide.",
+   "url": "https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination",
+   "image": "https://cdn.sanity.io/images/rjtqmwfu/web3-prod/4bb3ea71a01303cbd938633174dc43e63b5cc7b0-3840x2160.png?rect=0,72,3840,2016&w=1200&h=630&q=80&fit=crop&auto=format",
+   "published": "2026-12-21T16:32:29Z",
+   "found": "2026-12-23T10:58:49Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "ea65f29e8f91",
@@ -15552,25 +15567,6 @@
    "ar_detail": true,
    "ar_title": "Qwen4 Max متاح الآن على منصة Together AI مع خصم 30%",
    "ar_summary": "أعلنت Together AI توفر Qwen4 Max، النموذج الرائد من علي بابا، على منصتها مع خصم 30% حتى 22 نوفمبر 2026. وفي اختبار للشركة أنتج النموذج رقعة برمجية اجتازت اختبارات المشروع بتكلفة 69 سنتًا.",
-   "ai": true
-  },
-  {
-   "id": "329b54ad7ed6",
-   "company": "together",
-   "kind": "blog",
-   "title": "Security event: Prompt leakage for requests in June and July of 2026",
-   "summary": "We are notifying customers about a security incident involving a subset of prompts submitted to Together AI’s serverless inference service in June and July 2026.",
-   "url": "https://www.together.ai/blog/security-event-prompt-leakage-for-requests-in-june-and-july-of-2026",
-   "image": "https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/6b022370652340ea74608520_OG-image_20261121-security-event-prompt-leakage.png",
-   "published": "2026-11-21T00:00:00Z",
-   "found": "2026-11-21T23:19:31Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "Together AI تُبلغ عملاءها بحادث أمني: تسرّب عيّنات من الطلبات في يونيو ويوليو 2026",
-   "ar_summary": "أعلنت Together AI عن حادث أمني تضمّن تحميل جهة غير مصرّح لها عيّنات من الطلبات المرسلة إلى خدمة الاستدلال دون خادم (serverless) خلال يونيو ويوليو 2026، بعد انكشاف بيانات اعتماد في مستودع عام.",
    "ai": true
   }
  ]
