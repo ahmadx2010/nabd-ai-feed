@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T23:50:48Z",
+ "updated": "2026-12-23T00:36:57Z",
  "categories": [
   {
    "key": "big",
@@ -836,6 +836,24 @@
    "ar_detail": true,
    "ar_title": "OpenAI تشرح كيف تستخدم «ملفات السلامة» قبل تشغيل أبحاثها",
    "ar_summary": "تقول OpenAI إن كل مهمة بحثية تتضمن استدلالًا بالنماذج يجب أن يغطيها ملف سلامة معتمد قبل تشغيلها. وتُستخدم هذه الملفات أيضًا لتقرير بدء عمليات التدريب أو إيقافها مؤقتًا.",
+   "ai": true
+  },
+  {
+   "id": "6e887ff09f92",
+   "company": "anthropic",
+   "kind": "news",
+   "title": "Projects can now message each other",
+   "summary": "Claude projects can now send messages to one another, in beta on Pro, Max, and Ultra plans.",
+   "url": "https://claude.com/changelog/projects-can-message-each-other",
+   "image": null,
+   "published": "2026-12-22T12:00:00Z",
+   "found": "2026-12-23T00:36:57Z",
+   "importance": 1,
+   "via": "claude",
+   "detail": true,
+   "ar_detail": true,
+   "ar_title": "Claude يتيح للمشاريع إرسال الرسائل إلى بعضها البعض",
+   "ar_summary": "أصبح بإمكان مشاريع Claude أن ترسل رسائل إلى مشاريع أخرى، في ميزة تجريبية لمشتركي خطط Pro وMax وUltra. تفيد الميزة من يديرون عدة مشاريع في الوقت نفسه.",
    "ai": true
   },
   {
@@ -15546,25 +15564,6 @@
    "ar_detail": true,
    "ar_title": "ميتا تستعرض أبرز ما جاء في قمة الذكاء الاصطناعي مفتوح المصدر للعلوم",
    "ar_summary": "جمعت ميتا باحثين من الجامعات والمستشفيات والصناعة في قمة لبحث كيفية تسريع الاكتشاف العلمي عبر الذكاء الاصطناعي مفتوح المصدر. وأعلنت توسيع مشروع الدماغ الرقمي وإطلاق UMA Nitro.",
-   "ai": true
-  },
-  {
-   "id": "0f4da97fb1bd",
-   "company": "gemini",
-   "kind": "blog",
-   "title": "Get your year-end tasks done with new Connected Apps.",
-   "summary": "Google Connected Apps simplify your year-end tasks. Manage groceries, credit scores, and home services directly in Search. Get the details for November 2026.",
-   "url": "https://blog.google/products-and-platforms/products/search/connected-apps-holiday-errands/",
-   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Connected_apps_-_Social_share_a.max-600x600.format-webp.webp",
-   "published": "2026-11-20T18:00:00Z",
-   "found": "2026-11-20T22:46:32Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "جوجل تطلق «التطبيقات المتصلة» في البحث وتطبيق Gemini لإنجاز مهام نهاية العام",
-   "ar_summary": "أعلنت جوجل عن تطبيقات متصلة جديدة في البحث وتطبيق Gemini في الولايات المتحدة، تساعد في طلب البقالة ومتابعة التصنيف الائتماني وحساب الضرائب والعثور على فنيين محليين.",
    "ai": true
   }
  ]
