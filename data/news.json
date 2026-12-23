@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T17:06:01Z",
+ "updated": "2026-12-23T17:25:58Z",
  "categories": [
   {
    "key": "big",
@@ -510,10 +510,14 @@
    "image": "https://images.ctfassets.net/kftzwdyauwt9/4fkgI8MlzFFryqVQCCAc1A/af99f0ac925586101e0e5c5b899cbf85/animating-worlds-social.jpg?w=1600&h=900&fit=fill",
    "published": "2026-12-23T00:00:00Z",
    "found": "2026-12-23T17:06:01Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "OpenAI تستعرض كيف يصنع الفنانون رسوماً متحركة قابلة للتعديل بالكامل عبر GPT-Ada",
+   "ar_summary": "نشرت OpenAI نظرة أعمق على استخدام الفنانين لنماذجها المتقدمة في إنشاء رسوم متحركة قابلة للتعديل بالكامل وتحسينها. ومن هذه النماذج GPT-Ada الذي يكتب الشيفرة ويستخدم أدوات ثلاثية الأبعاد احترافية.",
+   "ai": true
   },
   {
    "id": "b29e3cc7402c",
