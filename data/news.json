@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T18:02:05Z",
+ "updated": "2026-12-24T19:26:29Z",
  "categories": [
   {
    "key": "big",
@@ -594,6 +594,24 @@
    "ai": true,
    "fetched": true,
    "img_tried": true
+  },
+  {
+   "id": "2f96e6b54328",
+   "company": "gemini",
+   "kind": "news",
+   "title": "Gemini Helium for cyber is now available to approved Fairwind Program accounts",
+   "summary": "Google made Gemini Helium for cyber available to approved Fairwind Program accounts, a variant configured for high-volume authorized defensive security work.",
+   "url": "https://docs.cloud.google.com/gemini/platform/models/gemini/helium#cyber",
+   "image": null,
+   "published": "2026-12-23T17:00:00Z",
+   "found": "2026-12-24T19:26:29Z",
+   "importance": 1,
+   "via": "claude",
+   "detail": true,
+   "ar_detail": true,
+   "ar_title": "Google تتيح Gemini Helium for cyber للمدافعين المعتمدين في برنامج Fairwind",
+   "ar_summary": "أتاحت Google في 23 ديسمبر نموذج Gemini Helium for cyber للحسابات المعتمدة في برنامج Fairwind، وهو نسخة من Gemini Helium مهيأة للعمل الأمني الدفاعي المصرّح به. يستهدف المهام الأمنية كثيفة الحجم مثل فحص الثغرات وإعداد الإصلاحات.",
+   "ai": true
   },
   {
    "id": "8b5e49cb90e1",
@@ -15560,24 +15578,6 @@
    "ar_detail": true,
    "ar_title": "التحقيق في ثغرات لينكس باستخدام GPT-6 Cyber",
    "ar_summary": "ساعد GPT-6 Cyber في التحقق من 948 ثغرة في نواة لينكس وتوليد تصحيحات مرشحة لمراجعتها بشرياً. حوار مع الباحث كايل زينغ حول بناء خط البحث والتعاون مع القائمين على لينكس.",
-   "ai": true
-  },
-  {
-   "id": "d65823e2d117",
-   "company": "microsoft",
-   "kind": "blog",
-   "title": "3 questions that can help universities turn AI experiments into results",
-   "summary": "The post 3 questions that can help universities turn AI experiments into results appeared first on Source .",
-   "url": "https://www.microsoft.com/en-us/education/blog/2026/11/how-higher-education-leaders-can-turn-institutional-intelligence-into-impact/",
-   "image": "https://www.microsoft.com/en-us/education/blog/wp-content/uploads/2026/11/Unlock-Intelligence-Higher-Education-4.jpg",
-   "published": "2026-11-23T19:37:01Z",
-   "found": "2026-11-24T20:04:50Z",
-   "importance": 0,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "3 أسئلة تساعد الجامعات على تحويل تجارب الذكاء الاصطناعي إلى نتائج",
-   "ar_summary": "مقال من مايكروسوفت يطرح ثلاثة أسئلة لقادة التعليم العالي لمساعدتهم على تحويل تجارب الذكاء الاصطناعي إلى أثر فعلي.",
    "ai": true
   }
  ]
