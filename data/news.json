@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T10:15:55Z",
+ "updated": "2026-12-24T10:23:37Z",
  "categories": [
   {
    "key": "big",
@@ -392,7 +392,7 @@
    "title": "Qwen Code v0.31.1",
    "summary": "Qwen Code v0.31.1 adds Web Shell features, managed agent and daemon improvements, new channel integrations, performance work and bug fixes.",
    "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.31.1",
-   "image": null,
+   "image": "https://opengraph.githubassets.com/cb52a89dec9088754afaf4d791749e2ea39a33a2992cc99bddc55fdaaf9cb72b/QwenLM/qwen-code/releases/tag/v0.31.1",
    "published": "2026-12-24T08:30:00Z",
    "found": "2026-12-24T10:15:55Z",
    "importance": 0,
@@ -401,7 +401,9 @@
    "ar_detail": true,
    "ar_title": "Qwen تطلق الإصدار 0.31.1 من أداة البرمجة Qwen Code",
    "ar_summary": "أصدر فريق Qwen النسخة 0.31.1 من Qwen Code، مع إضافات في واجهة Web Shell والوكلاء المُدارين وقنوات التكامل، إلى جانب تحسينات في الأداء وإصلاح للأخطاء.",
-   "ai": true
+   "ai": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "3508108cb3ae",
