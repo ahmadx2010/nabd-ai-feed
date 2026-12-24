@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T19:33:50Z",
+ "updated": "2026-12-24T19:52:06Z",
  "categories": [
   {
    "key": "big",
@@ -385,6 +385,21 @@
   }
  },
  "items": [
+  {
+   "id": "aef2c6991d41",
+   "company": "copilot",
+   "kind": "blog",
+   "title": "Automations cron trigger and more in Copilot for JetBrains",
+   "summary": "This update brings inline chat handoff, more scheduling options for automations, and new ways to start remote sessions in GitHub Copilot for JetBrains. It also adds MCP elicitation support and lets y… The post Automations cron trigger and more in Copilot for JetBrains appeared first on The GitHub Blog .",
+   "url": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/",
+   "image": "https://blog.github.com/media/changelog/automations-cron-trigger-and-more-in-copilot-for-jetbrains/header.png",
+   "published": "2026-12-24T19:35:18Z",
+   "found": "2026-12-24T19:52:06Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
   {
    "id": "a411ec08746a",
    "company": "openai",
@@ -15561,25 +15576,6 @@
    "ar_detail": true,
    "ar_title": "التحقيق في ثغرات لينكس باستخدام GPT-6 Cyber",
    "ar_summary": "ساعد GPT-6 Cyber في التحقق من 948 ثغرة في نواة لينكس وتوليد تصحيحات مرشحة لمراجعتها بشرياً. الباحث كايل زينغ يشرح كيف بنى خط البحث عن الثغرات.",
-   "ai": true
-  },
-  {
-   "id": "bfa457749df1",
-   "company": "openai",
-   "kind": "video",
-   "title": "Investigating Linux Vulnerabilities with GPT-6 Cyber",
-   "summary": "AI can help security teams move faster from finding vulnerabilities to getting fixes into the software people rely on. In one run, GPT-6 Cyber helped validate 948 Linux kernel vulnerabilities and generate candidate patches for human review. Cyber researcher Kyle Zeng sits down with Clint Gibler, applied cyber research lead, to discuss how he built the vulnerability research pipeline and worked…",
-   "url": "https://www.youtube.com/watch?v=MpsO8Ds8uyo",
-   "image": "https://i2.ytimg.com/vi/MpsO8Ds8uyo/hqdefault.jpg",
-   "published": "2026-11-23T20:02:15Z",
-   "found": "2026-11-23T20:16:22Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "التحقيق في ثغرات لينكس باستخدام GPT-6 Cyber",
-   "ar_summary": "ساعد GPT-6 Cyber في التحقق من 948 ثغرة في نواة لينكس وتوليد تصحيحات مرشحة لمراجعتها بشرياً. حوار مع الباحث كايل زينغ حول بناء خط البحث والتعاون مع القائمين على لينكس.",
    "ai": true
   }
  ]
