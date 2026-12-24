@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T19:52:06Z",
+ "updated": "2026-12-24T20:11:51Z",
  "categories": [
   {
    "key": "big",
@@ -395,10 +395,14 @@
    "image": "https://blog.github.com/media/changelog/automations-cron-trigger-and-more-in-copilot-for-jetbrains/header.png",
    "published": "2026-12-24T19:35:18Z",
    "found": "2026-12-24T19:52:06Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "تحديث GitHub Copilot في JetBrains يضيف جدولة cron للأتمتة ومزايا أخرى",
+   "ar_summary": "أطلقت GitHub تحديثاً لإضافة Copilot في بيئات JetBrains يتيح نقل المحادثة المضمّنة إلى Copilot Chat، وجدولة المهام بصيغة cron، وطرقاً جديدة لبدء الجلسات البعيدة. كما يضيف دعم طلبات MCP للحصول على مدخلات المستخدم واستثناء المضيفين الداخليين من الوكيل (proxy).",
+   "ai": true
   },
   {
    "id": "a411ec08746a",
