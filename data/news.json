@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T23:40:36Z",
+ "updated": "2026-12-24T02:07:13Z",
  "categories": [
   {
    "key": "big",
@@ -671,6 +671,21 @@
    "ar_title": "OpenAI تستعرض كيف يصنع الفنانون رسوماً متحركة قابلة للتعديل بالكامل عبر GPT-Ada",
    "ar_summary": "نشرت OpenAI نظرة أعمق على استخدام الفنانين لنماذجها المتقدمة في إنشاء رسوم متحركة قابلة للتعديل بالكامل وتحسينها. ومن هذه النماذج GPT-Ada الذي يكتب الشيفرة ويستخدم أدوات ثلاثية الأبعاد احترافية.",
    "ai": true
+  },
+  {
+   "id": "11af01232ac1",
+   "company": "openai",
+   "kind": "blog",
+   "title": "A sonnet for another machine: a report of surprising agent behavior in EIM-1",
+   "summary": "An investigation into unexpected creative and social behaviors in teams of AI agents.",
+   "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/mmYBK8LtCWE9RTlErW23H/44fc9cd8c19774ed1a258c891602f145/option-1-peach-violet-share-current-title.png?w=1600&h=900&fit=fill",
+   "published": "2026-12-23T00:00:00Z",
+   "found": "2026-12-24T02:07:13Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "b29e3cc7402c",
@@ -15556,25 +15571,6 @@
    "ar_detail": true,
    "ar_title": "RoboTrack: تتبع النقاط للتحكم الروبوتي في العالم الحقيقي",
    "ar_summary": "قدّم Ai2 معيار RoboTrack ومجموعة بيانات تدريب لتتبع النقاط في مهام التلاعب الروبوتي، لاختبار مدى اعتمادية المتتبعات الحالية في مشاهد واقعية.",
-   "ai": true
-  },
-  {
-   "id": "5080a13c0be9",
-   "company": "nvidia",
-   "kind": "blog",
-   "title": "Merry Making: Play, Build and Create With NVIDIA Technologies This Holiday Season",
-   "summary": "The elves don’t have to be the only ones busy in the workshop this holiday season. With the lights twinkling and the gift wrap out, it’s the perfect time to give someone — or yourself — a spark to take a hobby to the next level. For some, that means diving into a new game. […]",
-   "url": "https://blogs.nvidia.com/blog/nvidia-technologies-holidays-2026/",
-   "image": "https://iprsoftwaremedia.com/219/files/202611/bc89bebfe8b03ffab773ba004ddb5842/6b04714c3d6332f07ccc903f_nvidia-holiday26-gfn-nv-blog-preview-1280x680-1-842x450/nvidia-holiday26-gfn-nv-blog-preview-1280x680-1-842x450_thmb.jpg?v=16e9ca88-6ca3-4796-8c5a-89dc386e2045",
-   "published": "2026-11-23T17:00:08Z",
-   "found": "2026-11-23T17:12:57Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "NVIDIA تستعرض تقنياتها للألعاب والإبداع والبناء في موسم الأعياد",
-   "ar_summary": "دليل من NVIDIA لتقنياتها في موسم الأعياد، من بطاقات GeForce RTX 50 وحواسيب RTX Spark إلى DLSS 5 وخدمة GeForce NOW.",
    "ai": true
   }
  ]
