@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T19:26:29Z",
+ "updated": "2026-12-24T19:33:50Z",
  "categories": [
   {
    "key": "big",
@@ -602,7 +602,7 @@
    "title": "Gemini Helium for cyber is now available to approved Fairwind Program accounts",
    "summary": "Google made Gemini Helium for cyber available to approved Fairwind Program accounts, a variant configured for high-volume authorized defensive security work.",
    "url": "https://docs.cloud.google.com/gemini/platform/models/gemini/helium#cyber",
-   "image": null,
+   "image": "https://docs.cloud.google.com/_static/cloud/images/social-icon-google-cloud-1200-630.png",
    "published": "2026-12-23T17:00:00Z",
    "found": "2026-12-24T19:26:29Z",
    "importance": 1,
@@ -611,7 +611,9 @@
    "ar_detail": true,
    "ar_title": "Google تتيح Gemini Helium for cyber للمدافعين المعتمدين في برنامج Fairwind",
    "ar_summary": "أتاحت Google في 23 ديسمبر نموذج Gemini Helium for cyber للحسابات المعتمدة في برنامج Fairwind، وهو نسخة من Gemini Helium مهيأة للعمل الأمني الدفاعي المصرّح به. يستهدف المهام الأمنية كثيفة الحجم مثل فحص الثغرات وإعداد الإصلاحات.",
-   "ai": true
+   "ai": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "8b5e49cb90e1",
