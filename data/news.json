@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T17:54:31Z",
+ "updated": "2026-12-24T18:02:05Z",
  "categories": [
   {
    "key": "big",
@@ -582,7 +582,7 @@
    "title": "Research acceleration: The jagged frontier (December interim update)",
    "summary": "OpenAI updated its research acceleration report with data through November 2026, including its capability index with seven previously unpublished internal models.",
    "url": "https://openai.com/index/research-acceleration-jagged-frontier/",
-   "image": null,
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/2YS8yWiGpKflhlEnAkcLU/f51ead4391706f6c3198f0d61a0f147a/research-acceleration-the-jagged-frontier-social.png",
    "published": "2026-12-23T18:00:00Z",
    "found": "2026-12-24T17:54:31Z",
    "importance": 1,
@@ -591,7 +591,9 @@
    "ar_detail": true,
    "ar_title": "OpenAI تحدّث تقريرها: وتيرة تطور قدرات نماذجها تسارعت في 2026",
    "ar_summary": "أصدرت OpenAI تحديثاً مرحلياً لتقريرها حول تسريع البحث بالذكاء الاصطناعي، يضم بيانات حتى نوفمبر 2026. ويُظهر أن أعلى درجة في مؤشر قدراتها الداخلي قفزت بنحو 22 نقطة هذا العام، مقابل نحو 9 نقاط في 2025.",
-   "ai": true
+   "ai": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "8b5e49cb90e1",
