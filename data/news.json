@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T02:36:32Z",
+ "updated": "2026-12-24T03:22:18Z",
  "categories": [
   {
    "key": "big",
@@ -385,6 +385,24 @@
   }
  },
  "items": [
+  {
+   "id": "a62b10411d31",
+   "company": "openai",
+   "kind": "x",
+   "title": "Sam Altman proposes a new US federal agency for the most advanced AI",
+   "summary": "Sam Altman posted on X calling for a federal agency focused on the most capable AI labs and on systems reasonably capable of causing catastrophic harm.",
+   "url": "https://x.com/sama/status/2135841878721589325",
+   "image": null,
+   "published": "2026-12-23T20:56:00Z",
+   "found": "2026-12-24T03:22:18Z",
+   "importance": 2,
+   "via": "claude",
+   "detail": true,
+   "ar_detail": true,
+   "ar_title": "سام ألتمان يقترح وكالة فيدرالية أمريكية لمراقبة أقوى أنظمة الذكاء الاصطناعي",
+   "ar_summary": "دعا سام ألتمان، الرئيس التنفيذي لشركة OpenAI، في منشور على X إلى إنشاء وكالة فيدرالية تركّز على المختبرات الأكثر تقدماً والأنظمة القادرة على إحداث أضرار كارثية. ويشمل الاقتراح حدوداً مشتركة للقدرات ومتطلبات أمان قبل تجاوزها.",
+   "ai": true
+  },
   {
    "id": "54c66e3af436",
    "company": "openai",
@@ -15556,25 +15574,6 @@
    "ar_detail": true,
    "ar_title": "تعزيز الوصلات المتبقية في المحولات عبر DeepCrossAttention",
    "ar_summary": "قدّم باحثو Google بنية DeepCrossAttention التي تحسّن الوصلات المتبقية في نماذج المحولات، وتصل إلى الجودة نفسها بسرعة تصل إلى ثلاثة أضعاف مع زيادة طفيفة في المعاملات.",
-   "ai": true
-  },
-  {
-   "id": "ca38829e7312",
-   "company": "huggingface",
-   "kind": "blog",
-   "title": "RoboTrack: Point tracking for real-world robotic manipulation",
-   "summary": "",
-   "url": "https://huggingface.co/blog/allenai/robotrack",
-   "image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/0KlbITzhyUGtGPyvi09um.png",
-   "published": "2026-11-23T17:20:37Z",
-   "found": "2026-11-23T17:22:07Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "RoboTrack: تتبع النقاط للتحكم الروبوتي في العالم الحقيقي",
-   "ar_summary": "قدّم Ai2 معيار RoboTrack ومجموعة بيانات تدريب لتتبع النقاط في مهام التلاعب الروبوتي، لاختبار مدى اعتمادية المتتبعات الحالية في مشاهد واقعية.",
    "ai": true
   }
  ]
