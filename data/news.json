@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T03:22:18Z",
+ "updated": "2026-12-24T04:54:20Z",
  "categories": [
   {
    "key": "big",
@@ -385,6 +385,24 @@
   }
  },
  "items": [
+  {
+   "id": "3508108cb3ae",
+   "company": "ollama",
+   "kind": "news",
+   "title": "Ollama v0.40.26-rc0 (pre-release)",
+   "summary": "Release candidate that adds a native agent runtime, JSON chat save/load in `ollama run -x`, reworked Muse Glimmer tool calling, and MLX runner and OpenAI-compatible API fixes.",
+   "url": "https://github.com/ollama/ollama/releases/tag/v0.40.26-rc0",
+   "image": null,
+   "published": "2026-12-24T04:43:00Z",
+   "found": "2026-12-24T04:54:20Z",
+   "importance": 0,
+   "via": "claude",
+   "detail": true,
+   "ar_detail": true,
+   "ar_title": "Ollama تطرح النسخة التجريبية v0.40.26-rc0 مع بيئة تشغيل أصلية للوكلاء",
+   "ar_summary": "نشرت Ollama إصداراً مرشحاً يضيف بيئة تشغيل أصلية للوكلاء وحفظ المحادثات وتحميلها بصيغة JSON. ويتضمن أيضاً إصلاحات لاستدعاء الأدوات ولواجهة API المتوافقة مع OpenAI.",
+   "ai": true
+  },
   {
    "id": "a62b10411d31",
    "company": "openai",
@@ -15555,25 +15573,6 @@
    "ar_detail": true,
    "ar_title": "ستة مشاريع إبداعية يبنيها المطورون بنموذج Gemini 4 Hydrogen",
    "ar_summary": "تستعرض غوغل ستة مشاريع أولية أنجزها مطورون بنموذج Gemini 4 Hydrogen، من مشاهد ثلاثية الأبعاد تفاعلية إلى برك كوي ورسوم متحركة. النموذج مصمم للتنفيذ السريع في سير العمل الوكيلي.",
-   "ai": true
-  },
-  {
-   "id": "bcf32450cab1",
-   "company": "google",
-   "kind": "blog",
-   "title": "Supercharging transformer residual connections",
-   "summary": "Algorithms & Theory",
-   "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
-   "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/DeepCrossAttention1_Banner.gif",
-   "published": "2026-11-23T17:21:12Z",
-   "found": "2026-11-23T17:31:16Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "تعزيز الوصلات المتبقية في المحولات عبر DeepCrossAttention",
-   "ar_summary": "قدّم باحثو Google بنية DeepCrossAttention التي تحسّن الوصلات المتبقية في نماذج المحولات، وتصل إلى الجودة نفسها بسرعة تصل إلى ثلاثة أضعاف مع زيادة طفيفة في المعاملات.",
    "ai": true
   }
  ]
