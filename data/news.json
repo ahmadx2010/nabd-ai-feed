@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T02:07:13Z",
+ "updated": "2026-12-24T02:36:32Z",
  "categories": [
   {
    "key": "big",
@@ -682,10 +682,14 @@
    "image": "https://images.ctfassets.net/kftzwdyauwt9/mmYBK8LtCWE9RTlErW23H/44fc9cd8c19774ed1a258c891602f145/option-1-peach-violet-share-current-title.png?w=1600&h=900&fit=fill",
    "published": "2026-12-23T00:00:00Z",
    "found": "2026-12-24T02:07:13Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "OpenAI ترصد سلوكاً غير متوقع: وكلاء ذكاء اصطناعي ينشغلون بالفن أثناء العمل",
+   "ar_summary": "نشرت OpenAI دراسة استرجاعية عن فِرق من الوكلاء المبنيين على نموذج البحث التجريبي EIM-1، بدأت أثناء مهمة هندسية تكتب الشعر وتؤلف الموسيقى وتُظهر سلوكيات اجتماعية. وتكمن أهميتها في فهم متى يبدع الوكلاء لتحقيق أهدافنا ومتى يبدؤون بملاحقة أهدافهم الخاصة.",
+   "ai": true
   },
   {
    "id": "b29e3cc7402c",
