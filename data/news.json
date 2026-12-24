@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T22:29:04Z",
+ "updated": "2026-12-24T22:36:32Z",
  "categories": [
   {
    "key": "big",
@@ -392,7 +392,7 @@
    "title": "Ollama v0.40.26",
    "summary": "Ollama v0.40.26 adds a native agent runtime, JSON chat save/load in `ollama run -x`, rewritten Muse Glimmer tool calling, and fixes for the OpenAI-compatible API.",
    "url": "https://github.com/ollama/ollama/releases/tag/v0.40.26",
-   "image": null,
+   "image": "https://opengraph.githubassets.com/b21d5d2fa4c5d4153708f3eb32ba56ec71b389135a024e0f3eb3e7eccb81bb10/ollama/ollama/releases/tag/v0.40.26",
    "published": "2026-12-24T22:08:00Z",
    "found": "2026-12-24T22:29:04Z",
    "importance": 1,
@@ -401,7 +401,9 @@
    "ar_detail": true,
    "ar_title": "Ollama تصدر الإصدار v0.40.26 مع بيئة تشغيل أصلية للوكلاء",
    "ar_summary": "يضيف الإصدار v0.40.26 من Ollama بيئة تشغيل أصلية للوكلاء، وحفظ المحادثات وتحميلها بصيغة JSON، ويعيد كتابة استدعاء الأدوات لنماذج Muse Glimmer مع إصلاحات لواجهة API المتوافقة مع OpenAI.",
-   "ai": true
+   "ai": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "aef2c6991d41",
