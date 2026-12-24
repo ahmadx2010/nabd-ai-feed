@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T11:09:25Z",
+ "updated": "2026-12-24T17:25:16Z",
  "categories": [
   {
    "key": "big",
@@ -385,6 +385,21 @@
   }
  },
  "items": [
+  {
+   "id": "a411ec08746a",
+   "company": "openai",
+   "kind": "video",
+   "title": "Get the most out of GPT-6.3 Astra",
+   "summary": "GPT‑6.3 Astra can help you work through complex ideas, make sense of information across files, and turn what you describe into something interactive. It’s available in ChatGPT, Codex, and the API. Learn five ways to get more out of GPT‑6.3 Astra in ChatGPT, from talking through an idea to building an interactive website. On Plus, Pro, and eligible Business plans, you get about 3× the included…",
+   "url": "https://www.youtube.com/watch?v=0R96QvzoPfI",
+   "image": "https://i1.ytimg.com/vi/0R96QvzoPfI/hqdefault.jpg",
+   "published": "2026-12-24T17:00:02Z",
+   "found": "2026-12-24T17:25:16Z",
+   "importance": 2,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
   {
    "id": "e95e75d93f52",
    "company": "qwen",
@@ -15558,25 +15573,6 @@
    "ar_detail": true,
    "ar_title": "فحص الأسرار يقلل الإيجابيات الكاذبة لأسرار Slack",
    "ar_summary": "حسّنت GitHub كواشف فحص الأسرار لتقليل النتائج الخاطئة المتعلقة بأسرار Slack.",
-   "ai": true
-  },
-  {
-   "id": "ef22b0993eaa",
-   "company": "meta",
-   "kind": "blog",
-   "title": "Researchers Are Using Meta’s Open-Weight AI Models to Transform Medicine",
-   "summary": "We brought researchers together for the Open Source AI For Science Summit, where they shared how they’re using AI to accelerate scientific discovery. The post Researchers Are Using Meta’s Open-Weight AI Models to Transform Medicine appeared first on Meta Newsroom .",
-   "url": "https://about.fb.com/news/2026/11/researchers-using-meta-open-weight-ai-models-medical-breakthroughs/",
-   "image": "https://about.fb.com/wp-content/uploads/2027/11/Researchers-Are-Using-Metas-Open-Weight-AI-Models-to-Transform-Medicine_Header-1.jpg?fit=3840%2C2160",
-   "published": "2026-11-23T18:00:01Z",
-   "found": "2026-11-23T18:08:04Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "باحثون يستخدمون نماذج Meta مفتوحة الأوزان لإحداث نقلة في الطب",
-   "ar_summary": "استعرضت Meta في قمة الذكاء الاصطناعي مفتوح المصدر للعلوم كيف يستخدم باحثون نماذجها مفتوحة الأوزان لتسريع الاكتشافات الطبية، من تدريب الأطباء بالواقع الافتراضي إلى فهم أصل الصرع والأمراض النادرة.",
    "ai": true
   }
  ]
