@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T11:01:57Z",
+ "updated": "2026-12-24T11:09:25Z",
  "categories": [
   {
    "key": "big",
@@ -543,7 +543,7 @@
    "title": "Sound generation in ChatGPT and Codex (Sound System Card)",
    "summary": "OpenAI introduced a model that generates sound effects, ambience, instrumental music and speech from text, available in ChatGPT and Codex on paid plans.",
    "url": "https://deploymentsafety.openai.com/sound",
-   "image": null,
+   "image": "https://deploymentsafety.openai.com/assets/deploymentsafety-social.png",
    "published": "2026-12-23T18:00:00Z",
    "found": "2026-12-24T11:01:57Z",
    "importance": 2,
@@ -552,7 +552,9 @@
    "ar_detail": true,
    "ar_title": "OpenAI تطلق توليد الأصوات من النص في ChatGPT وCodex",
    "ar_summary": "أطلقت OpenAI نموذجاً جديداً يولّد المؤثرات الصوتية والأجواء المحيطة والموسيقى الآلية والكلام من النص داخل ChatGPT وCodex للخطط المدفوعة. يتيح ذلك للمبدعين والمطورين إضافة الصوت إلى الألعاب والفيديوهات والرسوم المتحركة.",
-   "ai": true
+   "ai": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "8b5e49cb90e1",
