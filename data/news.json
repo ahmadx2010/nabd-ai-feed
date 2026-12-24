@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T20:11:51Z",
+ "updated": "2026-12-24T22:29:04Z",
  "categories": [
   {
    "key": "big",
@@ -385,6 +385,24 @@
   }
  },
  "items": [
+  {
+   "id": "938a966d515d",
+   "company": "ollama",
+   "kind": "news",
+   "title": "Ollama v0.40.26",
+   "summary": "Ollama v0.40.26 adds a native agent runtime, JSON chat save/load in `ollama run -x`, rewritten Muse Glimmer tool calling, and fixes for the OpenAI-compatible API.",
+   "url": "https://github.com/ollama/ollama/releases/tag/v0.40.26",
+   "image": null,
+   "published": "2026-12-24T22:08:00Z",
+   "found": "2026-12-24T22:29:04Z",
+   "importance": 1,
+   "via": "claude",
+   "detail": true,
+   "ar_detail": true,
+   "ar_title": "Ollama تصدر الإصدار v0.40.26 مع بيئة تشغيل أصلية للوكلاء",
+   "ar_summary": "يضيف الإصدار v0.40.26 من Ollama بيئة تشغيل أصلية للوكلاء، وحفظ المحادثات وتحميلها بصيغة JSON، ويعيد كتابة استدعاء الأدوات لنماذج Muse Glimmer مع إصلاحات لواجهة API المتوافقة مع OpenAI.",
+   "ai": true
+  },
   {
    "id": "aef2c6991d41",
    "company": "copilot",
@@ -15561,25 +15579,6 @@
    "ar_detail": true,
    "ar_title": "حالات المشكلات ولوحات المستودعات في المعاينة العامة",
    "ar_summary": "أطلقت GitHub معاينة عامة لحالات أدق للمشكلات (Issues) ولوحات كانبان داخل المستودع، مع أتمتة وتكامل مع API وخادم MCP.",
-   "ai": true
-  },
-  {
-   "id": "f5eb9edc6995",
-   "company": "openai",
-   "kind": "video",
-   "title": "Investigating Linux Vulnerabilities with GPT-6 Cyber",
-   "summary": "AI can help security teams move faster from finding vulnerabilities to getting fixes into the software people rely on. In one run, GPT-6 Cyber helped validate 948 Linux kernel vulnerabilities and generate candidate patches for human review. Cyber researcher Kyle Zeng sits down with Clint Gibler, applied cyber research lead, to discuss how he built the vulnerability research pipeline and worked…",
-   "url": "https://www.youtube.com/shorts/w-ltt0Np2cY",
-   "image": "https://i4.ytimg.com/vi/w-ltt0Np2cY/hqdefault.jpg",
-   "published": "2026-11-23T20:03:11Z",
-   "found": "2026-11-23T20:16:22Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "التحقيق في ثغرات لينكس باستخدام GPT-6 Cyber",
-   "ar_summary": "ساعد GPT-6 Cyber في التحقق من 948 ثغرة في نواة لينكس وتوليد تصحيحات مرشحة لمراجعتها بشرياً. الباحث كايل زينغ يشرح كيف بنى خط البحث عن الثغرات.",
    "ai": true
   }
  ]
