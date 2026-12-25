@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T22:36:32Z",
+ "updated": "2026-12-25T13:44:40Z",
  "categories": [
   {
    "key": "big",
@@ -385,6 +385,24 @@
   }
  },
  "items": [
+  {
+   "id": "56e685e0afc7",
+   "company": "deepseek",
+   "kind": "news",
+   "title": "DeepSeek Search API adds image search",
+   "summary": "DeepSeek's Search API now supports image search, with text-to-image and image-to-image queries, billed at the same rate as text search.",
+   "url": "https://api-docs.deepseek.com/updates/#date-2026-12-25",
+   "image": null,
+   "published": "2026-12-25T00:00:00Z",
+   "found": "2026-12-25T13:44:40Z",
+   "importance": 1,
+   "via": "claude",
+   "detail": true,
+   "ar_detail": true,
+   "ar_title": "DeepSeek تضيف البحث بالصور إلى Search API",
+   "ar_summary": "أصبحت واجهة Search API من DeepSeek تدعم البحث عن الصور بالنص أو بصورة أخرى. يتيح ذلك للمطورين بناء تطبيقات تبحث في المحتوى المرئي بالسعر نفسه المعتمد للبحث النصي.",
+   "ai": true
+  },
   {
    "id": "938a966d515d",
    "company": "ollama",
@@ -15562,25 +15580,6 @@
    "ar_detail": true,
    "ar_title": "OpenAI وCisco تطلقان Shirudo: بيئة تشغيل مفتوحة المصدر لحماية أنظمة Linux أثناء ترقيعها",
    "ar_summary": "أعلنت OpenAI وCisco عن Shirudo، بيئة تشغيل مفتوحة المصدر تساعد الفرق على حماية أنظمة Linux العاملة بينما تُطبَّق التصحيحات الأمنية. وفي اختبار مضبوط، منع «درع» أنشأه Codex محاولة استغلال ثغرة Java4Shell ضد خدمة Elasticsearch دون إعادة تشغيلها.",
-   "ai": true
-  },
-  {
-   "id": "6e4f4d62e145",
-   "company": "copilot",
-   "kind": "blog",
-   "title": "Issue statuses and repository boards are in public preview",
-   "summary": "Open or closed doesn’t always tell you where an issue stands. You can now use more specific statuses to give your team and agents shared context about what’s in flight and what to work on next, then… The post Issue statuses and repository boards are in public preview appeared first on The GitHub Blog .",
-   "url": "https://blog.github.com/changelog/2026-11-23-issue-statuses-and-repository-boards-are-in-public-preview/",
-   "image": "https://blog.github.com/wp-content/uploads/2026/11/Changelog_Header_NewRelease_IssueStatusesRepositoryBoards.png",
-   "published": "2026-11-23T20:37:11Z",
-   "found": "2026-12-01T17:40:35Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "حالات المشكلات ولوحات المستودعات في المعاينة العامة",
-   "ar_summary": "أطلقت GitHub معاينة عامة لحالات أدق للمشكلات (Issues) ولوحات كانبان داخل المستودع، مع أتمتة وتكامل مع API وخادم MCP.",
    "ai": true
   }
  ]
