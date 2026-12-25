@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T13:44:40Z",
+ "updated": "2026-12-25T13:52:28Z",
  "categories": [
   {
    "key": "big",
@@ -392,7 +392,7 @@
    "title": "DeepSeek Search API adds image search",
    "summary": "DeepSeek's Search API now supports image search, with text-to-image and image-to-image queries, billed at the same rate as text search.",
    "url": "https://api-docs.deepseek.com/updates/#date-2026-12-25",
-   "image": null,
+   "image": "https://api-docs.deepseek.com/img/deepseek-social-card.jpeg",
    "published": "2026-12-25T00:00:00Z",
    "found": "2026-12-25T13:44:40Z",
    "importance": 1,
@@ -401,7 +401,9 @@
    "ar_detail": true,
    "ar_title": "DeepSeek تضيف البحث بالصور إلى Search API",
    "ar_summary": "أصبحت واجهة Search API من DeepSeek تدعم البحث عن الصور بالنص أو بصورة أخرى. يتيح ذلك للمطورين بناء تطبيقات تبحث في المحتوى المرئي بالسعر نفسه المعتمد للبحث النصي.",
-   "ai": true
+   "ai": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "938a966d515d",
