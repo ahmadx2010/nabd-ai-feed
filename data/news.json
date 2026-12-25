@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T13:52:28Z",
+ "updated": "2026-12-25T16:48:31Z",
  "categories": [
   {
    "key": "big",
@@ -461,6 +461,24 @@
    "ar_detail": true,
    "ar_title": "خمس طرق للاستفادة القصوى من GPT-6.3 Astra في ChatGPT",
    "ar_summary": "نشرت OpenAI فيديو يشرح خمس طرق لاستخدام GPT-6.3 Astra، من مناقشة الأفكار إلى بناء موقع تفاعلي. النموذج متاح في ChatGPT وCodex وواجهة البرمجة API.",
+   "ai": true
+  },
+  {
+   "id": "c36dea1e1ea1",
+   "company": "xai",
+   "kind": "x",
+   "title": "Elon Musk: Grok 4.8 moves to a 1.8T looped model, beta shortly after Christmas",
+   "summary": "Elon Musk said the 1.8T looped model is in reinforcement learning, will be used for Grok 4.8 and will get at least a beta release shortly after Christmas.",
+   "url": "https://x.com/elonmusk/status/2136222634945790377",
+   "image": null,
+   "published": "2026-12-24T12:00:00Z",
+   "found": "2026-12-25T16:48:31Z",
+   "importance": 1,
+   "via": "claude",
+   "detail": true,
+   "ar_detail": true,
+   "ar_title": "ماسك: نسخة تجريبية من Grok 4.8 بعد عيد الميلاد بوقت قصير",
+   "ar_summary": "قال إيلون ماسك إن xAI اختارت لنموذج Grok 4.8 نموذجاً من النوع الحلقي (looped) بحجم 1.8 تريليون معامل، على أن تصدر نسخة تجريبية منه على الأقل بعد عيد الميلاد بوقت قصير.",
    "ai": true
   },
   {
@@ -15563,25 +15581,6 @@
    "ar_detail": true,
    "ar_title": "Cohere تقدّم إطارًا لتقييم جاهزية المؤسسات للذكاء الاصطناعي",
    "ar_summary": "نشرت Cohere دليلًا لتقييم جاهزية المؤسسة لتبنّي الذكاء الاصطناعي عبر سبعة أبعاد تشمل البيانات والتقنية والحوكمة والكفاءات، لمساعدة القادة على كشف الفجوات قبل البدء.",
-   "ai": true
-  },
-  {
-   "id": "1d0c151fefed",
-   "company": "openai",
-   "kind": "blog",
-   "title": "OpenAI and Cisco introduce Shirudo",
-   "summary": "OpenAI and Cisco introduce Shirudo, an open-source runtime for Linux. It helps teams protect running systems while they roll out patches.",
-   "url": "https://openai.com/index/introducing-shirudo",
-   "image": null,
-   "published": "2026-11-23T21:20:00Z",
-   "found": "2026-11-23T22:24:50Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "OpenAI وCisco تطلقان Shirudo: بيئة تشغيل مفتوحة المصدر لحماية أنظمة Linux أثناء ترقيعها",
-   "ar_summary": "أعلنت OpenAI وCisco عن Shirudo، بيئة تشغيل مفتوحة المصدر تساعد الفرق على حماية أنظمة Linux العاملة بينما تُطبَّق التصحيحات الأمنية. وفي اختبار مضبوط، منع «درع» أنشأه Codex محاولة استغلال ثغرة Java4Shell ضد خدمة Elasticsearch دون إعادة تشغيلها.",
    "ai": true
   }
  ]
