@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T12:03:49Z",
+ "updated": "2026-12-26T20:56:01Z",
  "categories": [
   {
    "key": "big",
@@ -385,6 +385,21 @@
   }
  },
  "items": [
+  {
+   "id": "7e30ac4b564d",
+   "company": "copilot",
+   "kind": "blog",
+   "title": "Secret scanning adds Anthropic and Baseten detectors",
+   "summary": "This update expands secret scanning's detection coverage: The post Secret scanning adds Anthropic and Baseten detectors appeared first on The GitHub Blog .",
+   "url": "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors/",
+   "image": "https://blog.github.com/changelog-social/improvements.jpg",
+   "published": "2026-12-26T20:43:11Z",
+   "found": "2026-12-26T20:56:01Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
   {
    "id": "4345a5ac5ff3",
    "company": "qwen",
@@ -15565,24 +15580,6 @@
    "ar_detail": true,
    "ar_title": "تنتظر سعراً أفضل لهدية؟ استخدم ChatGPT لتتبع الأسعار",
    "ar_summary": "مقطع قصير من OpenAI يعرض كيف يمكن لـ ChatGPT مراقبة سعر منتج يومياً وإبلاغك عند انخفاضه، مع ذكر السعر القديم والجديد ورابط العرض.",
-   "ai": true
-  },
-  {
-   "id": "71996d97862b",
-   "company": "openai",
-   "kind": "blog",
-   "title": "How iFood scales coding agents across 15,000 repositories",
-   "summary": "",
-   "url": "https://openai.com/index/ifood",
-   "image": null,
-   "published": "2026-11-24T00:00:00Z",
-   "found": "2026-11-24T18:41:45Z",
-   "importance": 0,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "كيف توسّع iFood استخدام وكلاء البرمجة عبر 15,000 مستودع",
-   "ar_summary": "قصة عميل من OpenAI عن كيفية استخدام شركة iFood لوكلاء البرمجة على نطاق واسع يشمل 15,000 مستودع برمجي.",
    "ai": true
   }
  ]
