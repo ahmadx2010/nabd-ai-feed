@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T08:14:25Z",
+ "updated": "2026-12-26T11:56:37Z",
  "categories": [
   {
    "key": "big",
@@ -442,6 +442,24 @@
    "ai": true,
    "fetched": true,
    "img_tried": true
+  },
+  {
+   "id": "092c9d192b3c",
+   "company": "nvidia",
+   "kind": "blog",
+   "title": "NVlabs open-sources nano-code2video: coding agents that build 3D films",
+   "summary": "NVIDIA Labs released nano-code2video, a skill and multi-agent harness that turns a written brief into a film by writing code that builds Blender 3D scenes.",
+   "url": "https://github.com/NVlabs/nanolize",
+   "image": null,
+   "published": "2026-12-25T12:00:00Z",
+   "found": "2026-12-26T11:56:37Z",
+   "importance": 1,
+   "via": "claude",
+   "detail": true,
+   "ar_detail": true,
+   "ar_title": "NVIDIA تفتح مصدر nano-code2video: وكلاء برمجة يصنعون أفلاماً ثلاثية الأبعاد",
+   "ar_summary": "نشرت NVlabs التابعة لشركة NVIDIA أداة nano-code2video مفتوحة المصدر، التي تحوّل وصفاً مكتوباً إلى فيلم عبر وكلاء يكتبون كوداً يبني مشاهد ثلاثية الأبعاد ويحرّك الكاميرا ويزامن الصوت.",
+   "ai": true
   },
   {
    "id": "56e685e0afc7",
@@ -15563,25 +15581,6 @@
    "ar_detail": true,
    "ar_title": "كيف توسّع iFood استخدام وكلاء البرمجة عبر 15,000 مستودع",
    "ar_summary": "قصة عميل من OpenAI عن كيفية استخدام شركة iFood لوكلاء البرمجة على نطاق واسع يشمل 15,000 مستودع برمجي.",
-   "ai": true
-  },
-  {
-   "id": "ec442b764e04",
-   "company": "openai",
-   "kind": "blog",
-   "title": "How Intentful uses dots to make more time for growth",
-   "summary": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
-   "url": "https://openai.com/business/customer-stories/intentful-dots",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/2DH2aby1xmlzvADCraI7Xi/bbe8b8956578492f2c3fd7326ecbd9e1/intentful-dots-social-c.png?w=1600&h=900&fit=fill",
-   "published": "2026-11-24T00:00:00Z",
-   "found": "2026-11-24T19:28:21Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "كيف تستخدم Intentful مساعد dots لتوفير وقت أكبر للنمو",
-   "ar_summary": "تروي القصة كيف يساعد مساعد «dot» المسمى Aria مؤسسة Intentful مارينا بيتروفا في البحث وإعداد العروض وتنبيهها بالرسائل المهمة، فيختصر عمل أيام إلى ساعات.",
    "ai": true
   }
  ]
