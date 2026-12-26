@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T16:48:31Z",
+ "updated": "2026-12-26T02:45:21Z",
  "categories": [
   {
    "key": "big",
@@ -385,6 +385,24 @@
   }
  },
  "items": [
+  {
+   "id": "7c76af13c481",
+   "company": "qwen",
+   "kind": "news",
+   "title": "Qwen Code Bun AOT Preview v0.31.1",
+   "summary": "An opt-in pre-release build of Qwen Code using Bun AOT for Linux x64, Linux arm64 and macOS arm64, with built-in self-updates and lower memory use on Linux.",
+   "url": "https://github.com/QwenLM/qwen-code/releases/tag/bun-aot-preview-v0.31.1",
+   "image": null,
+   "published": "2026-12-25T16:06:42Z",
+   "found": "2026-12-26T02:45:21Z",
+   "importance": 0,
+   "via": "claude",
+   "detail": true,
+   "ar_detail": true,
+   "ar_title": "Qwen Code يطرح نسخة تجريبية مبنية بتقنية Bun AOT",
+   "ar_summary": "أصدر فريق Qwen نسخة تجريبية اختيارية من أداة البرمجة Qwen Code مبنية باستخدام Bun لأنظمة Linux وmacOS. تضيف النسخة تحديثاً ذاتياً مدمجاً وتقلل استهلاك الذاكرة على Linux.",
+   "ai": true
+  },
   {
    "id": "56e685e0afc7",
    "company": "deepseek",
@@ -15562,25 +15580,6 @@
    "ar_detail": true,
    "ar_title": "Together AI تطلق الحوسبة القابلة للإيقاف المؤقت بنصف السعر",
    "ar_summary": "أتاحت Together AI الحوسبة القابلة للإيقاف المؤقت (preemptible) على عناقيد GPU لديها بسعر ثابت يعادل 50% من السعر المعتاد، مع مهلة إخلاء مدتها خمس دقائق.",
-   "ai": true
-  },
-  {
-   "id": "bc560c06e976",
-   "company": "cohere",
-   "kind": "blog",
-   "title": "AI Readiness Assessment: Is Your Enterprise Ready? | Cohere",
-   "summary": "Assess your enterprise AI readiness across data, technology, governance, and talent. Use our framework and checklist to find gaps before you adopt AI.",
-   "url": "https://cohere.com/blog/ai-readiness-assessment",
-   "image": "https://cdn.sanity.io/images/rjtqmwfu/web3-prod/2fe8f3315b7d7b2dde0fec7473be95dd5249460f-3840x2160.png?rect=0,72,3840,2016&w=1200&h=630&q=80&fit=crop&auto=format",
-   "published": "2026-11-23T21:44:00Z",
-   "found": "2026-11-23T21:57:08Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "Cohere تقدّم إطارًا لتقييم جاهزية المؤسسات للذكاء الاصطناعي",
-   "ar_summary": "نشرت Cohere دليلًا لتقييم جاهزية المؤسسة لتبنّي الذكاء الاصطناعي عبر سبعة أبعاد تشمل البيانات والتقنية والحوكمة والكفاءات، لمساعدة القادة على كشف الفجوات قبل البدء.",
    "ai": true
   }
  ]
