@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T20:56:01Z",
+ "updated": "2026-12-26T21:06:46Z",
  "categories": [
   {
    "key": "big",
@@ -398,7 +398,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "GitHub توسّع فحص الأسرار ليكشف مفاتيح Anthropic وBaseten",
+   "ar_summary": "أضافت GitHub إلى خدمة فحص الأسرار (secret scanning) كواشف جديدة لرموز Anthropic ومفاتيح Baseten وغيرها، وأصبحت رموز Anthropic OAuth تُحظر افتراضياً عند تفعيل الحماية من الدفع. يساعد ذلك المطورين على منع تسرّب بيانات الاعتماد من مستودعاتهم.",
+   "ai": true
   },
   {
    "id": "4345a5ac5ff3",
