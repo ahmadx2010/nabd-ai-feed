@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T04:16:53Z",
+ "updated": "2026-12-26T08:06:34Z",
  "categories": [
   {
    "key": "big",
@@ -385,6 +385,24 @@
   }
  },
  "items": [
+  {
+   "id": "4345a5ac5ff3",
+   "company": "qwen",
+   "kind": "news",
+   "title": "Qwen Code v0.32.0",
+   "summary": "Qwen Code v0.32.0 adds Web Shell, daemon and serve improvements, webhook triggers for scheduled tasks and security fixes, with one breaking change in how serve runs Skills.",
+   "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.32.0",
+   "image": null,
+   "published": "2026-12-26T07:10:00Z",
+   "found": "2026-12-26T08:06:34Z",
+   "importance": 1,
+   "via": "claude",
+   "detail": true,
+   "ar_detail": true,
+   "ar_title": "إصدار Qwen Code v0.32.0 بتحسينات في Web Shell وإصلاحات أمنية",
+   "ar_summary": "أصدر فريق Qwen النسخة v0.32.0 من أداة البرمجة Qwen Code، وتضيف تحسينات لواجهة Web Shell ومشغّلات webhook للمهام المجدولة وإصلاحات أمنية. وتتضمن تغييراً غير متوافق في طريقة تشغيل Skills عبر serve.",
+   "ai": true
+  },
   {
    "id": "3fba56584df4",
    "company": "xai",
@@ -15562,25 +15580,6 @@
    "ar_detail": true,
    "ar_title": "كيف تستخدم Intentful مساعد dots لتوفير وقت أكبر للنمو",
    "ar_summary": "تروي القصة كيف يساعد مساعد «dot» المسمى Aria مؤسسة Intentful مارينا بيتروفا في البحث وإعداد العروض وتنبيهها بالرسائل المهمة، فيختصر عمل أيام إلى ساعات.",
-   "ai": true
-  },
-  {
-   "id": "99b93f3e1098",
-   "company": "openai",
-   "kind": "blog",
-   "title": "Clay helps sales teams win with Codex and ChatGPT",
-   "summary": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
-   "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/24rUSNlLR8iXQysKA6dq12/38954f25812d30bf772691824f747b84/clay-seo-1920.png?w=1600&h=900&fit=fill",
-   "published": "2026-11-24T00:00:00Z",
-   "found": "2026-11-24T23:08:18Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "Clay تساعد فرق المبيعات على الفوز باستخدام Codex وChatGPT",
-   "ar_summary": "تساعد إضافات Clay في ChatGPT وCodex فرق المبيعات على دراسة الصفقات وتحويل البيانات إلى خطط للتسويق والمبيعات، بينما تتولى نماذج GPT-6 مهمة الاستدلال.",
    "ai": true
   }
  ]
