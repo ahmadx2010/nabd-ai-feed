@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T11:56:37Z",
+ "updated": "2026-12-26T12:03:49Z",
  "categories": [
   {
    "key": "big",
@@ -450,7 +450,7 @@
    "title": "NVlabs open-sources nano-code2video: coding agents that build 3D films",
    "summary": "NVIDIA Labs released nano-code2video, a skill and multi-agent harness that turns a written brief into a film by writing code that builds Blender 3D scenes.",
    "url": "https://github.com/NVlabs/nanolize",
-   "image": null,
+   "image": "https://opengraph.githubassets.com/44c6596af5bf4da060d2df3e99835c059c9d3131b755ad85bdbfc601f16ebb30/NVlabs/nanolize",
    "published": "2026-12-25T12:00:00Z",
    "found": "2026-12-26T11:56:37Z",
    "importance": 1,
@@ -459,7 +459,9 @@
    "ar_detail": true,
    "ar_title": "NVIDIA تفتح مصدر nano-code2video: وكلاء برمجة يصنعون أفلاماً ثلاثية الأبعاد",
    "ar_summary": "نشرت NVlabs التابعة لشركة NVIDIA أداة nano-code2video مفتوحة المصدر، التي تحوّل وصفاً مكتوباً إلى فيلم عبر وكلاء يكتبون كوداً يبني مشاهد ثلاثية الأبعاد ويحرّك الكاميرا ويزامن الصوت.",
-   "ai": true
+   "ai": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "56e685e0afc7",
