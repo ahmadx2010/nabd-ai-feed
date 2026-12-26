@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T02:53:10Z",
+ "updated": "2026-12-26T04:16:53Z",
  "categories": [
   {
    "key": "big",
@@ -385,6 +385,24 @@
   }
  },
  "items": [
+  {
+   "id": "3fba56584df4",
+   "company": "xai",
+   "kind": "x",
+   "title": "Elon Musk: SpaceX now needs only ~20 days to train a 3.6T looped model",
+   "summary": "Elon Musk said it now takes SpaceX only about 20 days to train a 3.6T looped (k=2) model with a ~130T token horizon on 220k GB300s, crediting its C/C++ training stack.",
+   "url": "https://x.com/elonmusk/status/2136508265571721228",
+   "image": null,
+   "published": "2026-12-25T17:01:00Z",
+   "found": "2026-12-26T04:16:53Z",
+   "importance": 1,
+   "via": "claude",
+   "detail": true,
+   "ar_detail": true,
+   "ar_title": "ماسك: تدريب نموذج حلقي بحجم 3.6 تريليون معامل بات يستغرق نحو 20 يوماً فقط",
+   "ar_summary": "قال إيلون ماسك إن تدريب نموذج حلقي (looped) بحجم 3.6 تريليون معامل صار يستغرق لدى SpaceX نحو 20 يوماً فقط على 220 ألف وحدة GB300. ونسب ذلك إلى كفاءة منظومة التدريب المبنية بلغتَي C/C++.",
+   "ai": true
+  },
   {
    "id": "7c76af13c481",
    "company": "qwen",
@@ -15563,25 +15581,6 @@
    "ar_detail": true,
    "ar_title": "Clay تساعد فرق المبيعات على الفوز باستخدام Codex وChatGPT",
    "ar_summary": "تساعد إضافات Clay في ChatGPT وCodex فرق المبيعات على دراسة الصفقات وتحويل البيانات إلى خطط للتسويق والمبيعات، بينما تتولى نماذج GPT-6 مهمة الاستدلال.",
-   "ai": true
-  },
-  {
-   "id": "4230f956fc9c",
-   "company": "together",
-   "kind": "blog",
-   "title": "Introducing preemptible compute: the same compute, half the price",
-   "summary": "Together GPU Clusters now supports preemptible compute: the same GPU capacity at a flat 50% of the on-demand rate, with a five-minute drain window.",
-   "url": "https://www.together.ai/blog/introducing-preemptible-compute-the-same-compute-half-the-price",
-   "image": "https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/6aa2b2d5f51bb47d0473296d_6aa2b1b106394e7398efaee0_og-preemptible.png",
-   "published": "2026-11-24T00:00:00Z",
-   "found": "2026-11-24T23:08:18Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "Together AI تطلق الحوسبة القابلة للإيقاف المؤقت بنصف السعر",
-   "ar_summary": "أتاحت Together AI الحوسبة القابلة للإيقاف المؤقت (preemptible) على عناقيد GPU لديها بسعر ثابت يعادل 50% من السعر المعتاد، مع مهلة إخلاء مدتها خمس دقائق.",
    "ai": true
   }
  ]

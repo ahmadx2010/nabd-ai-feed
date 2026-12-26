@@ -1,0 +1,4 @@
+{
+ "body": "To be clear, I mean it now takes SpaceX only ~20 days to train a 3.6T looped (k=2) model with a ~130T token horizon on 220k GB300s. The efficiency of our first principles C/C++ stack is paying off. With the clunky old JAX stack, which could not scale beyond ~45k GPUs...",
+ "ar_body": "أوضح إيلون ماسك في منشور على منصة X المدة التي تحتاج إليها SpaceX حالياً لتدريب أحد نماذجها الكبيرة.\n\n• المدة: نحو 20 يوماً فقط.\n• النموذج: حلقي (looped، بقيمة k=2) بحجم 3.6 تريليون معامل.\n• أفق الرموز (token horizon): نحو 130 تريليون.\n• العتاد: 220 ألف وحدة GB300.\n• السبب بحسب ماسك: كفاءة منظومة التدريب المبنية من الصفر بلغتَي C/C++.\n• وقارنها بالمنظومة القديمة المعتمدة على JAX، التي قال إنها لم تكن قادرة على التوسع لأكثر من نحو 45 ألف وحدة معالجة رسومية.\n\nتكمن أهمية ذلك في أن تقصير مدة التدريب يعني إمكانية تطوير نماذج ضخمة بوتيرة أسرع."
+}
