@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T02:45:21Z",
+ "updated": "2026-12-26T02:53:10Z",
  "categories": [
   {
    "key": "big",
@@ -392,7 +392,7 @@
    "title": "Qwen Code Bun AOT Preview v0.31.1",
    "summary": "An opt-in pre-release build of Qwen Code using Bun AOT for Linux x64, Linux arm64 and macOS arm64, with built-in self-updates and lower memory use on Linux.",
    "url": "https://github.com/QwenLM/qwen-code/releases/tag/bun-aot-preview-v0.31.1",
-   "image": null,
+   "image": "https://opengraph.githubassets.com/31dbca55ecdcccbe90c0bd25b328bf4cd475af6d56e04ec7e3a4d581c636328e/QwenLM/qwen-code/releases/tag/bun-aot-preview-v0.31.1",
    "published": "2026-12-25T16:06:42Z",
    "found": "2026-12-26T02:45:21Z",
    "importance": 0,
@@ -401,7 +401,9 @@
    "ar_detail": true,
    "ar_title": "Qwen Code يطرح نسخة تجريبية مبنية بتقنية Bun AOT",
    "ar_summary": "أصدر فريق Qwen نسخة تجريبية اختيارية من أداة البرمجة Qwen Code مبنية باستخدام Bun لأنظمة Linux وmacOS. تضيف النسخة تحديثاً ذاتياً مدمجاً وتقلل استهلاك الذاكرة على Linux.",
-   "ai": true
+   "ai": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "56e685e0afc7",
