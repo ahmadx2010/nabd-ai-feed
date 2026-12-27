@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T07:48:58Z",
+ "updated": "2026-12-27T07:56:43Z",
  "categories": [
   {
    "key": "big",
@@ -411,7 +411,7 @@
    "title": "DeepSeek Harness v0.4.0-rc.1",
    "summary": "First release candidate of DeepSeek Harness 0.4.0, adding full-text session search, per-task auxiliary model configuration and multiple local folders per workspace.",
    "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.0-rc.1",
-   "image": null,
+   "image": "https://opengraph.githubassets.com/e04c1a2a15d2200674b83a74b672f2c076a6088c85a813afd072b7e6baeabba8/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.0-rc.1",
    "published": "2026-12-26T16:14:27Z",
    "found": "2026-12-27T07:48:58Z",
    "importance": 1,
@@ -420,7 +420,9 @@
    "ar_detail": true,
    "ar_title": "DeepSeek تطرح أول نسخة مرشحة من DeepSeek Harness 0.4.0",
    "ar_summary": "أصدرت DeepSeek النسخة المرشحة الأولى v0.4.0-rc.1 من أداة DeepSeek Harness، وتضيف البحث النصي الكامل في الجلسات وتحديد نماذج مساعدة لكل مهمة ودعم عدة مجلدات في مساحة العمل الواحدة.",
-   "ai": true
+   "ai": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "4345a5ac5ff3",
