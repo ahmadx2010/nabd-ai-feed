@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T21:06:46Z",
+ "updated": "2026-12-27T07:48:58Z",
  "categories": [
   {
    "key": "big",
@@ -402,6 +402,24 @@
    "ar_detail": true,
    "ar_title": "GitHub توسّع فحص الأسرار ليكشف مفاتيح Anthropic وBaseten",
    "ar_summary": "أضافت GitHub إلى خدمة فحص الأسرار (secret scanning) كواشف جديدة لرموز Anthropic ومفاتيح Baseten وغيرها، وأصبحت رموز Anthropic OAuth تُحظر افتراضياً عند تفعيل الحماية من الدفع. يساعد ذلك المطورين على منع تسرّب بيانات الاعتماد من مستودعاتهم.",
+   "ai": true
+  },
+  {
+   "id": "4f6c1b035b7d",
+   "company": "deepseek",
+   "kind": "news",
+   "title": "DeepSeek Harness v0.4.0-rc.1",
+   "summary": "First release candidate of DeepSeek Harness 0.4.0, adding full-text session search, per-task auxiliary model configuration and multiple local folders per workspace.",
+   "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.0-rc.1",
+   "image": null,
+   "published": "2026-12-26T16:14:27Z",
+   "found": "2026-12-27T07:48:58Z",
+   "importance": 1,
+   "via": "claude",
+   "detail": true,
+   "ar_detail": true,
+   "ar_title": "DeepSeek تطرح أول نسخة مرشحة من DeepSeek Harness 0.4.0",
+   "ar_summary": "أصدرت DeepSeek النسخة المرشحة الأولى v0.4.0-rc.1 من أداة DeepSeek Harness، وتضيف البحث النصي الكامل في الجلسات وتحديد نماذج مساعدة لكل مهمة ودعم عدة مجلدات في مساحة العمل الواحدة.",
    "ai": true
   },
   {
@@ -15566,24 +15584,6 @@
    "ar_detail": true,
    "ar_title": "Muse في بريطانيا: الوكيل ينجز العمل وأنت تبقى المتحكم",
    "ar_summary": "تشرح ميتا ضوابط التحكم في وكيلها Muse المتاح الآن للبالغين في بريطانيا: موافقة على الإجراءات المهمة، وتحكم بالصلاحيات، وتحكم بما يتذكره.",
-   "ai": true
-  },
-  {
-   "id": "91e27f3842dc",
-   "company": "openai",
-   "kind": "video",
-   "title": "Waiting for a better price on that gift? Use ChatGPT.",
-   "summary": "Try it yourself 👉 Check the price of this item every day and let me know when it drops. Include the old price, new price, and a link to the offer.",
-   "url": "https://www.youtube.com/shorts/asUuxCqj0GE",
-   "image": "https://i2.ytimg.com/vi/asUuxCqj0GE/hqdefault.jpg",
-   "published": "2026-11-24T01:36:38Z",
-   "found": "2026-11-24T02:04:31Z",
-   "importance": 0,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "تنتظر سعراً أفضل لهدية؟ استخدم ChatGPT لتتبع الأسعار",
-   "ar_summary": "مقطع قصير من OpenAI يعرض كيف يمكن لـ ChatGPT مراقبة سعر منتج يومياً وإبلاغك عند انخفاضه، مع ذكر السعر القديم والجديد ورابط العرض.",
    "ai": true
   }
  ]
