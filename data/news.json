@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T14:58:41Z",
+ "updated": "2026-12-27T15:27:20Z",
  "categories": [
   {
    "key": "big",
@@ -395,10 +395,14 @@
    "image": "https://lh3.googleusercontent.com/_nRi1Tr2FTHrOZxsCUoUH1NBvNd4-6ph8apqgWi0tMMhOOdam5LFB5M3mCwf_mcaZg_iLcKGE79BsKkPjDstGhu0rYjLgY9AWw3sTykZ1sRMLczYPFA=w528-h297-n-nu-rw-lo",
    "published": "2026-12-27T14:50:31Z",
    "found": "2026-12-27T14:58:41Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "Google تضيف ضوابط خاصة تمنع استخدام Gemini في كسر أنظمة التشفير",
+   "ar_summary": "أعلنت Google بدء تطبيق ضوابط على أحدث نماذج Gemini لمنع استخدامها في إضعاف أنظمة التشفير واسعة الاستخدام، مع تحديث سياسة الاستخدام المحظور لتنص على ذلك صراحة. وتقول الشركة إن أعمال الأمن الدفاعي والتعليم لن تتأثر إلا في نطاق محدود.",
+   "ai": true
   },
   {
    "id": "7e30ac4b564d",
