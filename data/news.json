@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T07:56:43Z",
+ "updated": "2026-12-27T14:58:41Z",
  "categories": [
   {
    "key": "big",
@@ -385,6 +385,21 @@
   }
  },
  "items": [
+  {
+   "id": "7ae5d5093d75",
+   "company": "gemini",
+   "kind": "blog",
+   "title": "Dedicated cryptanalysis safeguards for Gemini",
+   "summary": "",
+   "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+   "image": "https://lh3.googleusercontent.com/_nRi1Tr2FTHrOZxsCUoUH1NBvNd4-6ph8apqgWi0tMMhOOdam5LFB5M3mCwf_mcaZg_iLcKGE79BsKkPjDstGhu0rYjLgY9AWw3sTykZ1sRMLczYPFA=w528-h297-n-nu-rw-lo",
+   "published": "2026-12-27T14:50:31Z",
+   "found": "2026-12-27T14:58:41Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
   {
    "id": "7e30ac4b564d",
    "company": "copilot",
@@ -15567,25 +15582,6 @@
    "ar_detail": true,
    "ar_title": "ميتا تطلق Muse في بريطانيا: وكيل ذكاء اصطناعي شخصي تتحكم به",
    "ar_summary": "أتاحت ميتا وكيلها الشخصي Muse في المملكة المتحدة، وهو وكيل لا يكتفي بالإجابة عن الأسئلة بل ينفّذ المهام نيابةً عنك، مع بقاء القرار بيد المستخدم.",
-   "ai": true
-  },
-  {
-   "id": "ab631f8c46ba",
-   "company": "meta",
-   "kind": "blog",
-   "title": "Muse Now Available in the UK: Muse Does the Work, You Stay in Control",
-   "summary": "Muse, Meta’s personal AI agent, is now available to adults in the UK. Think of it as a helping hand for the jobs that pile up, like chasing a refund, renewing car insurance or keeping on top of the school calendar. To get those jobs done you can connect Muse to the apps you already use, from your email and calendar to the retailer apps you shop on. Handing tasks to an AI agent is new for most of…",
-   "url": "https://about.fb.com/news/2026/11/muse-now-available-in-the-uk-muse-does-the-work-you-stay-in-control/",
-   "image": null,
-   "published": "2026-11-24T06:00:04Z",
-   "found": "2026-11-24T06:29:15Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "Muse في بريطانيا: الوكيل ينجز العمل وأنت تبقى المتحكم",
-   "ar_summary": "تشرح ميتا ضوابط التحكم في وكيلها Muse المتاح الآن للبالغين في بريطانيا: موافقة على الإجراءات المهمة، وتحكم بالصلاحيات، وتحكم بما يتذكره.",
    "ai": true
   }
  ]
