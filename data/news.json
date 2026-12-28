@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T07:00:50Z",
+ "updated": "2026-12-28T16:02:53Z",
  "categories": [
   {
    "key": "big",
@@ -385,6 +385,21 @@
   }
  },
  "items": [
+  {
+   "id": "f02b72afedb9",
+   "company": "copilot",
+   "kind": "blog",
+   "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+   "summary": "When an internal DNS lookup failed at GitHub, identifying the root cause wasn't always straightforward. A problem in the resolver, authoritative DNS server, or record synchronization system could pro… The post Re-architecting GitHub’s DNS: Building a simpler, more resilient stack appeared first on The GitHub Blog .",
+   "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
+   "image": "https://blog.github.com/media/blog/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/header.png",
+   "published": "2026-12-28T16:00:00Z",
+   "found": "2026-12-28T16:02:53Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
   {
    "id": "d154c4f5e4c2",
    "company": "samsung",
@@ -15569,25 +15584,6 @@
    "ai": true,
    "fetched": true,
    "img_tried": true
-  },
-  {
-   "id": "4398de60e3fa",
-   "company": "elevenlabs",
-   "kind": "blog",
-   "title": "Fixing the front door to government, one voice agent at a time",
-   "summary": "The front door to government for millions of people is an outdated IVR phone menu. Governments are now adopting AI agents for several kinds of calls.",
-   "url": "https://elevenlabs.io/blog/fixing-front-door-government",
-   "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/bxbv23zf2u-fixing-front-door-government-agent-16x9.webp",
-   "published": "2026-11-24T12:00:00Z",
-   "found": "2026-11-25T17:36:08Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "ElevenLabs: وكلاء صوتيون لإصلاح «الباب الأمامي» للخدمات الحكومية",
-   "ar_summary": "تعرض ElevenLabs كيف تستبدل الحكومات قوائم الهاتف الآلية القديمة بوكلاء صوتيين يفهمون المتصلين وينجزون مطالبهم. وتشير إلى أمثلة مثل خط التوظيف الأوكراني.",
-   "ai": true
   }
  ]
 }
