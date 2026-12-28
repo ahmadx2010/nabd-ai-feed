@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T20:01:53Z",
+ "updated": "2026-12-28T22:42:01Z",
  "categories": [
   {
    "key": "big",
@@ -385,6 +385,24 @@
   }
  },
  "items": [
+  {
+   "id": "7b0882cefca4",
+   "company": "moonshot",
+   "kind": "x",
+   "title": "Kimi K3.2 Flash is now live on the Kimi API",
+   "summary": "Moonshot AI made Kimi K3.2 Flash available on the Kimi API, with a 1M-token context window, image and video input, and pricing of $0.30 input and $1.20 output per million tokens.",
+   "url": "https://x.com/Kimi_Moonshot/status/2137580165806903682",
+   "image": null,
+   "published": "2026-12-28T16:03:20Z",
+   "found": "2026-12-28T22:42:01Z",
+   "importance": 1,
+   "via": "claude",
+   "detail": true,
+   "ar_detail": true,
+   "ar_title": "Kimi K3.2 Flash متاح الآن عبر Kimi API",
+   "ar_summary": "أتاحت Moonshot AI نموذج Kimi K3.2 Flash للمطورين عبر Kimi API، بنافذة سياق تبلغ مليون رمز ودعم لإدخال الصور والفيديو. ويبلغ سعره 0.30 دولار لكل مليون رمز إدخال و1.20 دولار لكل مليون رمز إخراج.",
+   "ai": true
+  },
   {
    "id": "f02b72afedb9",
    "company": "copilot",
@@ -15570,24 +15588,6 @@
    "ar_detail": true,
    "ar_title": "كيف تجد وتستخدم مكتبة موسيقى TikTok",
    "ar_summary": "دليل من Suno يشرح الفرق بين مكتبة الأصوات العامة ومكتبة الموسيقى التجارية (CML) في TikTok، وحقوق استخدام كل منهما.",
-   "ai": true
-  },
-  {
-   "id": "dd94f7af62fb",
-   "company": "deepmind",
-   "kind": "blog",
-   "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
-   "summary": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
-   "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
-   "image": "https://lh3.googleusercontent.com/CtAfS_JWygw2R9cuDNty3xd0S4WFRzVew1vtNDiPaN1ZOGa88hCwTiCLxtgCtpSFER2t3jFO-moRkPnQYPjXziNgMvKHVc0wkOkzBTdGRoOYL3Ld=w528-h297-n-nu-rw-lo",
-   "published": "2026-11-24T13:07:53Z",
-   "found": "2026-11-25T17:17:52Z",
-   "importance": 1,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "من الطيف إلى البنية: مهارات Mass Spec لتحديد الجزيئات في Google Antigravity",
-   "ar_summary": "تتيح مهارات Mass Spec الجديدة للعلماء المستخدمين لـ Google Antigravity تفسير أطياف الكتلة التتابعية لتحديد بنية الجزيئات.",
    "ai": true
   }
  ]
