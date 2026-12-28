@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T15:27:20Z",
+ "updated": "2026-12-28T01:40:07Z",
  "categories": [
   {
    "key": "big",
@@ -385,6 +385,21 @@
   }
  },
  "items": [
+  {
+   "id": "d154c4f5e4c2",
+   "company": "samsung",
+   "kind": "blog",
+   "title": "[Editorial] Reimagining Television in the Age of Agentic AI",
+   "summary": "For decades, television has been one of the most influential technologies in our lives, bringing families together, connecting people to the world, and transforming how we experience entertainment, information, and culture. The evolution of the TV has been remarkable. From advances in display technology to the emergence of Smart TVs and streaming platforms, each generation […]",
+   "url": "https://news.samsung.com/global/reimagining-television-in-the-age-of-agentic-ai",
+   "image": "https://img.global.news.samsung.com/global/wp-content/uploads/2026/12/24144332/Samsung-TVs-and-Display-CES-2027-The-First-Look-2027-Editorial-Reimagining-Television-Won-Jin-Lee_Thumb932-728x410.jpg",
+   "published": "2026-12-28T08:00:00Z",
+   "found": "2026-12-28T01:40:07Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
   {
    "id": "7ae5d5093d75",
    "company": "gemini",
@@ -15567,25 +15582,6 @@
    "ar_detail": true,
    "ar_title": "البحث عن كواكب بعيدة باستخدام Astra",
    "ar_summary": "استخدم هاويان لعلم الفلك أداتي Codex وAstra لتحليل بيانات تلسكوبي Kepler وTESS العامة من ناسا، وتوصلا إلى كواكب محتملة خارج المجموعة الشمسية قدّماها للفلكيين المحترفين للتحقق.",
-   "ai": true
-  },
-  {
-   "id": "b6d232fb2fed",
-   "company": "meta",
-   "kind": "blog",
-   "title": "Introducing Muse in the UK: A Personal AI Agent You Control",
-   "summary": "Muse is now in the UK: a personal AI agent that doesn't just answer questions, but one that you can task to get things done on your behalf The post Introducing Muse in the UK: A Personal AI Agent You Control appeared first on Meta Newsroom .",
-   "url": "https://about.fb.com/news/2026/11/introducing-muse-in-the-uk-a-personal-ai-agent-you-control/",
-   "image": "https://about.fb.com/wp-content/uploads/2026/11/England_v2a_4x3.png?fit=1440%2C1080",
-   "published": "2026-11-24T06:00:40Z",
-   "found": "2026-11-24T06:29:15Z",
-   "importance": 2,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "ميتا تطلق Muse في بريطانيا: وكيل ذكاء اصطناعي شخصي تتحكم به",
-   "ar_summary": "أتاحت ميتا وكيلها الشخصي Muse في المملكة المتحدة، وهو وكيل لا يكتفي بالإجابة عن الأسئلة بل ينفّذ المهام نيابةً عنك، مع بقاء القرار بيد المستخدم.",
    "ai": true
   }
  ]
