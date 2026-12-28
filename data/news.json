@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T01:40:07Z",
+ "updated": "2026-12-28T02:09:06Z",
  "categories": [
   {
    "key": "big",
@@ -398,7 +398,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "Samsung تطرح رؤيتها لمستقبل التلفزيون في عصر Agentic AI",
+   "ar_summary": "نشرت Samsung مقالاً تحريرياً ترى فيه أن الخطوة التالية للتلفزيون هي تخصيص التجربة بأكملها عبر Agentic AI القادر على استباق احتياجات المستخدم. وتشدد الشركة على أن ذلك يتطلب كسب ثقة المستخدمين وحماية خصوصيتهم.",
+   "ai": true
   },
   {
    "id": "7ae5d5093d75",
