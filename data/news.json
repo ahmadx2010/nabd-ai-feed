@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T06:44:31Z",
+ "updated": "2026-12-28T07:00:50Z",
  "categories": [
   {
    "key": "big",
@@ -411,7 +411,7 @@
    "title": "Qwen Code v0.33.1",
    "summary": "Qwen Code v0.33.1 adds a script to package the CLI as a standalone executable for macOS arm64 and Linux, plus many Web Shell and Managed Agent improvements.",
    "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.33.1",
-   "image": null,
+   "image": "https://opengraph.githubassets.com/e6f16cee41bbb61f5354d189783e482ab7fc4346d9c7c2491f42a80b448bd195/QwenLM/qwen-code/releases/tag/v0.33.1",
    "published": "2026-12-28T03:28:00Z",
    "found": "2026-12-28T06:44:31Z",
    "importance": 1,
@@ -420,7 +420,9 @@
    "ar_detail": true,
    "ar_title": "Qwen Code يصدر النسخة v0.33.1 بتحسينات على الواجهة والوكلاء المُدارين",
    "ar_summary": "أصدر فريق Qwen النسخة v0.33.1 من أداة البرمجة Qwen Code، وتضيف طريقة لتجميع أداة سطر الأوامر في ملف تنفيذي مستقل، إلى جانب تحسينات على Web Shell والوكلاء المُدارين.",
-   "ai": true
+   "ai": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "7ae5d5093d75",
