@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T19:54:54Z",
+ "updated": "2026-12-28T20:01:53Z",
  "categories": [
   {
    "key": "big",
@@ -498,7 +498,9 @@
    "ar_detail": true,
    "ar_title": "Samsung تستعرض حلول التدفئة والتكييف في CES 2027، منها نظام بتحكم ذكي",
    "ar_summary": "أعلنت Samsung أنها ستعرض مجموعة من حلول التدفئة والتهوية وتكييف الهواء في CES 2027 بلاس فيغاس. من بينها نظام تجاري بميزة AI Adaptive Control التي تضبط عمل الضاغط لحظياً لتوفير الطاقة.",
-   "ai": true
+   "ai": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "7ae5d5093d75",
