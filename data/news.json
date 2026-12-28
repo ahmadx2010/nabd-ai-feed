@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T16:50:01Z",
+ "updated": "2026-12-28T19:54:54Z",
  "categories": [
   {
    "key": "big",
@@ -481,6 +481,24 @@
    "ai": true,
    "fetched": true,
    "img_tried": true
+  },
+  {
+   "id": "1e36b15dacc9",
+   "company": "samsung",
+   "kind": "news",
+   "title": "Samsung To Showcase Diverse HVAC Solutions at CES 2027",
+   "summary": "Samsung will show HVAC solutions at CES 2027, including a commercial VRF system with AI Adaptive Control that adjusts compressor capacity in real time to save energy.",
+   "url": "https://news.samsung.com/global/samsung-to-showcase-diverse-hvac-solutions-at-ces-2027",
+   "image": null,
+   "published": "2026-12-28T00:00:00Z",
+   "found": "2026-12-28T19:54:54Z",
+   "importance": 0,
+   "via": "claude",
+   "detail": true,
+   "ar_detail": true,
+   "ar_title": "Samsung تستعرض حلول التدفئة والتكييف في CES 2027، منها نظام بتحكم ذكي",
+   "ar_summary": "أعلنت Samsung أنها ستعرض مجموعة من حلول التدفئة والتهوية وتكييف الهواء في CES 2027 بلاس فيغاس. من بينها نظام تجاري بميزة AI Adaptive Control التي تضبط عمل الضاغط لحظياً لتوفير الطاقة.",
+   "ai": true
   },
   {
    "id": "7ae5d5093d75",
@@ -15568,25 +15586,6 @@
    "ar_detail": true,
    "ar_title": "من الطيف إلى البنية: مهارات Mass Spec لتحديد الجزيئات في Google Antigravity",
    "ar_summary": "تتيح مهارات Mass Spec الجديدة للعلماء المستخدمين لـ Google Antigravity تفسير أطياف الكتلة التتابعية لتحديد بنية الجزيئات.",
-   "ai": true
-  },
-  {
-   "id": "3c6728c1bfd1",
-   "company": "openai",
-   "kind": "blog",
-   "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-   "summary": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
-   "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/Eg5mCwwaA3KqnznOVCh0n/8e6deaef25fd508d9853ff86a95187c1/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities-social.png?w=1600&h=900&fit=fill",
-   "published": "2026-11-24T13:00:00Z",
-   "found": "2026-11-24T21:27:30Z",
-   "importance": 2,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "نماذج GPT-6 تُظهر قدرة ذاتية على تصميم البروتينات",
-   "ar_summary": "تقول OpenAI إن نماذج GPT-6 تستطيع تصميم هياكل البروتينات وتسلسلاتها بالاعتماد على الاستدلال والبرمجة فقط. وأظهرت اختبارات مخبرية دلائل على الارتباط بخمسة أهداف.",
    "ai": true
   }
  ]
