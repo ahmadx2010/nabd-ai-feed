@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T16:04:47Z",
+ "updated": "2026-12-28T16:12:30Z",
  "categories": [
   {
    "key": "big",
@@ -435,7 +435,9 @@
    "ar_detail": true,
    "ar_title": "Perplexity تطلق Perplexity Academy: دورات قصيرة مجانية في مهارات الذكاء الاصطناعي",
    "ar_summary": "أطلقت Perplexity مكتبة مجانية من الدورات القصيرة، مدة كل منها من دقيقتين إلى أربع دقائق، لتعليم استخدام أدواتها في العمل مثل Perplexity Computer.",
-   "ai": true
+   "ai": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "d154c4f5e4c2",
