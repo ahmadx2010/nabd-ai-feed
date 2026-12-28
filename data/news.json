@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T16:03:23Z",
+ "updated": "2026-12-28T16:04:47Z",
  "categories": [
   {
    "key": "big",
@@ -398,7 +398,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "GitHub يعيد بناء بنية DNS الداخلية لتصبح أبسط وأكثر صموداً",
+   "ar_summary": "شرحت GitHub كيف أعادت بناء نظام DNS الداخلي باستخدام PowerDNS بعدما كان تشخيص الأعطال صعباً في البنية القديمة متعددة المكوّنات. الهدف تقليل التعقيد وتسهيل استكشاف المشكلات والتعافي منها.",
+   "ai": true
   },
   {
    "id": "4489be778a72",
@@ -414,6 +418,24 @@
    "detail": true,
    "fetched": true,
    "img_tried": true
+  },
+  {
+   "id": "cf9cf8078b3a",
+   "company": "perplexity",
+   "kind": "blog",
+   "title": "Perplexity Academy: Practical AI skills, a few minutes at a time",
+   "summary": "Perplexity launched Perplexity Academy, a free library of two- to four-minute courses on using Perplexity at work.",
+   "url": "https://www.perplexity.ai/hub/blog/perplexity-academy-practical-ai-skills-a-few-minutes-at-a-time",
+   "image": null,
+   "published": "2026-12-28T12:00:00Z",
+   "found": "2026-12-28T16:04:47Z",
+   "importance": 0,
+   "via": "claude",
+   "detail": true,
+   "ar_detail": true,
+   "ar_title": "Perplexity تطلق Perplexity Academy: دورات قصيرة مجانية في مهارات الذكاء الاصطناعي",
+   "ar_summary": "أطلقت Perplexity مكتبة مجانية من الدورات القصيرة، مدة كل منها من دقيقتين إلى أربع دقائق، لتعليم استخدام أدواتها في العمل مثل Perplexity Computer.",
+   "ai": true
   },
   {
    "id": "d154c4f5e4c2",
@@ -15559,25 +15581,6 @@
    "ar_detail": true,
    "ar_title": "نماذج GPT-6 تُظهر قدرة ذاتية على تصميم البروتينات",
    "ar_summary": "تقول OpenAI إن نماذج GPT-6 تستطيع تصميم هياكل البروتينات وتسلسلاتها بالاعتماد على الاستدلال والبرمجة فقط. وأظهرت اختبارات مخبرية دلائل على الارتباط بخمسة أهداف.",
-   "ai": true
-  },
-  {
-   "id": "44341f568c01",
-   "company": "elevenlabs",
-   "kind": "blog",
-   "title": "What is SIP trunking? A business guide to modern calls",
-   "summary": "Learn what is SIP trunking, how it works, what it costs, how to choose a provider, and how to connect it to AI voice agents for customer service.",
-   "url": "https://elevenlabs.io/blog/what-is-sip-trunking",
-   "image": null,
-   "published": "2026-11-24T12:00:00Z",
-   "found": "2026-11-24T20:41:28Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "ما هو SIP Trunking؟ دليل الشركات للمكالمات الحديثة",
-   "ar_summary": "دليل من ElevenLabs يشرح تقنية SIP trunking وكيفية عملها وتكلفتها واختيار المزوّد، وكيفية ربطها بوكلاء الصوت بالذكاء الاصطناعي لخدمة العملاء.",
    "ai": true
   }
  ]
