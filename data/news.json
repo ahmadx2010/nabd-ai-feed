@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T02:09:06Z",
+ "updated": "2026-12-28T06:44:31Z",
  "categories": [
   {
    "key": "big",
@@ -402,6 +402,24 @@
    "ar_detail": true,
    "ar_title": "Samsung تطرح رؤيتها لمستقبل التلفزيون في عصر Agentic AI",
    "ar_summary": "نشرت Samsung مقالاً تحريرياً ترى فيه أن الخطوة التالية للتلفزيون هي تخصيص التجربة بأكملها عبر Agentic AI القادر على استباق احتياجات المستخدم. وتشدد الشركة على أن ذلك يتطلب كسب ثقة المستخدمين وحماية خصوصيتهم.",
+   "ai": true
+  },
+  {
+   "id": "db0bcafd086d",
+   "company": "qwen",
+   "kind": "news",
+   "title": "Qwen Code v0.33.1",
+   "summary": "Qwen Code v0.33.1 adds a script to package the CLI as a standalone executable for macOS arm64 and Linux, plus many Web Shell and Managed Agent improvements.",
+   "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.33.1",
+   "image": null,
+   "published": "2026-12-28T03:28:00Z",
+   "found": "2026-12-28T06:44:31Z",
+   "importance": 1,
+   "via": "claude",
+   "detail": true,
+   "ar_detail": true,
+   "ar_title": "Qwen Code يصدر النسخة v0.33.1 بتحسينات على الواجهة والوكلاء المُدارين",
+   "ar_summary": "أصدر فريق Qwen النسخة v0.33.1 من أداة البرمجة Qwen Code، وتضيف طريقة لتجميع أداة سطر الأوامر في ملف تنفيذي مستقل، إلى جانب تحسينات على Web Shell والوكلاء المُدارين.",
    "ai": true
   },
   {
@@ -15567,25 +15585,6 @@
    "ar_detail": true,
    "ar_title": "ElevenLabs: وكلاء صوتيون لإصلاح «الباب الأمامي» للخدمات الحكومية",
    "ar_summary": "تعرض ElevenLabs كيف تستبدل الحكومات قوائم الهاتف الآلية القديمة بوكلاء صوتيين يفهمون المتصلين وينجزون مطالبهم. وتشير إلى أمثلة مثل خط التوظيف الأوكراني.",
-   "ai": true
-  },
-  {
-   "id": "f3aa9260f109",
-   "company": "openai",
-   "kind": "blog",
-   "title": "Searching for distant planets with Astra",
-   "summary": "See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler and TESS space telescopes.",
-   "url": "https://openai.com/index/searching-for-distant-planets-with-astra",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/318YLaAKlMKQFzOdMutjeX/8b6e4e516fd1a7894c97318838f43a0f/searching-for-distant-planets-with-astra-social.png?w=1600&h=900&fit=fill",
-   "published": "2026-11-24T11:00:00Z",
-   "found": "2026-11-24T19:28:21Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "البحث عن كواكب بعيدة باستخدام Astra",
-   "ar_summary": "استخدم هاويان لعلم الفلك أداتي Codex وAstra لتحليل بيانات تلسكوبي Kepler وTESS العامة من ناسا، وتوصلا إلى كواكب محتملة خارج المجموعة الشمسية قدّماها للفلكيين المحترفين للتحقق.",
    "ai": true
   }
  ]
