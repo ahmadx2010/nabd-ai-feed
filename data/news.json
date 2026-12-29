@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T20:03:47Z",
+ "updated": "2026-12-29T20:10:43Z",
  "categories": [
   {
    "key": "big",
@@ -570,7 +570,9 @@
    "ar_detail": true,
    "ar_title": "ByteDance Seed تطلق SeedWorld، نموذج عالمي قابل للتحكم",
    "ar_summary": "أعلنت ByteDance Seed عن SeedWorld، وهو نموذج لمحاكاة العوالم يتيح التحكم في المكان وحركة الأجسام والكاميرا ومنطق الأحداث. تتوفر نسخته التجريبية حاليًا لشركاء من المؤسسات بدعوة فقط.",
-   "ai": true
+   "ai": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "4d8b5b5ac40b",
