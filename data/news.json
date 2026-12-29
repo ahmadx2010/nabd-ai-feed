@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T22:42:01Z",
+ "updated": "2026-12-29T00:09:10Z",
  "categories": [
   {
    "key": "big",
@@ -385,6 +385,21 @@
   }
  },
  "items": [
+  {
+   "id": "c8531c0ff457",
+   "company": "samsung",
+   "kind": "blog",
+   "title": "Samsung To Showcase C-Lab Startups at CES 2027",
+   "summary": "Samsung Electronics today announced that it will operate a C-Lab exhibition at CES® 2027, taking place Jan. 6–9 in Las Vegas, to support the global expansion of startups nurtured through its C-Lab programs. The C-Lab exhibition at Eureka Park in Venetian Expo Hall G will feature 15 startups showcasing technologies and services across AI, robotics, […]",
+   "url": "https://news.samsung.com/global/samsung-to-showcase-c-lab-startups-at-ces-2027",
+   "image": "https://img.global.news.samsung.com/global/wp-content/uploads/2026/12/28155609/Samsung-Corporate-CES-2027-C-Lab-Startups_Thumb932-728x410.jpg",
+   "published": "2026-12-29T08:00:00Z",
+   "found": "2026-12-29T00:09:10Z",
+   "importance": 1,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
   {
    "id": "7b0882cefca4",
    "company": "moonshot",
@@ -15569,25 +15584,6 @@
    "ar_detail": true,
    "ar_title": "تعرّف على وضع الصوت الجديد كليًا في ChatGPT",
    "ar_summary": "فيديو من OpenAI يقدّم وضع الصوت الجديد في ChatGPT، حيث يمكنك التحدث إليه ليستمع إليك وينجز المهام معك، من سؤال بسيط حتى حل المهمة.",
-   "ai": true
-  },
-  {
-   "id": "3792fba8efe0",
-   "company": "suno",
-   "kind": "blog",
-   "title": "How to find and use the TikTok music library",
-   "summary": "Explore the TikTok music library: its Commercial Music Library (CML) and general collection.",
-   "url": "https://suno.com/blog/tiktok-music-library",
-   "image": "https://cdn.sanity.io/images/cl7b1q1i/production/3edd1aa21a903c05ee88ec4769cf43b82e6011ed-6720x4480.jpg?rect=0,476,6720,3528&w=1200&h=630&fit=crop&auto=format",
-   "published": "2026-11-24T13:13:00Z",
-   "found": "2026-11-30T16:29:02Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "كيف تجد وتستخدم مكتبة موسيقى TikTok",
-   "ar_summary": "دليل من Suno يشرح الفرق بين مكتبة الأصوات العامة ومكتبة الموسيقى التجارية (CML) في TikTok، وحقوق استخدام كل منهما.",
    "ai": true
   }
  ]
