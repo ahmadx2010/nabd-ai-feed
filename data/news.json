@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T20:01:13Z",
+ "updated": "2026-12-29T20:03:47Z",
  "categories": [
   {
    "key": "big",
@@ -555,6 +555,24 @@
    "ai": true
   },
   {
+   "id": "0ab4b71cc6a3",
+   "company": "bytedance",
+   "kind": "blog",
+   "title": "World Model SeedWorld Launch",
+   "summary": "ByteDance Seed announced SeedWorld, a world simulation model with control over space, motion and events. SeedWorld 1.0 Preview is open to invited enterprise partners.",
+   "url": "https://seed.bytedance.com/en/blog/world-model-seedworld-launch",
+   "image": null,
+   "published": "2026-12-29T00:00:00Z",
+   "found": "2026-12-29T20:03:47Z",
+   "importance": 2,
+   "via": "claude",
+   "detail": true,
+   "ar_detail": true,
+   "ar_title": "ByteDance Seed تطلق SeedWorld، نموذج عالمي قابل للتحكم",
+   "ar_summary": "أعلنت ByteDance Seed عن SeedWorld، وهو نموذج لمحاكاة العوالم يتيح التحكم في المكان وحركة الأجسام والكاميرا ومنطق الأحداث. تتوفر نسخته التجريبية حاليًا لشركاء من المؤسسات بدعوة فقط.",
+   "ai": true
+  },
+  {
    "id": "4d8b5b5ac40b",
    "company": "microsoft",
    "kind": "blog",
@@ -564,10 +582,14 @@
    "image": "https://commandline.microsoft.com/wp-content/uploads/2026/12/when-coding-agents-agree-card-1.png",
    "published": "2026-12-28T19:51:28Z",
    "found": "2026-12-29T20:01:13Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "باحثون في Microsoft يختبرون قدرة وكلاء البرمجة على رفض النصائح غير الضرورية",
+   "ar_summary": "أجرى باحثون تجارب لمعرفة هل تستطيع وكلاء الذكاء الاصطناعي البرمجية التمييز بين النصيحة الجيدة والسيئة. وأظهر أحد الأمثلة أن الوكيل وافق على تعليقين متناقضين ونفذهما، فاستهلك الوقت والموارد دون أي نتيجة.",
+   "ai": true
   },
   {
    "id": "7b0882cefca4",
@@ -15566,24 +15588,6 @@
    "ar_detail": true,
    "ar_title": "اصنع يومًا مميزًا مع ChatGPT",
    "ar_summary": "يوضح الفيديو كيف يحوّل ChatGPT فكرة عامة إلى خطة مناسبة للعائلة، فيتصفح المواقع ويجد معلومات محلية ويساعد في الحجز.",
-   "ai": true
-  },
-  {
-   "id": "56c095bda4d5",
-   "company": "openai",
-   "kind": "video",
-   "title": "Make room in your day | with ChatGPT",
-   "summary": "A little more time at the park? Connect your calendar and ask ChatGPT to find a later time for your meeting.",
-   "url": "https://www.youtube.com/watch?v=Faoam45LT-Q",
-   "image": "https://i3.ytimg.com/vi/Faoam45LT-Q/hqdefault.jpg",
-   "published": "2026-11-24T17:13:58Z",
-   "found": "2026-11-24T17:28:31Z",
-   "importance": 0,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "اصنع مساحة في يومك مع ChatGPT",
-   "ar_summary": "عند ربط التقويم، يستطيع ChatGPT إيجاد موعد لاحق لاجتماعك لتبقى وقتًا أطول في الحديقة.",
    "ai": true
   }
  ]
