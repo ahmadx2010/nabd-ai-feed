@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T00:29:15Z",
+ "updated": "2026-12-29T01:14:56Z",
  "categories": [
   {
    "key": "big",
@@ -402,6 +402,24 @@
    "ar_detail": true,
    "ar_title": "سامسونج تعرض 15 شركة ناشئة من برنامج C-Lab في معرض CES 2027",
    "ar_summary": "أعلنت سامسونج أنها ستقيم جناحًا لبرنامج C-Lab في معرض CES 2027 بمدينة لاس فيغاس، يضم 15 شركة ناشئة تعمل في الذكاء الاصطناعي والروبوتات والصحة الرقمية. ويهدف الجناح إلى دعم التوسع العالمي لهذه الشركات.",
+   "ai": true
+  },
+  {
+   "id": "4f915c476604",
+   "company": "qwen",
+   "kind": "news",
+   "title": "Qwen Code v0.34.0",
+   "summary": "Qwen Code v0.34.0 lets sub-sessions set reasoning effort, reconnects MCP servers automatically in qwen serve and ACP sessions, and caps a turn at 1,000 tool calls by default.",
+   "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.34.0",
+   "image": null,
+   "published": "2026-12-29T01:00:39Z",
+   "found": "2026-12-29T01:14:56Z",
+   "importance": 1,
+   "via": "claude",
+   "detail": true,
+   "ar_detail": true,
+   "ar_title": "إصدار Qwen Code v0.34.0 بتحسينات على الجلسات وموثوقية MCP",
+   "ar_summary": "أصدر فريق Qwen النسخة v0.34.0 من أداة البرمجة Qwen Code، وتتيح ضبط جهد التفكير للجلسات الفرعية وإعادة الاتصال تلقائياً بخوادم MCP. كما تضع حداً افتراضياً قدره 1000 استدعاء أداة في الدور الواحد.",
    "ai": true
   },
   {
@@ -15570,24 +15588,6 @@
    "ar_detail": true,
    "ar_title": "صانعات أفلام مستقلات في الهند يحوّلن قصصهن إلى أفلام باستخدام Google Flow",
    "ar_summary": "تعاونت غوغل مع Women in Film India لإطلاق مسابقة Filmathon لصناعة الأفلام بالذكاء الاصطناعي عبر Google Flow. عُرضت خمسة أفلام قصيرة فائزة في مهرجان الهند الدولي للأفلام في غوا.",
-   "ai": true
-  },
-  {
-   "id": "f10242ef986e",
-   "company": "openai",
-   "kind": "video",
-   "title": "Conheça o novíssimo ChatGPT Modo Voz.",
-   "summary": "De uma simples pergunta a uma tarefa resolvida. É só falar com o ChatGPT Modo Voz. Ele te escuta e faz com você.",
-   "url": "https://www.youtube.com/watch?v=5p8CdiQGqV4",
-   "image": "https://i2.ytimg.com/vi/5p8CdiQGqV4/hqdefault.jpg",
-   "published": "2026-11-24T13:14:46Z",
-   "found": "2026-11-24T13:39:30Z",
-   "importance": 0,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "تعرّف على وضع الصوت الجديد كليًا في ChatGPT",
-   "ar_summary": "فيديو من OpenAI يقدّم وضع الصوت الجديد في ChatGPT، حيث يمكنك التحدث إليه ليستمع إليك وينجز المهام معك، من سؤال بسيط حتى حل المهمة.",
    "ai": true
   }
  ]
