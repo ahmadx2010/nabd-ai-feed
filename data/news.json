@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T11:37:42Z",
+ "updated": "2026-12-29T12:31:34Z",
  "categories": [
   {
    "key": "big",
@@ -385,6 +385,21 @@
   }
  },
  "items": [
+  {
+   "id": "2f9112ed4db4",
+   "company": "manus",
+   "kind": "blog",
+   "title": "How Manus evaluates models across tasks",
+   "summary": "How Manus designs its task-based evaluation system, what we prioritize in each scenario, and how we validate our metrics.",
+   "url": "https://manus.im/blog/how-manus-evaluates-models-across-tasks",
+   "image": "https://files.manuscdn.com/assets/dashboard/materials/2026/12/28/2307182b755fa560587191772f57cd5e18bc5e78098c9fda1df4cd80ae98f83b.webp",
+   "published": "2026-12-29T12:31:34Z",
+   "found": "2026-12-29T12:31:34Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
+  },
   {
    "id": "c8531c0ff457",
    "company": "samsung",
@@ -15569,25 +15584,6 @@
    "ar_detail": true,
    "ar_title": "Microduck: تجنّب العوائق من المحاكاة إلى الروبوت الحقيقي باستخدام Isaac Lab وNewton",
    "ar_summary": "تقدّم NVIDIA دليلاً عملياً لإضافة تجنّب العوائق المحلي إلى الروبوت Microduck مع إبقاء سياسة المشي ثابتة. يعتمد الحل على حساسات ToF ومحاكاة Newton وتدريب في Isaac Lab.",
-   "ai": true
-  },
-  {
-   "id": "8d6c7c64bc85",
-   "company": "gemini",
-   "kind": "blog",
-   "title": "How Gemini is changing the game for Golden State's organization and fans.",
-   "summary": "Google Gemini partners with Golden State to power fan experiences and business operations for the Warriors, Valkyries, and Chase Center. See the news.",
-   "url": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
-   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Google_Gemini_1.max-600x600.format-webp.webp",
-   "published": "2026-11-24T16:00:00Z",
-   "found": "2026-11-24T16:05:38Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "Gemini شريك الذكاء الاصطناعي الرسمي لفريق Golden State",
-   "ar_summary": "وسّعت Google شراكتها مع Golden State لتصبح Gemini المساعد الرسمي للذكاء الاصطناعي لفريق Warriors وفريق Valkyries وملعب Chase Center، لتحسين تجربة الجماهير وعمليات الفريق.",
    "ai": true
   }
  ]
