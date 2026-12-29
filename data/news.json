@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T01:14:56Z",
+ "updated": "2026-12-29T01:22:37Z",
  "categories": [
   {
    "key": "big",
@@ -411,7 +411,7 @@
    "title": "Qwen Code v0.34.0",
    "summary": "Qwen Code v0.34.0 lets sub-sessions set reasoning effort, reconnects MCP servers automatically in qwen serve and ACP sessions, and caps a turn at 1,000 tool calls by default.",
    "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.34.0",
-   "image": null,
+   "image": "https://opengraph.githubassets.com/a6c7477ab7a5842eff9a299deba26d5bb31a770d4b72097b17ebb0e330cc1adc/QwenLM/qwen-code/releases/tag/v0.34.0",
    "published": "2026-12-29T01:00:39Z",
    "found": "2026-12-29T01:14:56Z",
    "importance": 1,
@@ -420,7 +420,9 @@
    "ar_detail": true,
    "ar_title": "إصدار Qwen Code v0.34.0 بتحسينات على الجلسات وموثوقية MCP",
    "ar_summary": "أصدر فريق Qwen النسخة v0.34.0 من أداة البرمجة Qwen Code، وتتيح ضبط جهد التفكير للجلسات الفرعية وإعادة الاتصال تلقائياً بخوادم MCP. كما تضع حداً افتراضياً قدره 1000 استدعاء أداة في الدور الواحد.",
-   "ai": true
+   "ai": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "7b0882cefca4",
