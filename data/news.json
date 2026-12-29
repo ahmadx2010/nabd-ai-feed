@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T10:05:47Z",
+ "updated": "2026-12-29T11:37:42Z",
  "categories": [
   {
    "key": "big",
@@ -440,6 +440,24 @@
    "ar_detail": true,
    "ar_title": "ماسك: نسخة Grok 4.8 التجريبية تقتصر حالياً على SpaceX وTesla وشركاء موثوقين",
    "ar_summary": "قال إيلون ماسك على منصة X إن Grok 4.8 يخضع حالياً لاختبار تجريبي داخل SpaceX وTesla ولدى شركاء موثوقين فقط. ويعني ذلك أن النموذج لم يُطرح للعموم بعد.",
+   "ai": true
+  },
+  {
+   "id": "7b147261cce0",
+   "company": "xai",
+   "kind": "x",
+   "title": "Elon Musk: We had to create Codebench v5, as Grok 4.8 found v4 too easy",
+   "summary": "Elon Musk said on X that a new Codebench v5 had to be created because Grok 4.8 found v4 too easy.",
+   "url": "https://x.com/elonmusk/status/2137706627075809637",
+   "image": null,
+   "published": "2026-12-29T00:26:00Z",
+   "found": "2026-12-29T11:37:42Z",
+   "importance": 0,
+   "via": "claude",
+   "detail": true,
+   "ar_detail": true,
+   "ar_title": "ماسك: أنشأنا Codebench v5 لأن Grok 4.8 وجد الإصدار الرابع سهلًا جدًا",
+   "ar_summary": "قال Elon Musk في منشور على X إنهم اضطروا إلى إنشاء Codebench v5 لأن Grok 4.8 وجد الإصدار v4 سهلًا للغاية. ولم يتضمن المنشور أي نتائج أو تفاصيل عن الاختبار.",
    "ai": true
   },
   {
@@ -15570,25 +15588,6 @@
    "ar_detail": true,
    "ar_title": "Gemini شريك الذكاء الاصطناعي الرسمي لفريق Golden State",
    "ar_summary": "وسّعت Google شراكتها مع Golden State لتصبح Gemini المساعد الرسمي للذكاء الاصطناعي لفريق Warriors وفريق Valkyries وملعب Chase Center، لتحسين تجربة الجماهير وعمليات الفريق.",
-   "ai": true
-  },
-  {
-   "id": "22e762975130",
-   "company": "gemini",
-   "kind": "blog",
-   "title": "See what 5 builders are making with Gemini 4 Neon",
-   "summary": "Collage of creations using Gemini 4 Neon",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-neon-builders/",
-   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/5_Builders_Neon_herosocial.max-600x600.format-webp.webp",
-   "published": "2026-11-24T16:00:00Z",
-   "found": "2026-11-24T17:46:43Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "ماذا صنع 5 مطورين باستخدام Gemini 4 Neon؟",
-   "ar_summary": "تستعرض غوغل خمسة مشاريع أنشأها مطورون بنموذج Gemini 4 Neon، منها كرة أرضية ثلاثية الأبعاد متوهجة ومحاكاة لثقب أسود تفاعلي.",
    "ai": true
   }
  ]
