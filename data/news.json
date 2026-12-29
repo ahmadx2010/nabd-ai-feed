@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T01:22:37Z",
+ "updated": "2026-12-29T03:32:19Z",
  "categories": [
   {
    "key": "big",
@@ -423,6 +423,24 @@
    "ai": true,
    "fetched": true,
    "img_tried": true
+  },
+  {
+   "id": "df1551086d10",
+   "company": "xai",
+   "kind": "x",
+   "title": "Elon Musk: Grok 4.8 beta testing is within SpaceX, Tesla and trusted partners",
+   "summary": "Elon Musk said on X that Grok 4.8 is for now \"just beta testing within SpaceX, Tesla and trusted partners\".",
+   "url": "https://x.com/elonmusk/status/2137710054447194571",
+   "image": null,
+   "published": "2026-12-29T00:39:28Z",
+   "found": "2026-12-29T03:32:19Z",
+   "importance": 1,
+   "via": "claude",
+   "detail": true,
+   "ar_detail": true,
+   "ar_title": "ماسك: نسخة Grok 4.8 التجريبية تقتصر حالياً على SpaceX وTesla وشركاء موثوقين",
+   "ar_summary": "قال إيلون ماسك على منصة X إن Grok 4.8 يخضع حالياً لاختبار تجريبي داخل SpaceX وTesla ولدى شركاء موثوقين فقط. ويعني ذلك أن النموذج لم يُطرح للعموم بعد.",
+   "ai": true
   },
   {
    "id": "7b0882cefca4",
@@ -15571,25 +15589,6 @@
    "ar_detail": true,
    "ar_title": "هدايا يريدها المطورون فعلًا من متجر GitHub",
    "ar_summary": "دليل هدايا من GitHub للمطورين مع خصم الجمعة السوداء، يشمل مجموعة لوحة مفاتيح وأغراضًا للمكتب والسفر.",
-   "ai": true
-  },
-  {
-   "id": "79306799dcbe",
-   "company": "googlelabs",
-   "kind": "blog",
-   "title": "Independent filmmakers in India bring big-screen stories to life with Google Flow.",
-   "summary": "Indian filmmakers use Google Flow to create original short films. Watch five winning stories from the WIF India Filmathon. See the films now.",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/women-in-film-india-google-flow/",
-   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/resized_WIF_x_Google_Flow.max-600x600.format-webp.webp",
-   "published": "2026-11-24T14:00:00Z",
-   "found": "2026-11-24T14:06:47Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "صانعات أفلام مستقلات في الهند يحوّلن قصصهن إلى أفلام باستخدام Google Flow",
-   "ar_summary": "تعاونت غوغل مع Women in Film India لإطلاق مسابقة Filmathon لصناعة الأفلام بالذكاء الاصطناعي عبر Google Flow. عُرضت خمسة أفلام قصيرة فائزة في مهرجان الهند الدولي للأفلام في غوا.",
    "ai": true
   }
  ]
