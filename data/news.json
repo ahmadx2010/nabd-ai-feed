@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T18:02:42Z",
+ "updated": "2026-12-29T18:31:39Z",
  "categories": [
   {
    "key": "big",
@@ -432,10 +432,14 @@
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/00-hero-2026-static-no-months.max-600x600.format-webp.webp",
    "published": "2026-12-29T15:00:00Z",
    "found": "2026-12-29T18:02:42Z",
-   "importance": 2,
+   "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "حصاد 2026: ‏Google تستعرض 60 من أبرز إعلاناتها خلال العام",
+   "ar_summary": "جمعت Google ستين من أهم إعلاناتها في 2026 مرتبةً شهراً بشهر، وتشمل نماذج وأجهزة جديدة وتحديثات لمنتجاتها. وقد اختتمت العام في ديسمبر بنموذجين جديدين هما Gemini Titanium وGemini Helium.",
+   "ai": true
   },
   {
    "id": "8f5e311dbe36",
@@ -447,10 +451,14 @@
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nfg-mockup-placeholder-image.max-600x600.format-webp.webp",
    "published": "2026-12-29T15:00:00Z",
    "found": "2026-12-29T18:02:42Z",
-   "importance": 2,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "أبرز أخبار الذكاء الاصطناعي من Google في ديسمبر 2026",
+   "ar_summary": "لخّصت Google إعلاناتها في ديسمبر، وفي مقدمتها Gemini Helium وGemini Titanium للأمن السيبراني وNano Banana 3 لتحرير الصور وLyria 4 للموسيقى. ويركّز كثير منها على تقليل زمن الاستجابة والتكلفة مع تحسين الأداء العملي.",
+   "ai": true
   },
   {
    "id": "2f9112ed4db4",
