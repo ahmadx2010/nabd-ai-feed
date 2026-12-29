@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T18:31:39Z",
+ "updated": "2026-12-29T20:01:13Z",
  "categories": [
   {
    "key": "big",
@@ -553,6 +553,21 @@
    "ar_title": "ماسك: أنشأنا Codebench v5 لأن Grok 4.8 وجد الإصدار الرابع سهلًا جدًا",
    "ar_summary": "قال Elon Musk في منشور على X إنهم اضطروا إلى إنشاء Codebench v5 لأن Grok 4.8 وجد الإصدار v4 سهلًا للغاية. ولم يتضمن المنشور أي نتائج أو تفاصيل عن الاختبار.",
    "ai": true
+  },
+  {
+   "id": "4d8b5b5ac40b",
+   "company": "microsoft",
+   "kind": "blog",
+   "title": "Microsoft researchers test whether AI coding agents can reject unnecessary advice",
+   "summary": "The post Microsoft researchers test whether AI coding agents can reject unnecessary advice appeared first on Source .",
+   "url": "https://commandline.microsoft.com/software-factory-experiment-learning-loop-vs-conversation-loop/",
+   "image": "https://commandline.microsoft.com/wp-content/uploads/2026/12/when-coding-agents-agree-card-1.png",
+   "published": "2026-12-28T19:51:28Z",
+   "found": "2026-12-29T20:01:13Z",
+   "importance": 0,
+   "detail": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "7b0882cefca4",
@@ -15569,24 +15584,6 @@
    "ar_detail": true,
    "ar_title": "اصنع مساحة في يومك مع ChatGPT",
    "ar_summary": "عند ربط التقويم، يستطيع ChatGPT إيجاد موعد لاحق لاجتماعك لتبقى وقتًا أطول في الحديقة.",
-   "ai": true
-  },
-  {
-   "id": "bd3f354ffbaf",
-   "company": "openai",
-   "kind": "video",
-   "title": "Make your day move | with ChatGPT",
-   "summary": "Plans changed? With your calendar connected, ChatGPT can check your schedule, find another time, and draft a note to let people know.",
-   "url": "https://www.youtube.com/watch?v=DLV3XRdJAog",
-   "image": "https://i1.ytimg.com/vi/DLV3XRdJAog/hqdefault.jpg",
-   "published": "2026-11-24T17:13:55Z",
-   "found": "2026-11-24T17:28:31Z",
-   "importance": 0,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "اجعل يومك مرنًا مع ChatGPT",
-   "ar_summary": "عند تغيّر الخطط، يفحص ChatGPT جدولك بعد ربط التقويم، ويجد وقتًا بديلًا ويصوغ رسالة لإبلاغ الآخرين.",
    "ai": true
   }
  ]
