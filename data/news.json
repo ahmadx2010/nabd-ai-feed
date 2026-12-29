@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T00:09:10Z",
+ "updated": "2026-12-29T00:29:15Z",
  "categories": [
   {
    "key": "big",
@@ -395,10 +395,14 @@
    "image": "https://img.global.news.samsung.com/global/wp-content/uploads/2026/12/28155609/Samsung-Corporate-CES-2027-C-Lab-Startups_Thumb932-728x410.jpg",
    "published": "2026-12-29T08:00:00Z",
    "found": "2026-12-29T00:09:10Z",
-   "importance": 1,
+   "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "سامسونج تعرض 15 شركة ناشئة من برنامج C-Lab في معرض CES 2027",
+   "ar_summary": "أعلنت سامسونج أنها ستقيم جناحًا لبرنامج C-Lab في معرض CES 2027 بمدينة لاس فيغاس، يضم 15 شركة ناشئة تعمل في الذكاء الاصطناعي والروبوتات والصحة الرقمية. ويهدف الجناح إلى دعم التوسع العالمي لهذه الشركات.",
+   "ai": true
   },
   {
    "id": "7b0882cefca4",
