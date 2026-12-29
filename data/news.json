@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T03:32:19Z",
+ "updated": "2026-12-29T09:55:01Z",
  "categories": [
   {
    "key": "big",
@@ -515,6 +515,21 @@
    "ar_title": "Perplexity تطلق Perplexity Academy: دورات قصيرة مجانية في مهارات الذكاء الاصطناعي",
    "ar_summary": "أطلقت Perplexity مكتبة مجانية من الدورات القصيرة، مدة كل منها من دقيقتين إلى أربع دقائق، لتعليم استخدام أدواتها في العمل مثل Perplexity Computer.",
    "ai": true,
+   "fetched": true,
+   "img_tried": true
+  },
+  {
+   "id": "e7aae49dd8f4",
+   "company": "elevenlabs",
+   "kind": "blog",
+   "title": "How AI agent handoff to human works in ElevenAgents",
+   "summary": "Make every AI agent handoff to human simple. Set clear transfer rules, brief your team with warm transfers, and track escalations with ElevenAgents.",
+   "url": "https://elevenlabs.io/blog/ai-human-handoff",
+   "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/zmybgo338c-how-ai-agent-handoff-to-human-works-thumbnail.webp",
+   "published": "2026-12-28T12:00:00Z",
+   "found": "2026-12-29T09:55:01Z",
+   "importance": 0,
+   "detail": true,
    "fetched": true,
    "img_tried": true
   },
@@ -15570,25 +15585,6 @@
    "ar_detail": true,
    "ar_title": "ماذا صنع 5 مطورين باستخدام Gemini 4 Neon؟",
    "ar_summary": "تستعرض غوغل خمسة مشاريع أنشأها مطورون بنموذج Gemini 4 Neon، منها كرة أرضية ثلاثية الأبعاد متوهجة ومحاكاة لثقب أسود تفاعلي.",
-   "ai": true
-  },
-  {
-   "id": "e0139e1f7423",
-   "company": "copilot",
-   "kind": "blog",
-   "title": "These are the gifts developers will actually want",
-   "summary": "The developer you’re shopping for hasn’t shared their holiday wish list with you yet? Check out these gifts, plus our Black Friday discount all week long. The post These are the gifts developers will actually want appeared first on The GitHub Blog .",
-   "url": "https://blog.github.com/news-insights/company-news/these-are-the-gifts-developers-will-actually-want/",
-   "image": "https://blog.github.com/wp-content/uploads/2026/11/Universe-22.jpg",
-   "published": "2026-11-24T16:00:00Z",
-   "found": "2026-12-01T17:40:35Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "هدايا يريدها المطورون فعلًا من متجر GitHub",
-   "ar_summary": "دليل هدايا من GitHub للمطورين مع خصم الجمعة السوداء، يشمل مجموعة لوحة مفاتيح وأغراضًا للمكتب والسفر.",
    "ai": true
   }
  ]
