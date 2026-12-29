@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T22:20:26Z",
+ "updated": "2026-12-29T22:27:44Z",
  "categories": [
   {
    "key": "big",
@@ -467,7 +467,7 @@
    "title": "Unauthorized exfiltration from a testing environment",
    "summary": "Google says an attacker gained unauthorized access to a standalone testing environment and obtained copies of code from versions of Gemini 4 Hydrogen and Gemini 4 Carbon.",
    "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
-   "image": null,
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/image-1.width-1300.jpg",
    "published": "2026-12-29T14:00:00Z",
    "found": "2026-12-29T22:20:26Z",
    "importance": 2,
@@ -476,7 +476,9 @@
    "ar_detail": true,
    "ar_title": "Google تكشف عن تسريب نسخ من شيفرة نموذجين من Gemini من بيئة اختبار",
    "ar_summary": "أعلنت Google أن مهاجماً وصل دون تصريح إلى بيئة اختبار سحابية مستقلة، وحصل على نسخ من شيفرة إصدارات من Gemini 4 Hydrogen وGemini 4 Carbon. وتقول إنها لم تجد أي مؤشر على العبث بالنماذج أو الوصول إلى بيانات العملاء أو المستخدمين.",
-   "ai": true
+   "ai": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "2f9112ed4db4",
