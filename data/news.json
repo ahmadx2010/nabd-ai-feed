@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T16:02:48Z",
+ "updated": "2026-12-29T16:13:34Z",
  "categories": [
   {
    "key": "big",
@@ -397,7 +397,11 @@
    "found": "2026-12-29T16:02:48Z",
    "importance": 0,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "خمسة أسئلة لقادة الهندسة لقياس عائد الاستثمار في وكلاء البرمجة",
+   "ar_summary": "تقترح LangChain قياس جدوى وكلاء البرمجة عبر تكلفة كل مهمة مكتملة وتكلفة كل طلب دمج (PR) مقبول. وتطرح خمسة أسئلة تساعد قادة الهندسة على معرفة أين يذهب الإنفاق وكم يُهدر منه.",
+   "ai": true
   },
   {
    "id": "a2a1b4eb5669",
@@ -412,7 +416,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "مبتكر bcrypt المشارك Niels Provos يتحدث عن أمن المعلومات ووكلاء الذكاء الاصطناعي",
+   "ar_summary": "نشرت مدونة GitHub مقابلة مع Niels Provos، أحد مبتكري bcrypt، تتناول مسيرته الأمنية وتأمين وكلاء الذكاء الاصطناعي. ويروي كيف كشف نموذج Mythos من Anthropic ثغرة خطيرة في شيفرة كتبها قبل عقود.",
+   "ai": true
   },
   {
    "id": "2f9112ed4db4",
