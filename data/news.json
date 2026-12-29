@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T12:31:34Z",
+ "updated": "2026-12-29T13:09:43Z",
  "categories": [
   {
    "key": "big",
@@ -395,10 +395,14 @@
    "image": "https://files.manuscdn.com/assets/dashboard/materials/2026/12/28/2307182b755fa560587191772f57cd5e18bc5e78098c9fda1df4cd80ae98f83b.webp",
    "published": "2026-12-29T12:31:34Z",
    "found": "2026-12-29T12:31:34Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "Manus تشرح كيف تقيّم النماذج بحسب نوع المهمة",
+   "ar_summary": "نشرت Manus شرحاً لنظام التقييم الذي تعتمده لاختيار النموذج الأنسب لكل مرحلة من المهمة. ويقيس النظام كل جانب من جوانب الجودة على حدة بدلاً من الاكتفاء بدرجة عامة واحدة.",
+   "ai": true
   },
   {
    "id": "c8531c0ff457",
