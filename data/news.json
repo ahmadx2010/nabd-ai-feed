@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T20:10:43Z",
+ "updated": "2026-12-29T22:20:26Z",
  "categories": [
   {
    "key": "big",
@@ -458,6 +458,24 @@
    "ar_detail": true,
    "ar_title": "أبرز أخبار الذكاء الاصطناعي من Google في ديسمبر 2026",
    "ar_summary": "لخّصت Google إعلاناتها في ديسمبر، وفي مقدمتها Gemini Helium وGemini Titanium للأمن السيبراني وNano Banana 3 لتحرير الصور وLyria 4 للموسيقى. ويركّز كثير منها على تقليل زمن الاستجابة والتكلفة مع تحسين الأداء العملي.",
+   "ai": true
+  },
+  {
+   "id": "4079601c7c4d",
+   "company": "google",
+   "kind": "blog",
+   "title": "Unauthorized exfiltration from a testing environment",
+   "summary": "Google says an attacker gained unauthorized access to a standalone testing environment and obtained copies of code from versions of Gemini 4 Hydrogen and Gemini 4 Carbon.",
+   "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+   "image": null,
+   "published": "2026-12-29T14:00:00Z",
+   "found": "2026-12-29T22:20:26Z",
+   "importance": 2,
+   "via": "claude",
+   "detail": true,
+   "ar_detail": true,
+   "ar_title": "Google تكشف عن تسريب نسخ من شيفرة نموذجين من Gemini من بيئة اختبار",
+   "ar_summary": "أعلنت Google أن مهاجماً وصل دون تصريح إلى بيئة اختبار سحابية مستقلة، وحصل على نسخ من شيفرة إصدارات من Gemini 4 Hydrogen وGemini 4 Carbon. وتقول إنها لم تجد أي مؤشر على العبث بالنماذج أو الوصول إلى بيانات العملاء أو المستخدمين.",
    "ai": true
   },
   {
@@ -15571,25 +15589,6 @@
    "ar_detail": true,
    "ar_title": "افهم يومك مع ChatGPT",
    "ar_summary": "فيديو من OpenAI يوضح كيف يمكنك التقاط صورة وسؤال ChatGPT عمّا تراه، مع تنبيهك لما يستحق التحقق منه.",
-   "ai": true
-  },
-  {
-   "id": "00fb57daa887",
-   "company": "openai",
-   "kind": "video",
-   "title": "Make a day of it | with ChatGPT",
-   "summary": "ChatGPT can turn a rough idea into the perfect-sized plan for your family. Tell ChatGPT what you’re looking for and it’ll browse sites on your behalf to find local information, and even help you book things.",
-   "url": "https://www.youtube.com/watch?v=4MFBNFyBmQg",
-   "image": "https://i1.ytimg.com/vi/4MFBNFyBmQg/hqdefault.jpg",
-   "published": "2026-11-24T17:14:01Z",
-   "found": "2026-11-24T17:28:31Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "اصنع يومًا مميزًا مع ChatGPT",
-   "ar_summary": "يوضح الفيديو كيف يحوّل ChatGPT فكرة عامة إلى خطة مناسبة للعائلة، فيتصفح المواقع ويجد معلومات محلية ويساعد في الحجز.",
    "ai": true
   }
  ]
