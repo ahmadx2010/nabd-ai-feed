@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T09:55:01Z",
+ "updated": "2026-12-29T10:05:47Z",
  "categories": [
   {
    "key": "big",
@@ -531,7 +531,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "كيف تعمل إحالة المحادثة من الوكيل الذكي إلى موظف بشري في ElevenAgents",
+   "ar_summary": "تشرح ElevenLabs كيف يحيل ElevenAgents المحادثة من الوكيل الذكي إلى موظف بشري وفق قواعد تحويل تحددها الشركة. ويمكن للوكيل إطلاع الموظف على التفاصيل قبل استلامه المكالمة، فلا يضطر العميل إلى تكرارها.",
+   "ai": true
   },
   {
    "id": "d154c4f5e4c2",
