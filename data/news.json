@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T16:49:18Z",
+ "updated": "2026-12-30T19:00:18Z",
  "categories": [
   {
    "key": "big",
@@ -483,6 +483,24 @@
    "ai": true,
    "fetched": true,
    "img_tried": true
+  },
+  {
+   "id": "9d0cc1bd539e",
+   "company": "qwen",
+   "kind": "news",
+   "title": "Alibaba releases the Qwen-Audio-4 speech model family",
+   "summary": "Alibaba Cloud Model Studio added Qwen-Audio-4 models for full-duplex voice conversation, speech synthesis and speech recognition.",
+   "url": "https://www.alibabacloud.com/help/en/model-studio/newly-released-models",
+   "image": null,
+   "published": "2026-12-30T00:00:00Z",
+   "found": "2026-12-30T19:00:18Z",
+   "importance": 2,
+   "via": "claude",
+   "detail": true,
+   "ar_detail": true,
+   "ar_title": "Alibaba تطلق عائلة نماذج الصوت Qwen-Audio-4",
+   "ar_summary": "أضافت Alibaba Cloud نماذج Qwen-Audio-4 الصوتية إلى منصة Model Studio، وتشمل المحادثة الصوتية المباشرة وتحويل النص إلى كلام والتعرف على الكلام. وتستهدف استخدامات مثل الحوار الصوتي والدبلجة والبودكاست وتفريغ الكلام مع تمييز المتحدثين.",
+   "ai": true
   },
   {
    "id": "7c634ad298ad",
@@ -15583,24 +15601,6 @@
    "ai": true,
    "fetched": true,
    "img_tried": true
-  },
-  {
-   "id": "9e16e7c8e347",
-   "company": "langchain",
-   "kind": "blog",
-   "title": "The Agent Lake",
-   "summary": "",
-   "url": "https://blog.langchain.com/blog/the-agent-lake",
-   "image": null,
-   "published": "2026-11-25T01:34:27Z",
-   "found": "2026-11-25T01:34:27Z",
-   "importance": 0,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "بحيرة الوكلاء (The Agent Lake): مقال جديد من LangChain",
-   "ar_summary": "نشرت LangChain مقالاً جديداً بعنوان «The Agent Lake» على مدونتها الرسمية. لم يتوفر نص المقال للتحقق من تفاصيله.",
-   "ai": true
   }
  ]
 }
