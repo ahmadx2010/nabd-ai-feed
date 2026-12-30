@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T10:35:10Z",
+ "updated": "2026-12-30T10:42:42Z",
  "categories": [
   {
    "key": "big",
@@ -586,7 +586,7 @@
    "title": "How to make your 3D worlds sound better",
    "summary": "Create immersive soundscapes with ChatGPT and Codex: GPT-6.3 Astra writes sound prompts, reviews the generated clips and requests new takes when needed.",
    "url": "https://developers.openai.com/blog/how-to-make-your-3d-worlds-sound-better",
-   "image": null,
+   "image": "https://developers.openai.com/images/blog/introducing-sound/cover.webp",
    "published": "2026-12-29T12:00:00Z",
    "found": "2026-12-30T10:35:10Z",
    "importance": 0,
@@ -595,7 +595,9 @@
    "ar_detail": true,
    "ar_title": "OpenAI تشرح كيف تحسّن صوت عوالمك ثلاثية الأبعاد باستخدام ChatGPT وCodex",
    "ar_summary": "نشرت OpenAI في مدونة المطورين دليلاً لإنشاء بيئات صوتية غامرة للعوالم ثلاثية الأبعاد باستخدام ChatGPT وCodex. يعرض الدليل كيف يكتب GPT-6.3 Astra أوصاف الأصوات ثم يستمع إلى النتائج ويطلب محاولات جديدة عند الحاجة.",
-   "ai": true
+   "ai": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "c8531c0ff457",
