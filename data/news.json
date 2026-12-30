@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T19:00:18Z",
+ "updated": "2026-12-30T19:06:52Z",
  "categories": [
   {
    "key": "big",
@@ -491,7 +491,7 @@
    "title": "Alibaba releases the Qwen-Audio-4 speech model family",
    "summary": "Alibaba Cloud Model Studio added Qwen-Audio-4 models for full-duplex voice conversation, speech synthesis and speech recognition.",
    "url": "https://www.alibabacloud.com/help/en/model-studio/newly-released-models",
-   "image": null,
+   "image": "https://img.alicdn.com/tfs/TB1xpNqnmslXu8jSZFuXXXg7FXa-1200-630.png_.webp",
    "published": "2026-12-30T00:00:00Z",
    "found": "2026-12-30T19:00:18Z",
    "importance": 2,
@@ -500,7 +500,9 @@
    "ar_detail": true,
    "ar_title": "Alibaba تطلق عائلة نماذج الصوت Qwen-Audio-4",
    "ar_summary": "أضافت Alibaba Cloud نماذج Qwen-Audio-4 الصوتية إلى منصة Model Studio، وتشمل المحادثة الصوتية المباشرة وتحويل النص إلى كلام والتعرف على الكلام. وتستهدف استخدامات مثل الحوار الصوتي والدبلجة والبودكاست وتفريغ الكلام مع تمييز المتحدثين.",
-   "ai": true
+   "ai": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "7c634ad298ad",
