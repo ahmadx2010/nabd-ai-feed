@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T16:03:28Z",
+ "updated": "2026-12-30T16:42:07Z",
  "categories": [
   {
    "key": "big",
@@ -398,7 +398,11 @@
    "importance": 0,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "وكلاء البرمجة والأتمتة وخفايا Git: أبرز تدوينات GitHub لعام 2026",
+   "ar_summary": "نشرت GitHub حصيلة بأكثر الموضوعات التي جذبت قرّاء مدونتها خلال 2026، وفي مقدمتها البناء بوكلاء البرمجة وأتمتة المهام المتكررة وفهم بنية Git.",
+   "ai": true
   },
   {
    "id": "00ee56af0f8f",
@@ -459,6 +463,24 @@
    "ai": true,
    "fetched": true,
    "img_tried": true
+  },
+  {
+   "id": "02098b1a61cb",
+   "company": "anthropic",
+   "kind": "news",
+   "title": "Removing a fraud prevention test from Claude",
+   "summary": "Anthropic ended a fraud prevention test that ran in Claude Desktop from December 15 to 27, is deleting the collected device data, and asks users to update the app.",
+   "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+   "image": null,
+   "published": "2026-12-30T00:00:00Z",
+   "found": "2026-12-30T16:42:07Z",
+   "importance": 1,
+   "via": "claude",
+   "detail": true,
+   "ar_detail": true,
+   "ar_title": "Anthropic تزيل اختباراً لمكافحة الاحتيال من تطبيق Claude للحاسوب",
+   "ar_summary": "أنهت Anthropic اختباراً لمكافحة الاحتيال عمل في Claude Desktop من 15 إلى 27 ديسمبر وجمع بيانات عن أجهزة بعض المستخدمين. تقول الشركة إنها تحذف هذه البيانات، وتدعو المستخدمين إلى تحديث التطبيق.",
+   "ai": true
   },
   {
    "id": "7c634ad298ad",
@@ -15576,24 +15598,6 @@
    "ar_detail": true,
    "ar_title": "بحيرة الوكلاء (The Agent Lake): مقال جديد من LangChain",
    "ar_summary": "نشرت LangChain مقالاً جديداً بعنوان «The Agent Lake» على مدونتها الرسمية. لم يتوفر نص المقال للتحقق من تفاصيله.",
-   "ai": true
-  },
-  {
-   "id": "3ef46f46ce80",
-   "company": "langchain",
-   "kind": "blog",
-   "title": "Ai Governance Iso Iec 42001 Langsmith",
-   "summary": "",
-   "url": "https://blog.langchain.com/blog/ai-governance-iso-iec-42001-langsmith",
-   "image": null,
-   "published": "2026-11-25T01:07:12Z",
-   "found": "2026-11-25T01:07:12Z",
-   "importance": 0,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "حوكمة الذكاء الاصطناعي ومعيار ISO/IEC 42001 مع LangSmith",
-   "ar_summary": "نشرت LangChain مقالاً عن حوكمة الذكاء الاصطناعي ومعيار ISO/IEC 42001 وعلاقته بمنصة LangSmith. لم يتوفر نص المقال للتحقق من تفاصيله.",
    "ai": true
   }
  ]
