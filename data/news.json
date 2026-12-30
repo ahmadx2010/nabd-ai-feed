@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T05:21:32Z",
+ "updated": "2026-12-30T08:18:00Z",
  "categories": [
   {
    "key": "big",
@@ -404,6 +404,24 @@
    "ai": true,
    "fetched": true,
    "img_tried": true
+  },
+  {
+   "id": "990ece4deb8c",
+   "company": "moonshot",
+   "kind": "news",
+   "title": "Open Models for Science: How Researchers Use Kimi",
+   "summary": "Moonshot introduces the Kimi Life Science Plugin, an early release with about 20 scientific skills and connectors to more than 10 biomedical databases, available in Kimi Work and on Kimi.ai.",
+   "url": "https://kimi.ai/news/open-model-for-science",
+   "image": null,
+   "published": "2026-12-30T03:23:00Z",
+   "found": "2026-12-30T08:18:00Z",
+   "importance": 1,
+   "via": "claude",
+   "detail": true,
+   "ar_detail": true,
+   "ar_title": "Moonshot تطلق إضافة Kimi Life Science لأبحاث علوم الحياة",
+   "ar_summary": "أطلقت Moonshot إضافة Kimi Life Science، وهي إصدار مبكر يضم نحو 20 مهارة علمية ويتصل بأكثر من 10 قواعد بيانات طبية حيوية. وتتوفر في Kimi Work وعلى Kimi.ai.",
+   "ai": true
   },
   {
    "id": "7c634ad298ad",
@@ -15575,25 +15593,6 @@
    "ar_detail": true,
    "ar_title": "كيف تبحث عن الكواكب الخارجية: هاويان يستخدمان Codex وAstra",
    "ar_summary": "تمكن هاويان لعلم الفلك، كيفن بوند وإيثان بيرد، من العثور بشكل مستقل على إشارات قد تدل على وجود كواكب حول نجوم بعيدة، مستخدمَين Codex وAstra لتحليل بيانات التلسكوبات العامة.",
-   "ai": true
-  },
-  {
-   "id": "1c7457c312fd",
-   "company": "deepmind",
-   "kind": "video",
-   "title": "The brain helped us build AI. Now AI is explaining the brain.",
-   "summary": "The human brain remains one of the greatest unsolved mysteries in science. We have roughly 86 billion neurons firing in a way that somehow produces intelligence, and yet the brain is still largely a black box. In the early days of AI, researchers looked to the brain for clues about how to build smarter machines. But today, that relationship has been flipped on its head. Join Professor Hannah Fry…",
-   "url": "https://www.youtube.com/watch?v=K8rdrWQRd20",
-   "image": "https://i4.ytimg.com/vi/K8rdrWQRd20/hqdefault.jpg",
-   "published": "2026-11-24T17:51:08Z",
-   "found": "2026-11-24T18:05:20Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "الدماغ ساعدنا على بناء الذكاء الاصطناعي، والآن الذكاء الاصطناعي يشرح الدماغ",
-   "ar_summary": "حلقة جديدة من بودكاست Google DeepMind تستضيف فيها البروفيسورة Hannah Fry باحثين في علم الأعصاب لمناقشة كيف يُستخدم الذكاء الاصطناعي لفهم العقل البشري بعد أن كان الدماغ مصدر إلهام لبناء الذكاء الاصطناعي.",
    "ai": true
   }
  ]
