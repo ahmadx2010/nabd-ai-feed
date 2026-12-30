@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T08:24:59Z",
+ "updated": "2026-12-30T09:48:35Z",
  "categories": [
   {
    "key": "big",
@@ -519,6 +519,24 @@
    "ai": true,
    "fetched": true,
    "img_tried": true
+  },
+  {
+   "id": "33500bcc2a65",
+   "company": "deepseek",
+   "kind": "news",
+   "title": "DeepSeek Harness v0.4.1-alpha.1 pre-release",
+   "summary": "DeepSeek Harness v0.4.1-alpha.1 upgrades Auto Review, consolidates session modes into Agent Mode, and includes breaking API changes.",
+   "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.1-alpha.1",
+   "image": null,
+   "published": "2026-12-29T13:06:00Z",
+   "found": "2026-12-30T09:48:35Z",
+   "importance": 1,
+   "via": "claude",
+   "detail": true,
+   "ar_detail": true,
+   "ar_title": "DeepSeek تطرح نسخة أولية جديدة من DeepSeek Harness بالإصدار v0.4.1-alpha.1",
+   "ar_summary": "أصدرت DeepSeek نسخة تجريبية مبكرة من أداة DeepSeek Harness تحسّن وضع المراجعة التلقائية Auto Review وتدمج أوضاع الجلسات في وضع Agent Mode. وتتضمن تغييرات غير متوافقة مع الإصدارات السابقة تستلزم مراجعة دليل الترقية.",
+   "ai": true
   },
   {
    "id": "2f9112ed4db4",
@@ -15576,25 +15594,6 @@
    "ar_detail": true,
    "ar_title": "تجربة تصميم SVG وثلاثي الأبعاد باستخدام إضافة Codex",
    "ar_summary": "فيديو من OpenAI يعرض كيف تتيح إضافة SVG & 3D Design في Codex تحويل صورة مرجعية إلى رسم قابل للتعديل أو نموذج ثلاثي الأبعاد، مع طلب التعديلات بلغة بسيطة.",
-   "ai": true
-  },
-  {
-   "id": "0bc69287553e",
-   "company": "openai",
-   "kind": "video",
-   "title": "How to Search for Exoplanets",
-   "summary": "Two amateur astronomers, Kevin Bond and Ethan Byrd, independently found signals that could point to planets around distant stars. They knew you didn't need your own telescope for this kind of hunt. Kevin used Codex and Ethan used Astra to search public telescope data for tiny, recurring dips in starlight that an orbiting planet can cause. Both found signals worth a second look.…",
-   "url": "https://www.youtube.com/watch?v=EVlaLVDY3to",
-   "image": "https://i2.ytimg.com/vi/EVlaLVDY3to/hqdefault.jpg",
-   "published": "2026-11-24T19:00:45Z",
-   "found": "2026-11-24T19:09:40Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "كيف تبحث عن الكواكب الخارجية: هاويان يستخدمان Codex وAstra",
-   "ar_summary": "تمكن هاويان لعلم الفلك، كيفن بوند وإيثان بيرد، من العثور بشكل مستقل على إشارات قد تدل على وجود كواكب حول نجوم بعيدة، مستخدمَين Codex وAstra لتحليل بيانات التلسكوبات العامة.",
    "ai": true
   }
  ]
