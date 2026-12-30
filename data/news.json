@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T04:28:36Z",
+ "updated": "2026-12-30T04:35:43Z",
  "categories": [
   {
    "key": "big",
@@ -506,7 +506,7 @@
    "title": "Grok Build 2.0.31",
    "summary": "Grok Build 2.0.31 makes turns wait out temporary model capacity errors instead of failing early, and keeps skills in configured paths available.",
    "url": "https://grok.com/product/build/changelog",
-   "image": null,
+   "image": "https://grok.com/product/changelog/opengraph-image.png?opengraph-image.2o00zv5-igym7.png?dpl=f4337cc0275309e79205a2a9df8f7a34ca44cc33",
    "published": "2026-12-29T12:00:00Z",
    "found": "2026-12-30T04:28:36Z",
    "importance": 0,
@@ -515,7 +515,9 @@
    "ar_detail": true,
    "ar_title": "تحديث Grok Build 2.0.31 يعالج أخطاء السعة المؤقتة تلقائياً",
    "ar_summary": "أصدرت xAI النسخة 2.0.31 من أداة Grok Build، وهي تنتظر تلقائياً زوال أخطاء سعة النموذج المؤقتة بدلاً من إيقاف العمل مبكراً. كما تحافظ على إتاحة المهارات الموجودة في المسارات المحددة.",
-   "ai": true
+   "ai": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "c8531c0ff457",

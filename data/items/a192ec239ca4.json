@@ -1,4 +1,4 @@
 {
- "body": "Grok Build 2.0.31 (Dec 29): Turns wait out temporary model capacity errors automatically, the same way they handle rate limits, instead of failing early. Skills in [skills] paths and ~/.agents/skills stay available even when a disabled or filtered .claude/skills or .cursor/skills folder links to them.",
+ "body": "## Grok Build 2.0.31\n\n• Turns wait out temporary model capacity errors automatically like rate limits instead of failing early\n\n• Skills in [skills] paths and ~/.agents/skills stay available when a disabled or filtered .claude/skills or .cursor/skills folder also links to them",
  "ar_body": "أصدرت xAI في 29 ديسمبر النسخة 2.0.31 من Grok Build، وهو تحديث صغير يركز على استقرار العمل.\n\n• عند حدوث خطأ مؤقت في سعة النموذج، تنتظر الأداة تلقائياً بدلاً من الفشل المبكر، بالطريقة نفسها التي تتعامل بها مع حدود معدل الطلبات.\n• تبقى المهارات الموجودة في المسارات المحددة ضمن [skills] paths وفي المجلد ~/.agents/skills متاحة، حتى إذا كان مجلد .claude/skills أو .cursor/skills المعطّل أو المستبعَد يرتبط بها.\n\nيقلل هذا التحديث من انقطاع المهام بسبب مشكلات عابرة."
 }
