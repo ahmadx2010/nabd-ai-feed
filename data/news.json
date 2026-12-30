@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T11:20:49Z",
+ "updated": "2026-12-30T11:28:38Z",
  "categories": [
   {
    "key": "big",
@@ -392,7 +392,7 @@
    "title": "Qwen-Image-3.5: From Generation to the 100th Edit",
    "summary": "Qwen-Image-3.5 unifies image generation and editing, keeps edits consistent across more than a hundred rounds, accepts up to 10 reference images and produces RGBA transparency natively.",
    "url": "https://qwen.ai/blog?id=qwen-image-3.5",
-   "image": null,
+   "image": "https://img.alicdn.com/imgextra/i4/O1CN01OXv3EM1FN8t9W4P79_!!6000000000474-2-tps-80-80.png",
    "published": "2026-12-30T08:00:00Z",
    "found": "2026-12-30T11:20:49Z",
    "importance": 2,
@@ -401,7 +401,9 @@
    "ar_detail": true,
    "ar_title": "Qwen تطلق Qwen-Image-3.5 لتوليد الصور وتعديلها لأكثر من 100 جولة",
    "ar_summary": "أعلن فريق Qwen عن Qwen-Image-3.5، وهو نموذج واحد يجمع توليد الصور وتعديلها. ويحافظ على اتساق الأجزاء غير المطلوب تغييرها عبر أكثر من مئة جولة تعديل، ويدعم كتابة النصوص بلغات عدة منها العربية.",
-   "ai": true
+   "ai": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "79f44bd127fb",
