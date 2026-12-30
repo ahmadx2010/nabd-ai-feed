@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T22:27:44Z",
+ "updated": "2026-12-30T04:28:36Z",
  "categories": [
   {
    "key": "big",
@@ -497,6 +497,24 @@
    "ar_detail": true,
    "ar_title": "Manus تشرح كيف تقيّم النماذج بحسب نوع المهمة",
    "ar_summary": "نشرت Manus شرحاً لنظام التقييم الذي تعتمده لاختيار النموذج الأنسب لكل مرحلة من المهمة. ويقيس النظام كل جانب من جوانب الجودة على حدة بدلاً من الاكتفاء بدرجة عامة واحدة.",
+   "ai": true
+  },
+  {
+   "id": "a192ec239ca4",
+   "company": "xai",
+   "kind": "news",
+   "title": "Grok Build 2.0.31",
+   "summary": "Grok Build 2.0.31 makes turns wait out temporary model capacity errors instead of failing early, and keeps skills in configured paths available.",
+   "url": "https://grok.com/product/build/changelog",
+   "image": null,
+   "published": "2026-12-29T12:00:00Z",
+   "found": "2026-12-30T04:28:36Z",
+   "importance": 0,
+   "via": "claude",
+   "detail": true,
+   "ar_detail": true,
+   "ar_title": "تحديث Grok Build 2.0.31 يعالج أخطاء السعة المؤقتة تلقائياً",
+   "ar_summary": "أصدرت xAI النسخة 2.0.31 من أداة Grok Build، وهي تنتظر تلقائياً زوال أخطاء سعة النموذج المؤقتة بدلاً من إيقاف العمل مبكراً. كما تحافظ على إتاحة المهارات الموجودة في المسارات المحددة.",
    "ai": true
   },
   {
@@ -15573,24 +15591,6 @@
    "ar_detail": true,
    "ar_title": "غاز كسول وغاز ساخن وألف روبوت: تخطيط مسارات الروبوتات من منظور النقل الأمثل",
    "ar_summary": "يقدّم باحثو Amazon Robotics طريقة لتخطيط مسارات آلاف الروبوتات في مراكز التلبية عبر معاملة المشكلة كمسألة نقل أمثل، مع حل تقريبي سريع يقارب الحل الأمثل.",
-   "ai": true
-  },
-  {
-   "id": "13d62f35bbd7",
-   "company": "openai",
-   "kind": "video",
-   "title": "Make sense of your day | with ChatGPT",
-   "summary": "Snap a photo and ask ChatGPT to help you figure out what you’re looking at, and highlight anything you should double-check.",
-   "url": "https://www.youtube.com/watch?v=2DUJ2whBJRM",
-   "image": "https://i3.ytimg.com/vi/2DUJ2whBJRM/hqdefault.jpg",
-   "published": "2026-11-24T17:14:03Z",
-   "found": "2026-11-24T17:28:31Z",
-   "importance": 0,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "افهم يومك مع ChatGPT",
-   "ar_summary": "فيديو من OpenAI يوضح كيف يمكنك التقاط صورة وسؤال ChatGPT عمّا تراه، مع تنبيهك لما يستحق التحقق منه.",
    "ai": true
   }
  ]
