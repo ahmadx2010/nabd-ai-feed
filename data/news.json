@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T16:42:07Z",
+ "updated": "2026-12-30T16:49:18Z",
  "categories": [
   {
    "key": "big",
@@ -471,7 +471,7 @@
    "title": "Removing a fraud prevention test from Claude",
    "summary": "Anthropic ended a fraud prevention test that ran in Claude Desktop from December 15 to 27, is deleting the collected device data, and asks users to update the app.",
    "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
-   "image": null,
+   "image": "https://downloads.intercomcdn.com/i/o/lupk8zyo/792494/717b10d3ebd874823db64841659b/76f3062d78ebbb04863fb1de3ef9cca0.png",
    "published": "2026-12-30T00:00:00Z",
    "found": "2026-12-30T16:42:07Z",
    "importance": 1,
@@ -480,7 +480,9 @@
    "ar_detail": true,
    "ar_title": "Anthropic تزيل اختباراً لمكافحة الاحتيال من تطبيق Claude للحاسوب",
    "ar_summary": "أنهت Anthropic اختباراً لمكافحة الاحتيال عمل في Claude Desktop من 15 إلى 27 ديسمبر وجمع بيانات عن أجهزة بعض المستخدمين. تقول الشركة إنها تحذف هذه البيانات، وتدعو المستخدمين إلى تحديث التطبيق.",
-   "ai": true
+   "ai": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "7c634ad298ad",
