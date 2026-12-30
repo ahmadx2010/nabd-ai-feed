@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T23:04:51Z",
+ "updated": "2026-12-30T23:33:38Z",
  "categories": [
   {
    "key": "big",
@@ -395,10 +395,14 @@
    "image": "https://i3.ytimg.com/vi/jL8TOX4IxLQ/hqdefault.jpg",
    "published": "2026-12-30T22:48:47Z",
    "found": "2026-12-30T23:04:51Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "معاينة تطبيقات iOS داخل Codex Cloud من الهاتف مباشرة",
+   "ar_summary": "أتاحت OpenAI بناء نماذج أولية لتطبيقات iPhone ومعاينتها داخل Codex Cloud، من الهاتف أو الحاسوب، دون الحاجة إلى إعداد Xcode. تتيح الميزة تجربة التطبيق مباشرة إلى جانب المحادثة وتطويره خطوة بخطوة.",
+   "ai": true
   },
   {
    "id": "38fd1b18e825",
