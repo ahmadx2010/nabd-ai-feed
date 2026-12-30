@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T09:48:35Z",
+ "updated": "2026-12-30T09:56:48Z",
  "categories": [
   {
    "key": "big",
@@ -527,7 +527,7 @@
    "title": "DeepSeek Harness v0.4.1-alpha.1 pre-release",
    "summary": "DeepSeek Harness v0.4.1-alpha.1 upgrades Auto Review, consolidates session modes into Agent Mode, and includes breaking API changes.",
    "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.1-alpha.1",
-   "image": null,
+   "image": "https://opengraph.githubassets.com/e1f21272a9313af6e8a7d1e8c8f72942a71779de140bf7fbb056ba76cde26352/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.1-alpha.1",
    "published": "2026-12-29T13:06:00Z",
    "found": "2026-12-30T09:48:35Z",
    "importance": 1,
@@ -536,7 +536,9 @@
    "ar_detail": true,
    "ar_title": "DeepSeek تطرح نسخة أولية جديدة من DeepSeek Harness بالإصدار v0.4.1-alpha.1",
    "ar_summary": "أصدرت DeepSeek نسخة تجريبية مبكرة من أداة DeepSeek Harness تحسّن وضع المراجعة التلقائية Auto Review وتدمج أوضاع الجلسات في وضع Agent Mode. وتتضمن تغييرات غير متوافقة مع الإصدارات السابقة تستلزم مراجعة دليل الترقية.",
-   "ai": true
+   "ai": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "2f9112ed4db4",
