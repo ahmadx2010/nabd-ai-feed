@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T05:14:05Z",
+ "updated": "2026-12-30T05:21:32Z",
  "categories": [
   {
    "key": "big",
@@ -392,7 +392,7 @@
    "title": "Qwen Code v0.35.0",
    "summary": "Qwen Code v0.35.0 adds idle runtime management, immediate sending of queued Managed Agent messages, a daemon log viewer, experimental Swarm orchestration and installable learned skill drafts.",
    "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.35.0",
-   "image": null,
+   "image": "https://opengraph.githubassets.com/c57d84c76257a0510871144f58284b7fa5809605661769530428447058a19abc/QwenLM/qwen-code/releases/tag/v0.35.0",
    "published": "2026-12-30T05:02:00Z",
    "found": "2026-12-30T05:14:05Z",
    "importance": 1,
@@ -401,7 +401,9 @@
    "ar_detail": true,
    "ar_title": "Qwen Code يطلق الإصدار v0.35.0 بتنسيق Swarm تجريبي وإدارة أفضل للجلسات",
    "ar_summary": "أصدر فريق Qwen النسخة v0.35.0 من أداة البرمجة Qwen Code، وتضيف إدارة بيئات التشغيل الخاملة، وعارضاً لسجلات الخدمة الخلفية، وتنسيقاً تجريبياً متعدد الجلسات باسم Swarm.",
-   "ai": true
+   "ai": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "7c634ad298ad",
