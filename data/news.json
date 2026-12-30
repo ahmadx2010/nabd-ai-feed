@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T09:56:48Z",
+ "updated": "2026-12-30T10:35:10Z",
  "categories": [
   {
    "key": "big",
@@ -578,6 +578,24 @@
    "ai": true,
    "fetched": true,
    "img_tried": true
+  },
+  {
+   "id": "35d95a770540",
+   "company": "openai",
+   "kind": "blog",
+   "title": "How to make your 3D worlds sound better",
+   "summary": "Create immersive soundscapes with ChatGPT and Codex: GPT-6.3 Astra writes sound prompts, reviews the generated clips and requests new takes when needed.",
+   "url": "https://developers.openai.com/blog/how-to-make-your-3d-worlds-sound-better",
+   "image": null,
+   "published": "2026-12-29T12:00:00Z",
+   "found": "2026-12-30T10:35:10Z",
+   "importance": 0,
+   "via": "claude",
+   "detail": true,
+   "ar_detail": true,
+   "ar_title": "OpenAI تشرح كيف تحسّن صوت عوالمك ثلاثية الأبعاد باستخدام ChatGPT وCodex",
+   "ar_summary": "نشرت OpenAI في مدونة المطورين دليلاً لإنشاء بيئات صوتية غامرة للعوالم ثلاثية الأبعاد باستخدام ChatGPT وCodex. يعرض الدليل كيف يكتب GPT-6.3 Astra أوصاف الأصوات ثم يستمع إلى النتائج ويطلب محاولات جديدة عند الحاجة.",
+   "ai": true
   },
   {
    "id": "c8531c0ff457",
@@ -15577,25 +15595,6 @@
    "ar_detail": true,
    "ar_title": "Together AI تطلق Hurdle: مكتبة مفتوحة المصدر لاختبار وكلاء البرمجة على واجهتك البرمجية ووثائقك",
    "ar_summary": "أعلنت Together AI عن Hurdle، مكتبة npm مفتوحة المصدر لتقييم وكلاء الذكاء الاصطناعي. تشغّل المكتبة Claude Code وCodex على مهام حقيقية تخص منصتك وتقيّم كل تشغيل بفحوص برمجية وقواعد حظر وحكم من نموذج لغوي.",
-   "ai": true
-  },
-  {
-   "id": "31d37d4ac5eb",
-   "company": "openai",
-   "kind": "video",
-   "title": "Experiment with SVG & 3D Design with the Codex Plugin",
-   "summary": "Craig Dennis had never drawn an SVG by hand or used Blender. With the SVG & 3D Design plugin for Codex, he shows how to turn a reference image into an editable graphic or 3D model, then ask for changes in plain language. See how a small change in SVG code can make a character’s eyes follow your cursor, and how Codex uses Blender to check a model from another angle. Enable SVG & 3D Design in Codex…",
-   "url": "https://www.youtube.com/watch?v=1u0hTd86_HU",
-   "image": "https://i2.ytimg.com/vi/1u0hTd86_HU/hqdefault.jpg",
-   "published": "2026-11-24T21:32:42Z",
-   "found": "2026-11-24T21:45:46Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "تجربة تصميم SVG وثلاثي الأبعاد باستخدام إضافة Codex",
-   "ar_summary": "فيديو من OpenAI يعرض كيف تتيح إضافة SVG & 3D Design في Codex تحويل صورة مرجعية إلى رسم قابل للتعديل أو نموذج ثلاثي الأبعاد، مع طلب التعديلات بلغة بسيطة.",
    "ai": true
   }
  ]
