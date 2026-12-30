@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T04:35:43Z",
+ "updated": "2026-12-30T05:14:05Z",
  "categories": [
   {
    "key": "big",
@@ -385,6 +385,24 @@
   }
  },
  "items": [
+  {
+   "id": "79f44bd127fb",
+   "company": "qwen",
+   "kind": "news",
+   "title": "Qwen Code v0.35.0",
+   "summary": "Qwen Code v0.35.0 adds idle runtime management, immediate sending of queued Managed Agent messages, a daemon log viewer, experimental Swarm orchestration and installable learned skill drafts.",
+   "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.35.0",
+   "image": null,
+   "published": "2026-12-30T05:02:00Z",
+   "found": "2026-12-30T05:14:05Z",
+   "importance": 1,
+   "via": "claude",
+   "detail": true,
+   "ar_detail": true,
+   "ar_title": "Qwen Code يطلق الإصدار v0.35.0 بتنسيق Swarm تجريبي وإدارة أفضل للجلسات",
+   "ar_summary": "أصدر فريق Qwen النسخة v0.35.0 من أداة البرمجة Qwen Code، وتضيف إدارة بيئات التشغيل الخاملة، وعارضاً لسجلات الخدمة الخلفية، وتنسيقاً تجريبياً متعدد الجلسات باسم Swarm.",
+   "ai": true
+  },
   {
    "id": "7c634ad298ad",
    "company": "langchain",
@@ -15574,25 +15592,6 @@
    "ar_detail": true,
    "ar_title": "الدماغ ساعدنا على بناء الذكاء الاصطناعي، والآن الذكاء الاصطناعي يشرح الدماغ",
    "ar_summary": "حلقة جديدة من بودكاست Google DeepMind تستضيف فيها البروفيسورة Hannah Fry باحثين في علم الأعصاب لمناقشة كيف يُستخدم الذكاء الاصطناعي لفهم العقل البشري بعد أن كان الدماغ مصدر إلهام لبناء الذكاء الاصطناعي.",
-   "ai": true
-  },
-  {
-   "id": "9cbd96710b47",
-   "company": "amazon",
-   "kind": "blog",
-   "title": "Lazy gas, hot gas, and a thousand robots",
-   "summary": "Viewing multirobot motion planning as an optimal-transport problem and using a Schrödinger bridge to approximate solutions enables near-optimal routing at fulfillment-center scale.",
-   "url": "https://www.amazon.science/blog/lazy-gas-hot-gas-and-a-thousand-robots",
-   "image": "https://cdn.amazon.science/dims4/default/b075f93/2147483647/strip/true/crop/1236x649+0+294/resize/1200x630!/quality/90/?url=https%3A%2F%2Famzn-science-production-science.s3.us-east-1.amazonaws.com%2Fscience%2Fce%2F3c%2F31331de64ffeabb5022d39541714%2Fp3run008.gif",
-   "published": "2026-11-24T17:49:48Z",
-   "found": "2026-11-24T18:14:28Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "غاز كسول وغاز ساخن وألف روبوت: تخطيط مسارات الروبوتات من منظور النقل الأمثل",
-   "ar_summary": "يقدّم باحثو Amazon Robotics طريقة لتخطيط مسارات آلاف الروبوتات في مراكز التلبية عبر معاملة المشكلة كمسألة نقل أمثل، مع حل تقريبي سريع يقارب الحل الأمثل.",
    "ai": true
   }
  ]
