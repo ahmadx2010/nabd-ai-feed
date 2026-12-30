@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T10:42:42Z",
+ "updated": "2026-12-30T11:20:49Z",
  "categories": [
   {
    "key": "big",
@@ -385,6 +385,24 @@
   }
  },
  "items": [
+  {
+   "id": "00ee56af0f8f",
+   "company": "qwen",
+   "kind": "blog",
+   "title": "Qwen-Image-3.5: From Generation to the 100th Edit",
+   "summary": "Qwen-Image-3.5 unifies image generation and editing, keeps edits consistent across more than a hundred rounds, accepts up to 10 reference images and produces RGBA transparency natively.",
+   "url": "https://qwen.ai/blog?id=qwen-image-3.5",
+   "image": null,
+   "published": "2026-12-30T08:00:00Z",
+   "found": "2026-12-30T11:20:49Z",
+   "importance": 2,
+   "via": "claude",
+   "detail": true,
+   "ar_detail": true,
+   "ar_title": "Qwen تطلق Qwen-Image-3.5 لتوليد الصور وتعديلها لأكثر من 100 جولة",
+   "ar_summary": "أعلن فريق Qwen عن Qwen-Image-3.5، وهو نموذج واحد يجمع توليد الصور وتعديلها. ويحافظ على اتساق الأجزاء غير المطلوب تغييرها عبر أكثر من مئة جولة تعديل، ويدعم كتابة النصوص بلغات عدة منها العربية.",
+   "ai": true
+  },
   {
    "id": "79f44bd127fb",
    "company": "qwen",
@@ -15578,25 +15596,6 @@
    "ar_detail": true,
    "ar_title": "Hugging Face: تسريع Inkling 2 Mini بنسبة 40% على بطاقة RTX PRO 6000 واحدة",
    "ar_summary": "شرح Hugging Face كيف استخدم وكيل برمجي مهارة تحسين الاستدلال لرفع سرعة تشغيل نموذج Inkling 2 Mini على بطاقة NVIDIA RTX PRO 6000 واحدة. ارتفعت سرعة المستخدم الواحد من 136 إلى 190.6 رمزًا في الثانية.",
-   "ai": true
-  },
-  {
-   "id": "320d72e607c3",
-   "company": "together",
-   "kind": "blog",
-   "title": "Introducing Hurdle: Run agent evals on your API, skills, and docs",
-   "summary": "Hurdle is an open-source npm library for agent evals. Run Claude Code and Codex against real tasks on your API, score each run with code checks, guards and an LLM judge, and see which models and conditions pass.",
-   "url": "https://www.together.ai/blog/introducing-hurdle-run-agent-evals-on-your-api-skills-and-docs",
-   "image": "https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/6b06969eaa676efee9932eb7_cms-og-image.webp",
-   "published": "2026-11-25T00:00:00Z",
-   "found": "2026-11-25T21:52:33Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "Together AI تطلق Hurdle: مكتبة مفتوحة المصدر لاختبار وكلاء البرمجة على واجهتك البرمجية ووثائقك",
-   "ar_summary": "أعلنت Together AI عن Hurdle، مكتبة npm مفتوحة المصدر لتقييم وكلاء الذكاء الاصطناعي. تشغّل المكتبة Claude Code وCodex على مهام حقيقية تخص منصتك وتقيّم كل تشغيل بفحوص برمجية وقواعد حظر وحكم من نموذج لغوي.",
    "ai": true
   }
  ]
