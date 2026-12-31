@@ -1,0 +1,4 @@
+{
+ "body": "Today we are releasing the Qwen-Audio-4 series, with three specialized models for real-time speech, recognition, and synthesis. Live is a native full-duplex model that listens and speaks at once. ASR covers 153 languages with real-time speaker diarization. TTS covers 138 languages and separates voice identity from speaking style.",
+ "ar_body": "أعلن فريق Qwen إطلاق سلسلة Qwen-Audio-4، وتضم ثلاثة نماذج صوتية، كل منها متخصص في مهمة محددة: المحادثة الفورية، والتعرف على الكلام، وتوليده.\n\n• Live: نموذج ثنائي الاتجاه بطبيعته، يستمع ويتحدث في الوقت نفسه.\n• ASR: يتعرف على الكلام بـ153 لغة، ويميّز بين المتحدثين بشكل فوري.\n• TTS: يولّد الكلام بـ138 لغة، ويفصل بين هوية الصوت وأسلوب الكلام.\n\nتغطي السلسلة بذلك المراحل الأساسية لبناء التطبيقات والمساعدات الصوتية متعددة اللغات."
+}

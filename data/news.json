@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T02:44:30Z",
+ "updated": "2026-12-31T06:25:29Z",
  "categories": [
   {
    "key": "big",
@@ -386,6 +386,24 @@
  },
  "items": [
   {
+   "id": "f816010107ab",
+   "company": "qwen",
+   "kind": "x",
+   "title": "Qwen-Audio-4 series: real-time speech, recognition and synthesis models",
+   "summary": "Qwen released the Qwen-Audio-4 series with three specialized models: Live (native full-duplex conversation), ASR (153 languages with real-time speaker diarization) and TTS (138 languages).",
+   "url": "https://x.com/Alibaba_Qwen/status/2138470285439598687",
+   "image": null,
+   "published": "2026-12-31T02:50:00Z",
+   "found": "2026-12-31T06:25:29Z",
+   "importance": 2,
+   "via": "claude",
+   "detail": true,
+   "ar_detail": true,
+   "ar_title": "Qwen تطلق سلسلة Qwen-Audio-4 للمحادثة الصوتية الفورية والتعرف على الكلام وتوليده",
+   "ar_summary": "أعلن فريق Qwen سلسلة Qwen-Audio-4 المكوّنة من ثلاثة نماذج متخصصة: Live للمحادثة المتزامنة، وASR للتعرف على الكلام بـ153 لغة، وTTS لتوليد الصوت بـ138 لغة.",
+   "ai": true
+  },
+  {
    "id": "3ad9b579906c",
    "company": "qwen",
    "kind": "blog",
@@ -421,6 +439,24 @@
    "ar_detail": true,
    "ar_title": "إيلون ماسك يعلن فتح النسخة التجريبية من Grok 5 لعدد محدد من المستخدمين",
    "ar_summary": "أعلن إيلون ماسك أن النسخة التجريبية من النموذج الجديد Grok 5 أصبحت متاحة لعدد محدد من المستخدمين لجمع ملاحظاتهم. ويقول إنه يتفوق على كل النماذج الرائدة المتاحة للعموم في بعض الاختبارات الهندسية الواقعية لدى Tesla وSpaceX.",
+   "ai": true
+  },
+  {
+   "id": "371d0e89e5db",
+   "company": "anthropic",
+   "kind": "x",
+   "title": "Dario Amodei: Anthropic is making security its top priority in the new year",
+   "summary": "Anthropic CEO Dario Amodei said the company is making security its top priority in the new year, even if it slows down model development.",
+   "url": "https://x.com/DarioAmodei/status/2138418069097906601",
+   "image": null,
+   "published": "2026-12-30T23:23:00Z",
+   "found": "2026-12-31T06:25:29Z",
+   "importance": 2,
+   "via": "claude",
+   "detail": true,
+   "ar_detail": true,
+   "ar_title": "Anthropic تجعل الأمن أولويتها القصوى في العام الجديد ولو أبطأ ذلك تطوير النماذج",
+   "ar_summary": "قال داريو أمودي، الرئيس التنفيذي لـ Anthropic، إن الأمن سيكون الأولوية القصوى للشركة في العام الجديد، وإنه يؤيد زيادة الاستثمار فيه بشكل كبير حتى لو أدى ذلك إلى إبطاء تطوير النماذج.",
    "ai": true
   },
   {
@@ -15559,45 +15595,6 @@
    "ar_detail": true,
    "ar_title": "ضغط السياق: ماذا يحدث عندما تنفد مساحة محادثة الذكاء الاصطناعي",
    "ar_summary": "مقال تعليمي من Perplexity يشرح مفهوم ضغط السياق (context compaction) وما يحدث حين تمتلئ نافذة السياق في محادثات الذكاء الاصطناعي.",
-   "ai": true,
-   "fetched": true,
-   "img_tried": true
-  },
-  {
-   "id": "022420567f75",
-   "company": "elevenlabs",
-   "kind": "blog",
-   "title": "What is GraphRAG? A practical guide to smarter AI retrieval",
-   "summary": "Learn what is GraphRAG, how knowledge graph RAG works, and where it beats standard RAG. See use cases and how ElevenAgents handles RAG for voice agents.",
-   "url": "https://elevenlabs.io/blog/what-is-graphrag",
-   "image": null,
-   "published": "2026-11-25T12:00:00Z",
-   "found": "2026-11-25T23:14:57Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "ما هو GraphRAG؟ دليل عملي لاسترجاع أذكى للمعلومات",
-   "ar_summary": "يشرح ElevenLabs تقنية GraphRAG التي تستخدم الرسوم البيانية المعرفية لتحسين إجابات نماذج الذكاء الاصطناعي على الأسئلة المعقدة، ومتى تتفوق على RAG التقليدي.",
-   "ai": true
-  },
-  {
-   "id": "47f264fb8bc6",
-   "company": "perplexity",
-   "kind": "blog",
-   "title": "Perplexity Pro now includes weekly Computer usage",
-   "summary": "Starting today, Perplexity Pro includes a weekly allowance of Computer usage, shown as a meter in Settings.",
-   "url": "https://www.perplexity.ai/hub/blog/perplexity-pro-now-includes-weekly-computer-usage",
-   "image": null,
-   "published": "2026-11-25T12:00:00Z",
-   "found": "2026-11-25T23:43:32Z",
-   "importance": 1,
-   "via": "claude",
-   "detail": true,
-   "ar_detail": true,
-   "ar_title": "Perplexity Pro يضيف حصة أسبوعية لاستخدام Computer",
-   "ar_summary": "بدأت Perplexity بتضمين حصة أسبوعية من استخدام وكيل Computer في اشتراك Pro، تظهر كعداد في الإعدادات وتتجدد كل سبعة أيام.",
    "ai": true,
    "fetched": true,
    "img_tried": true
