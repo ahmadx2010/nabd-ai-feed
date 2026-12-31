@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T19:22:40Z",
+ "updated": "2026-12-31T23:57:34Z",
  "categories": [
   {
    "key": "big",
@@ -439,6 +439,24 @@
    "ar_detail": true,
    "ar_title": "إيلون ماسك يعلن فتح النسخة التجريبية من Grok 5 لعدد محدد من المستخدمين",
    "ar_summary": "أعلن إيلون ماسك أن النسخة التجريبية من النموذج الجديد Grok 5 أصبحت متاحة لعدد محدد من المستخدمين لجمع ملاحظاتهم. ويقول إنه يتفوق على كل النماذج الرائدة المتاحة للعموم في بعض الاختبارات الهندسية الواقعية لدى Tesla وSpaceX.",
+   "ai": true
+  },
+  {
+   "id": "bf63ea3e0bc6",
+   "company": "xai",
+   "kind": "news",
+   "title": "Introducing Grok 5",
+   "summary": "SpaceXSI launched Grok 5 in beta, its new frontier model for coding, engineering, and knowledge work.",
+   "url": "https://spacexsi.com/news/grok-5",
+   "image": null,
+   "published": "2026-12-31T01:00:00Z",
+   "found": "2026-12-31T23:57:34Z",
+   "importance": 2,
+   "via": "claude",
+   "detail": true,
+   "ar_detail": true,
+   "ar_title": "SpaceXSI تطلق Grok 5 بنسخة تجريبية للبرمجة والهندسة",
+   "ar_summary": "أطلقت SpaceXSI نموذجها الرائد الجديد Grok 5 بنسخة تجريبية مخصصة للبرمجة والهندسة والأعمال المعرفية. وتقول الشركة إنه يتفوق على جميع النماذج المتاحة للعموم في اختبارات هندسية لدى SpaceX وTesla.",
    "ai": true
   },
   {
@@ -15578,25 +15596,6 @@
    "ar_detail": true,
    "ar_title": "فن اللعب في عصر الذكاء الاصطناعي",
    "ar_summary": "مقال من GitHub يرى أن تسارع كتابة الشيفرة بالذكاء الاصطناعي يمنح المطورين وقتًا لمشاريع التجربة والمتعة، ويستعرض شارات GitHub Universe القابلة للتعديل.",
-   "ai": true
-  },
-  {
-   "id": "01f58d7014fd",
-   "company": "openai",
-   "kind": "video",
-   "title": "How to Set Up Finances in ChatGPT",
-   "summary": "Finances in ChatGPT can help you get a clearer picture of your spending and find ways to make progress toward your financial goals. In this video, we'll get you up to speed with the basics of Finances in ChatGPT: connect your bank account, review your recurring subscriptions, and build a budget around what matters to you. Get started with Finances in ChatGPT:…",
-   "url": "https://www.youtube.com/watch?v=hwKct_1ilEQ",
-   "image": "https://i1.ytimg.com/vi/hwKct_1ilEQ/hqdefault.jpg",
-   "published": "2026-11-25T14:00:28Z",
-   "found": "2026-11-25T14:23:20Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "كيف تُعدّ ميزة «المالية» في ChatGPT",
-   "ar_summary": "فيديو تعليمي من OpenAI يشرح أساسيات ميزة Finances في ChatGPT، التي تساعدك على فهم إنفاقك وتحقيق أهدافك المالية عبر ربط حسابك المصرفي ومراجعة الاشتراكات وبناء ميزانية.",
    "ai": true
   }
  ]
