@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T01:51:25Z",
+ "updated": "2026-12-31T02:36:58Z",
  "categories": [
   {
    "key": "big",
@@ -385,6 +385,24 @@
   }
  },
  "items": [
+  {
+   "id": "3ad9b579906c",
+   "company": "qwen",
+   "kind": "blog",
+   "title": "Qwen Code Release v0.35.1",
+   "summary": "Qwen Code v0.35.1 makes Ask Permissions the default for SDK stream-JSON sessions and adds encrypted OSS backups for the local daemon.",
+   "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.35.1",
+   "image": null,
+   "published": "2026-12-31T01:38:00Z",
+   "found": "2026-12-31T02:36:58Z",
+   "importance": 1,
+   "via": "claude",
+   "detail": true,
+   "ar_detail": true,
+   "ar_title": "Qwen Code يطلق الإصدار v0.35.1 بضبط جديد للأذونات ونسخ احتياطي مشفّر",
+   "ar_summary": "أصدر فريق Qwen النسخة v0.35.1 من أداة البرمجة Qwen Code، وتجعل «طلب الإذن» الوضع الافتراضي في جلسات حزم التطوير، وتضيف نسخًا احتياطيًا مشفّرًا إلى التخزين السحابي وتحسينات لإدارة المهام.",
+   "ai": true
+  },
   {
    "id": "1403df864762",
    "company": "xai",
@@ -15578,26 +15596,6 @@
    "ar_detail": true,
    "ar_title": "Perplexity Pro يضيف حصة أسبوعية لاستخدام Computer",
    "ar_summary": "بدأت Perplexity بتضمين حصة أسبوعية من استخدام وكيل Computer في اشتراك Pro، تظهر كعداد في الإعدادات وتتجدد كل سبعة أيام.",
-   "ai": true,
-   "fetched": true,
-   "img_tried": true
-  },
-  {
-   "id": "02ac470c599a",
-   "company": "luma",
-   "kind": "news",
-   "title": "Introducing Brand Kit and Character Library",
-   "summary": "Luma launches Brand Kit and Character Library to keep AI-generated images and video on brand, available to all users.",
-   "url": "https://lumalabs.ai/news/brand-kit-character-library",
-   "image": "https://cdn.sanity.io/images/2ylxvaa2/production/bee373752d30fac5338f90dbf9a7439d29c32be7-1920x1080.png?rect=0,36,1920,1008&w=1200&h=630&fm=jpg",
-   "published": "2026-11-25T12:00:00Z",
-   "found": "2026-11-25T23:43:32Z",
-   "importance": 1,
-   "via": "claude",
-   "detail": true,
-   "ar_detail": true,
-   "ar_title": "Luma تطلق Brand Kit و Character Library",
-   "ar_summary": "أطلقت Luma ميزتي Brand Kit و Character Library للحفاظ على اتساق الصور والفيديو المولّدة بالذكاء الاصطناعي مع هوية العلامة التجارية، وهما متاحتان لجميع المستخدمين.",
    "ai": true,
    "fetched": true,
    "img_tried": true
