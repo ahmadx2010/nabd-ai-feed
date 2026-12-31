@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T19:12:06Z",
+ "updated": "2026-12-31T19:22:40Z",
  "categories": [
   {
    "key": "big",
@@ -607,10 +607,14 @@
    "image": "https://huggingface.co/blog/assets/agentic-resource-discovery/thumbnail.gif",
    "published": "2026-12-30T00:00:00Z",
    "found": "2026-12-31T19:12:06Z",
-   "importance": 0,
+   "importance": 1,
    "detail": true,
    "fetched": true,
-   "img_tried": true
+   "img_tried": true,
+   "ar_detail": true,
+   "ar_title": "Hugging Face تعلن الإصدار 1.0 من معيار ARD وتطلق خدمة Banyan لربط الوكلاء بالبيانات المفتوحة",
+   "ar_summary": "أعلنت Hugging Face وصول معيار Agentic Resource Discovery (ARD) إلى الإصدار 1.0، وقدمت خدمة Banyan المبنية عليه وعلى صيغة Open Knowledge Format. تتيح الخدمة لوكلاء الذكاء الاصطناعي العثور على أكثر من 125 ألف متغير عام وجلب الأرقام الحديثة مباشرة من الجهة الناشرة.",
+   "ai": true
   },
   {
    "id": "7c634ad298ad",
