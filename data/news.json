@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T23:33:38Z",
+ "updated": "2026-12-31T01:51:25Z",
  "categories": [
   {
    "key": "big",
@@ -385,6 +385,24 @@
   }
  },
  "items": [
+  {
+   "id": "1403df864762",
+   "company": "xai",
+   "kind": "x",
+   "title": "Elon Musk: Grok 5 beta opens to a select number of users",
+   "summary": "Elon Musk said the Grok 5 beta has opened to a select number of users for feedback, claiming the model exceeds publicly released frontier models on some real-world Tesla/SpaceX engineering benchmarks.",
+   "url": "https://x.com/elonmusk/status/2138440381725319215",
+   "image": null,
+   "published": "2026-12-31T01:01:00Z",
+   "found": "2026-12-31T01:51:25Z",
+   "importance": 2,
+   "via": "claude",
+   "detail": true,
+   "ar_detail": true,
+   "ar_title": "إيلون ماسك يعلن فتح النسخة التجريبية من Grok 5 لعدد محدد من المستخدمين",
+   "ar_summary": "أعلن إيلون ماسك أن النسخة التجريبية من النموذج الجديد Grok 5 أصبحت متاحة لعدد محدد من المستخدمين لجمع ملاحظاتهم. ويقول إنه يتفوق على كل النماذج الرائدة المتاحة للعموم في بعض الاختبارات الهندسية الواقعية لدى Tesla وSpaceX.",
+   "ai": true
+  },
   {
    "id": "8a431da1de29",
    "company": "openai",
@@ -15583,25 +15601,6 @@
    "ai": true,
    "fetched": true,
    "img_tried": true
-  },
-  {
-   "id": "d0a3a7f662b5",
-   "company": "huggingface",
-   "kind": "blog",
-   "title": "An Indic Voice Agent with CUGA",
-   "summary": "",
-   "url": "https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga",
-   "image": "https://cdn-uploads.huggingface.co/production/uploads/67fe070a4e8cc28ba346f53c/-QNcrxSDbjI8VOCBlhi-C.png",
-   "published": "2026-11-25T10:22:09Z",
-   "found": "2026-11-25T10:25:19Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "وكيل صوتي بلغات الهند مبني على CUGA من IBM",
-   "ar_summary": "تعرض IBM Research مساعدًا صوتيًا للمزارعين يفهم أسئلتهم بلغاتهم المحلية ويجيب عنها صوتيًا اعتمادًا على دليل زراعي إنجليزي، باستخدام إطار CUGA مفتوح المصدر.",
-   "ai": true
   }
  ]
 }
