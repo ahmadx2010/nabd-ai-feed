@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T02:36:58Z",
+ "updated": "2026-12-31T02:44:30Z",
  "categories": [
   {
    "key": "big",
@@ -392,7 +392,7 @@
    "title": "Qwen Code Release v0.35.1",
    "summary": "Qwen Code v0.35.1 makes Ask Permissions the default for SDK stream-JSON sessions and adds encrypted OSS backups for the local daemon.",
    "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.35.1",
-   "image": null,
+   "image": "https://opengraph.githubassets.com/d8f1df5a51103eab39542c2b899553ce9d44abc31ebcca4d6de1951ac1e7ba25/QwenLM/qwen-code/releases/tag/v0.35.1",
    "published": "2026-12-31T01:38:00Z",
    "found": "2026-12-31T02:36:58Z",
    "importance": 1,
@@ -401,7 +401,9 @@
    "ar_detail": true,
    "ar_title": "Qwen Code يطلق الإصدار v0.35.1 بضبط جديد للأذونات ونسخ احتياطي مشفّر",
    "ar_summary": "أصدر فريق Qwen النسخة v0.35.1 من أداة البرمجة Qwen Code، وتجعل «طلب الإذن» الوضع الافتراضي في جلسات حزم التطوير، وتضيف نسخًا احتياطيًا مشفّرًا إلى التخزين السحابي وتحسينات لإدارة المهام.",
-   "ai": true
+   "ai": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "1403df864762",
