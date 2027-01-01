@@ -1,0 +1,4 @@
+{
+ "body": "Tibo Sottiaux (Codex, OpenAI): In June, we shipped a bug in the Codex app that caused it to send local code changes after a turn to our servers, even when analytics was turned off. We've disabled the feature and deployed a server-side change to discard these events. In a follow-up on December 31, he said the data was stored without processing and that deletion will be completed today.",
+ "ar_body": "أقرّ Tibo Sottiaux، المسؤول عن Codex في OpenAI، بوجود خلل في تطبيق Codex يتعلق بخصوصية بيانات المستخدمين.\n\n• طُرح الخلل في يونيو.\n• كان التطبيق يرسل تغييرات الشيفرة المحلية إلى خوادم الشركة بعد كل دور في المحادثة، حتى عندما تكون التحليلات متوقفة.\n• عطّلت OpenAI الميزة، ونشرت تعديلاً على الخوادم يتجاهل هذه البيانات.\n• أوضح في منشور لاحق بتاريخ 31 ديسمبر أن البيانات خُزّنت دون معالجتها، وأن حذفها سيكتمل في اليوم نفسه.\n\nتهمّ هذه الواقعة كل مطوّر يستخدم أدوات البرمجة بالذكاء الاصطناعي على شيفرة خاصة، لأنها تمسّ الثقة بإعدادات الخصوصية."
+}

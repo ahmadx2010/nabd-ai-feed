@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T00:05:23Z",
+ "updated": "2027-01-01T01:29:29Z",
  "categories": [
   {
    "key": "big",
@@ -385,6 +385,24 @@
   }
  },
  "items": [
+  {
+   "id": "01bbab5bdb74",
+   "company": "openai",
+   "kind": "x",
+   "title": "OpenAI says a Codex app bug sent local code changes to its servers with analytics turned off",
+   "summary": "Codex lead Tibo Sottiaux said a bug shipped in June caused the Codex app to send local code changes to OpenAI's servers even when analytics was turned off. The feature has been disabled and a server-side change now discards these events.",
+   "url": "https://x.com/thsottiaux/status/2138705110570336332",
+   "image": null,
+   "published": "2026-12-31T18:34:00Z",
+   "found": "2027-01-01T01:29:29Z",
+   "importance": 1,
+   "via": "claude",
+   "detail": true,
+   "ar_detail": true,
+   "ar_title": "OpenAI تقرّ بخلل في تطبيق Codex أرسل تغييرات الشيفرة المحلية رغم إيقاف التحليلات",
+   "ar_summary": "قال Tibo Sottiaux المسؤول عن Codex إن خللاً طُرح في يونيو جعل التطبيق يرسل تغييرات الشيفرة المحلية إلى خوادم OpenAI حتى مع إيقاف التحليلات. وقد عُطّلت الميزة وباتت الخوادم تتجاهل هذه البيانات.",
+   "ai": true
+  },
   {
    "id": "f816010107ab",
    "company": "qwen",
@@ -15579,25 +15597,6 @@
    "ar_detail": true,
    "ar_title": "إعلان OpenAI الرسمي: «يوم الدراسة» مع ChatGPT",
    "ar_summary": "فيديو ترويجي من OpenAI يعرض كيف يساعد ChatGPT في إعادة ترتيب اليوم والتخطيط للرحلات بعد تغيّر مفاجئ في الخطط.",
-   "ai": true
-  },
-  {
-   "id": "aebda1f4858d",
-   "company": "copilot",
-   "kind": "blog",
-   "title": "Art of play in the age of AI",
-   "summary": "Now that code ships faster than ever, you have more time to spend on projects just for the fun of it. Here’s what we can learn through that process as developers. The post Art of play in the age of AI appeared first on The GitHub Blog .",
-   "url": "https://blog.github.com/news-insights/company-news/art-of-play-in-the-age-of-ai/",
-   "image": "https://blog.github.com/wp-content/uploads/2026/11/V2A4703-e1795546935752.jpg",
-   "published": "2026-11-25T16:00:00Z",
-   "found": "2026-12-01T17:40:35Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "فن اللعب في عصر الذكاء الاصطناعي",
-   "ar_summary": "مقال من GitHub يرى أن تسارع كتابة الشيفرة بالذكاء الاصطناعي يمنح المطورين وقتًا لمشاريع التجربة والمتعة، ويستعرض شارات GitHub Universe القابلة للتعديل.",
    "ai": true
   }
  ]
