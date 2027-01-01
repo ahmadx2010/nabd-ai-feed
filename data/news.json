@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T07:14:49Z",
+ "updated": "2027-01-01T08:20:36Z",
  "categories": [
   {
    "key": "big",
@@ -442,6 +442,24 @@
    "ai": true,
    "fetched": true,
    "img_tried": true
+  },
+  {
+   "id": "9c7515b0c015",
+   "company": "anthropic",
+   "kind": "x",
+   "title": "Anthropic's Rahul Patil apologizes over user privacy mistakes and pledges privacy principles",
+   "summary": "In a post on Anthropic's X account, engineering lead Rahul Patil said a review of user privacy and anti-fraud systems found mistakes, apologized for slow communication about two privacy incidents, and said the company plans to publish privacy principles.",
+   "url": "https://x.com/i/status/2138823724597948788",
+   "image": null,
+   "published": "2026-12-31T12:00:00Z",
+   "found": "2027-01-01T08:20:36Z",
+   "importance": 1,
+   "via": "claude",
+   "detail": true,
+   "ar_detail": true,
+   "ar_title": "Anthropic تعتذر عن أخطاء تتعلق بخصوصية المستخدمين وتعد بنشر مبادئ للخصوصية",
+   "ar_summary": "قال Rahul Patil، مسؤول الهندسة في Anthropic، إن مراجعة أنظمة خصوصية المستخدمين ومكافحة الاحتيال كشفت أخطاء، واعتذر عن التأخر في إبلاغ المستخدمين. وتعتزم الشركة نشر مبادئ للخصوصية يمكن محاسبتها على أساسها.",
+   "ai": true
   },
   {
    "id": "f816010107ab",
@@ -15580,25 +15598,6 @@
    "ar_detail": true,
    "ar_title": "كيف يواصل مساعدك «dot» إنجاز العمل أثناء غيابك",
    "ar_summary": "فيديو من OpenAI يشرح كيف يستخدم موظف اسمه Raymond مساعده dot لمتابعة المشاريع وتنبيهه للأمور المهمة أثناء الإجازة. يقدم الفيديو مثال أمر جاهز لمراقبة قنوات Slack وإنشاء تذاكر في Linear.",
-   "ai": true
-  },
-  {
-   "id": "60ccd11aa2a7",
-   "company": "copilot",
-   "kind": "blog",
-   "title": "How to choose the next safe step in application modernization",
-   "summary": "Learn how to assess a legacy application, choose a bounded modernization step, and reuse the method with a GitHub Copilot agent skill. The post How to choose the next safe step in application modernization appeared first on The GitHub Blog .",
-   "url": "https://github.blog/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/",
-   "image": "https://github.blog/wp-content/uploads/2026/11/38b3dc4817bfb01261d608e093dda2cdf3392f0886a14b95208bc6f1cd49e58d-1920x1080-1.png?fit=1920%2C1080",
-   "published": "2026-11-25T18:00:00Z",
-   "found": "2026-11-25T18:03:44Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "كيف تختار الخطوة الآمنة التالية في تحديث التطبيقات القديمة",
-   "ar_summary": "يشرح GitHub كيفية تقييم تطبيق قديم واختيار خطوة تحديث محدودة النطاق، مع إمكانية إعادة استخدام الأسلوب عبر مهارة وكيل في GitHub Copilot.",
    "ai": true
   }
  ]
