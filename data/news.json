@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T08:20:36Z",
+ "updated": "2027-01-01T16:43:37Z",
  "categories": [
   {
    "key": "big",
@@ -385,6 +385,24 @@
   }
  },
  "items": [
+  {
+   "id": "71e946e9ff76",
+   "company": "deepseek",
+   "kind": "news",
+   "title": "DeepSeek Harness v0.4.1-alpha.2 pre-release",
+   "summary": "DeepSeek's Harness pre-release adds text- and image-based image search to web search, in-place editing of sidebar files, cleanup of related data when deleting sessions, and several bug fixes.",
+   "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.1-alpha.2",
+   "image": null,
+   "published": "2027-01-01T09:59:00Z",
+   "found": "2027-01-01T16:43:37Z",
+   "importance": 1,
+   "via": "claude",
+   "detail": true,
+   "ar_detail": true,
+   "ar_title": "DeepSeek تطرح نسخة تجريبية جديدة من Harness مع بحث بالصور",
+   "ar_summary": "أصدرت DeepSeek النسخة التمهيدية v0.4.1-alpha.2 من أداة Harness، وتضيف البحث عن الصور بالنص أو بصورة موجودة، وتعديل ملفات الشريط الجانبي مباشرة. كما تعالج عدداً من الأخطاء، منها مشكلات في الاتصال بخوادم MCP وفي ميزة Computer Use على Windows.",
+   "ai": true
+  },
   {
    "id": "fe7a339521b1",
    "company": "qwen",
@@ -15579,25 +15597,6 @@
    "ar_detail": true,
    "ar_title": "أين يضع العلماء الخط الأحمر أمام وكلاء الذكاء الاصطناعي؟",
    "ar_summary": "أجرى معهد Ai2 مقابلات مع 17 عالماً في العلوم الطبيعية والتطبيقية والاجتماعية لفهم كيف ينبغي تطوير وكلاء الذكاء الاصطناعي بمسؤولية في البحث العلمي. تركز الدراسة على الضمانات التي يحتاجها الباحثون ليثقوا بهذه الأنظمة.",
-   "ai": true
-  },
-  {
-   "id": "ec8743068e33",
-   "company": "openai",
-   "kind": "video",
-   "title": "How your dot can keep work moving while you’re away",
-   "summary": "Even when you step away for the holidays, work doesn’t always stop. Your dot can help. Raymond walks through how his dot keeps an eye on ongoing projects, flags what needs his attention, and helps move work forward so he can review and approve next steps on the go. Steal Raymond’s workflow. Try these prompts with your dot and make them your own: \"I’m stepping away until [time + time zone]. Watch…",
-   "url": "https://www.youtube.com/watch?v=A4UNP-axGHU",
-   "image": "https://i2.ytimg.com/vi/A4UNP-axGHU/hqdefault.jpg",
-   "published": "2026-11-25T18:21:11Z",
-   "found": "2026-11-25T18:49:38Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "كيف يواصل مساعدك «dot» إنجاز العمل أثناء غيابك",
-   "ar_summary": "فيديو من OpenAI يشرح كيف يستخدم موظف اسمه Raymond مساعده dot لمتابعة المشاريع وتنبيهه للأمور المهمة أثناء الإجازة. يقدم الفيديو مثال أمر جاهز لمراقبة قنوات Slack وإنشاء تذاكر في Linear.",
    "ai": true
   }
  ]
