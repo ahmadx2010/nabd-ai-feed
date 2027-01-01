@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T01:29:29Z",
+ "updated": "2027-01-01T03:00:37Z",
  "categories": [
   {
    "key": "big",
@@ -401,6 +401,24 @@
    "ar_detail": true,
    "ar_title": "OpenAI تقرّ بخلل في تطبيق Codex أرسل تغييرات الشيفرة المحلية رغم إيقاف التحليلات",
    "ar_summary": "قال Tibo Sottiaux المسؤول عن Codex إن خللاً طُرح في يونيو جعل التطبيق يرسل تغييرات الشيفرة المحلية إلى خوادم OpenAI حتى مع إيقاف التحليلات. وقد عُطّلت الميزة وباتت الخوادم تتجاهل هذه البيانات.",
+   "ai": true
+  },
+  {
+   "id": "f16a90dff7d3",
+   "company": "characterai",
+   "kind": "blog",
+   "title": "Answers to Frequently Asked Questions from Smirks and Pangs",
+   "summary": "Character.AI added follow-up answers on December 31 about its transition: the platform is staying, with changes covering licensed-professional characters, age verification, chat retention and under-18 accounts.",
+   "url": "https://blog.character.ai/faq-smirks-and-pangs/",
+   "image": null,
+   "published": "2026-12-31T12:00:00Z",
+   "found": "2027-01-01T03:00:37Z",
+   "importance": 1,
+   "via": "claude",
+   "detail": true,
+   "ar_detail": true,
+   "ar_title": "Character.AI تؤكد استمرار المنصة وتوضّح التغييرات المقبلة",
+   "ar_summary": "أضافت Character.AI في 31 ديسمبر أسئلة وأجوبة جديدة حول المرحلة الانتقالية، مؤكدة أنها مستمرة ولن تغلق. وتشمل التوضيحات الشخصيات والمحادثات والتحقق من العمر وحسابات من هم دون 18 عاماً.",
    "ai": true
   },
   {
@@ -15578,25 +15596,6 @@
    "ar_detail": true,
    "ar_title": "غوغل تقدم إطارًا لقياس الاستدلال الاجتماعي لدى مساعدات الذكاء الاصطناعي",
    "ar_summary": "قدّم باحثو Google Research إطار تقييم يعتمد على محاكاة اجتماعية متعددة الوكلاء لقياس مدى فهم المساعدات الذكية للمواقف الاجتماعية من روايات المستخدمين الذاتية. أظهرت النتائج أن النماذج تتأثر بطريقة صياغة المستخدم ولا تستفيد كاملًا من أسئلة التوضيح.",
-   "ai": true
-  },
-  {
-   "id": "3da4c3a0055b",
-   "company": "openai",
-   "kind": "video",
-   "title": "School Day | Make a day do anything with ChatGPT (Official)",
-   "summary": "When an unexpected change of plans throws Marla and Ava’s day off course, the pair embark on a spontaneous adventure with a little help from ChatGPT. ChatGPT can move things around, plan trips and create room in your day to spend doing things you love, with people you love. With ChatGPT, you can Make a Day Do Anything.",
-   "url": "https://www.youtube.com/watch?v=kfGYU_-SuaE",
-   "image": "https://i4.ytimg.com/vi/kfGYU_-SuaE/hqdefault.jpg",
-   "published": "2026-11-25T16:45:33Z",
-   "found": "2026-11-25T16:59:36Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "إعلان OpenAI الرسمي: «يوم الدراسة» مع ChatGPT",
-   "ar_summary": "فيديو ترويجي من OpenAI يعرض كيف يساعد ChatGPT في إعادة ترتيب اليوم والتخطيط للرحلات بعد تغيّر مفاجئ في الخطط.",
    "ai": true
   }
  ]
