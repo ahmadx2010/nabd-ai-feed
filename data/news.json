@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T07:14:06Z",
+ "updated": "2027-01-01T07:14:49Z",
  "categories": [
   {
    "key": "big",
@@ -392,7 +392,7 @@
    "title": "Qwen Code v0.36.0",
    "summary": "Qwen Code v0.36.0 adds reasoning effort controls to managed sessions, applies workspace settings to existing ACP sessions on reload, and requires approval for more read-only shell commands.",
    "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.36.0",
-   "image": null,
+   "image": "https://opengraph.githubassets.com/a6bf0b35613aba76aad3de5027cffe49852297830da5b05017bb81054ea80161/QwenLM/qwen-code/releases/tag/v0.36.0",
    "published": "2027-01-01T07:03:00Z",
    "found": "2027-01-01T07:14:06Z",
    "importance": 1,
@@ -401,7 +401,9 @@
    "ar_detail": true,
    "ar_title": "Qwen Code v0.36.0: تحكم في جهد التفكير وتشديد أذونات الأوامر",
    "ar_summary": "أصدر فريق Qwen النسخة v0.36.0 من أداة البرمجة Qwen Code، وتضيف التحكم في جهد التفكير للجلسات المُدارة وتشترط الموافقة على مزيد من أوامر الصدفة المخصصة للقراءة فقط.",
-   "ai": true
+   "ai": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "01bbab5bdb74",
