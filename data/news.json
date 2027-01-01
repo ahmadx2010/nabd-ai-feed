@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T16:43:37Z",
+ "updated": "2027-01-01T16:50:50Z",
  "categories": [
   {
    "key": "big",
@@ -392,7 +392,7 @@
    "title": "DeepSeek Harness v0.4.1-alpha.2 pre-release",
    "summary": "DeepSeek's Harness pre-release adds text- and image-based image search to web search, in-place editing of sidebar files, cleanup of related data when deleting sessions, and several bug fixes.",
    "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.1-alpha.2",
-   "image": null,
+   "image": "https://opengraph.githubassets.com/3d92a6fb90492cb615aac72d4e35fed8736a83719a885747d69427360d8af1d5/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.1-alpha.2",
    "published": "2027-01-01T09:59:00Z",
    "found": "2027-01-01T16:43:37Z",
    "importance": 1,
@@ -401,7 +401,9 @@
    "ar_detail": true,
    "ar_title": "DeepSeek تطرح نسخة تجريبية جديدة من Harness مع بحث بالصور",
    "ar_summary": "أصدرت DeepSeek النسخة التمهيدية v0.4.1-alpha.2 من أداة Harness، وتضيف البحث عن الصور بالنص أو بصورة موجودة، وتعديل ملفات الشريط الجانبي مباشرة. كما تعالج عدداً من الأخطاء، منها مشكلات في الاتصال بخوادم MCP وفي ميزة Computer Use على Windows.",
-   "ai": true
+   "ai": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "fe7a339521b1",
