@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T03:00:37Z",
+ "updated": "2027-01-01T03:08:27Z",
  "categories": [
   {
    "key": "big",
@@ -410,7 +410,7 @@
    "title": "Answers to Frequently Asked Questions from Smirks and Pangs",
    "summary": "Character.AI added follow-up answers on December 31 about its transition: the platform is staying, with changes covering licensed-professional characters, age verification, chat retention and under-18 accounts.",
    "url": "https://blog.character.ai/faq-smirks-and-pangs/",
-   "image": null,
+   "image": "https://storage.ghost.io/c/ad/34/ad34888f-5b63-4d5f-a358-18cf16489b83/content/images/2027/01/oct-blog-header-2.jpg",
    "published": "2026-12-31T12:00:00Z",
    "found": "2027-01-01T03:00:37Z",
    "importance": 1,
@@ -419,7 +419,9 @@
    "ar_detail": true,
    "ar_title": "Character.AI تؤكد استمرار المنصة وتوضّح التغييرات المقبلة",
    "ar_summary": "أضافت Character.AI في 31 ديسمبر أسئلة وأجوبة جديدة حول المرحلة الانتقالية، مؤكدة أنها مستمرة ولن تغلق. وتشمل التوضيحات الشخصيات والمحادثات والتحقق من العمر وحسابات من هم دون 18 عاماً.",
-   "ai": true
+   "ai": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "f816010107ab",
