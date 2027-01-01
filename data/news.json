@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T03:08:27Z",
+ "updated": "2027-01-01T07:14:06Z",
  "categories": [
   {
    "key": "big",
@@ -385,6 +385,24 @@
   }
  },
  "items": [
+  {
+   "id": "fe7a339521b1",
+   "company": "qwen",
+   "kind": "blog",
+   "title": "Qwen Code v0.36.0",
+   "summary": "Qwen Code v0.36.0 adds reasoning effort controls to managed sessions, applies workspace settings to existing ACP sessions on reload, and requires approval for more read-only shell commands.",
+   "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.36.0",
+   "image": null,
+   "published": "2027-01-01T07:03:00Z",
+   "found": "2027-01-01T07:14:06Z",
+   "importance": 1,
+   "via": "claude",
+   "detail": true,
+   "ar_detail": true,
+   "ar_title": "Qwen Code v0.36.0: تحكم في جهد التفكير وتشديد أذونات الأوامر",
+   "ar_summary": "أصدر فريق Qwen النسخة v0.36.0 من أداة البرمجة Qwen Code، وتضيف التحكم في جهد التفكير للجلسات المُدارة وتشترط الموافقة على مزيد من أوامر الصدفة المخصصة للقراءة فقط.",
+   "ai": true
+  },
   {
    "id": "01bbab5bdb74",
    "company": "openai",
@@ -15579,25 +15597,6 @@
    "ar_detail": true,
    "ar_title": "كيف تختار الخطوة الآمنة التالية في تحديث التطبيقات القديمة",
    "ar_summary": "يشرح GitHub كيفية تقييم تطبيق قديم واختيار خطوة تحديث محدودة النطاق، مع إمكانية إعادة استخدام الأسلوب عبر مهارة وكيل في GitHub Copilot.",
-   "ai": true
-  },
-  {
-   "id": "040b9138c790",
-   "company": "google",
-   "kind": "blog",
-   "title": "Verifiable Social Reasoning for LLM Assistants",
-   "summary": "Generative AI",
-   "url": "https://research.google/blog/verifiable-social-reasoning-for-llm-assistants/",
-   "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/VerifiableSocialReasoning1-UserMediatedReality.png",
-   "published": "2026-11-25T17:10:27Z",
-   "found": "2026-11-25T17:17:52Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "غوغل تقدم إطارًا لقياس الاستدلال الاجتماعي لدى مساعدات الذكاء الاصطناعي",
-   "ar_summary": "قدّم باحثو Google Research إطار تقييم يعتمد على محاكاة اجتماعية متعددة الوكلاء لقياس مدى فهم المساعدات الذكية للمواقف الاجتماعية من روايات المستخدمين الذاتية. أظهرت النتائج أن النماذج تتأثر بطريقة صياغة المستخدم ولا تستفيد كاملًا من أسئلة التوضيح.",
    "ai": true
   }
  ]
