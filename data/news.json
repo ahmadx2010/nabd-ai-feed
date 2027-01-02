@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T07:10:41Z",
+ "updated": "2027-01-02T07:18:35Z",
  "categories": [
   {
    "key": "big",
@@ -392,7 +392,7 @@
    "title": "Qwen Code Release v0.36.1",
    "summary": "Qwen Code v0.36.1 adds workspace and session management upgrades, Artifacts search and filters, stacked PR retargeting, and stall detection for repeating shell commands.",
    "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.36.1",
-   "image": null,
+   "image": "https://opengraph.githubassets.com/1fc3d27f5ba638d18a55ab51ede823285e4c4ffdc48432ced371b91ef1698349/QwenLM/qwen-code/releases/tag/v0.36.1",
    "published": "2027-01-02T04:35:00Z",
    "found": "2027-01-02T07:10:41Z",
    "importance": 0,
@@ -401,7 +401,9 @@
    "ar_detail": true,
    "ar_title": "إصدار Qwen Code v0.36.1 بتحسينات لإدارة مساحات العمل والجلسات",
    "ar_summary": "أصدر فريق Qwen النسخة v0.36.1 من أداة البرمجة Qwen Code بتحسينات لإدارة مساحات العمل والجلسات، والبحث في لوحة Artifacts، واكتشاف تعثّر أوامر الطرفية المتكررة.",
-   "ai": true
+   "ai": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "909a75f31352",
