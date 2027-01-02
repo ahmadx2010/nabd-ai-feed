@@ -1,0 +1,4 @@
+{
+ "body": "Perplexity CLI now supports verified coding loops with model escalation. Run perplexity computer loop with any test or build command. The CLI reruns your check after every turn until it passes, and can switch models after repeated failures.",
+ "ar_body": "أعلنت Perplexity أن أداة Perplexity CLI تدعم الآن حلقات برمجة يجري التحقق من نتيجتها، مع إمكانية الانتقال إلى نماذج أخرى عند الحاجة.\n\n• يُشغّل المستخدم الأمر perplexity computer loop مع أي أمر للاختبار أو البناء.\n• تعيد الأداة تنفيذ هذا الفحص بعد كل جولة عمل إلى أن ينجح.\n• يمكنها تبديل النموذج بعد تكرار الإخفاق.\n\nتفيد هذه الميزة المطورين لأنها تجعل نجاح الاختبار أو البناء هو معيار انتهاء المهمة."
+}

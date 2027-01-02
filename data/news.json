@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T16:50:50Z",
+ "updated": "2027-01-02T01:06:20Z",
  "categories": [
   {
    "key": "big",
@@ -424,6 +424,24 @@
    "ai": true,
    "fetched": true,
    "img_tried": true
+  },
+  {
+   "id": "5b17ad9e6ee2",
+   "company": "perplexity",
+   "kind": "news",
+   "title": "Perplexity CLI now supports verified coding loops with model escalation",
+   "summary": "Perplexity CLI can run a coding loop with any test or build command, rerunning the check after every turn until it passes, and can switch models after repeated failures.",
+   "url": "https://community.perplexity.ai/t/perplexity-cli-now-supports-verified-coding-loops-with-model-escalation/7225",
+   "image": null,
+   "published": "2027-01-01T02:09:00Z",
+   "found": "2027-01-02T01:06:20Z",
+   "importance": 1,
+   "via": "claude",
+   "detail": true,
+   "ar_detail": true,
+   "ar_title": "Perplexity CLI تضيف حلقات برمجة يجري التحقق منها مع تبديل النماذج",
+   "ar_summary": "أعلنت Perplexity أن أداتها لسطر الأوامر باتت تعيد تشغيل الاختبار أو أمر البناء بعد كل جولة حتى ينجح. ويمكنها الانتقال إلى نموذج آخر عند تكرار الفشل.",
+   "ai": true
   },
   {
    "id": "01bbab5bdb74",
@@ -15580,25 +15598,6 @@
    "ar_detail": true,
    "ar_title": "فوترة مراجعة الكود في Copilot ستُحمَّل افتراضياً على المؤسسة",
    "ar_summary": "اعتباراً من 30 ديسمبر 2026، ستُفوتَر مراجعات الكود التي يجريها أعضاء لديهم ترخيص Copilot على المؤسسة المالكة للمستودع إذا لم يحدد المسؤولون خياراً. ولإبقاء الفوترة على العضو يجب اختيار «Member» قبل هذا التاريخ.",
-   "ai": true
-  },
-  {
-   "id": "37b5c9ba9326",
-   "company": "huggingface",
-   "kind": "blog",
-   "title": "Where scientists draw the line on AI agents",
-   "summary": "",
-   "url": "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents",
-   "image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/F32BgZC_rj0kg99apJlto.png",
-   "published": "2026-11-25T18:52:55Z",
-   "found": "2026-11-25T18:58:47Z",
-   "importance": 1,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "أين يضع العلماء الخط الأحمر أمام وكلاء الذكاء الاصطناعي؟",
-   "ar_summary": "أجرى معهد Ai2 مقابلات مع 17 عالماً في العلوم الطبيعية والتطبيقية والاجتماعية لفهم كيف ينبغي تطوير وكلاء الذكاء الاصطناعي بمسؤولية في البحث العلمي. تركز الدراسة على الضمانات التي يحتاجها الباحثون ليثقوا بهذه الأنظمة.",
    "ai": true
   }
  ]
