@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T01:13:12Z",
+ "updated": "2027-01-02T05:38:52Z",
  "categories": [
   {
    "key": "big",
@@ -385,6 +385,24 @@
   }
  },
  "items": [
+  {
+   "id": "909a75f31352",
+   "company": "xai",
+   "kind": "x",
+   "title": "Grok 5 Beta now expanding from 1k to 10k users",
+   "summary": "Elon Musk says the Grok 5 Beta is expanding from 1,000 to 10,000 users, with bug fixes landing many times per day and better game graphics and sound coming later this week.",
+   "url": "https://x.com/elonmusk/status/2139127433043341772",
+   "image": null,
+   "published": "2027-01-01T22:33:00Z",
+   "found": "2027-01-02T05:38:52Z",
+   "importance": 1,
+   "via": "claude",
+   "detail": true,
+   "ar_detail": true,
+   "ar_title": "توسيع النسخة التجريبية من Grok 5 إلى 10 آلاف مستخدم",
+   "ar_summary": "أعلن إيلون ماسك توسيع النسخة التجريبية من Grok 5 من ألف إلى 10 آلاف مستخدم، مع إصلاحات متواصلة للأخطاء وتحسينات مرتقبة على رسوميات الألعاب وصوتها.",
+   "ai": true
+  },
   {
    "id": "71e946e9ff76",
    "company": "deepseek",
@@ -15581,25 +15599,6 @@
    "ar_detail": true,
    "ar_title": "كيف يمكن للذكاء الاصطناعي دعم أطباء الأشعة دون استبدال خبرتهم",
    "ar_summary": "مقال من Microsoft يناقش دور الذكاء الاصطناعي في دعم أطباء الأشعة وترك المجال للحكم السريري البشري بدل الحلول محله.",
-   "ai": true
-  },
-  {
-   "id": "c0d40e212e2d",
-   "company": "copilot",
-   "kind": "blog",
-   "title": "Copilot code review billing will default to the organization",
-   "summary": "If you haven’t chosen how to bill Copilot code review for members with a Copilot license, those reviews will be billed to your organization starting December 30, 2026. To keep… The post Copilot code review billing will default to the organization appeared first on The GitHub Blog .",
-   "url": "https://github.blog/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization",
-   "image": "https://github.blog/wp-content/themes/github-2021-child/dist/img/social-v3-improvements.jpg",
-   "published": "2026-11-25T22:18:03Z",
-   "found": "2026-11-25T22:20:09Z",
-   "importance": 0,
-   "detail": true,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "فوترة مراجعة الكود في Copilot ستُحمَّل افتراضياً على المؤسسة",
-   "ar_summary": "اعتباراً من 30 ديسمبر 2026، ستُفوتَر مراجعات الكود التي يجريها أعضاء لديهم ترخيص Copilot على المؤسسة المالكة للمستودع إذا لم يحدد المسؤولون خياراً. ولإبقاء الفوترة على العضو يجب اختيار «Member» قبل هذا التاريخ.",
    "ai": true
   }
  ]
