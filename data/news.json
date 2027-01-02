@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T05:38:52Z",
+ "updated": "2027-01-02T07:10:41Z",
  "categories": [
   {
    "key": "big",
@@ -385,6 +385,24 @@
   }
  },
  "items": [
+  {
+   "id": "dcca6ad04cff",
+   "company": "qwen",
+   "kind": "blog",
+   "title": "Qwen Code Release v0.36.1",
+   "summary": "Qwen Code v0.36.1 adds workspace and session management upgrades, Artifacts search and filters, stacked PR retargeting, and stall detection for repeating shell commands.",
+   "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.36.1",
+   "image": null,
+   "published": "2027-01-02T04:35:00Z",
+   "found": "2027-01-02T07:10:41Z",
+   "importance": 0,
+   "via": "claude",
+   "detail": true,
+   "ar_detail": true,
+   "ar_title": "إصدار Qwen Code v0.36.1 بتحسينات لإدارة مساحات العمل والجلسات",
+   "ar_summary": "أصدر فريق Qwen النسخة v0.36.1 من أداة البرمجة Qwen Code بتحسينات لإدارة مساحات العمل والجلسات، والبحث في لوحة Artifacts، واكتشاف تعثّر أوامر الطرفية المتكررة.",
+   "ai": true
+  },
   {
    "id": "909a75f31352",
    "company": "xai",
@@ -15581,24 +15599,6 @@
    "ar_detail": true,
    "ar_title": "OpenAI: «You had us at Deployed» شكراً لعملائنا",
    "ar_summary": "فيديو من OpenAI تشكر فيه عملاءها على الثقة وعلى ما يبنونه ويتعلمونه معاً أثناء نشر الذكاء الاصطناعي في أعمالهم.",
-   "ai": true
-  },
-  {
-   "id": "e382d02a8a15",
-   "company": "microsoft",
-   "kind": "blog",
-   "title": "How AI could support radiologists without replacing their expertise",
-   "summary": "The post How AI could support radiologists without replacing their expertise appeared first on Source .",
-   "url": "https://www.microsoft.com/en-us/microsoft-cloud/blog/healthcare/2026/11/23/radiology-at-the-center-of-care-making-room-for-clinical-judgment/",
-   "image": "https://www.microsoft.com/en-us/microsoft-cloud/blog/wp-content/uploads/2026/11/Health-Radiology-Center-of-care.jpg",
-   "published": "2026-11-25T22:25:54Z",
-   "found": "2026-12-03T22:33:13Z",
-   "importance": 0,
-   "fetched": true,
-   "img_tried": true,
-   "ar_detail": true,
-   "ar_title": "كيف يمكن للذكاء الاصطناعي دعم أطباء الأشعة دون استبدال خبرتهم",
-   "ar_summary": "مقال من Microsoft يناقش دور الذكاء الاصطناعي في دعم أطباء الأشعة وترك المجال للحكم السريري البشري بدل الحلول محله.",
    "ai": true
   }
  ]
