@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T01:06:20Z",
+ "updated": "2027-01-02T01:13:12Z",
  "categories": [
   {
    "key": "big",
@@ -432,7 +432,7 @@
    "title": "Perplexity CLI now supports verified coding loops with model escalation",
    "summary": "Perplexity CLI can run a coding loop with any test or build command, rerunning the check after every turn until it passes, and can switch models after repeated failures.",
    "url": "https://community.perplexity.ai/t/perplexity-cli-now-supports-verified-coding-loops-with-model-escalation/7225",
-   "image": null,
+   "image": "https://us1.discourse-cdn.com/flex001/uploads/sonar1/original/2X/4/48885d3fd2bd51d4e6c9e774554c66167dbb7722.gif",
    "published": "2027-01-01T02:09:00Z",
    "found": "2027-01-02T01:06:20Z",
    "importance": 1,
@@ -441,7 +441,9 @@
    "ar_detail": true,
    "ar_title": "Perplexity CLI تضيف حلقات برمجة يجري التحقق منها مع تبديل النماذج",
    "ar_summary": "أعلنت Perplexity أن أداتها لسطر الأوامر باتت تعيد تشغيل الاختبار أو أمر البناء بعد كل جولة حتى ينجح. ويمكنها الانتقال إلى نموذج آخر عند تكرار الفشل.",
-   "ai": true
+   "ai": true,
+   "fetched": true,
+   "img_tried": true
   },
   {
    "id": "01bbab5bdb74",
